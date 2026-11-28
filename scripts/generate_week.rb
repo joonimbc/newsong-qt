@@ -63,10 +63,27 @@ target_dates.each do |d|
 
   day_path = File.join(DAYS_DIR, "#{d}.json")
   if File.exist?(day_path) && !opts[:force]
-    existing = File.read(day_path, encoding: 'UTF-8')
-    unless existing.include?('TODO')
-      puts "[건너뜀] #{d} (#{ref}) — 이미 완성된 파일이 있습니다."
-      next
+    existing_raw = File.read(day_path, encoding: 'UTF-8')
+    unless existing_raw.include?('TODO')
+      existing_day = begin
+        JSON.parse(existing_raw)
+      rescue JSON::ParserError
+        nil
+      end
+      existing_sets = existing_day && existing_day['questionSets']
+      has_all_christ = existing_sets.is_a?(Hash) &&
+                       %w[easy medium advanced].all? do |lv|
+                         arr = existing_sets[lv]
+                         arr.is_a?(Array) && !arr.empty? &&
+                           arr.last['type'] == 'christ' &&
+                           !arr.last['crossRef'].to_s.strip.empty?
+                       end
+      if has_all_christ
+        puts "[건너뜀] #{d} (#{ref}) — 이미 완성된 파일이 있습니다."
+        next
+      else
+        puts "[재생성 예약] #{d} (#{ref}) — 수준별 그리스도의 발견 문항이 누락되어 다시 생성합니다."
+      end
     end
   end
 
@@ -124,25 +141,26 @@ def build_prompt(date_str, labels, verses, hint_title, season_note = nil, retry_
        - glossary: 본문 속 낯선 낱말 2~3개를 초신자 눈높이로 풀이
     2. questionSets는 반드시 아래 문항 수와 고유 id, 순서를 지키세요.
        (금기: Yes/No 질문, 빈칸 채우기 ___, 시험식 질문, 설명 없는 교회 은어, "다윗처럼 용감하자" 식의 단순 도덕주의, 중간에 갑자기 줄기를 트는 억지 알레고리)
-       ★ 핵심 원칙: 모든 수준에서 '그리스도의 발견(type:"christ")'은 반드시 맨 마지막 문항에 배치해, 관찰 → 해석 → (성찰/한계)의 자연스러운 귀결로 예수님을 스스로 발견하게 하세요.
+       ★ 핵심 원칙 1 (명확한 질문): 모든 질문은 한 번 읽고 곧바로 무엇을 답해야 할지 분명해야 합니다. 추상적이거나 두 가지를 섞어 묻는 모호한 질문을 피하고, 본문의 구체적 절·표현을 짚어 1문장으로 또렷하게 물으세요.
+       ★ 핵심 원칙 2 (앞 질문에서 자연스럽게 이어지는 예수님 중심 결론): 모든 수준에서 '그리스도의 발견(type:"christ")'은 반드시 맨 마지막 문항에 배치하되, 뜬금없이 신약으로 점프하지 말고 **바로 앞 질문들에서 발견한 핵심(본문의 약속·인간의 한계·갈급함)을 그대로 받아서 예수님 안에서 결론짓는 다리 질문**으로 작성하세요.
        - easy (초신자용, 정확히 4문항):
-         1) id:"easy-1", type:"fact", badge:"관찰 · 본문이 말하는 것"
-         2) id:"easy-2", type:"fact", badge:"관찰 · 본문이 말하는 것"
-         3) id:"easy-3", type:"interpretation", badge:"해석 · 본문의 의미"
-         4) id:"easy-4", type:"christ", badge:"그리스도의 발견" (반드시 crossRef 포함: 신약 연결 구절 1절과 본문을 나란히 읽으며 스스로 예수님을 발견하는 열린 질문)
+         1) id:"easy-1", type:"fact", badge:"관찰 · 본문이 말하는 것" (본문에서 바로 찾을 수 있는 핵심 사실 1가지)
+         2) id:"easy-2", type:"fact", badge:"관찰 · 본문이 말하는 것" (1번과 이어지는 본문의 또 다른 핵심 표현·대조)
+         3) id:"easy-3", type:"interpretation", badge:"해석 · 본문의 의미" (1~2번 관찰을 바탕으로, 하나님이 여기서 무엇을 약속·말씀하시는지 명확히 묻기)
+         4) id:"easy-4", type:"christ", badge:"그리스도의 발견" (반드시 crossRef 포함: 앞선 3번에서 발견한 하나님의 약속/성품이, 연결 말씀 속 예수님 안에서 우리에게 어떻게 가까이 다가오시는지 자연스럽게 결론짓는 질문)
        - medium (일반 성도·집사용, 정확히 5문항):
          1) id:"fact-1", type:"fact", badge:"관찰 · 본문이 말하는 것"
          2) id:"fact-2", type:"fact", badge:"관찰 · 본문이 말하는 것"
-         3) id:"interpret-1", type:"interpretation", badge:"해석 · 당시 맥락의 의미"
-         4) id:"interpret-2", type:"reflection", badge:"성찰 · 말씀 앞의 내 모습" (이 말씀 앞에서 드러나는 우리의 현실·연약함·갈급함을 스스로 돌아보는 질문)
-         5) id:"christ-1", type:"christ", badge:"그리스도의 발견" (반드시 crossRef 포함: 4번에서 느낀 갈급함과 오늘 본문이 신약의 예수님 안에서 어떻게 이루어졌는지 스스로 발견하는 귀결 질문)
+         3) id:"interpret-1", type:"interpretation", badge:"해석 · 당시 맥락의 의미" (1~2번 관찰을 당시 독자의 상황과 연결해 의미를 묻기)
+         4) id:"interpret-2", type:"reflection", badge:"성찰 · 말씀 앞의 내 모습" (3번의 말씀 앞에서 드러나는 오늘 우리의 현실·연약함·갈급함을 구체적으로 돌아보는 질문)
+         5) id:"christ-1", type:"christ", badge:"그리스도의 발견" (반드시 crossRef 포함: 방금 4번에서 마주한 우리의 한계와 갈급함을, 연결 말씀 속 예수님이 십자가와 은혜로 어떻게 채우고 해결해 주시는지 자연스럽게 이어지는 결론 질문)
        - advanced (깊은 묵상용, 정확히 6문항):
          1) id:"adv-1", type:"structure", badge:"관찰 · 흐름과 구조"
          2) id:"adv-2", type:"fact", badge:"관찰 · 본문이 말하는 것"
          3) id:"adv-3", type:"interpretation", badge:"해석 · 당시 맥락의 의미"
          4) id:"adv-4", type:"interpretation", badge:"심화 해석 · 본문의 핵심"
-         5) id:"adv-5", type:"reflection", badge:"성찰 · 우리의 한계와 우상" (본문이 비추는 인간의 연약함·마음의 우상 FCF 성찰)
-         6) id:"adv-6", type:"christ", badge:"그리스도의 발견" (반드시 crossRef 포함: 구속사적 흐름·약속과 성취·모형과 대조 중 정당한 다리를 통해 신약 구절과 함께 예수 그리스도 안에서의 완성을 스스로 발견하는 최종 귀결 질문)
+         5) id:"adv-5", type:"reflection", badge:"성찰 · 우리의 한계와 우상" (1~4번 해석이 비추는 인간의 연약함·마음의 우상 FCF 성찰)
+         6) id:"adv-6", type:"christ", badge:"그리스도의 발견" (반드시 crossRef 포함: 1~5번에서 따라온 본문의 구조·약속·우리의 한계가, 연결 말씀 속 예수 그리스도와 하나님 나라 안에서 어떻게 최종 완성되는지 명확히 정리하게 돕는 결론 질문)
        - 모든 문항에 verseHint, leaderNudge를 채우고, placeholder는 빈 문자열("")로 두세요 (★ 빈칸에 "예: ..." 같은 정답 예시를 절대 넣지 마세요!).
        - ★ leaderNudge(생각의 방향 힌트) 작성 철칙:
          · 정답·요약·신학적 결론을 절대 미리 말해주지 마세요 (예: "~임을 알 수 있어요", "~을 뜻합니다" 금지).
