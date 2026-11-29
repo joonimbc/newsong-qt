@@ -1166,48 +1166,174 @@
 
       card.append(prompt);
 
-      if (q.leaderNudge) {
-        const nudgeBtn = document.createElement('button');
-        nudgeBtn.type = 'button';
-        nudgeBtn.className = 'nudge-toggle';
-        nudgeBtn.textContent = '생각의 방향 힌트';
-        nudgeBtn.setAttribute('aria-expanded', 'false');
+      if (q.leaderNudge || q.sampleAnswer) {
+        const toolsRow = document.createElement('div');
+        toolsRow.className = 'q-tools-row';
 
-        const nudgeBox = document.createElement('div');
-        nudgeBox.className = 'nudge-box';
-        nudgeBox.hidden = true;
-        nudgeBox.textContent = q.leaderNudge;
+        let nudgeBox = null;
+        if (q.leaderNudge) {
+          const nudgeBtn = document.createElement('button');
+          nudgeBtn.type = 'button';
+          nudgeBtn.className = 'nudge-toggle';
+          nudgeBtn.textContent = '생각의 방향 힌트';
+          nudgeBtn.setAttribute('aria-expanded', 'false');
 
-        nudgeBtn.addEventListener('click', () => {
-          const open = nudgeBox.hidden;
-          nudgeBox.hidden = !open;
-          nudgeBtn.setAttribute('aria-expanded', String(open));
-          nudgeBtn.textContent = open ? '힌트 접기' : '생각의 방향 힌트';
-        });
+          nudgeBox = document.createElement('div');
+          nudgeBox.className = 'nudge-box';
+          nudgeBox.hidden = true;
+          nudgeBox.textContent = q.leaderNudge;
 
-        card.append(nudgeBtn, nudgeBox);
+          nudgeBtn.addEventListener('click', () => {
+            const open = nudgeBox.hidden;
+            nudgeBox.hidden = !open;
+            nudgeBtn.setAttribute('aria-expanded', String(open));
+            nudgeBtn.textContent = open ? '힌트 접기' : '생각의 방향 힌트';
+          });
+          toolsRow.appendChild(nudgeBtn);
+        }
+
+        let guideBox = null;
+        if (q.sampleAnswer) {
+          const guideBtn = document.createElement('button');
+          guideBtn.type = 'button';
+          guideBtn.className = 'nudge-toggle guide-toggle';
+          guideBtn.textContent = '✨ 참고 묵상 길잡이';
+          guideBtn.setAttribute('aria-expanded', 'false');
+
+          guideBox = document.createElement('div');
+          guideBox.className = 'guide-box';
+          guideBox.hidden = true;
+
+          const head = document.createElement('div');
+          head.className = 'guide-head';
+          const kicker = document.createElement('span');
+          kicker.className = 'guide-kicker';
+          kicker.textContent = '참고 길잡이 · 정답이 아닌 함께 살펴보는 시선';
+          const proPill = document.createElement('span');
+          proPill.className = 'guide-pro-pill';
+          proPill.textContent = '심화 가이드';
+          head.append(kicker, proPill);
+          guideBox.appendChild(head);
+
+          const ans = typeof q.sampleAnswer === 'string' ? { summary: q.sampleAnswer } : q.sampleAnswer;
+          if (ans.summary) {
+            const sec = document.createElement('div');
+            sec.className = 'guide-sec';
+            const lbl = document.createElement('span');
+            lbl.className = 'guide-sec-lbl';
+            lbl.textContent = '본문에서 보이는 핵심';
+            const txt = document.createElement('p');
+            txt.className = 'guide-sec-txt';
+            txt.textContent = ans.summary;
+            sec.append(lbl, txt);
+            guideBox.appendChild(sec);
+          }
+          if (ans.gospel) {
+            const sec = document.createElement('div');
+            sec.className = 'guide-sec';
+            const lbl = document.createElement('span');
+            lbl.className = 'guide-sec-lbl';
+            lbl.textContent = '예수님 · 복음의 시선';
+            const txt = document.createElement('p');
+            txt.className = 'guide-sec-txt';
+            txt.textContent = ans.gospel;
+            sec.append(lbl, txt);
+            guideBox.appendChild(sec);
+          }
+          if (ans.keyword) {
+            const kw = document.createElement('div');
+            kw.className = 'guide-keyword';
+            kw.textContent = `📌 원어·배경 한 조각: ${ans.keyword}`;
+            guideBox.appendChild(kw);
+          }
+
+          guideBtn.addEventListener('click', () => {
+            const open = guideBox.hidden;
+            guideBox.hidden = !open;
+            guideBtn.setAttribute('aria-expanded', String(open));
+            guideBtn.textContent = open ? '길잡이 접기' : '✨ 참고 묵상 길잡이';
+          });
+          toolsRow.appendChild(guideBtn);
+        }
+
+        card.appendChild(toolsRow);
+        if (nudgeBox) card.appendChild(nudgeBox);
+        if (guideBox) card.appendChild(guideBox);
       }
 
-      const textarea = document.createElement('textarea');
-      textarea.className = 'qt-textarea qt-textarea-lined';
-      textarea.rows = 2;
-      const neutralPlaceholders = {
-        fact: '본문에서 발견한 내용을 내 말로 적어 보세요.',
-        structure: '본문의 흐름이나 눈에 띄는 구조를 적어 보세요.',
-        interpretation: '말씀을 천천히 읽고 떠오른 의미를 적어 보세요.',
-        reflection: '오늘 내 삶과 마음에 비추어 편하게 적어 보세요.',
-        christ: '연결 말씀과 함께 발견한 예수님의 은혜를 적어 보세요.'
-      };
-      textarea.placeholder =
-        neutralPlaceholders[q.type] || '본문에서 발견한 내용을 편하게 적어 보세요.';
-      textarea.value = state.entry.answers[q.id] || '';
-      textarea.addEventListener('input', (e) => {
-        state.entry.answers[q.id] = e.target.value;
-        autoResizeTextarea(e.target);
-        scheduleSave();
-      });
+      // 고급 1번: 절 범위가 미리 나뉜 문단별 소제목 붙이기 UI
+      if (q.type === 'outline' && Array.isArray(q.sections) && q.sections.length > 0) {
+        let savedMap = {};
+        try {
+          const raw = state.entry.answers[q.id];
+          if (raw && typeof raw === 'string' && raw.trim().startsWith('{')) {
+            savedMap = JSON.parse(raw);
+          }
+        } catch (_err) {
+          savedMap = {};
+        }
 
-      card.appendChild(textarea);
+        const secWrap = document.createElement('div');
+        secWrap.className = 'outline-sections';
+
+        q.sections.forEach((sec, sIdx) => {
+          const row = document.createElement('div');
+          row.className = 'outline-row';
+
+          const rHead = document.createElement('div');
+          rHead.className = 'outline-row-head';
+
+          const badgeEl = document.createElement('span');
+          badgeEl.className = 'outline-range-badge';
+          badgeEl.textContent = `${sIdx + 1}문단 · ${sec.range}`;
+
+          rHead.appendChild(badgeEl);
+          if (sec.guide) {
+            const gSpan = document.createElement('span');
+            gSpan.className = 'outline-guide-hint';
+            gSpan.textContent = sec.guide;
+            rHead.appendChild(gSpan);
+          }
+
+          const inp = document.createElement('input');
+          inp.type = 'text';
+          inp.className = 'outline-title-input';
+          inp.placeholder = `${sIdx + 1}문단(${sec.range})의 소제목을 내 말로 붙여 보세요`;
+          inp.value = savedMap[sec.range] || '';
+          inp.addEventListener('input', (e) => {
+            savedMap[sec.range] = e.target.value;
+            const hasAny = Object.values(savedMap).some((v) => String(v || '').trim().length > 0);
+            state.entry.answers[q.id] = hasAny ? JSON.stringify(savedMap) : '';
+            scheduleSave();
+          });
+
+          row.append(rHead, inp);
+          secWrap.appendChild(row);
+        });
+
+        card.appendChild(secWrap);
+      } else {
+        const textarea = document.createElement('textarea');
+        textarea.className = 'qt-textarea qt-textarea-lined';
+        textarea.rows = 2;
+        const neutralPlaceholders = {
+          fact: '본문에서 발견한 내용을 내 말로 적어 보세요.',
+          structure: '본문의 흐름이나 눈에 띄는 구조를 적어 보세요.',
+          interpretation: '말씀을 천천히 읽고 떠오른 의미를 적어 보세요.',
+          reflection: '오늘 내 삶과 마음에 비추어 편하게 적어 보세요.',
+          christ: '연결 말씀과 함께 발견한 예수님의 은혜를 적어 보세요.'
+        };
+        textarea.placeholder =
+          neutralPlaceholders[q.type] || '본문에서 발견한 내용을 편하게 적어 보세요.';
+        textarea.value = state.entry.answers[q.id] || '';
+        textarea.addEventListener('input', (e) => {
+          state.entry.answers[q.id] = e.target.value;
+          autoResizeTextarea(e.target);
+          scheduleSave();
+        });
+
+        card.appendChild(textarea);
+      }
       stack.appendChild(card);
     });
   }
@@ -1216,6 +1342,28 @@
     const app = state.day.application;
     $('gracePromptLabel').textContent = app.gracePrompt;
     $('obstaclePromptLabel').textContent = app.obstaclePrompt;
+
+    // 오늘 본문 맞춤 적용 질문 (마음의 거울 · 주님께 내어드림)
+    const focusBox = $('applyPassageFocus');
+    const heartRow = $('applyHeartRow');
+    const yieldRow = $('applyYieldRow');
+    const hasHeart = Boolean((app.heartQuestion || '').trim());
+    const hasYield = Boolean((app.yieldPrompt || '').trim());
+    if (focusBox) {
+      focusBox.hidden = !(hasHeart || hasYield);
+    }
+    if (heartRow) {
+      heartRow.hidden = !hasHeart;
+      if (hasHeart) $('applyHeartQuestion').textContent = app.heartQuestion;
+    }
+    if (yieldRow) {
+      yieldRow.hidden = !hasYield;
+      if (hasYield) $('applyYieldPrompt').textContent = app.yieldPrompt;
+    }
+    const actionLbl = $('applyActionLabel');
+    if (actionLbl) {
+      actionLbl.textContent = (app.actionPrompt || '').trim() || '무엇을 작게 실천할까요?';
+    }
 
     $('graceInput').value = state.entry.grace || '';
     $('applyWhenInput').value = state.entry.applyWhen || '';

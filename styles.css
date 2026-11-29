@@ -4038,3 +4038,203 @@ body {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
+
+/* ───── 참고 묵상 길잡이 · 고급 문단 나누기 · 본문 맞춤 적용 ───── */
+.q-tools-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin: 0 0 10px;
+}
+
+.q-tools-row .nudge-toggle {
+  margin: 0;
+}
+
+.guide-toggle {
+  border-color: color-mix(in srgb, var(--sage) 35%, var(--border-strong));
+  color: var(--sage);
+  font-weight: 600;
+}
+
+.guide-toggle[aria-expanded="true"] {
+  background: var(--sage-soft);
+}
+
+.guide-box {
+  margin: 0 0 12px;
+  padding: 13px 14px;
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  border: 1px solid color-mix(in srgb, var(--sage) 28%, var(--border));
+  border-left: 3px solid var(--sage);
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.guide-box[hidden] {
+  display: none;
+}
+
+.guide-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.guide-kicker {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--sage);
+}
+
+.guide-pro-pill {
+  font-size: 0.65rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--coffee-soft);
+  color: var(--coffee);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.guide-sec {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.guide-sec-lbl {
+  font-size: 0.71rem;
+  font-weight: 700;
+  color: var(--coffee);
+}
+
+.guide-sec-txt {
+  margin: 0;
+  font-size: 0.83rem;
+  line-height: 1.62;
+  color: var(--text);
+  white-space: pre-line;
+}
+
+.guide-keyword {
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: var(--surface-warm);
+  font-size: 0.77rem;
+  line-height: 1.54;
+  color: var(--text-muted);
+}
+
+/* 고급 1번: 문단 나누기와 소제목 */
+.outline-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin-bottom: 10px;
+}
+
+.outline-row {
+  padding: 10px 11px;
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.outline-row-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.outline-range-badge {
+  font-size: 0.73rem;
+  font-weight: 700;
+  color: var(--sage);
+  background: var(--sage-soft);
+  padding: 2px 9px;
+  border-radius: 999px;
+}
+
+.outline-guide-hint {
+  font-size: 0.72rem;
+  color: var(--text-faint);
+}
+
+.outline-title-input {
+  width: 100%;
+  border: none;
+  border-bottom: 1.5px solid var(--border-strong);
+  background: transparent;
+  padding: 6px 2px 5px;
+  color: var(--text);
+  font-family: var(--font-serif-ko);
+  font-size: calc(0.92rem * var(--font-scale));
+  font-weight: 600;
+}
+
+.outline-title-input:focus {
+  outline: none;
+  border-bottom-color: var(--sage);
+}
+
+.outline-title-input::placeholder {
+  color: var(--text-faint);
+  font-weight: 400;
+  font-family: var(--font-sans);
+  font-size: 0.83rem;
+}
+
+/* Step 4: 오늘 본문 맞춤 적용 질문 박스 */
+.apply-passage-focus {
+  margin-bottom: 16px;
+  padding: 14px 15px;
+  border-radius: var(--radius-md);
+  background: linear-gradient(165deg, var(--surface-warm) 0%, var(--surface) 100%);
+  border: 1px solid color-mix(in srgb, var(--coffee) 22%, var(--border));
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.apply-passage-focus[hidden] {
+  display: none;
+}
+
+.apply-focus-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.apply-focus-item + .apply-focus-item {
+  padding-top: 10px;
+  border-top: 1px dashed var(--border);
+}
+
+.apply-focus-tag {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--coffee);
+}
+
+.apply-focus-tag-sage {
+  color: var(--sage);
+}
+
+.apply-focus-q {
+  margin: 0;
+  font-family: var(--font-serif-ko);
+  font-size: calc(0.94rem * var(--font-scale));
+  line-height: 1.66;
+  color: var(--text);
+}
