@@ -76,13 +76,20 @@ target_dates.each do |d|
                          arr = existing_sets[lv]
                          arr.is_a?(Array) && !arr.empty? &&
                            arr.last['type'] == 'christ' &&
-                           !arr.last['crossRef'].to_s.strip.empty?
+                           !arr.last['crossRef'].to_s.strip.empty? &&
+                           arr.all? { |q| q['sampleAnswer'].is_a?(Hash) && !q['sampleAnswer']['summary'].to_s.strip.empty? }
                        end
-      if has_all_christ
-        puts "[건너뜀] #{d} (#{ref}) — 이미 완성된 파일이 있습니다."
+      has_adv_outline = existing_sets.is_a?(Hash) &&
+                        existing_sets['advanced'].is_a?(Array) &&
+                        existing_sets['advanced'].first.is_a?(Hash) &&
+                        existing_sets['advanced'].first['type'] == 'outline'
+      has_tailored_app = existing_day &&
+                         !existing_day.dig('application', 'heartQuestion').to_s.strip.empty?
+      if has_all_christ && has_adv_outline && has_tailored_app
+        puts "[건너뜀] #{d} (#{ref}) — 이미 최신 기준(v35) 파일이 있습니다."
         next
       else
-        puts "[재생성 예약] #{d} (#{ref}) — 수준별 그리스도의 발견 문항이 누락되어 다시 생성합니다."
+        puts "[재생성 예약] #{d} (#{ref}) — 최신 기준(그리스도의 발견·참고 길잡이·고급 문단 나누기·맞춤 적용) 미충족으로 다시 생성합니다."
       end
     end
   end
@@ -154,14 +161,19 @@ def build_prompt(date_str, labels, verses, hint_title, season_note = nil, retry_
          3) id:"interpret-1", type:"interpretation", badge:"해석 · 당시 맥락의 의미" (1~2번 관찰을 당시 독자의 상황과 연결해 의미를 묻기)
          4) id:"interpret-2", type:"reflection", badge:"성찰 · 말씀 앞의 내 모습" (3번의 말씀 앞에서 드러나는 오늘 우리의 현실·연약함·갈급함을 구체적으로 돌아보는 질문)
          5) id:"christ-1", type:"christ", badge:"그리스도의 발견" (반드시 crossRef 포함: 방금 4번에서 마주한 우리의 한계와 갈급함을, 연결 말씀 속 예수님이 십자가와 은혜로 어떻게 채우고 해결해 주시는지 자연스럽게 이어지는 결론 질문)
-       - advanced (깊은 묵상용, 정확히 6문항):
-         1) id:"adv-1", type:"structure", badge:"관찰 · 흐름과 구조"
-         2) id:"adv-2", type:"fact", badge:"관찰 · 본문이 말하는 것"
-         3) id:"adv-3", type:"interpretation", badge:"해석 · 당시 맥락의 의미"
-         4) id:"adv-4", type:"interpretation", badge:"심화 해석 · 본문의 핵심"
-         5) id:"adv-5", type:"reflection", badge:"성찰 · 우리의 한계와 우상" (1~4번 해석이 비추는 인간의 연약함·마음의 우상 FCF 성찰)
-         6) id:"adv-6", type:"christ", badge:"그리스도의 발견" (반드시 crossRef 포함: 1~5번에서 따라온 본문의 구조·약속·우리의 한계가, 연결 말씀 속 예수 그리스도와 하나님 나라 안에서 어떻게 최종 완성되는지 명확히 정리하게 돕는 결론 질문)
-       - 모든 문항에 verseHint, leaderNudge를 채우고, placeholder는 빈 문자열("")로 두세요 (★ 빈칸에 "예: ..." 같은 정답 예시를 절대 넣지 마세요!).
+       - advanced (깊은 묵상용, 정확히 7문항):
+         1) id:"adv-0", type:"outline", badge:"구조 · 문단 나누기" (★ 구체적 관찰에 들어가기 전에 숲을 보도록, 본문을 2~4개의 자연스러운 문단 절 범위로 미리 나누어 sections 배열에 담고 각 문단에 나만의 소제목을 붙여보게 하는 질문. 형식: sections: [{ "range": "1–4절", "guide": "짧은 힌트 5~10자" }, ...])
+         2) id:"adv-1", type:"structure", badge:"관찰 · 흐름과 구조"
+         3) id:"adv-2", type:"fact", badge:"관찰 · 본문이 말하는 것"
+         4) id:"adv-3", type:"interpretation", badge:"해석 · 당시 맥락의 의미"
+         5) id:"adv-4", type:"interpretation", badge:"심화 해석 · 본문의 핵심"
+         6) id:"adv-5", type:"reflection", badge:"성찰 · 우리의 한계와 우상" (1~5번 해석이 비추는 인간의 연약함·마음의 우상 FCF 성찰)
+         7) id:"adv-6", type:"christ", badge:"그리스도의 발견" (반드시 crossRef 포함: 앞선 문단 구조·약속·우리의 한계가, 연결 말씀 속 예수 그리스도와 하나님 나라 안에서 어떻게 최종 완성되는지 명확히 정리하게 돕는 결론 질문)
+       - 모든 문항에 verseHint, leaderNudge, sampleAnswer를 채우고, placeholder는 빈 문자열("")로 두세요 (★ 빈칸에 "예: ..." 같은 정답 예시를 절대 넣지 마세요!).
+       - ★ sampleAnswer(참고 묵상 길잡이 — 필요할 때만 열어보는 모범 시선) 작성 규칙:
+         · 모든 문항에 { "summary": "...", "gospel": "..." } 객체로 작성하세요 (각 수준 마지막 '그리스도의 발견' 문항에는 "keyword": "원어(히브리어/헬라어) 또는 구속사 배경 1줄"도 반드시 추가!).
+         · summary: 귀납적 본문 관찰·해석에 근거한 쉽고 명확한 2~3문장 핵심 (adv-0 문단 나누기는 문단별 모범 소제목 정리).
+         · gospel: 예수님·복음의 시선으로 연결해 주는 따뜻한 1~2문장.
        - ★ leaderNudge(생각의 방향 힌트) 작성 철칙:
          · 정답·요약·신학적 결론을 절대 미리 말해주지 마세요 (예: "~임을 알 수 있어요", "~을 뜻합니다" 금지).
          · 오직 독자의 시선이 본문의 어디를 보아야 할지 '관찰의 방향과 각도'만 1~2문장으로 부드럽게 안내하세요 (예: "12절과 15절에서 하나님이 세상을 비유하신 표현을 차례로 비교해 보세요.", "앞뒤 절에서 접속사 앞과 뒤의 분위기가 어떻게 달라지는지 살펴보세요.").
@@ -172,10 +184,13 @@ def build_prompt(date_str, labels, verses, hint_title, season_note = nil, retry_
             - christ-1 (깊이 2 · 십자가와 부활의 대속 은혜): 내 한계를 넘어 예수님이 대신 이루신 구원의 은혜와 연결 (easy-4와 다른 구절)
             - adv-6 (깊이 3 · 구속사적 완성과 하나님 나라/새 창조): 성경 전체 언약·왕권·성전·새 창조의 완성 안에서 그리스도의 영광과 통치를 발견 (easy-4, christ-1과 모두 다른 구절)
          3) 모든 crossRef는 반드시 정확한 한글 장절 형식(1~2절 이내, 예: "요한복음 10:11", "히브리서 10:19-20", "요한계시록 21:3")으로 작성하세요.
-    3. application은 율법적 숙제(Do)가 아니라 방금 발견한 예수님의 은혜(Done)에 대한 감사 응답(Do)으로 자연스럽게 이어져야 합니다:
+    3. application은 뻔한 도덕적 숙제("더 열심히 기도하자")가 아니라, **오늘 본문에 딱 맞춘 복음적 적용**으로 작성하세요:
+       - heartQuestion: 오늘 본문이 비추는 내 마음의 현실·우상·불안을 정직하게 들여다보는 1문장 '마음 거울' 질문 (매일 본문 내용에 맞게 새롭게 작성)
+       - yieldPrompt: 내 힘으로 통제하려는 마음을 내려놓고, 오늘 만난 주님께 맡겨 드릴 한 가지를 묻는 1문장 '주님께 내어드림' 질문 (Lectio 365 스타일)
+       - actionPrompt: "무엇을 실천할까요?" 대신 오늘 본문 주제에 맞춘 구체적 실천 질문 라벨 1문장 (예: "오늘 그 헛된 의지를 내려놓고, 주님을 신뢰하며 옮길 아주 구체적인 한 걸음은?")
        - gracePrompt: 오늘 말씀과 그리스도의 발견을 통해 만난 하나님·예수님은 어떤 분이신지 묻는 질문
        - defaultVerseNum: 본문 절 번호 중 핵심 구절 번호 1개(위 성경 본문의 절 표기 그대로)
-       - suggestions: "내 마음", "가정", "직장·일터", "교회·이웃" 4개 영역 각각 1개씩 총 4개({area, when, action})
+       - suggestions: "내 마음", "가정", "직장·일터", "교회·이웃" 4개 영역 각각 1개씩 총 4개({area, when, action}) — 추상적 문구 대신 오늘 일상에서 바로 옮길 수 있는 생생한 행동으로 작성
        - obstaclePrompt: 내 힘으로 해결하려 하거나 순종을 방해하는 마음의 습관을 점검하는 질문
        - prayBackTemplate: 반드시 "{verse}"와 "{action}"을 모두 포함한 자연스러운 한국어 한 줄 기도문 (예: 주님, "{verse}" 말씀처럼 ... 오늘 주신 다짐({action}) 따라 걸어가게 하소서. 아멘.)
     4. reminders는 성도들의 스마트폰 푸시 알림으로 뜨는 짧고 따뜻한 초대 문구입니다 (숙제 독촉 말투 금지, 말씀의 은혜로 초대하는 부드러운 말투):
@@ -213,11 +228,14 @@ def build_prompt(date_str, labels, verses, hint_title, season_note = nil, retry_
         "glossary": [{ "term": "낱말", "meaning": "쉬운 뜻풀이" }]
       },
       "questionSets": {
-        "easy": [ ... 4문항 (마지막 easy-4에 crossRef 포함) ... ],
-        "medium": [ ... 5문항 (마지막 christ-1에 crossRef 포함) ... ],
-        "advanced": [ ... 6문항 (마지막 adv-6에 crossRef 포함) ... ]
+        "easy": [ ... 4문항 (각 문항 sampleAnswer 포함, 마지막 easy-4에 crossRef + keyword 포함) ... ],
+        "medium": [ ... 5문항 (각 문항 sampleAnswer 포함, 마지막 christ-1에 crossRef + keyword 포함) ... ],
+        "advanced": [ ... 7문항 (첫 문항 adv-0 type:"outline" + sections 포함, 마지막 adv-6에 crossRef + keyword 포함) ... ]
       },
       "application": {
+        "heartQuestion": "오늘 본문에 맞춘 마음의 거울 질문 1문장",
+        "yieldPrompt": "오늘 본문에 맞춘 주님께 내어드림 질문 1문장",
+        "actionPrompt": "오늘 본문에 맞춘 구체적 실천 질문 라벨 1문장",
         "gracePrompt": "...",
         "defaultVerseNum": #{verses.first['num'].to_json},
         "suggestions": [
@@ -311,7 +329,7 @@ end
 def check_generated(day)
   errs = []
   errs << "배경 요약이 240자를 초과했습니다(#{day.dig('context', 'summary').to_s.length}자)." if day.dig('context', 'summary').to_s.length > 240
-  rules = { 'easy' => 4, 'medium' => 5, 'advanced' => 6 }
+  rules = { 'easy' => 4, 'medium' => 5, 'advanced' => 7 }
   sets = day['questionSets'] || {}
   rules.each do |lv, cnt|
     arr = sets[lv]
@@ -323,6 +341,16 @@ def check_generated(day)
       %w[id type badge prompt leaderNudge].each { |k| errs << "#{lv}[#{i}].#{k} 누락" if q[k].to_s.strip.empty? }
       errs << "#{lv}[#{i}] 빈칸(___) 포함" if q['prompt'].to_s.include?('___')
       q['placeholder'] = '' if q['placeholder'].to_s.strip.start_with?('예:')
+      sa = q['sampleAnswer']
+      if !sa.is_a?(Hash) || sa['summary'].to_s.strip.empty?
+        errs << "#{lv}[#{i}].sampleAnswer(참고 묵상 길잡이) 누락"
+      end
+    end
+    if lv == 'advanced'
+      first_q = arr.first
+      if !first_q || first_q['type'] != 'outline' || !first_q['sections'].is_a?(Array) || first_q['sections'].size < 2
+        errs << 'advanced 첫 문항(adv-0)은 type:"outline"과 2개 이상의 sections(문단 절 범위)가 필요합니다.'
+      end
     end
     last_q = arr.last
     if last_q && last_q['type'] != 'christ'
@@ -338,6 +366,8 @@ def check_generated(day)
   if christ_refs.size == 3 && christ_refs.uniq.size < 3
     errs << "수준별 그리스도의 발견 연결 구절(crossRef)이 겹칩니다(#{christ_refs.join(', ')}). 3개 모두 서로 다른 구절로 작성하세요."
   end
+  errs << 'application.heartQuestion 누락' if day.dig('application', 'heartQuestion').to_s.strip.empty?
+  errs << 'application.yieldPrompt 누락' if day.dig('application', 'yieldPrompt').to_s.strip.empty?
   tmpl = day.dig('application', 'prayBackTemplate').to_s
   errs << 'prayBackTemplate에 {verse} 또는 {action}이 없습니다.' unless tmpl.include?('{verse}') && tmpl.include?('{action}')
   errs << 'TODO 문자열이 남아 있습니다.' if JSON.generate(day).include?('TODO')
@@ -387,6 +417,9 @@ pending.each do |item|
       'verses' => verses,
       'questionSets' => gen['questionSets'],
       'application' => {
+        'heartQuestion' => gen.dig('application', 'heartQuestion').to_s.strip,
+        'yieldPrompt' => gen.dig('application', 'yieldPrompt').to_s.strip,
+        'actionPrompt' => gen.dig('application', 'actionPrompt').to_s.strip,
         'gracePrompt' => gen.dig('application', 'gracePrompt').to_s.strip,
         'defaultVerseRef' => BibleLookup.verse_ref(item[:parsed], pick['num']),
         'defaultVerseText' => pick['text'],
