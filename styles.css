@@ -4238,3 +4238,133 @@ body {
   line-height: 1.66;
   color: var(--text);
 }
+
+/* ───── 1:1 AI 묵상 코치 (비밀키 베타 전용) ───── */
+.coach-toggle {
+  border-color: color-mix(in srgb, var(--coffee) 45%, var(--border-strong));
+  background: var(--surface-warm);
+  color: var(--coffee);
+  font-weight: 700;
+}
+
+.coach-box {
+  margin: 10px 0 2px;
+  padding: 13px 14px;
+  border-radius: var(--radius-md);
+  background: linear-gradient(165deg, var(--surface) 0%, var(--surface-warm) 100%);
+  border: 1px solid color-mix(in srgb, var(--coffee) 32%, var(--border));
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.coach-box[hidden] {
+  display: none;
+}
+
+.coach-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.coach-title {
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--coffee);
+}
+
+.coach-thread {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.coach-msg {
+  padding: 10px 12px;
+  border-radius: 12px;
+  font-size: 0.84rem;
+  line-height: 1.65;
+  white-space: pre-line;
+}
+
+.coach-msg-model {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--text);
+}
+
+.coach-msg-user {
+  align-self: flex-end;
+  max-width: 88%;
+  background: var(--sage-soft);
+  color: var(--sage);
+  font-weight: 500;
+}
+
+.coach-loading {
+  margin: 0;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.coach-followup-form {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.coach-followup-input {
+  flex: 1;
+  min-width: 0;
+  height: 36px;
+  padding: 0 11px;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+}
+
+.coach-followup-input:focus {
+  outline: none;
+  border-color: var(--sage);
+}
+
+.coach-followup-btn {
+  flex-shrink: 0;
+  height: 36px;
+  padding: 0 13px;
+  border-radius: 999px;
+  border: none;
+  background: var(--sage);
+  color: #FFFFFF;
+  font-family: var(--font-sans);
+  font-size: 0.77rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.coach-followup-btn:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+
+.coach-beta-status {
+  margin: 12px 0 0 !important;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--coffee-soft);
+  color: var(--coffee);
+  font-size: 0.72rem;
+  font-weight: 600;
+}
+
+.coach-beta-status[hidden] {
+  display: none;
+}

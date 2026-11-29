@@ -5,6 +5,7 @@
   const PREFS_KEY = 'qt_user_prefs_v2';
   const NOTIFY_KEY = 'qt_notify_prefs_v1';
   const ANON_ID_KEY = 'qt_anon_id_v1';
+  const COACH_KEY_STORAGE = 'qt_coach_key_v1';
   const FONT_STEPS = ['sm', 'md', 'lg'];
   const FONT_LABELS = { sm: '가-', md: '가', lg: '가+' };
   const LANG_MODES = ['ko', 'fbv', 'en', 'both'];
@@ -1334,6 +1335,11 @@
 
         card.appendChild(textarea);
       }
+
+      if (getCoachKey()) {
+        card.appendChild(buildCoachBetaWidget(q));
+      }
+
       stack.appendChild(card);
     });
   }
@@ -4124,6 +4130,212 @@
     }
   }
 
+  // ───── 1:1 AI 묵상 코치 (비밀키 베타 전용 · 일반 성도 화면에는 숨김) ─────
+  function getCoachKey() {
+    try {
+      return String(localStorage.getItem(COACH_KEY_STORAGE) || '').trim();
+    } catch (_err) {
+      return '';
+    }
+  }
+
+  function updateCoachBetaFooter() {
+    const el = $('coachBetaStatus');
+    if (el) el.hidden = !getCoachKey();
+  }
+
+  function initCoachBetaFromUrl() {
+    try {
+      const params = new URLSearchParams(window.location.search);
+      const raw = params.get('coach');
+      if (raw !== null) {
+        const clean = raw.trim();
+        if (clean === 'off' || clean === '0' || clean === '') {
+          localStorage.removeItem(COACH_KEY_STORAGE);
+          showToast('AI 묵상 코치 베타를 껐습니다.');
+        } else {
+          localStorage.setItem(COACH_KEY_STORAGE, clean);
+          showToast('1:1 AI 묵상 코치 베타가 활성화되었습니다.');
+        }
+        params.delete('coach');
+        const nextQuery = params.toString();
+        const nextUrl = `${window.location.pathname}${nextQuery ? `?${nextQuery}` : ''}${window.location.hash || ''}`;
+        if (window.history && window.history.replaceState) {
+          window.history.replaceState({}, '', nextUrl);
+        }
+      }
+    } catch (_err) {}
+    updateCoachBetaFooter();
+  }
+
+  function formatAnswerForCoach(q) {
+    const raw = (state.entry && state.entry.answers && state.entry.answers[q.id]) || '';
+    if (q.type === 'outline' && String(raw).trim().startsWith('{')) {
+      try {
+        const obj = JSON.parse(raw);
+        return Object.entries(obj)
+          .filter(([, v]) => String(v || '').trim())
+          .map(([k, v]) => `${k}: ${v}`)
+          .join('\n');
+      } catch (_err) {}
+    }
+    return String(raw).trim();
+  }
+
+  function buildCoachBetaWidget(q) {
+    const wrap = document.createElement('div');
+    wrap.className = 'coach-widget';
+
+    const trigger = document.createElement('button');
+    trigger.type = 'button';
+    trigger.className = 'nudge-toggle coach-toggle';
+    trigger.style.marginTop = '10px';
+    trigger.textContent = '💬 AI 묵상 코치에게 피드백 받기';
+
+    const box = document.createElement('div');
+    box.className = 'coach-box';
+    box.hidden = true;
+
+    const head = document.createElement('div');
+    head.className = 'coach-head';
+    const title = document.createElement('span');
+    title.className = 'coach-title';
+    title.textContent = '💬 1:1 AI 묵상 코치 (베타)';
+    const closeBtn = document.createElement('button');
+    closeBtn.type = 'button';
+    closeBtn.className = 'btn-text-muted btn-xs';
+    closeBtn.textContent = '접기';
+    closeBtn.addEventListener('click', () => {
+      box.hidden = true;
+    });
+    head.append(title, closeBtn);
+
+    const thread = document.createElement('div');
+    thread.className = 'coach-thread';
+
+    const loadingEl = document.createElement('p');
+    loadingEl.className = 'coach-loading';
+    loadingEl.hidden = true;
+    loadingEl.textContent = '코치가 오늘 본문과 내 답변을 함께 살피고 있어요...';
+
+    const form = document.createElement('form');
+    form.className = 'coach-followup-form';
+    form.hidden = true;
+
+    const followInput = document.createElement('input');
+    followInput.type = 'text';
+    followInput.className = 'coach-followup-input';
+    followInput.placeholder = '궁금한 점이나 이어서 나눌 생각을 물어보세요';
+    followInput.maxLength = 400;
+
+    const followBtn = document.createElement('button');
+    followBtn.type = 'submit';
+    followBtn.className = 'coach-followup-btn';
+    followBtn.textContent = '전송';
+    form.append(followInput, followBtn);
+
+    box.append(head, thread, loadingEl, form);
+    wrap.append(trigger, box);
+
+    const history = [];
+    let busy = false;
+
+    const appendMsg = (role, text) => {
+      const div = document.createElement('div');
+      div.className = role === 'model' ? 'coach-msg coach-msg-model' : 'coach-msg coach-msg-user';
+      div.textContent = text;
+      thread.appendChild(div);
+    };
+
+    const callCoach = async (followUpText) => {
+      if (busy) return;
+      const key = getCoachKey();
+      const cfg = getPushConfig();
+      if (!key || !cfg.api) {
+        showToast('코치 서버 설정을 확인해 주세요.');
+        return;
+      }
+      const userAnswer = formatAnswerForCoach(q);
+      if (!followUpText && !userAnswer) {
+        showToast('먼저 위 빈칸에 내 생각을 한 줄이라도 적어 주세요!');
+        return;
+      }
+
+      busy = true;
+      box.hidden = false;
+      loadingEl.hidden = false;
+      trigger.disabled = true;
+      followBtn.disabled = true;
+
+      if (followUpText) {
+        appendMsg('user', followUpText);
+      }
+
+      try {
+        const versesText = ((state.day && state.day.verses) || [])
+          .map((v) => `${v.num}절: ${v.text}`)
+          .join('\n');
+        const res = await fetch(`${cfg.api}/api/coach`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            key,
+            reference: (state.day && state.day.reference) || '',
+            versesText,
+            level: state.prefs.level || 'medium',
+            question: {
+              badge: q.badge || '',
+              prompt: q.prompt || '',
+              crossRef: q.crossRef || '',
+              crossRefText: q.crossRefText || ''
+            },
+            userAnswer,
+            history,
+            followUp: followUpText || ''
+          })
+        });
+        const data = await res.json();
+        if (!res.ok || !data.ok) {
+          throw new Error((data && data.error) || '코치 응답을 불러오지 못했습니다.');
+        }
+        if (followUpText) {
+          history.push({ role: 'user', text: followUpText });
+        }
+        history.push({ role: 'model', text: data.reply });
+        appendMsg('model', data.reply);
+        form.hidden = history.length >= 6;
+        trigger.textContent = '💬 내 답변 다시 코칭 받기';
+      } catch (err) {
+        showToast(err.message || '잠시 후 다시 시도해 주세요.');
+      } finally {
+        busy = false;
+        loadingEl.hidden = true;
+        trigger.disabled = false;
+        followBtn.disabled = false;
+      }
+    };
+
+    trigger.addEventListener('click', () => {
+      if (history.length > 0 && box.hidden) {
+        box.hidden = false;
+        return;
+      }
+      history.length = 0;
+      thread.innerHTML = '';
+      callCoach('');
+    });
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const txt = followInput.value.trim();
+      if (!txt) return;
+      followInput.value = '';
+      callCoach(txt);
+    });
+
+    return wrap;
+  }
+
   // ───── 익명 피드백 보내기 ─────
   function setFeedbackCategory(cat) {
     state.feedbackCategory = cat;
@@ -4474,6 +4686,18 @@
     $('fbCatThanks').addEventListener('click', () => setFeedbackCategory('thanks'));
     $('feedbackSubmitBtn').addEventListener('click', submitFeedback);
 
+    const coachOffBtn = $('coachBetaDisableBtn');
+    if (coachOffBtn) {
+      coachOffBtn.addEventListener('click', () => {
+        try {
+          localStorage.removeItem(COACH_KEY_STORAGE);
+        } catch (_err) {}
+        updateCoachBetaFooter();
+        if (state.day) renderQuestions();
+        showToast('AI 묵상 코치 베타를 껐습니다.');
+      });
+    }
+
     $('notifyOpenBtn').addEventListener('click', openNotifyModal);
     $('notifyCloseBtn').addEventListener('click', () => {
       $('notifyModal').hidden = true;
@@ -4515,6 +4739,7 @@
   async function init() {
     loadPrefs();
     loadNotifyPrefs();
+    initCoachBetaFromUrl();
     bindEvents();
     setupStepFolding();
     setupListening();
