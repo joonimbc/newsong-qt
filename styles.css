@@ -4239,40 +4239,114 @@ body {
   color: var(--text);
 }
 
-/* ───── 1:1 AI 묵상 코치 (비밀키 베타 전용) ───── */
+/* ───── 1:1 AI 묵상 코치 (비밀키 베타 전용 · 라운드별 접기/보관) ───── */
+.coach-widget {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.coach-actions-bar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
 .coach-toggle {
+  margin: 0;
   border-color: color-mix(in srgb, var(--coffee) 45%, var(--border-strong));
   background: var(--surface-warm);
   color: var(--coffee);
   font-weight: 700;
 }
 
-.coach-box {
-  margin: 10px 0 2px;
-  padding: 13px 14px;
-  border-radius: var(--radius-md);
-  background: linear-gradient(165deg, var(--surface) 0%, var(--surface-warm) 100%);
-  border: 1px solid color-mix(in srgb, var(--coffee) 32%, var(--border));
+.coach-rounds-list {
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 8px;
 }
 
-.coach-box[hidden] {
-  display: none;
+.coach-round {
+  border-radius: var(--radius-md);
+  background: linear-gradient(165deg, var(--surface) 0%, var(--surface-warm) 100%);
+  border: 1px solid color-mix(in srgb, var(--coffee) 30%, var(--border));
+  overflow: hidden;
 }
 
-.coach-head {
+.coach-round-summary {
+  width: 100%;
+  border: none;
+  background: transparent;
+  padding: 10px 12px;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 8px;
+  cursor: pointer;
+  text-align: left;
+  color: var(--text);
+  font-family: var(--font-sans);
 }
 
-.coach-title {
-  font-size: 0.74rem;
+.coach-round-summary-left {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.coach-round-badge {
+  flex-shrink: 0;
+  font-size: 0.69rem;
   font-weight: 700;
   color: var(--coffee);
+  background: var(--coffee-soft);
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+.coach-round-preview {
+  font-size: 0.77rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.coach-round-summary[aria-expanded="true"] .toggle-chevron {
+  transform: rotate(180deg);
+}
+
+.coach-round-body {
+  padding: 0 12px 12px;
+  border-top: 1px dashed var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.coach-round-body[hidden] {
+  display: none;
+}
+
+.coach-answer-snap {
+  margin: 9px 0 0;
+  padding: 7px 10px;
+  border-radius: 9px;
+  background: var(--surface-soft);
+  font-size: 0.76rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+.coach-round-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
 }
 
 .coach-thread {

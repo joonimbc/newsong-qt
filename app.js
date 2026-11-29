@@ -437,6 +437,7 @@
       reviewStatus: '',
       completedAt: '',
       study: createEmptyStudy(),
+      coachThreads: {},
       savedSummary: null,
       updatedAt: ''
     };
@@ -495,7 +496,11 @@
           splits: Array.isArray(rawStudy.splits) ? rawStudy.splits : [],
           headings: rawStudy.headings && typeof rawStudy.headings === 'object' ? rawStudy.headings : {},
           verseNotes: rawStudy.verseNotes && typeof rawStudy.verseNotes === 'object' ? rawStudy.verseNotes : {}
-        }
+        },
+        coachThreads:
+          parsed.coachThreads && typeof parsed.coachThreads === 'object'
+            ? parsed.coachThreads
+            : {}
       };
     } catch (_err) {
       return base;
@@ -4182,157 +4187,257 @@
     return String(raw).trim();
   }
 
+  function getCoachRounds(qId) {
+    if (!state.entry) return [];
+    if (!state.entry.coachThreads || typeof state.entry.coachThreads !== 'object') {
+      state.entry.coachThreads = {};
+    }
+    const list = state.entry.coachThreads[qId];
+    return Array.isArray(list) ? list : [];
+  }
+
   function buildCoachBetaWidget(q) {
     const wrap = document.createElement('div');
     wrap.className = 'coach-widget';
 
+    const actionsBar = document.createElement('div');
+    actionsBar.className = 'coach-actions-bar';
+
     const trigger = document.createElement('button');
     trigger.type = 'button';
     trigger.className = 'nudge-toggle coach-toggle';
-    trigger.style.marginTop = '10px';
-    trigger.textContent = '💬 AI 묵상 코치에게 피드백 받기';
+    actionsBar.appendChild(trigger);
 
-    const box = document.createElement('div');
-    box.className = 'coach-box';
-    box.hidden = true;
+    const roundsList = document.createElement('div');
+    roundsList.className = 'coach-rounds-list';
 
-    const head = document.createElement('div');
-    head.className = 'coach-head';
-    const title = document.createElement('span');
-    title.className = 'coach-title';
-    title.textContent = '💬 1:1 AI 묵상 코치 (베타)';
-    const closeBtn = document.createElement('button');
-    closeBtn.type = 'button';
-    closeBtn.className = 'btn-text-muted btn-xs';
-    closeBtn.textContent = '접기';
-    closeBtn.addEventListener('click', () => {
-      box.hidden = true;
-    });
-    head.append(title, closeBtn);
+    wrap.append(actionsBar, roundsList);
 
-    const thread = document.createElement('div');
-    thread.className = 'coach-thread';
-
-    const loadingEl = document.createElement('p');
-    loadingEl.className = 'coach-loading';
-    loadingEl.hidden = true;
-    loadingEl.textContent = '코치가 오늘 본문과 내 답변을 함께 살피고 있어요...';
-
-    const form = document.createElement('form');
-    form.className = 'coach-followup-form';
-    form.hidden = true;
-
-    const followInput = document.createElement('input');
-    followInput.type = 'text';
-    followInput.className = 'coach-followup-input';
-    followInput.placeholder = '궁금한 점이나 이어서 나눌 생각을 물어보세요';
-    followInput.maxLength = 400;
-
-    const followBtn = document.createElement('button');
-    followBtn.type = 'submit';
-    followBtn.className = 'coach-followup-btn';
-    followBtn.textContent = '전송';
-    form.append(followInput, followBtn);
-
-    box.append(head, thread, loadingEl, form);
-    wrap.append(trigger, box);
-
-    const history = [];
     let busy = false;
+    let activeOpenId = null;
 
-    const appendMsg = (role, text) => {
-      const div = document.createElement('div');
-      div.className = role === 'model' ? 'coach-msg coach-msg-model' : 'coach-msg coach-msg-user';
-      div.textContent = text;
-      thread.appendChild(div);
-    };
-
-    const callCoach = async (followUpText) => {
-      if (busy) return;
+    const requestCoachApi = async (round, followUpText) => {
       const key = getCoachKey();
       const cfg = getPushConfig();
       if (!key || !cfg.api) {
-        showToast('코치 서버 설정을 확인해 주세요.');
-        return;
+        throw new Error('코치 서버 설정을 확인해 주세요.');
       }
+      const versesText = ((state.day && state.day.verses) || [])
+        .map((v) => `${v.num}절: ${v.text}`)
+        .join('\n');
+      const res = await fetch(`${cfg.api}/api/coach`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          key,
+          reference: (state.day && state.day.reference) || '',
+          versesText,
+          level: state.prefs.level || 'medium',
+          question: {
+            badge: q.badge || '',
+            prompt: q.prompt || '',
+            crossRef: q.crossRef || '',
+            crossRefText: q.crossRefText || ''
+          },
+          userAnswer: round.answerSnapshot || '',
+          history: round.messages || [],
+          followUp: followUpText || ''
+        })
+      });
+      const data = await res.json();
+      if (!res.ok || !data.ok) {
+        throw new Error((data && data.error) || '코치 응답을 불러오지 못했습니다.');
+      }
+      return data.reply;
+    };
+
+    const renderRounds = () => {
+      const rounds = getCoachRounds(q.id);
+      trigger.textContent =
+        rounds.length === 0 ? '💬 AI 묵상 코치와 나누기' : '＋ 새 코칭 대화 시작';
+      trigger.disabled = busy;
+
+      roundsList.innerHTML = '';
+      rounds.forEach((round, idx) => {
+        const isOpen = activeOpenId === round.id;
+        const cardEl = document.createElement('div');
+        cardEl.className = 'coach-round';
+
+        const summaryBtn = document.createElement('button');
+        summaryBtn.type = 'button';
+        summaryBtn.className = 'coach-round-summary';
+        summaryBtn.setAttribute('aria-expanded', String(isOpen));
+
+        const left = document.createElement('span');
+        left.className = 'coach-round-summary-left';
+
+        const badge = document.createElement('span');
+        badge.className = 'coach-round-badge';
+        const turns = Math.max(1, Math.ceil((round.messages || []).length / 2));
+        badge.textContent = `코치 대화 ${idx + 1} (${turns}턴)`;
+
+        const firstReply = (round.messages || []).find((m) => m.role === 'model');
+        const preview = document.createElement('span');
+        preview.className = 'coach-round-preview';
+        preview.textContent = firstReply
+          ? clip(firstReply.text, 34)
+          : '코치가 말씀을 함께 살피고 있어요...';
+
+        left.append(badge, preview);
+
+        const chev = document.createElement('span');
+        chev.className = 'toggle-chevron';
+        chev.setAttribute('aria-hidden', 'true');
+        chev.textContent = '▾';
+
+        summaryBtn.append(left, chev);
+        summaryBtn.addEventListener('click', () => {
+          activeOpenId = activeOpenId === round.id ? null : round.id;
+          renderRounds();
+        });
+
+        const bodyEl = document.createElement('div');
+        bodyEl.className = 'coach-round-body';
+        bodyEl.hidden = !isOpen;
+
+        if (round.answerSnapshot) {
+          const snap = document.createElement('p');
+          snap.className = 'coach-answer-snap';
+          snap.textContent = `내 답변: ${clip(round.answerSnapshot, 120)}`;
+          bodyEl.appendChild(snap);
+        }
+
+        const thread = document.createElement('div');
+        thread.className = 'coach-thread';
+        (round.messages || []).forEach((m) => {
+          const div = document.createElement('div');
+          div.className = m.role === 'model' ? 'coach-msg coach-msg-model' : 'coach-msg coach-msg-user';
+          div.textContent = m.text;
+          thread.appendChild(div);
+        });
+        bodyEl.appendChild(thread);
+
+        if (round._loading) {
+          const loadP = document.createElement('p');
+          loadP.className = 'coach-loading';
+          loadP.textContent = '코치가 본문과 답변을 함께 묵상하며 응답을 준비하고 있어요...';
+          bodyEl.appendChild(loadP);
+        } else if ((round.messages || []).length < 10) {
+          const form = document.createElement('form');
+          form.className = 'coach-followup-form';
+
+          const followInput = document.createElement('input');
+          followInput.type = 'text';
+          followInput.className = 'coach-followup-input';
+          followInput.placeholder = '코치의 질문에 답하거나 궁금한 점을 이어 물어보세요';
+          followInput.maxLength = 450;
+
+          const followBtn = document.createElement('button');
+          followBtn.type = 'submit';
+          followBtn.className = 'coach-followup-btn';
+          followBtn.textContent = '전송';
+          followBtn.disabled = busy;
+
+          form.append(followInput, followBtn);
+          form.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            if (busy) return;
+            const txt = followInput.value.trim();
+            if (!txt) return;
+            followInput.value = '';
+
+            busy = true;
+            round._loading = true;
+            const prevMsgs = [...(round.messages || [])];
+            round.messages = [...prevMsgs, { role: 'user', text: txt }];
+            renderRounds();
+
+            try {
+              const reply = await requestCoachApi({ ...round, messages: prevMsgs }, txt);
+              round.messages.push({ role: 'model', text: reply });
+              delete round._loading;
+              persistEntry();
+            } catch (err) {
+              round.messages = prevMsgs;
+              delete round._loading;
+              showToast(err.message || '잠시 후 다시 시도해 주세요.');
+            } finally {
+              busy = false;
+              renderRounds();
+            }
+          });
+          bodyEl.appendChild(form);
+        }
+
+        const foot = document.createElement('div');
+        foot.className = 'coach-round-foot';
+
+        const foldBtn = document.createElement('button');
+        foldBtn.type = 'button';
+        foldBtn.className = 'btn-text-sage btn-xs';
+        foldBtn.textContent = '접어두기 ▴';
+        foldBtn.addEventListener('click', () => {
+          activeOpenId = null;
+          renderRounds();
+        });
+
+        const delBtn = document.createElement('button');
+        delBtn.type = 'button';
+        delBtn.className = 'btn-text-muted btn-xs';
+        delBtn.textContent = '이 대화 삭제';
+        delBtn.addEventListener('click', () => {
+          const list = getCoachRounds(q.id).filter((r) => r.id !== round.id);
+          state.entry.coachThreads[q.id] = list;
+          if (activeOpenId === round.id) activeOpenId = null;
+          persistEntry();
+          renderRounds();
+        });
+
+        foot.append(foldBtn, delBtn);
+        bodyEl.appendChild(foot);
+
+        cardEl.append(summaryBtn, bodyEl);
+        roundsList.appendChild(cardEl);
+      });
+    };
+
+    trigger.addEventListener('click', async () => {
+      if (busy) return;
       const userAnswer = formatAnswerForCoach(q);
-      if (!followUpText && !userAnswer) {
+      if (!userAnswer) {
         showToast('먼저 위 빈칸에 내 생각을 한 줄이라도 적어 주세요!');
         return;
       }
 
+      const list = getCoachRounds(q.id);
+      const newRound = {
+        id: `r-${Date.now().toString(36)}`,
+        createdAt: new Date().toISOString(),
+        answerSnapshot: userAnswer,
+        messages: [],
+        _loading: true
+      };
+      state.entry.coachThreads[q.id] = [...list, newRound];
+      activeOpenId = newRound.id;
       busy = true;
-      box.hidden = false;
-      loadingEl.hidden = false;
-      trigger.disabled = true;
-      followBtn.disabled = true;
-
-      if (followUpText) {
-        appendMsg('user', followUpText);
-      }
+      renderRounds();
 
       try {
-        const versesText = ((state.day && state.day.verses) || [])
-          .map((v) => `${v.num}절: ${v.text}`)
-          .join('\n');
-        const res = await fetch(`${cfg.api}/api/coach`, {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            key,
-            reference: (state.day && state.day.reference) || '',
-            versesText,
-            level: state.prefs.level || 'medium',
-            question: {
-              badge: q.badge || '',
-              prompt: q.prompt || '',
-              crossRef: q.crossRef || '',
-              crossRefText: q.crossRefText || ''
-            },
-            userAnswer,
-            history,
-            followUp: followUpText || ''
-          })
-        });
-        const data = await res.json();
-        if (!res.ok || !data.ok) {
-          throw new Error((data && data.error) || '코치 응답을 불러오지 못했습니다.');
-        }
-        if (followUpText) {
-          history.push({ role: 'user', text: followUpText });
-        }
-        history.push({ role: 'model', text: data.reply });
-        appendMsg('model', data.reply);
-        form.hidden = history.length >= 6;
-        trigger.textContent = '💬 내 답변 다시 코칭 받기';
+        const reply = await requestCoachApi(newRound, '');
+        newRound.messages = [{ role: 'model', text: reply }];
+        delete newRound._loading;
+        persistEntry();
       } catch (err) {
+        state.entry.coachThreads[q.id] = list;
+        activeOpenId = null;
         showToast(err.message || '잠시 후 다시 시도해 주세요.');
       } finally {
         busy = false;
-        loadingEl.hidden = true;
-        trigger.disabled = false;
-        followBtn.disabled = false;
+        renderRounds();
       }
-    };
-
-    trigger.addEventListener('click', () => {
-      if (history.length > 0 && box.hidden) {
-        box.hidden = false;
-        return;
-      }
-      history.length = 0;
-      thread.innerHTML = '';
-      callCoach('');
     });
 
-    form.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const txt = followInput.value.trim();
-      if (!txt) return;
-      followInput.value = '';
-      callCoach(txt);
-    });
-
+    renderRounds();
     return wrap;
   }
 
