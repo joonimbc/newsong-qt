@@ -4698,6 +4698,42 @@
       });
     }
 
+    // 홈 화면 앱(PWA)에서 주소창 없이 베타 키를 입력할 수 있는 숨은 5연속 터치 트리거
+    const domainTrigger = $('footerDomainTrigger');
+    if (domainTrigger) {
+      let tapCount = 0;
+      let tapTimer = null;
+      domainTrigger.addEventListener('click', () => {
+        tapCount += 1;
+        clearTimeout(tapTimer);
+        if (tapCount >= 5) {
+          tapCount = 0;
+          const current = getCoachKey();
+          const entered = window.prompt(
+            '1:1 AI 묵상 코치 베타 키를 입력하세요. (비우고 확인하면 해제됩니다)',
+            current
+          );
+          if (entered === null) return;
+          const clean = String(entered).trim();
+          try {
+            if (clean) {
+              localStorage.setItem(COACH_KEY_STORAGE, clean);
+              showToast('1:1 AI 묵상 코치 베타가 활성화되었습니다!');
+            } else {
+              localStorage.removeItem(COACH_KEY_STORAGE);
+              showToast('AI 묵상 코치 베타를 껐습니다.');
+            }
+          } catch (_err) {}
+          updateCoachBetaFooter();
+          if (state.day) renderQuestions();
+        } else {
+          tapTimer = setTimeout(() => {
+            tapCount = 0;
+          }, 2500);
+        }
+      });
+    }
+
     $('notifyOpenBtn').addEventListener('click', openNotifyModal);
     $('notifyCloseBtn').addEventListener('click', () => {
       $('notifyModal').hidden = true;
