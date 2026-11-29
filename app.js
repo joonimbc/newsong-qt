@@ -37,7 +37,11 @@
       bgmVol: 0.35
     },
     studyActiveMark: 'god',
+    studyMarkScope: 'verse',
     studySplitMode: false,
+    studyActiveKeyword: '',
+    studyPhase: 'obs',
+    studyDigestFolded: false,
     storySpeaking: false,
     storyAudioEl: null,
     storyUsingSpeechFallback: false,
@@ -284,7 +288,7 @@
       stickyNav.classList.remove('is-visible');
       stickyNav.setAttribute('inert', '');
     }
-    if (mode !== 'discovery') {
+    if (mode === 'story') {
       closeScriptureSheet();
       const fab = $('scriptureFab');
       if (fab) fab.hidden = true;
@@ -412,11 +416,16 @@
   function createEmptyStudy() {
     return {
       marks: {},
+      wordMarks: {},
       splits: [],
       headings: {},
       verseNotes: {},
       obs: '',
+      questions: '',
+      bigIdea: '',
       interp: '',
+      gospelLens: '',
+      gospel: '',
       apply: ''
     };
   }
@@ -460,10 +469,18 @@
     if (item.study && typeof item.study === 'object') {
       const s = item.study;
       if (s.marks && Object.keys(s.marks).length > 0) return true;
+      if (s.wordMarks && Object.values(s.wordMarks).some((m) => m && Object.keys(m).length > 0)) return true;
       if (Array.isArray(s.splits) && s.splits.length > 0) return true;
       if (s.headings && Object.values(s.headings).some((v) => String(v || '').trim().length > 0)) return true;
       if (s.verseNotes && Object.values(s.verseNotes).some((v) => String(v || '').trim().length > 0)) return true;
-      if ((s.obs || '').trim() || (s.interp || '').trim() || (s.apply || '').trim()) return true;
+      if (
+        (s.obs || '').trim() ||
+        (s.questions || '').trim() ||
+        (s.bigIdea || '').trim() ||
+        (s.interp || '').trim() ||
+        (s.gospel || '').trim() ||
+        (s.apply || '').trim()
+      ) return true;
     }
     return false;
   }
@@ -493,6 +510,7 @@
           ...createEmptyStudy(),
           ...rawStudy,
           marks: rawStudy.marks && typeof rawStudy.marks === 'object' ? rawStudy.marks : {},
+          wordMarks: rawStudy.wordMarks && typeof rawStudy.wordMarks === 'object' ? rawStudy.wordMarks : {},
           splits: Array.isArray(rawStudy.splits) ? rawStudy.splits : [],
           headings: rawStudy.headings && typeof rawStudy.headings === 'object' ? rawStudy.headings : {},
           verseNotes: rawStudy.verseNotes && typeof rawStudy.verseNotes === 'object' ? rawStudy.verseNotes : {}
@@ -950,6 +968,36 @@
     list.innerHTML = '';
     let firstFocusEl = null;
     state.day.verses.forEach((v) => {
+      if (state.prefs.mode === 'study' && state.entry && state.entry.study) {
+        const study = state.entry.study;
+        const numKey = String(v.num);
+        const mark = (study.marks && study.marks[numKey]) || '';
+        const row = document.createElement('div');
+        row.className = mark
+          ? `verse-item study-sheet-verse study-verse-row mark-${mark}`
+          : 'verse-item study-sheet-verse';
+        const numSpan = document.createElement('span');
+        numSpan.className = 'verse-num';
+        numSpan.textContent = numKey;
+        const bodyDiv = document.createElement('div');
+        bodyDiv.className = 'verse-body';
+        if (mode === 'ko' || mode === 'both') {
+          const koSpan = document.createElement('span');
+          koSpan.className = 'verse-ko';
+          renderStudySheetVerseText(koSpan, v.text, numKey, 'ko', study);
+          bodyDiv.appendChild(koSpan);
+        }
+        const enTxt = getVerseEnText(v, mode);
+        if ((isEnglishOnlyMode(mode) || mode === 'both') && enTxt) {
+          const enSpan = document.createElement('span');
+          enSpan.className = isEnglishOnlyMode(mode) ? 'verse-en is-primary' : 'verse-en';
+          renderStudySheetVerseText(enSpan, enTxt, numKey, 'en', study);
+          bodyDiv.appendChild(enSpan);
+        }
+        row.append(numSpan, bodyDiv);
+        list.appendChild(row);
+        return;
+      }
       const isFocus = (focusNums || []).includes(v.num);
       const row = buildVerseRow(v, mode, isFocus ? 'is-focus' : '');
       if (isFocus && !firstFocusEl) firstFocusEl = row;
@@ -980,11 +1028,28 @@
     updateFabVisibility();
   }
 
-  // 질문(3단계)·적용(4단계)을 보고 있고, 2단계 본문이 화면 밖일 때만 '본문 함께 보기' 버튼 노출
+  // 발견 모드(질문·적용) 또는 직접 연구 모드(연구 노트)에서 본문이 화면 밖일 때 '본문 함께 보기' 버튼 노출
   function updateFabVisibility() {
     const fab = $('scriptureFab');
     if (!fab) return;
-    if (state.prefs.mode !== 'discovery' || isSheetOpen()) {
+    if (isSheetOpen()) {
+      fab.hidden = true;
+      return;
+    }
+    const vh = window.innerHeight;
+    if (state.prefs.mode === 'study') {
+      const sv = $('studyVersesContainer');
+      const sn = document.querySelector('.study-notes-card');
+      if (!sv || !sn) {
+        fab.hidden = true;
+        return;
+      }
+      const passageGone = sv.getBoundingClientRect().bottom < 120;
+      const inNotes = sn.getBoundingClientRect().top < vh * 0.88;
+      fab.hidden = !(passageGone && inNotes);
+      return;
+    }
+    if (state.prefs.mode !== 'discovery') {
       fab.hidden = true;
       return;
     }
@@ -992,7 +1057,6 @@
     const s3 = $('step-3');
     const s5 = $('step-5');
     if (!s2 || !s3 || !s5) return;
-    const vh = window.innerHeight;
     const passageGone = s2.getBoundingClientRect().bottom < 120;
     const inQuestions = s3.getBoundingClientRect().top < vh * 0.7;
     const beforeShare = s5.getBoundingClientRect().top > vh * 0.45;
@@ -2557,6 +2621,22 @@
     });
   }
 
+  function setStudyMarkScope(scope) {
+    state.studyMarkScope = scope === 'word' ? 'word' : 'verse';
+    const vBtn = $('studyScopeVerseBtn');
+    const wBtn = $('studyScopeWordBtn');
+    const isWord = state.studyMarkScope === 'word';
+    if (vBtn) {
+      vBtn.classList.toggle('is-active', !isWord);
+      vBtn.setAttribute('aria-pressed', String(!isWord));
+    }
+    if (wBtn) {
+      wBtn.classList.toggle('is-active', isWord);
+      wBtn.setAttribute('aria-pressed', String(isWord));
+    }
+    renderStudyMode();
+  }
+
   function toggleStudySplitMode() {
     state.studySplitMode = !state.studySplitMode;
     const btn = $('studySplitToggleBtn');
@@ -2566,6 +2646,775 @@
       btn.textContent = state.studySplitMode ? '✂️ 나누기 완료' : '✂️ 문단 나누기';
     }
     renderStudyMode();
+  }
+
+  const STUDY_PHASES = ['obs', 'interp', 'gospel', 'apply'];
+  const STUDY_PHASE_LABELS = {
+    obs: '1 관찰',
+    interp: '2 해석',
+    gospel: '3 예수님',
+    apply: '4 삶·기도'
+  };
+
+  function extractKoreanKeywords(verses, limit) {
+    const stop = new Set([
+      '너희', '우리', '그들', '그가', '내가', '나는', '너는', '이는', '것이', '것을', '것은',
+      '것이라', '모든', '아니', '없는', '있는', '하며', '하고', '하니', '하노니', '하리라',
+      '하여', '하는', '이라', '이니', '에도', '에서', '으로', '에게', '부터', '까지', '같이',
+      '자도', '자가', '자의', '자를', '없어', '있어', '없으며', '있으며', '아니며', '아니고',
+      '또한', '그리고', '그러나', '그러므로', '또', '곧', '다', '그', '이', '저', '수', '자'
+    ]);
+    const counts = new Map();
+    (verses || []).forEach((v) => {
+      const tokens = String(v.text || '').match(/[가-힣]{2,}/g) || [];
+      tokens.forEach((raw) => {
+        const stem = raw.replace(/(들은|들이|들을|들에게|에서|에게|으로|까지|부터|처럼|같이|이나|이나마|이며|이고|이라|이니|은|는|이|가|을|를|의|에|로|와|과|도)$/, '');
+        const word = stem.length >= 2 ? stem : raw;
+        if (word.length < 2 || stop.has(word) || stop.has(raw)) return;
+        counts.set(word, (counts.get(word) || 0) + 1);
+      });
+    });
+    return Array.from(counts.entries())
+      .filter(([, c]) => c >= 2)
+      .sort((a, b) => b[1] - a[1] || b[0].length - a[0].length)
+      .slice(0, limit)
+      .map(([w, c]) => ({ word: w, count: c, lang: 'ko' }));
+  }
+
+  function extractEnglishKeywords(verses, langMode, limit) {
+    const stop = new Set([
+      'the', 'and', 'that', 'with', 'for', 'from', 'they', 'them', 'will', 'shall', 'have',
+      'this', 'what', 'who', 'not', 'are', 'was', 'were', 'your', 'our', 'his', 'her', 'its',
+      'but', 'into', 'unto', 'all', 'one', 'out', 'can', 'has', 'had', 'been', 'their', 'there',
+      'when', 'where', 'which', 'like', 'says', 'said', 'let', 'you', 'him', 'she', 'whom',
+      'nor', 'than', 'then', 'also', 'only', 'even', 'just', 'make', 'made', 'come', 'came',
+      'now', 'may', 'how', 'why', 'did', 'does', 'done', 'about', 'over', 'back', 'here',
+      'those', 'these', 'such', 'too', 'very', 'would', 'could', 'should', 'any', 'some',
+      'each', 'more', 'most', 'other', 'after', 'before', 'again', 'away', 'down', 'off',
+      'own', 'same', 'because', 'through', 'while', 'until', 'about', 'against', 'among'
+    ]);
+    const counts = new Map();
+    (verses || []).forEach((v) => {
+      const txt = getVerseEnText(v, langMode);
+      const tokens = String(txt || '').match(/[A-Za-z]{3,}/g) || [];
+      tokens.forEach((raw) => {
+        const lower = raw.toLowerCase();
+        if (lower.length < 3 || stop.has(lower)) return;
+        counts.set(lower, (counts.get(lower) || 0) + 1);
+      });
+    });
+    return Array.from(counts.entries())
+      .filter(([, c]) => c >= 2)
+      .sort((a, b) => b[1] - a[1] || b[0].length - a[0].length)
+      .slice(0, limit)
+      .map(([w, c]) => ({ word: w, count: c, lang: 'en' }));
+  }
+
+  function extractRepeatedKeywords(verses, langMode) {
+    if (isEnglishOnlyMode(langMode)) {
+      return extractEnglishKeywords(verses, langMode, 6);
+    }
+    if (langMode === 'both') {
+      return [
+        ...extractKoreanKeywords(verses, 4),
+        ...extractEnglishKeywords(verses, langMode, 4)
+      ];
+    }
+    return extractKoreanKeywords(verses, 6);
+  }
+
+  function appendKeywordHighlighted(parent, text, keyword, isEn) {
+    const str = String(text || '');
+    if (!keyword) {
+      parent.appendChild(document.createTextNode(str));
+      return;
+    }
+    const isKwEn = /^[A-Za-z]+$/.test(keyword);
+    if (Boolean(isEn) !== isKwEn) {
+      parent.appendChild(document.createTextNode(str));
+      return;
+    }
+    const escaped = keyword.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const re = isKwEn ? new RegExp(`(\\b${escaped}\\b)`, 'gi') : new RegExp(`(${escaped})`, 'g');
+    const parts = str.split(re);
+    const kwLower = keyword.toLowerCase();
+    parts.forEach((part) => {
+      if (!part) return;
+      const matched = isKwEn ? part.toLowerCase() === kwLower : part === keyword;
+      if (matched) {
+        const mk = document.createElement('mark');
+        mk.className = 'study-kw-hit';
+        mk.textContent = part;
+        parent.appendChild(mk);
+      } else {
+        parent.appendChild(document.createTextNode(part));
+      }
+    });
+  }
+
+  function renderStudyVerseText(parent, text, numKey, langTag, study) {
+    const isWordScope = state.studyMarkScope === 'word';
+    const isEn = langTag === 'en';
+    const vWordMarks = (study.wordMarks && study.wordMarks[numKey]) || {};
+    const hasWordMarksInLang = Object.keys(vWordMarks).some((k) => k.startsWith(`${langTag}_`));
+
+    if (!isWordScope && !hasWordMarksInLang) {
+      appendKeywordHighlighted(parent, text, state.studyActiveKeyword, isEn);
+      return;
+    }
+
+    const parts = String(text || '').split(/(\s+)/);
+    let wordIdx = 0;
+    parts.forEach((part) => {
+      if (!part) return;
+      if (/^\s+$/.test(part)) {
+        parent.appendChild(document.createTextNode(part));
+        return;
+      }
+      const wKey = `${langTag}_${wordIdx}`;
+      wordIdx += 1;
+      const wMark = vWordMarks[wKey] || '';
+
+      if (!isWordScope && !wMark) {
+        appendKeywordHighlighted(parent, part, state.studyActiveKeyword, isEn);
+        return;
+      }
+
+      const span = document.createElement('span');
+      const cls = ['study-word-token'];
+      if (isWordScope) cls.push('is-word-mode');
+      if (wMark) cls.push(`wmark-${wMark}`);
+      span.className = cls.join(' ');
+      appendKeywordHighlighted(span, part, state.studyActiveKeyword, isEn);
+
+      if (isWordScope) {
+        span.setAttribute('role', 'button');
+        span.setAttribute('tabindex', '0');
+        span.setAttribute('aria-pressed', String(Boolean(wMark)));
+        const toggleWord = (e) => {
+          e.stopPropagation();
+          if (!study.wordMarks || typeof study.wordMarks !== 'object') study.wordMarks = {};
+          if (!study.wordMarks[numKey] || typeof study.wordMarks[numKey] !== 'object') {
+            study.wordMarks[numKey] = {};
+          }
+          if (study.wordMarks[numKey][wKey] === state.studyActiveMark) {
+            delete study.wordMarks[numKey][wKey];
+            if (Object.keys(study.wordMarks[numKey]).length === 0) {
+              delete study.wordMarks[numKey];
+            }
+          } else {
+            study.wordMarks[numKey][wKey] = state.studyActiveMark;
+          }
+          renderStudyMode();
+          scheduleSave();
+          scheduleFeaturePing({ usedStudyTools: true });
+        };
+        span.addEventListener('click', toggleWord);
+        span.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            toggleWord(e);
+          }
+        });
+      }
+
+      parent.appendChild(span);
+    });
+  }
+
+  function renderStudyKeywordBar() {
+    const bar = $('studyKeywordBar');
+    const chips = $('studyKeywordChips');
+    if (!bar || !chips || !state.day) return;
+    const kws = extractRepeatedKeywords(state.day.verses, state.prefs.lang);
+    if (kws.length === 0) {
+      bar.hidden = true;
+      return;
+    }
+    if (state.studyActiveKeyword && !kws.some((item) => item.word === state.studyActiveKeyword)) {
+      state.studyActiveKeyword = '';
+    }
+    chips.innerHTML = '';
+    kws.forEach(({ word, count }) => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      const active = state.studyActiveKeyword === word;
+      btn.className = active ? 'study-kw-chip is-active' : 'study-kw-chip';
+      btn.setAttribute('aria-pressed', String(active));
+      btn.append(document.createTextNode(word));
+      const sm = document.createElement('small');
+      sm.textContent = `${count}`;
+      btn.appendChild(sm);
+      btn.addEventListener('click', () => {
+        state.studyActiveKeyword = state.studyActiveKeyword === word ? '' : word;
+        renderStudyMode();
+      });
+      chips.appendChild(btn);
+    });
+    bar.hidden = false;
+  }
+
+  function countStudyWordMarks(study) {
+    if (!study || !study.wordMarks || typeof study.wordMarks !== 'object') return 0;
+    return Object.values(study.wordMarks).reduce((acc, m) => {
+      return acc + (m && typeof m === 'object' ? Object.keys(m).length : 0);
+    }, 0);
+  }
+
+  function collectStudyMarkedSummary() {
+    const empty = {
+      god: [],
+      key: [],
+      promise: [],
+      contrast: [],
+      totalWords: 0,
+      totalVerses: 0
+    };
+    if (!state.day || !state.entry || !state.entry.study) return empty;
+    const s = state.entry.study;
+    const verses = state.day.verses || [];
+    const langMode = state.prefs.lang;
+
+    verses.forEach((v) => {
+      const numKey = String(v.num);
+      const vMark = (s.marks && s.marks[numKey]) || '';
+      if (vMark && empty[vMark]) {
+        empty[vMark].push({ text: `${numKey}절 전체`, ref: '', isVerse: true });
+        empty.totalVerses += 1;
+      }
+
+      const wm = (s.wordMarks && s.wordMarks[numKey]) || null;
+      if (!wm || typeof wm !== 'object') return;
+
+      const extractLangRuns = (rawText, langTag) => {
+        if (!rawText) return;
+        const words = String(rawText).trim().split(/\s+/).filter(Boolean);
+        let runMark = '';
+        let runTokens = [];
+        const flush = () => {
+          if (runMark && runTokens.length > 0 && empty[runMark]) {
+            const cleaned = runTokens.join(' ').replace(/^["'“‘(\[]+|["'”’.,;:?!)\]]+$/g, '').trim() || runTokens.join(' ');
+            empty[runMark].push({ text: cleaned, ref: `${numKey}절`, isVerse: false });
+          }
+          runMark = '';
+          runTokens = [];
+        };
+
+        words.forEach((word, idx) => {
+          const mk = wm[`${langTag}_${idx}`] || '';
+          if (mk) {
+            empty.totalWords += 1;
+            if (mk === runMark) {
+              runTokens.push(word);
+            } else {
+              flush();
+              runMark = mk;
+              runTokens = [word];
+            }
+          } else {
+            flush();
+          }
+        });
+        flush();
+      };
+
+      extractLangRuns(v.text, 'ko');
+      extractLangRuns(getVerseEnText(v, langMode) || v.fbv || v.en || '', 'en');
+    });
+
+    return empty;
+  }
+
+  function renderStudyMarkedDigest() {
+    const el = $('studyMarkedDigest');
+    if (!el || !state.entry || !state.entry.study) return;
+    const s = state.entry.study;
+    const summary = collectStudyMarkedSummary();
+    const splitCnt = Array.isArray(s.splits) ? s.splits.length : 0;
+
+    const metaParts = [];
+    if (summary.totalWords > 0) metaParts.push(`단어 ${summary.totalWords}개`);
+    if (summary.totalVerses > 0) metaParts.push(`${summary.totalVerses}절`);
+    if (splitCnt > 0) metaParts.push(`${splitCnt + 1}개 문단`);
+
+    const hasMarkItems = STUDY_MARKS.some((mk) => summary[mk].length > 0);
+    if (!hasMarkItems && splitCnt === 0) {
+      el.hidden = true;
+      return;
+    }
+
+    el.innerHTML = '';
+
+    const head = document.createElement('div');
+    head.className = 'digest-head';
+
+    const title = document.createElement('span');
+    title.className = 'digest-title';
+    title.textContent = `📌 내가 표시한 흔적 · ${metaParts.join(' · ')}`;
+    head.appendChild(title);
+
+    if (hasMarkItems) {
+      const toggleBtn = document.createElement('button');
+      toggleBtn.type = 'button';
+      toggleBtn.className = 'btn-text-muted btn-xs';
+      toggleBtn.textContent = state.studyDigestFolded ? '펼치기 ▾' : '접기 ▴';
+      toggleBtn.addEventListener('click', () => {
+        state.studyDigestFolded = !state.studyDigestFolded;
+        renderStudyMarkedDigest();
+      });
+      head.appendChild(toggleBtn);
+    }
+
+    el.appendChild(head);
+
+    if (hasMarkItems) {
+      const rows = document.createElement('div');
+      rows.className = 'digest-rows';
+      rows.hidden = Boolean(state.studyDigestFolded);
+
+      const meta = {
+        god: { label: '하나님', dot: 'pen-dot-god' },
+        key: { label: '반복', dot: 'pen-dot-key' },
+        promise: { label: '약속', dot: 'pen-dot-promise' },
+        contrast: { label: '대조', dot: 'pen-dot-contrast' }
+      };
+
+      STUDY_MARKS.forEach((mk) => {
+        const items = summary[mk];
+        if (!items || items.length === 0) return;
+
+        const row = document.createElement('div');
+        row.className = 'digest-row';
+
+        const badge = document.createElement('span');
+        badge.className = 'digest-cat-badge';
+        const dot = document.createElement('i');
+        dot.className = `pen-dot ${meta[mk].dot}`;
+        dot.setAttribute('aria-hidden', 'true');
+        badge.append(dot, document.createTextNode(meta[mk].label));
+
+        const chipsWrap = document.createElement('div');
+        chipsWrap.className = 'digest-chips';
+
+        items.forEach((item) => {
+          const chip = document.createElement('span');
+          chip.className = `digest-chip dmark-${mk}`;
+          chip.append(document.createTextNode(item.text));
+          if (item.ref) {
+            const sm = document.createElement('small');
+            sm.textContent = item.ref;
+            chip.appendChild(sm);
+          }
+          chipsWrap.appendChild(chip);
+        });
+
+        row.append(badge, chipsWrap);
+        rows.appendChild(row);
+      });
+
+      el.appendChild(rows);
+    }
+
+    el.hidden = false;
+  }
+
+  function renderStudySheetVerseText(parent, text, numKey, langTag, study) {
+    const isEn = langTag === 'en';
+    const vWordMarks = (study.wordMarks && study.wordMarks[numKey]) || {};
+    const hasWordMarksInLang = Object.keys(vWordMarks).some((k) => k.startsWith(`${langTag}_`));
+    if (!hasWordMarksInLang) {
+      appendKeywordHighlighted(parent, text, state.studyActiveKeyword, isEn);
+      return;
+    }
+    const parts = String(text || '').split(/(\s+)/);
+    let wordIdx = 0;
+    parts.forEach((part) => {
+      if (!part) return;
+      if (/^\s+$/.test(part)) {
+        parent.appendChild(document.createTextNode(part));
+        return;
+      }
+      const wKey = `${langTag}_${wordIdx}`;
+      wordIdx += 1;
+      const wMark = vWordMarks[wKey] || '';
+      if (!wMark) {
+        appendKeywordHighlighted(parent, part, state.studyActiveKeyword, isEn);
+        return;
+      }
+      const span = document.createElement('span');
+      span.className = `study-word-token wmark-${wMark}`;
+      appendKeywordHighlighted(span, part, state.studyActiveKeyword, isEn);
+      parent.appendChild(span);
+    });
+  }
+
+  function getStudyParagraphGroups() {
+    if (!state.day || !state.entry || !state.entry.study) return [];
+    const verses = state.day.verses || [];
+    const splitSet = new Set((state.entry.study.splits || []).map(String));
+    const groups = [];
+    let current = [];
+    verses.forEach((v, idx) => {
+      if (idx > 0 && splitSet.has(String(v.num))) {
+        groups.push(current);
+        current = [];
+      }
+      current.push(v);
+    });
+    if (current.length > 0) groups.push(current);
+    return groups;
+  }
+
+  function renderStudyFlowRecaps(groupsInput) {
+    if (!state.day || !state.entry || !state.entry.study) return;
+    const study = state.entry.study;
+    const groups = Array.isArray(groupsInput) ? groupsInput : getStudyParagraphGroups();
+
+    // 2 해석 상단: 내가 정리한 문단 흐름 요약
+    const interpBox = $('studyInterpFlowBox');
+    if (interpBox) {
+      interpBox.innerHTML = '';
+      const hasSplits = groups.length > 1;
+      const hasAnyHeading = groups.some((gv) => {
+        const k = String(gv[0].num);
+        return Boolean((study.headings && study.headings[k] || '').trim());
+      });
+
+      if (hasSplits || hasAnyHeading) {
+        const head = document.createElement('div');
+        head.className = 'study-flow-recap-head';
+        const title = document.createElement('span');
+        title.className = 'study-flow-recap-title';
+        title.textContent = '✂️ 내가 정리한 문단 흐름';
+        const sub = document.createElement('span');
+        sub.className = 'study-flow-recap-sub';
+        sub.textContent = '이 흐름을 아래 한 문장 주제로 엮어 보세요';
+        head.append(title, sub);
+        interpBox.appendChild(head);
+
+        const list = document.createElement('div');
+        list.className = 'study-flow-recap-list';
+        groups.forEach((gv, gIdx) => {
+          const firstNum = gv[0].num;
+          const lastNum = gv[gv.length - 1].num;
+          const rangeLabel = firstNum === lastNum ? `${firstNum}절` : `${firstNum}–${lastNum}절`;
+          const val = ((study.headings && study.headings[String(firstNum)]) || '').trim();
+
+          const item = document.createElement('div');
+          item.className = val ? 'study-flow-recap-item' : 'study-flow-recap-item is-empty';
+
+          const badge = document.createElement('span');
+          badge.className = 'outline-range-badge';
+          badge.textContent = groups.length === 1 ? `전체 · ${rangeLabel}` : `${gIdx + 1}문단 · ${rangeLabel}`;
+
+          const txt = document.createElement('span');
+          txt.className = 'study-flow-recap-text';
+          txt.textContent = val || '(소제목 미입력)';
+
+          item.append(badge, txt);
+          list.appendChild(item);
+        });
+        interpBox.appendChild(list);
+      } else {
+        const emptyRow = document.createElement('div');
+        emptyRow.className = 'study-flow-recap-empty';
+        const span = document.createElement('span');
+        span.textContent = '💡 1 관찰에서 문단을 나누고 소제목을 적어두면 여기에 흐름이 정리되어 나타납니다.';
+        const goBtn = document.createElement('button');
+        goBtn.type = 'button';
+        goBtn.className = 'btn-text-sage btn-xs';
+        goBtn.textContent = '1 관찰로';
+        goBtn.addEventListener('click', () => setStudyPhase('obs'));
+        emptyRow.append(span, goBtn);
+        interpBox.appendChild(emptyRow);
+      }
+      interpBox.hidden = false;
+    }
+
+    // 3 예수님 상단: 내가 적은 한 문장 핵심 요약(Big Idea) 리마인드
+    const gospelBox = $('studyGospelRecapBox');
+    if (gospelBox) {
+      const big = (study.bigIdea || '').trim();
+      if (big) {
+        gospelBox.innerHTML = '';
+        const head = document.createElement('div');
+        head.className = 'study-flow-recap-head';
+        const title = document.createElement('span');
+        title.className = 'study-flow-recap-title';
+        title.textContent = '🎯 내가 정리한 핵심 요약 (Big Idea)';
+        head.appendChild(title);
+
+        const txt = document.createElement('p');
+        txt.className = 'study-flow-recap-text';
+        txt.style.margin = '0';
+        txt.textContent = big;
+        gospelBox.append(head, txt);
+        gospelBox.hidden = false;
+      } else {
+        gospelBox.hidden = true;
+      }
+    }
+  }
+
+  function renderStudyOutlineBridge(groups) {
+    const listEl = $('studyOutlineSummaryList');
+    if (!listEl || !state.entry || !state.entry.study) return;
+    const study = state.entry.study;
+    listEl.innerHTML = '';
+
+    groups.forEach((groupVerses, gIdx) => {
+      const firstNum = groupVerses[0].num;
+      const lastNum = groupVerses[groupVerses.length - 1].num;
+      const rangeLabel = firstNum === lastNum ? `${firstNum}절` : `${firstNum}–${lastNum}절`;
+      const headKey = String(firstNum);
+
+      const row = document.createElement('div');
+      row.className = 'study-outline-mini-row';
+
+      const badge = document.createElement('span');
+      badge.className = 'outline-range-badge';
+      badge.textContent = groups.length === 1 ? `전체 · ${rangeLabel}` : `${gIdx + 1}문단 · ${rangeLabel}`;
+
+      const inp = document.createElement('input');
+      inp.type = 'text';
+      inp.className = 'study-outline-mini-input';
+      inp.dataset.headKey = headKey;
+      inp.placeholder =
+        groups.length === 1
+          ? '본문 전체의 소제목이나 핵심 흐름을 적어 보세요 (위에서 2~6개로 나눌 수도 있어요)'
+          : `${gIdx + 1}문단(${rangeLabel})의 소제목을 내 말로 붙여 보세요`;
+      inp.value = (study.headings && study.headings[headKey]) || '';
+      inp.addEventListener('input', (e) => {
+        const val = e.target.value;
+        study.headings[headKey] = val;
+        const topInput = document.querySelector(`.study-heading-input[data-head-key="${headKey}"]`);
+        if (topInput && topInput.value !== val) topInput.value = val;
+        renderStudyFlowRecaps();
+        updateStudyPhaseDots();
+        scheduleSave();
+      });
+
+      row.append(badge, inp);
+      listEl.appendChild(row);
+    });
+  }
+
+  function renderStudyGuides() {
+    if (!state.day) return;
+
+    // 1. 관찰 단계 문단 나누기 길라잡이
+    const outlineBox = $('studyOutlineGuideBox');
+    if (outlineBox) {
+      outlineBox.innerHTML = '';
+      const head = document.createElement('div');
+      head.className = 'guide-head';
+      const kicker = document.createElement('span');
+      kicker.className = 'guide-kicker';
+      kicker.textContent = '문단 나누기 길라잡이 · 정답이 없는 자유로운 관찰';
+      head.appendChild(kicker);
+      outlineBox.appendChild(head);
+
+      const pSec = document.createElement('div');
+      pSec.className = 'guide-sec';
+      const pLbl = document.createElement('span');
+      pLbl.className = 'guide-sec-lbl';
+      pLbl.textContent = '문단을 나누는 3가지 신호 (1~6개 자유)';
+      const pTxt = document.createElement('p');
+      pTxt.className = 'guide-sec-txt';
+      pTxt.textContent =
+        '정답은 없습니다. ① 말하는 이(화자)나 대상이 바뀔 때 ② 시간·장소·장면이 전환될 때 ③ "그러나 · 그러므로 · 보라 · 이제" 같은 전환어가 나올 때 문단을 끊어 소제목을 붙이면 전체 맥락과 주제가 자연스럽게 드러납니다.';
+      pSec.append(pLbl, pTxt);
+      outlineBox.appendChild(pSec);
+
+      const advSet = (state.day.questionSets && state.day.questionSets.advanced) || [];
+      const outlineQ = advSet.find((q) => q && q.type === 'outline' && Array.isArray(q.sections) && q.sections.length > 0);
+      if (outlineQ) {
+        const refSec = document.createElement('div');
+        refSec.className = 'guide-sec';
+        const refLbl = document.createElement('span');
+        refLbl.className = 'guide-sec-lbl';
+        refLbl.textContent = '참고 예시 문단 나눔 (먼저 직접 나눠본 뒤 비교해 보세요)';
+        refSec.appendChild(refLbl);
+
+        outlineQ.sections.forEach((s, idx) => {
+          const line = document.createElement('p');
+          line.className = 'guide-sec-txt';
+          line.textContent = `${idx + 1}문단 (${s.range})${s.guide ? ` — ${s.guide}` : ''}`;
+          refSec.appendChild(line);
+        });
+        if (outlineQ.sampleAnswer && outlineQ.sampleAnswer.summary) {
+          const sumP = document.createElement('p');
+          sumP.className = 'guide-keyword';
+          sumP.textContent = `📌 흐름 요약 예시: ${outlineQ.sampleAnswer.summary}`;
+          refSec.appendChild(sumP);
+        }
+        outlineBox.appendChild(refSec);
+      }
+    }
+
+    // 2. 예수님 단계 복음 길라잡이
+    const gospelBox = $('studyGospelGuideBox');
+    if (gospelBox) {
+      gospelBox.innerHTML = '';
+      const head = document.createElement('div');
+      head.className = 'guide-head';
+      const kicker = document.createElement('span');
+      kicker.className = 'guide-kicker';
+      kicker.textContent = '복음 연결 길라잡이 · 신약 말씀과 함께 비추어 보기';
+      head.appendChild(kicker);
+      gospelBox.appendChild(head);
+
+      const ctx = state.day.context || {};
+      if (ctx.redemptiveStage) {
+        const stSec = document.createElement('div');
+        stSec.className = 'guide-sec';
+        const stLbl = document.createElement('span');
+        stLbl.className = 'guide-sec-lbl';
+        stLbl.textContent = '구속사 큰 그림에서의 자리';
+        const stTxt = document.createElement('p');
+        stTxt.className = 'guide-sec-txt';
+        stTxt.textContent = ctx.redemptiveStage;
+        stSec.append(stLbl, stTxt);
+        gospelBox.appendChild(stSec);
+      }
+
+      const sets = state.day.questionSets || {};
+      const seenRefs = new Set();
+      const crossRefs = [];
+      ['easy', 'medium', 'advanced'].forEach((lvl) => {
+        (sets[lvl] || []).forEach((q) => {
+          if (q && q.crossRef && !seenRefs.has(q.crossRef)) {
+            seenRefs.add(q.crossRef);
+            crossRefs.push({ ref: q.crossRef, text: q.crossRefText || '' });
+          }
+        });
+      });
+
+      if (crossRefs.length > 0) {
+        const crSec = document.createElement('div');
+        crSec.className = 'guide-sec';
+        const crLbl = document.createElement('span');
+        crLbl.className = 'guide-sec-lbl';
+        crLbl.textContent = '함께 읽어볼 신약 연결 말씀';
+        crSec.appendChild(crLbl);
+        crossRefs.forEach((cr) => {
+          const p = document.createElement('p');
+          p.className = 'guide-sec-txt';
+          p.textContent = cr.text ? `• ${cr.ref}: "${cr.text}"` : `• ${cr.ref}`;
+          crSec.appendChild(p);
+        });
+        gospelBox.appendChild(crSec);
+      }
+    }
+  }
+
+  function updateStudyPhaseDots() {
+    const s = (state.entry && state.entry.study) || {};
+    const hasHeading = s.headings && Object.values(s.headings).some((v) => String(v || '').trim().length > 0);
+    const hasSplit = Array.isArray(s.splits) && s.splits.length > 0;
+    const dotObs = $('studyDotObs');
+    const dotInterp = $('studyDotInterp');
+    const dotGospel = $('studyDotGospel');
+    const dotApply = $('studyDotApply');
+    if (dotObs) dotObs.hidden = !((s.obs || '').trim() || (s.questions || '').trim() || hasHeading || hasSplit);
+    if (dotInterp) dotInterp.hidden = !((s.bigIdea || '').trim() || (s.interp || '').trim());
+    if (dotGospel) dotGospel.hidden = !((s.gospelLens || '').trim() || (s.gospel || '').trim());
+    if (dotApply) dotApply.hidden = !(s.apply || '').trim();
+  }
+
+  function setStudyPhase(phase) {
+    if (!STUDY_PHASES.includes(phase)) return;
+    state.studyPhase = phase;
+    const tabMap = {
+      obs: $('studyTabObs'),
+      interp: $('studyTabInterp'),
+      gospel: $('studyTabGospel'),
+      apply: $('studyTabApply')
+    };
+    const panelMap = {
+      obs: $('studyPhaseObs'),
+      interp: $('studyPhaseInterp'),
+      gospel: $('studyPhaseGospel'),
+      apply: $('studyPhaseApply')
+    };
+    STUDY_PHASES.forEach((p) => {
+      const active = p === phase;
+      if (tabMap[p]) {
+        tabMap[p].classList.toggle('is-active', active);
+        tabMap[p].setAttribute('aria-selected', String(active));
+      }
+      if (panelMap[p]) panelMap[p].hidden = !active;
+    });
+    const idx = STUDY_PHASES.indexOf(phase);
+    const prevBtn = $('studyPrevPhaseBtn');
+    const nextBtn = $('studyNextPhaseBtn');
+    if (prevBtn) prevBtn.hidden = idx === 0;
+    if (nextBtn) {
+      if (idx < STUDY_PHASES.length - 1) {
+        nextBtn.hidden = false;
+        nextBtn.textContent = `다음 단계: ${STUDY_PHASE_LABELS[STUDY_PHASES[idx + 1]]} ›`;
+      } else {
+        nextBtn.hidden = true;
+      }
+    }
+    autoResizeAllTextareas();
+  }
+
+  async function copyStudyNotes() {
+    if (!state.day || !state.entry || !state.entry.study) return;
+    const s = state.entry.study;
+    const lines = [
+      `[New Song 복음 중심 귀납 연구 · ${state.day.shortLabel}]`,
+      `${state.day.reference} — ${state.day.title}`,
+      ''
+    ];
+    const markedSummary = collectStudyMarkedSummary();
+    const markLabels = { god: '하나님', key: '반복', promise: '약속', contrast: '대조' };
+    const markLines = [];
+    STUDY_MARKS.forEach((mk) => {
+      if (markedSummary[mk].length > 0) {
+        const txt = markedSummary[mk]
+          .map((it) => (it.ref ? `${it.text}(${it.ref})` : it.text))
+          .join(', ');
+        markLines.push(`  • ${markLabels[mk]}: ${txt}`);
+      }
+    });
+    if (markLines.length > 0) {
+      lines.push('🖍️ 본문 형광펜 정리', ...markLines, '');
+    }
+    const headEntries = Object.entries(s.headings || {}).filter(([, v]) => String(v || '').trim());
+    if (headEntries.length > 0) {
+      lines.push('✂️ 문단 소제목');
+      headEntries.forEach(([k, v], i) => lines.push(`  ${i + 1}. (${k}절~) ${v}`));
+      lines.push('');
+    }
+    if ((s.obs || '').trim()) lines.push('💡 1. 관찰', s.obs.trim(), '');
+    if ((s.questions || '').trim()) lines.push('❓ 나의 질문', s.questions.trim(), '');
+    if ((s.bigIdea || '').trim()) lines.push('🎯 2. 한 문장 핵심 요약', s.bigIdea.trim(), '');
+    if ((s.interp || '').trim()) lines.push('👑 본문이 드러내는 하나님', s.interp.trim(), '');
+    if ((s.gospelLens || '').trim() || (s.gospel || '').trim()) {
+      lines.push(`✝️ 3. 예수님·복음 연결${s.gospelLens ? ` (${s.gospelLens})` : ''}`);
+      if ((s.gospel || '').trim()) lines.push(s.gospel.trim());
+      lines.push('');
+    }
+    if ((s.apply || '').trim()) lines.push('➡️ 4. 삶과 기도', s.apply.trim(), '');
+    const text = lines.join('\n').trim();
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        await navigator.clipboard.writeText(text);
+        showToast('나의 귀납 연구 노트가 복사되었습니다.');
+        return;
+      }
+    } catch (_err) {}
+    const tmp = document.createElement('textarea');
+    tmp.value = text;
+    tmp.style.position = 'fixed';
+    tmp.style.opacity = '0';
+    document.body.appendChild(tmp);
+    tmp.select();
+    document.execCommand('copy');
+    tmp.remove();
+    showToast('나의 귀납 연구 노트가 복사되었습니다.');
   }
 
   function renderStudyMode() {
@@ -2582,20 +3431,42 @@
       splitBtn.textContent = state.studySplitMode ? '✂️ 나누기 완료' : '✂️ 문단 나누기';
     }
 
+    const isWordScope = state.studyMarkScope === 'word';
+    const scopeVerseBtn = $('studyScopeVerseBtn');
+    const scopeWordBtn = $('studyScopeWordBtn');
+    if (scopeVerseBtn) {
+      scopeVerseBtn.classList.toggle('is-active', !isWordScope);
+      scopeVerseBtn.setAttribute('aria-pressed', String(!isWordScope));
+    }
+    if (scopeWordBtn) {
+      scopeWordBtn.classList.toggle('is-active', isWordScope);
+      scopeWordBtn.setAttribute('aria-pressed', String(isWordScope));
+    }
+
     const markCount = Object.keys(study.marks || {}).length;
+    const wordMarkCount = countStudyWordMarks(study);
     const splitSet = new Set((study.splits || []).map(String));
     const clearBtn = $('studyClearMarksBtn');
     if (clearBtn) {
-      clearBtn.hidden = markCount === 0 && splitSet.size === 0;
+      clearBtn.hidden = markCount === 0 && wordMarkCount === 0 && splitSet.size === 0;
     }
 
     const hintEl = $('studyHintText');
     if (hintEl) {
       if (state.studySplitMode) {
         hintEl.textContent = '절 사이의 [＋ 여기서 문단 나누기]를 눌러 내 방식대로 문단을 나눠 보세요.';
-      } else if (markCount > 0 || splitSet.size > 0) {
+      } else if (isWordScope) {
+        const parts = [];
+        if (wordMarkCount > 0) parts.push(`단어 ${wordMarkCount}개 표시됨`);
+        if (splitSet.size > 0) parts.push(`${splitSet.size + 1}개 문단`);
+        hintEl.textContent =
+          parts.length > 0
+            ? `${parts.join(' · ')} · 원하는 단어를 톡 누르면 해당 단어만 형광펜 표시됩니다.`
+            : '원하는 단어를 톡 누르면 해당 단어만 선택한 색으로 형광펜 표시됩니다.';
+      } else if (markCount > 0 || wordMarkCount > 0 || splitSet.size > 0) {
         const parts = [];
         if (markCount > 0) parts.push(`${markCount}절 표시됨`);
+        if (wordMarkCount > 0) parts.push(`단어 ${wordMarkCount}개`);
         if (splitSet.size > 0) parts.push(`${splitSet.size + 1}개 문단`);
         hintEl.textContent = `${parts.join(' · ')} · 구절을 누르면 선택한 색으로 표시됩니다.`;
       } else {
@@ -2641,9 +3512,15 @@
           headingInput.className = 'study-heading-input';
           headingInput.placeholder = '이 문단의 소제목을 적어 보세요';
           const headKey = String(firstNum);
+          headingInput.dataset.headKey = headKey;
           headingInput.value = (study.headings && study.headings[headKey]) || '';
           headingInput.addEventListener('input', (e) => {
-            study.headings[headKey] = e.target.value;
+            const val = e.target.value;
+            study.headings[headKey] = val;
+            const miniInput = document.querySelector(`.study-outline-mini-input[data-head-key="${headKey}"]`);
+            if (miniInput && miniInput.value !== val) miniInput.value = val;
+            renderStudyFlowRecaps();
+            updateStudyPhaseDots();
             scheduleSave();
           });
 
@@ -2693,19 +3570,20 @@
           if (langMode === 'ko' || langMode === 'both') {
             const koSpan = document.createElement('span');
             koSpan.className = 'verse-ko';
-            koSpan.textContent = v.text;
+            renderStudyVerseText(koSpan, v.text, numKey, 'ko', study);
             bodyDiv.appendChild(koSpan);
           }
           const enTxt = getVerseEnText(v, langMode);
           if ((isEnglishOnlyMode(langMode) || langMode === 'both') && enTxt) {
             const enSpan = document.createElement('span');
             enSpan.className = isEnglishOnlyMode(langMode) ? 'verse-en is-primary' : 'verse-en';
-            enSpan.textContent = enTxt;
+            renderStudyVerseText(enSpan, enTxt, numKey, 'en', study);
             bodyDiv.appendChild(enSpan);
           }
 
           vBtn.append(numSpan, bodyDiv);
           vBtn.addEventListener('click', () => {
+            if (state.studyMarkScope === 'word') return;
             if (study.marks[numKey] === state.studyActiveMark) {
               delete study.marks[numKey];
             } else {
@@ -2773,12 +3651,32 @@
       });
     }
 
+    renderStudyKeywordBar();
+    renderStudyMarkedDigest();
+    renderStudyOutlineBridge(groups);
+    renderStudyFlowRecaps(groups);
+    renderStudyGuides();
+
     const obsEl = $('studyObsInput');
+    const qEl = $('studyQuestionsInput');
+    const bigEl = $('studyBigIdeaInput');
     const interpEl = $('studyInterpInput');
+    const gospelEl = $('studyGospelInput');
     const applyEl = $('studyApplyInput');
     if (obsEl) obsEl.value = study.obs || '';
+    if (qEl) qEl.value = study.questions || '';
+    if (bigEl) bigEl.value = study.bigIdea || '';
     if (interpEl) interpEl.value = study.interp || '';
+    if (gospelEl) gospelEl.value = study.gospel || '';
     if (applyEl) applyEl.value = study.apply || '';
+
+    document.querySelectorAll('.study-lens-btn').forEach((btn) => {
+      const active = (study.gospelLens || '') === btn.dataset.lens;
+      btn.classList.toggle('is-active', active);
+      btn.setAttribute('aria-pressed', String(active));
+    });
+    updateStudyPhaseDots();
+    setStudyPhase(state.studyPhase || 'obs');
   }
 
   function buildShareText() {
@@ -4061,9 +4959,17 @@
     const s = state.entry && state.entry.study;
     if (!s || typeof s !== 'object') return false;
     if (s.marks && Object.keys(s.marks).length > 0) return true;
+    if (s.wordMarks && Object.values(s.wordMarks).some((m) => m && Object.keys(m).length > 0)) return true;
     if (Array.isArray(s.splits) && s.splits.length > 0) return true;
     if (s.verseNotes && Object.keys(s.verseNotes).length > 0) return true;
-    return Boolean((s.obs || '').trim() || (s.interp || '').trim() || (s.apply || '').trim());
+    return Boolean(
+      (s.obs || '').trim() ||
+      (s.questions || '').trim() ||
+      (s.bigIdea || '').trim() ||
+      (s.interp || '').trim() ||
+      (s.gospel || '').trim() ||
+      (s.apply || '').trim()
+    );
   }
 
   let featurePingTimer = null;
@@ -4621,10 +5527,39 @@
     $('studyPenKey').addEventListener('click', () => setStudyActiveMark('key'));
     $('studyPenPromise').addEventListener('click', () => setStudyActiveMark('promise'));
     $('studyPenContrast').addEventListener('click', () => setStudyActiveMark('contrast'));
+    $('studyScopeVerseBtn').addEventListener('click', () => setStudyMarkScope('verse'));
+    $('studyScopeWordBtn').addEventListener('click', () => setStudyMarkScope('word'));
     $('studySplitToggleBtn').addEventListener('click', toggleStudySplitMode);
+    $('studyGoSplitBtn').addEventListener('click', () => {
+      if (!state.studySplitMode) {
+        state.studySplitMode = true;
+        renderStudyMode();
+      }
+      const target = $('studyVersesContainer');
+      if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+    $('studyOutlineGuideBtn').addEventListener('click', () => {
+      const box = $('studyOutlineGuideBox');
+      const btn = $('studyOutlineGuideBtn');
+      if (!box || !btn) return;
+      const open = box.hidden;
+      box.hidden = !open;
+      btn.setAttribute('aria-expanded', String(open));
+      btn.textContent = open ? '길라잡이 접기' : '✨ 길라잡이';
+    });
+    $('studyGospelGuideBtn').addEventListener('click', () => {
+      const box = $('studyGospelGuideBox');
+      const btn = $('studyGospelGuideBtn');
+      if (!box || !btn) return;
+      const open = box.hidden;
+      box.hidden = !open;
+      btn.setAttribute('aria-expanded', String(open));
+      btn.textContent = open ? '길라잡이 접기' : '✨ 복음 길라잡이';
+    });
     $('studyClearMarksBtn').addEventListener('click', () => {
       if (!state.entry || !state.entry.study) return;
       state.entry.study.marks = {};
+      state.entry.study.wordMarks = {};
       state.entry.study.splits = [];
       state.entry.study.headings = {};
       renderStudyMode();
@@ -4636,19 +5571,88 @@
       if (!state.entry.study) state.entry.study = createEmptyStudy();
       state.entry.study.obs = e.target.value;
       autoResizeTextarea(e.target);
+      updateStudyPhaseDots();
+      scheduleSave();
+    });
+    $('studyQuestionsInput').addEventListener('input', (e) => {
+      if (!state.entry.study) state.entry.study = createEmptyStudy();
+      state.entry.study.questions = e.target.value;
+      autoResizeTextarea(e.target);
+      updateStudyPhaseDots();
+      scheduleSave();
+    });
+    $('studyBigIdeaInput').addEventListener('input', (e) => {
+      if (!state.entry.study) state.entry.study = createEmptyStudy();
+      state.entry.study.bigIdea = e.target.value;
+      renderStudyFlowRecaps();
+      updateStudyPhaseDots();
       scheduleSave();
     });
     $('studyInterpInput').addEventListener('input', (e) => {
       if (!state.entry.study) state.entry.study = createEmptyStudy();
       state.entry.study.interp = e.target.value;
       autoResizeTextarea(e.target);
+      updateStudyPhaseDots();
+      scheduleSave();
+    });
+    $('studyGospelInput').addEventListener('input', (e) => {
+      if (!state.entry.study) state.entry.study = createEmptyStudy();
+      state.entry.study.gospel = e.target.value;
+      autoResizeTextarea(e.target);
+      updateStudyPhaseDots();
       scheduleSave();
     });
     $('studyApplyInput').addEventListener('input', (e) => {
       if (!state.entry.study) state.entry.study = createEmptyStudy();
       state.entry.study.apply = e.target.value;
       autoResizeTextarea(e.target);
+      updateStudyPhaseDots();
       scheduleSave();
+    });
+
+    $('studyTabObs').addEventListener('click', () => setStudyPhase('obs'));
+    $('studyTabInterp').addEventListener('click', () => setStudyPhase('interp'));
+    $('studyTabGospel').addEventListener('click', () => setStudyPhase('gospel'));
+    $('studyTabApply').addEventListener('click', () => setStudyPhase('apply'));
+    $('studyPrevPhaseBtn').addEventListener('click', () => {
+      const idx = STUDY_PHASES.indexOf(state.studyPhase || 'obs');
+      if (idx > 0) setStudyPhase(STUDY_PHASES[idx - 1]);
+    });
+    $('studyNextPhaseBtn').addEventListener('click', () => {
+      const idx = STUDY_PHASES.indexOf(state.studyPhase || 'obs');
+      if (idx < STUDY_PHASES.length - 1) setStudyPhase(STUDY_PHASES[idx + 1]);
+    });
+    $('studyCopyNoteBtn').addEventListener('click', copyStudyNotes);
+
+    document.querySelectorAll('.study-cue-chip').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const ta = $('studyObsInput');
+        if (!ta) return;
+        const cue = btn.dataset.cue || '';
+        const prefix = ta.value.trim() ? `${ta.value.trimEnd()}\n` : '';
+        ta.value = `${prefix}${cue}`;
+        if (!state.entry.study) state.entry.study = createEmptyStudy();
+        state.entry.study.obs = ta.value;
+        autoResizeTextarea(ta);
+        ta.focus();
+        updateStudyPhaseDots();
+        scheduleSave();
+      });
+    });
+
+    document.querySelectorAll('.study-lens-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        if (!state.entry.study) state.entry.study = createEmptyStudy();
+        const lens = btn.dataset.lens || '';
+        state.entry.study.gospelLens = state.entry.study.gospelLens === lens ? '' : lens;
+        document.querySelectorAll('.study-lens-btn').forEach((b) => {
+          const active = state.entry.study.gospelLens === b.dataset.lens;
+          b.classList.toggle('is-active', active);
+          b.setAttribute('aria-pressed', String(active));
+        });
+        updateStudyPhaseDots();
+        scheduleSave();
+      });
     });
 
     $('studyCompleteBtn').addEventListener('click', handleCompleteQtClick);

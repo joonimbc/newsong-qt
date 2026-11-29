@@ -13,7 +13,7 @@
   <!-- Open Graph (매일 자동 배포 시 scripts/publish_daily.rb가 오늘 본문으로 갱신) -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="11/29 (일) New Song 오늘의 발견 — 이사야 41:21–29">
-  <meta property="og:description" content="바람 같은 우상, 역사를 이끄시는 하나님 · 본문 앞에서 스스로 발견하고 오늘의 한 걸음으로 적용하는 10분 큐티">
+  <meta property="og:description" content="역사의 주인, 기쁜 소식을 주시는 왕 · 본문 앞에서 스스로 발견하고 오늘의 한 걸음으로 적용하는 10분 큐티">
   <meta property="og:url" content="https://joonimbc.github.io/newsong-qt/">
   <meta property="og:image" content="https://joonimbc.github.io/newsong-qt/icons/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -27,7 +27,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./styles.css?v=38">
+  <link rel="stylesheet" href="./styles.css?v=39">
 </head>
 <body>
   <div class="desktop-stage">
@@ -712,9 +712,15 @@
                   <i class="pen-dot pen-dot-contrast" aria-hidden="true"></i>대조
                 </button>
               </div>
-              <button id="studySplitToggleBtn" type="button" class="study-split-toggle" aria-pressed="false">
-                ✂️ 문단 나누기
-              </button>
+              <div class="study-toolbar-sub">
+                <div class="lang-segmented study-scope-segmented" role="group" aria-label="형광펜 범위 선택">
+                  <button id="studyScopeVerseBtn" type="button" class="seg-btn is-active" data-scope="verse" aria-pressed="true">절 단위</button>
+                  <button id="studyScopeWordBtn" type="button" class="seg-btn" data-scope="word" aria-pressed="false">단어 단위</button>
+                </div>
+                <button id="studySplitToggleBtn" type="button" class="study-split-toggle" aria-pressed="false">
+                  ✂️ 문단 나누기
+                </button>
+              </div>
             </div>
 
             <div class="study-status-row">
@@ -722,48 +728,165 @@
               <button id="studyClearMarksBtn" type="button" class="btn-text-muted btn-xs" hidden>표시 초기화</button>
             </div>
 
+            <!-- 반복 단어 자동 레이더 (Hendricks / Precept 귀납 관찰 도구) -->
+            <div id="studyKeywordBar" class="study-keyword-bar" hidden>
+              <span class="study-kw-label">🔎 반복 단어 레이더</span>
+              <div id="studyKeywordChips" class="study-kw-chips" role="group" aria-label="본문 반복 단어 강조"></div>
+            </div>
+
             <!-- 날것 본문 & 문단 나누기 영역 -->
             <div id="studyVersesContainer" class="study-verses-wrap" role="list"></div>
           </section>
 
-          <!-- 자유 O-I-A 귀납 연구 노트 -->
+          <!-- 복음 중심 귀납 연구 워크벤치 (COMA + Swedish + 구속사 렌즈) -->
           <section class="card study-notes-card" aria-labelledby="studyNotesTitle">
-            <div class="step-head">
-              <span class="step-num step-num-sage">O·I·A</span>
+            <div class="step-head study-wb-head">
+              <span class="step-num step-num-sage">O·I·G·A</span>
               <div class="step-head-text">
-                <h2 id="studyNotesTitle" class="step-title">나의 귀납 연구 노트</h2>
-                <p class="step-sub">관찰한 사실에서 해석과 삶으로 차분히 이어 적어 보세요</p>
+                <div class="step-title-row">
+                  <h2 id="studyNotesTitle" class="step-title">복음 중심 귀납 연구 노트</h2>
+                  <button id="studyCopyNoteBtn" type="button" class="btn-text-sage btn-xs">노트 복사</button>
+                </div>
+                <p class="step-sub">관찰 → 해석 → 예수님(복음) → 삶으로 한 걸음씩 탐구해 보세요</p>
               </div>
             </div>
 
-            <div class="field-block">
-              <label for="studyObsInput" class="field-label">관찰 · 무엇이 보이나요?</label>
-              <textarea
-                id="studyObsInput"
-                class="qt-textarea qt-textarea-lined"
-                rows="3"
-                placeholder="반복되는 단어, 대조, 인물의 행동, 문단 흐름 등 본문에서 직접 발견한 사실"
-              ></textarea>
+            <!-- 내가 본문에 표시한 내용 자동 요약 -->
+            <div id="studyMarkedDigest" class="study-marked-digest" hidden></div>
+
+            <!-- 4단계 연구 탭 -->
+            <div class="study-phase-tabs" role="tablist" aria-label="귀납 연구 4단계">
+              <button id="studyTabObs" type="button" class="study-phase-tab is-active" role="tab" aria-selected="true" data-phase="obs">
+                <span>1 관찰</span><i id="studyDotObs" class="phase-dot" hidden></i>
+              </button>
+              <button id="studyTabInterp" type="button" class="study-phase-tab" role="tab" aria-selected="false" data-phase="interp">
+                <span>2 해석</span><i id="studyDotInterp" class="phase-dot" hidden></i>
+              </button>
+              <button id="studyTabGospel" type="button" class="study-phase-tab" role="tab" aria-selected="false" data-phase="gospel">
+                <span>3 예수님</span><i id="studyDotGospel" class="phase-dot" hidden></i>
+              </button>
+              <button id="studyTabApply" type="button" class="study-phase-tab" role="tab" aria-selected="false" data-phase="apply">
+                <span>4 삶·기도</span><i id="studyDotApply" class="phase-dot" hidden></i>
+              </button>
             </div>
 
-            <div class="field-block">
-              <label for="studyInterpInput" class="field-label">해석 · 본문이 전하는 뜻과 그리스도</label>
-              <textarea
-                id="studyInterpInput"
-                class="qt-textarea qt-textarea-lined"
-                rows="3"
-                placeholder="당시 독자에게 주신 메시지, 이 본문이 가리키는 하나님과 예수 그리스도"
-              ></textarea>
+            <!-- PHASE 1: 관찰 (Observation · 문단 나누기 흐름 + Hendricks & Swedish Method) -->
+            <div id="studyPhaseObs" class="study-phase-panel">
+              <!-- 문단 나누기 & 전체 맥락 연결 박스 -->
+              <div class="study-outline-bridge">
+                <div class="study-bridge-head">
+                  <span class="field-label study-bridge-title">✂️ 문단 나누기 · 전체 맥락과 흐름</span>
+                  <div class="study-bridge-actions">
+                    <button id="studyGoSplitBtn" type="button" class="btn-text-sage btn-xs">본문에서 나누기 ↑</button>
+                    <button id="studyOutlineGuideBtn" type="button" class="nudge-toggle guide-toggle btn-xs" aria-expanded="false">✨ 길라잡이</button>
+                  </div>
+                </div>
+                <p class="study-bridge-sub">정답은 없습니다. 1개부터 여러 개까지 자유롭게 문단을 나누고 소제목을 붙이며 전체 흐름을 잡아 보세요.</p>
+                <div id="studyOutlineGuideBox" class="guide-box study-inline-guide" hidden></div>
+                <div id="studyOutlineSummaryList" class="study-outline-summary-list"></div>
+              </div>
+
+              <div class="study-cue-bar">
+                <span class="mini-label">탐정처럼 살펴볼 관찰 포인트 (누르면 노트에 틀이 들어가요)</span>
+                <div class="study-cue-chips">
+                  <button type="button" class="study-cue-chip" data-cue="• 반복되는 단어/표현: ">반복 표현</button>
+                  <button type="button" class="study-cue-chip" data-cue="• 대조·접속사(그러나/과연/그러므로): ">대조·접속사</button>
+                  <button type="button" class="study-cue-chip" data-cue="• 인물과 핵심 동사: ">인물·동사</button>
+                  <button type="button" class="study-cue-chip" data-cue="• 본문의 분위기·전환점: ">분위기·전환</button>
+                </div>
+              </div>
+
+              <div class="field-block">
+                <label for="studyObsInput" class="field-label">💡 본문에서 직접 발견한 사실 (관찰)</label>
+                <textarea
+                  id="studyObsInput"
+                  class="qt-textarea qt-textarea-lined"
+                  rows="3"
+                  placeholder="위 본문에서 반복되는 단어, 대조, 문단 흐름 등 눈에 띈 사실을 그대로 적어 보세요."
+                ></textarea>
+              </div>
+
+              <div class="field-block">
+                <label for="studyQuestionsInput" class="field-label">❓ 본문을 읽으며 생긴 나의 질문 (Swedish ?)</label>
+                <textarea
+                  id="studyQuestionsInput"
+                  class="qt-textarea qt-textarea-lined"
+                  rows="2"
+                  placeholder="이해가 안 되는 표현, '왜 하나님은 이렇게 말씀하셨을까?' 궁금한 점을 자유롭게 적어 두세요."
+                ></textarea>
+              </div>
             </div>
 
-            <div class="field-block">
-              <label for="studyApplyInput" class="field-label">적용과 기도 · 오늘 나의 응답</label>
-              <textarea
-                id="studyApplyInput"
-                class="qt-textarea qt-textarea-lined"
-                rows="3"
-                placeholder="오늘 내 자리에서 붙잡고 순종할 한 가지와 짧은 기도"
-              ></textarea>
+            <!-- PHASE 2: 해석 (Interpretation · COMA Meaning & Jen Wilkin) -->
+            <div id="studyPhaseInterp" class="study-phase-panel" hidden>
+              <div id="studyInterpFlowBox" class="study-flow-recap" hidden></div>
+
+              <div class="field-block">
+                <label for="studyBigIdeaInput" class="field-label">🎯 한 문장 핵심 요약 (Big Idea)</label>
+                <input
+                  id="studyBigIdeaInput"
+                  type="text"
+                  class="qt-input"
+                  placeholder="오늘 본문이 당시 독자에게 전하는 핵심 메시지를 한 문장으로 정리해 보세요."
+                >
+              </div>
+
+              <div class="field-block">
+                <label for="studyInterpInput" class="field-label">👑 이 본문이 드러내는 하나님은 어떤 분인가요?</label>
+                <textarea
+                  id="studyInterpInput"
+                  class="qt-textarea qt-textarea-lined"
+                  rows="3"
+                  placeholder="하나님의 성품, 일하시는 방식, 그리고 1단계에서 던진 내 질문에 대한 본문의 답을 정리해 보세요."
+                ></textarea>
+              </div>
+            </div>
+
+            <!-- PHASE 3: 예수님 · 복음 (Gospel Lens · 창조·타락·구속·회복) -->
+            <div id="studyPhaseGospel" class="study-phase-panel" hidden>
+              <div id="studyGospelRecapBox" class="study-flow-recap" hidden></div>
+
+              <div class="field-block">
+                <span class="field-label">✝️ 성경 큰 그림(구속사)에서 오늘 본문의 자리</span>
+                <div id="studyGospelLenses" class="study-lens-group" role="group" aria-label="구속사 렌즈 선택">
+                  <button type="button" class="chip-btn study-lens-btn" data-lens="창조">🌱 창조 · 하나님의 뜻</button>
+                  <button type="button" class="chip-btn study-lens-btn" data-lens="타락">🌑 타락 · 인간의 한계</button>
+                  <button type="button" class="chip-btn study-lens-btn" data-lens="구속">✝️ 구속 · 십자가와 은혜</button>
+                  <button type="button" class="chip-btn study-lens-btn" data-lens="회복">🌅 회복 · 하나님 나라</button>
+                </div>
+              </div>
+
+              <div class="field-block">
+                <div class="study-bridge-head">
+                  <label for="studyGospelInput" class="field-label study-bridge-title">✝️ 이 본문은 예수 그리스도와 어떻게 연결되나요?</label>
+                  <button id="studyGospelGuideBtn" type="button" class="nudge-toggle guide-toggle btn-xs" aria-expanded="false">✨ 복음 길라잡이</button>
+                </div>
+                <div id="studyGospelGuideBox" class="guide-box study-inline-guide" hidden></div>
+                <textarea
+                  id="studyGospelInput"
+                  class="qt-textarea qt-textarea-lined"
+                  rows="3"
+                  placeholder="오늘 본문의 약속·인간의 한계·예표가 예수님의 십자가와 부활 안에서 어떻게 완성되나요?"
+                ></textarea>
+              </div>
+            </div>
+
+            <!-- PHASE 4: 삶과 기도 (Application · COMA 생각·태도·행동) -->
+            <div id="studyPhaseApply" class="study-phase-panel" hidden>
+              <div class="field-block">
+                <label for="studyApplyInput" class="field-label">➡️ 오늘 내 생각 · 태도 · 삶의 한 걸음과 기도</label>
+                <textarea
+                  id="studyApplyInput"
+                  class="qt-textarea qt-textarea-lined"
+                  rows="4"
+                  placeholder="• 바꿀 생각/태도(회개):&#10;• 오늘 옮길 구체적 한 걸음:&#10;• 주님께 드리는 짧은 기도:"
+                ></textarea>
+              </div>
+            </div>
+
+            <div class="study-phase-nav">
+              <button id="studyPrevPhaseBtn" type="button" class="btn-outline btn-compact" hidden>‹ 이전 단계</button>
+              <button id="studyNextPhaseBtn" type="button" class="btn-soft-primary">다음 단계: 2 해석 ›</button>
             </div>
 
             <div class="complete-qt-box study-complete-box">
@@ -1123,7 +1246,7 @@
 
   <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 
-  <script src="./data/fallback-data.js?v=38"></script>
-  <script src="./app.js?v=38"></script>
+  <script src="./data/fallback-data.js?v=39"></script>
+  <script src="./app.js?v=39"></script>
 </body>
 </html>

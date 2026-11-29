@@ -4442,3 +4442,487 @@ body {
 .coach-beta-status[hidden] {
   display: none;
 }
+
+/* ───── 복음 중심 귀납 연구 워크벤치 (반복 단어 레이더 + O·I·G·A 4단계) ───── */
+.study-keyword-bar {
+  margin: 0 4px 12px;
+  padding: 9px 11px;
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.study-keyword-bar[hidden] {
+  display: none;
+}
+
+.study-kw-label {
+  font-size: 0.71rem;
+  font-weight: 700;
+  color: var(--coffee);
+}
+
+.study-kw-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.study-kw-chip {
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface-soft);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: 0.73rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.14s ease;
+}
+
+.study-kw-chip small {
+  color: var(--text-muted);
+  font-weight: 500;
+  margin-left: 2px;
+}
+
+.study-kw-chip.is-active {
+  background: var(--sage);
+  border-color: var(--sage);
+  color: #FFFFFF;
+}
+
+.study-kw-chip.is-active small {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.study-kw-hit {
+  background: color-mix(in srgb, var(--sage) 24%, transparent);
+  color: inherit;
+  border-radius: 4px;
+  padding: 0 2px;
+  box-shadow: inset 0 -2px 0 var(--sage);
+}
+
+.study-wb-head {
+  margin-bottom: 12px;
+}
+
+.study-marked-digest {
+  margin-bottom: 14px;
+  padding: 10px 12px;
+  border-radius: var(--radius-md);
+  background: var(--surface-warm);
+  border: 1px solid color-mix(in srgb, var(--coffee) 22%, var(--border));
+  font-size: 0.76rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.study-marked-digest[hidden] {
+  display: none;
+}
+
+.digest-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.digest-title {
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--coffee);
+}
+
+.digest-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.digest-rows[hidden] {
+  display: none;
+}
+
+.digest-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+}
+
+.digest-cat-badge {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 7px;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  margin-top: 1px;
+}
+
+.digest-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  min-width: 0;
+}
+
+.digest-chip {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 4px;
+  padding: 2px 7px;
+  border-radius: 6px;
+  font-family: var(--font-serif-ko);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text);
+  line-height: 1.35;
+}
+
+.digest-chip small {
+  font-family: var(--font-sans);
+  font-size: 0.66rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.digest-chip.dmark-god {
+  background: rgba(246, 211, 101, 0.34);
+}
+
+.digest-chip.dmark-key {
+  background: rgba(114, 168, 224, 0.24);
+}
+
+.digest-chip.dmark-promise {
+  background: rgba(102, 178, 132, 0.25);
+}
+
+.digest-chip.dmark-contrast {
+  background: rgba(226, 126, 114, 0.24);
+}
+
+.study-phase-tabs {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 4px;
+  padding: 4px;
+  margin-bottom: 14px;
+  border-radius: 13px;
+  background: var(--surface-soft);
+  border: 1px solid var(--border);
+}
+
+.study-phase-tab {
+  position: relative;
+  border: none;
+  background: transparent;
+  border-radius: 9px;
+  padding: 7px 4px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  color: var(--text-muted);
+  font-family: var(--font-sans);
+  font-size: 0.74rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.15s ease;
+}
+
+.study-phase-tab.is-active {
+  background: var(--surface);
+  color: var(--sage);
+  font-weight: 700;
+  box-shadow: 0 1px 5px rgba(45, 34, 23, 0.08);
+}
+
+.phase-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--sage);
+  display: inline-block;
+}
+
+.phase-dot[hidden] {
+  display: none;
+}
+
+.study-phase-panel[hidden] {
+  display: none;
+}
+
+.study-cue-bar {
+  margin-bottom: 12px;
+}
+
+.study-cue-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.study-cue-chip {
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px dashed var(--border-strong);
+  background: var(--surface-soft);
+  color: var(--sage);
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.study-cue-chip:hover {
+  background: var(--sage-soft);
+  border-style: solid;
+}
+
+.study-lens-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.study-lens-btn {
+  min-height: 34px;
+  padding: 5px 11px;
+  font-size: 0.76rem;
+}
+
+.study-phase-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 14px 0 16px;
+}
+
+.study-phase-nav .btn-soft-primary {
+  margin-left: auto;
+}
+
+/* 단어 단위 4색 형광펜 & 관찰 문단 흐름 박스 */
+.study-toolbar-sub {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-top: 6px;
+  border-top: 1px dashed var(--border);
+}
+
+.study-scope-segmented .seg-btn {
+  padding: 3px 9px;
+  font-size: 0.72rem;
+}
+
+.study-word-token {
+  display: inline;
+  padding: 1px 2px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.14s ease, box-shadow 0.14s ease;
+}
+
+.study-word-token:hover {
+  background: var(--surface-soft);
+}
+
+.study-word-token.wmark-god {
+  background: rgba(217, 164, 65, 0.34);
+  box-shadow: inset 0 -2px 0 rgba(217, 164, 65, 0.72);
+}
+
+.study-word-token.wmark-key {
+  background: rgba(91, 141, 184, 0.28);
+  box-shadow: inset 0 -2px 0 rgba(91, 141, 184, 0.68);
+}
+
+.study-word-token.wmark-promise {
+  background: rgba(85, 139, 110, 0.28);
+  box-shadow: inset 0 -2px 0 rgba(85, 139, 110, 0.68);
+}
+
+.study-word-token.wmark-contrast {
+  background: rgba(196, 106, 106, 0.26);
+  box-shadow: inset 0 -2px 0 rgba(196, 106, 106, 0.68);
+}
+
+.study-outline-bridge {
+  margin-bottom: 14px;
+  padding: 12px 13px;
+  border-radius: var(--radius-md);
+  background: var(--surface-soft);
+  border: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.study-bridge-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.study-bridge-title {
+  margin-bottom: 0 !important;
+}
+
+.study-bridge-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.study-bridge-sub {
+  margin: 0;
+  font-size: 0.74rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+.study-inline-guide {
+  margin: 4px 0 !important;
+}
+
+.study-outline-summary-list {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.study-outline-mini-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 9px;
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+
+.study-outline-mini-input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  border-bottom: 1px dashed var(--border-strong);
+  background: transparent;
+  padding: 3px 2px;
+  color: var(--text);
+  font-family: var(--font-serif-ko);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.study-outline-mini-input:focus {
+  outline: none;
+  border-bottom-color: var(--sage);
+}
+
+.study-outline-mini-input::placeholder {
+  color: var(--text-faint);
+  font-family: var(--font-sans);
+  font-weight: 400;
+  font-size: 0.78rem;
+}
+
+.study-flow-recap {
+  margin-bottom: 14px;
+  padding: 11px 13px;
+  border-radius: var(--radius-md);
+  background: var(--surface-soft);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--sage);
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.study-flow-recap[hidden] {
+  display: none;
+}
+
+.study-flow-recap-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.study-flow-recap-title {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--sage);
+}
+
+.study-flow-recap-sub {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+
+.study-flow-recap-list {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.study-flow-recap-item {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  font-size: 0.84rem;
+  line-height: 1.5;
+  color: var(--text);
+}
+
+.study-flow-recap-item.is-empty .study-flow-recap-text {
+  color: var(--text-faint);
+  font-style: italic;
+}
+
+.study-flow-recap-text {
+  font-family: var(--font-serif-ko);
+  font-weight: 600;
+  word-break: keep-all;
+}
+
+.study-flow-recap-empty {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 0.76rem;
+  color: var(--text-muted);
+  line-height: 1.45;
+}
+
+.study-sheet-verse {
+  cursor: default;
+  border-radius: var(--radius-sm);
+  padding: 8px 10px;
+}
