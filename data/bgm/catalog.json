@@ -1,26 +1,26 @@
 {
-  "version": 2,
+  "version": 3,
   "rotation": "weekly",
   "tracks": [
     {
       "id": "qt-piano-dawn",
       "title": "고요한 피아노 · 새벽",
-      "file": "./data/bgm/qt-piano-dawn.m4a"
+      "file": "./data/bgm/qt-piano-dawn.mp3"
     },
     {
       "id": "qt-piano-cello",
       "title": "피아노와 첼로 · 깊은 묵상",
-      "file": "./data/bgm/qt-piano-cello.m4a"
+      "file": "./data/bgm/qt-piano-cello.mp3"
     },
     {
       "id": "qt-guitar-flute",
       "title": "기타와 플루트 · 평안한 쉼",
-      "file": "./data/bgm/qt-guitar-flute.m4a"
+      "file": "./data/bgm/qt-guitar-flute.mp3"
     },
     {
       "id": "qt-organ-worship",
       "title": "잔잔한 오르간 · 예배의 숨결",
-      "file": "./data/bgm/qt-organ-worship.m4a"
+      "file": "./data/bgm/qt-organ-worship.mp3"
     }
   ]
 }
