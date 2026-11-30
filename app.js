@@ -49,14 +49,10 @@
       playing: false,
       classicEl: null,
       tracks: [
-        { id: 'bach-goldberg-aria', title: '바흐 · 골드베르크 변주곡 아리아', file: './data/bgm/bach-goldberg-aria.m4a' },
-        { id: 'bach-prelude-c', title: '바흐 · 평균율 1번 C장조 전주곡', file: './data/bgm/bach-prelude-c.m4a' },
-        { id: 'satie-gymnopedie-1', title: '사티 · 짐노페디 1번', file: './data/bgm/satie-gymnopedie-1.m4a' },
-        { id: 'schumann-traumerei', title: '슈만 · 트로이메라이 (꿈)', file: './data/bgm/schumann-traumerei.m4a' },
-        { id: 'debussy-clair-de-lune', title: '드뷔시 · 달빛 (Clair de lune)', file: './data/bgm/debussy-clair-de-lune.m4a' },
-        { id: 'beethoven-moonlight-1', title: '베토벤 · 월광 소나타 1악장', file: './data/bgm/beethoven-moonlight-1.m4a' },
-        { id: 'bach-jesu-joy', title: '바흐 · 예수, 인간 소망의 기쁨', file: './data/bgm/bach-jesu-joy.m4a' },
-        { id: 'pachelbel-canon-piano', title: '파헬벨 · 캐논 피아노 독주', file: './data/bgm/pachelbel-canon-piano.m4a' }
+        { id: 'qt-piano-dawn', title: '고요한 피아노 · 새벽', file: './data/bgm/qt-piano-dawn.m4a' },
+        { id: 'qt-piano-cello', title: '피아노와 첼로 · 깊은 묵상', file: './data/bgm/qt-piano-cello.m4a' },
+        { id: 'qt-guitar-flute', title: '기타와 플루트 · 평안한 쉼', file: './data/bgm/qt-guitar-flute.m4a' },
+        { id: 'qt-organ-worship', title: '잔잔한 오르간 · 예배의 숨결', file: './data/bgm/qt-organ-worship.m4a' }
       ],
       classicIndex: -1
     },
