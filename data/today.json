@@ -1,138 +1,168 @@
 {
-  "date": "2026-12-02",
-  "dayLabel": "2026년 12월 2일 수요일",
-  "shortLabel": "12/2 (수)",
-  "reference": "이사야 43:14–28",
-  "englishReference": "Isaiah 43:14-28",
-  "title": "광야에 길을 내시고 허물을 지우시는 하나님",
-  "englishTitle": "A Way in the Wilderness, Sins Blotted Out",
+  "date": "2026-12-03",
+  "dayLabel": "2026년 12월 3일 목요일",
+  "shortLabel": "12/3 (목)",
+  "reference": "이사야 44:1–20",
+  "englishReference": "Isaiah 44:1-20",
+  "title": "마른 땅에 흐르는 생수, 참된 신 여호와",
+  "englishTitle": "Living Water on Dry Ground, The True God",
   "translation": "개역한글판 (저작권 만료 공개본)",
   "englishTranslation": "BSB (Berean Standard Bible, Public Domain)",
   "easyEnglishTranslation": "FBV (Free Bible Version, CC BY-SA 4.0)",
   "officialDailyBibleUrl": "https://sum.su.or.kr:8888/bible/today",
   "reminders": {
-    "morningTitle": "이사야 43:14–28 · 광야의 새 길",
-    "morningBody": "막막한 사막 같은 오늘 앞에도, 새 일을 행하시는 주님의 말씀으로 하루를 열어보세요.",
-    "eveningTitle": "하루를 마치기 전 · 이사야 43:19",
-    "eveningBody": "지친 하루 끝에 여전히 우리 죄를 기억지 않으시는 주님의 품으로 잠시 쉬어가세요."
+    "morningTitle": "이사야 44:1–20 · 마른 땅의 생수",
+    "morningBody": "갈한 심령에 성령과 복을 부어주시는 하나님을 만나며 오늘 하루를 시작해 보세요.",
+    "eveningTitle": "하루를 마치기 전 · 이사야 44:3",
+    "eveningBody": "분주함 속에 메마른 마음이 있다면, 참된 반석 되신 주님의 품에서 잠시 쉬어가세요."
   },
   "story": {
-    "narrative": "바벨론 포로로 잡혀갈 절망적인 상황 속에서 하나님은 이스라엘에게 놀라운 약속을 주십니다. 과거 홍해를 가르셨던 그분께서 이제는 광야에 길을 내고 사막에 강을 내어 백성을 구원하시겠다고 말씀하십니다. 이스라엘은 하나님을 부르지도 않고 죄 짐으로 그분을 괴롭게 했지만, 하나님은 오직 당신 자신을 위하여 그들의 허물을 완전히 지워주시겠다고 선언하십니다.",
-    "takeaway": "내 공로가 아니라 오직 하나님의 은혜로 새 길이 열리고 죄가 지워집니다.",
-    "prayer": "주님, 앞이 막막할 때에도 광야에 길을 내시는 주님을 바라봅니다. 죄로 가득한 제 모습을 주님 앞에 내려놓으니, 오직 주님의 은혜로 저를 새롭게 빚어주세요. 아멘."
+    "narrative": "하나님은 두려움에 떨던 이스라엘을 향해 내가 너를 지었고 도울 것이니 두려워 말라고 다정하게 부르십니다. 메마른 땅에 물과 성령을 부어 시냇가의 버들처럼 풍성히 자라게 하시겠다고 약속하십니다. 반면 사람이 나무를 베어 반은 땔감으로 쓰고 반은 깎아 절하는 우상은 아무것도 구원할 수 없는 헛된 것일 뿐입니다. 세상의 헛된 의지를 내려놓고, 처음과 마지막이 되시는 유일한 하나님만 바라보기를 초대하는 말씀입니다.",
+    "takeaway": "사람의 손으로 만든 우상이 아니라, 우리를 지으신 하나님만이 참된 구원이십니다.",
+    "prayer": "주님, 메마른 제 마음에 생수와 같은 은혜를 부어주셔서 감사합니다. 헛된 것을 의지하지 않고 오직 처음과 나중 되신 주님만 바라보며 살게 하소서. 아멘."
   },
-  "openingPrayer": "광야 같은 세상 속에서도 새 일을 행하시는 하나님, 오늘 말씀을 통해 우리의 눈을 열어 주님의 구원과 용서의 은혜를 깊이 깨닫게 하소서. 아멘.",
-  "icebreaker": "살면서 앞이 꽉 막힌 것 같아 막막했던 순간, 예상치 못한 도움이나 새로운 길이 열렸던 경험이 있나요?",
+  "openingPrayer": "우리를 모태에서부터 지으시고 도우시는 하나님, 오늘 말씀을 통해 주님의 음성을 듣기 원합니다. 세상의 헛된 것을 내려놓고 오직 참된 반석이신 주님만 바라보게 하소서. 아멘.",
+  "icebreaker": "살면서 너무 목이 마르거나 지쳐 있을 때, 나에게 가장 큰 시원함과 위로를 주었던 것은 무엇이었나요?",
   "context": {
     "redemptiveStage": "심판과 회복의 예언",
-    "genreTip": "하나님의 구원 약속과 이스라엘의 죄악이 대조되는 시적 예언에 주목하세요.",
-    "author": "선지자 이사야가 남유다 백성에게 전한 심판과 회복의 말씀",
-    "summary": "이스라엘이 바벨론 포로로 끌려갈 위기 속에서, 하나님은 과거 출애굽의 기적을 뛰어넘는 새로운 구원을 약속하십니다. 동시에 하나님을 외면하고 죄를 지은 이스라엘의 실상을 드러내시며, 오직 하나님의 주권적인 은혜로 죄를 도말하실 것을 선포하십니다.",
+    "genreTip": "하나님의 따뜻한 약속과 우상의 어리석음을 대조하는 시적 예언서입니다.",
+    "author": "선지자 이사야가 유다 백성의 포로기와 회복을 내다보며 기록했습니다.",
+    "summary": "이스라엘의 죄로 인한 심판 속에서도 하나님은 택하신 백성을 잊지 않으시고 회복을 약속하십니다. 본문은 여호와께서 성령을 부어주실 약속과, 이방의 우상이 얼마나 헛되고 무익한지 날카롭게 대조하며 참된 신앙을 촉구합니다.",
     "glossary": [
       {
-        "term": "갈대아 사람",
-        "meaning": "당시 강대국이었던 바벨론 제국을 다스리던 민족을 가리킵니다."
+        "term": "여수룬",
+        "meaning": "'의로운 자', '올바른 자'라는 뜻으로 하나님이 이스라엘을 사랑스럽게 부르시는 애칭입니다."
       },
       {
-        "term": "도말하다",
-        "meaning": "글씨나 기록을 흔적도 없이 깨끗하게 지워버린다는 뜻입니다."
+        "term": "구속자",
+        "meaning": "값을 치르고 종이나 포로 된 사람을 자유롭게 해주는 구원자를 뜻합니다."
       },
       {
-        "term": "유향과 향품",
-        "meaning": "하나님께 제사를 드릴 때 태워 올리던 값비싼 향기로운 재료입니다."
+        "term": "화목",
+        "meaning": "불을 피우기 위해 땔감으로 쓰는 나무를 말합니다."
       }
     ]
   },
   "verses": [
     {
+      "num": 1,
+      "text": "나의 종 야곱, 나의 택한 이스라엘아 이제 들으라",
+      "en": "But now listen, O Jacob My servant, Israel, whom I have chosen.",
+      "fbv": "But now listen, Jacob, my servant, Israel, the one I've chosen."
+    },
+    {
+      "num": 2,
+      "text": "너를 지으며 너를 모태에서 조성하고 너를 도와줄 여호와가 말하노라 나의 종 야곱, 나의 택한 여수룬아 두려워 말라",
+      "en": "This is the word of the LORD, your Maker, who formed you from the womb and who will help you: “Do not be afraid, O Jacob My servant, Jeshurun, whom I have chosen.",
+      "fbv": "This is what the Lord says, the one who made you, who formed you in the womb, and who will help you: Don't be afraid, Jacob, my servant, Jeshurun, the one I've chosen."
+    },
+    {
+      "num": 3,
+      "text": "대저 내가 갈한 자에게 물을 주며 마른 땅에 시내가 흐르게 하며 나의 신을 네 자손에게, 나의 복을 네 후손에게 내리리니",
+      "en": "For I will pour water on the thirsty land, and currents on the dry ground. I will pour out My Spirit on your descendants, and My blessing on your offspring.",
+      "fbv": "For I'm going to pour out water on the thirsty land, and streams on the dry ground. I'm going to pour out my Spirit on your descendants, and my blessing on your children."
+    },
+    {
+      "num": 4,
+      "text": "그들이 풀 가운데서 솟아나기를 시냇가의 버들 같이 할 것이라",
+      "en": "They will sprout among the grass like willows by flowing streams.",
+      "fbv": "They will grow up among the grass, like willows beside streams."
+    },
+    {
+      "num": 5,
+      "text": "혹은 이르기를 나는 여호와께 속하였다 할 것이며 혹은 야곱의 이름으로 자칭할 것이며 혹은 자기가 여호와께 속하였음을 손으로 기록하고 이스라엘의 이름으로 칭호하리라",
+      "en": "One will say, ‘I belong to the LORD,’ another will call himself by the name of Jacob, and still another will write on his hand, ‘The LORD’s,’ and will take the name of Israel.”",
+      "fbv": "One of them will say, “I belong to the Lord,” while another will call himself by the name Jacob, and yet another will write on his hand, “Belonging to the Lord,” and will name himself Israel."
+    },
+    {
+      "num": 6,
+      "text": "이스라엘의 왕인 여호와, 이스라엘의 구속자인 만군의 여호와가 말하노라 나는 처음이요 나는 마지막이라 나 외에 다른 신이 없느니라",
+      "en": "Thus says the LORD, the King and Redeemer of Israel, the LORD of Hosts: “I am the first and I am the last, and there is no God but Me.",
+      "fbv": "This is what the Lord says, the King and Redeemer of Israel, the Lord Almighty: I am the first and I am the last, and there is no God besides me."
+    },
+    {
+      "num": 7,
+      "text": "내가 옛날 백성을 세운 이후로 나처럼 외치며 고하며 진술할 자가 누구뇨 있거든 될 일과 장차 올 일을 고할찌어다",
+      "en": "Who then is like Me? Let him say so! Let him declare his case before Me, since I established an ancient people. Let him foretell the things to come, and what is to take place.",
+      "fbv": "Who is like me? Let them announce it, make a declaration, and demonstrate it before me. For I was the one who long ago established a people and predicted its future. Let them predict what's going to happen."
+    },
+    {
+      "num": 8,
+      "text": "너희는 두려워 말며 겁내지 말라 내가 예로부터 너희에게 들리지 아니하였느냐 고하지 아니하였느냐 너희는 나의 증인이라 나 외에 신이 있겠느냐 과연 반석이 없나니 다른 신이 있음을 알지 못하노라",
+      "en": "Do not tremble or fear. Have I not told you and declared it long ago? You are My witnesses! Is there any God but Me? There is no other Rock; I know not one.”",
+      "fbv": "Don't tremble, don't be afraid! Didn't I tell you long ago what I was going to do? Didn't I explain it? You are my witnesses. Is there any God besides me? There is no other Rock—I don't know any!"
+    },
+    {
+      "num": 9,
+      "text": "우상을 만드는 자는 다 허망하도다 그들의 기뻐하는 우상은 무익한 것이어늘 그것의 증인들은 보지도 못하며 알지도 못하니 그러므로 수치를 당하리라",
+      "en": "All makers of idols are nothing, and the things they treasure are worthless. Their witnesses fail to see or comprehend, so they are put to shame.",
+      "fbv": "All those who make idols are stupid; these things they love so much don't bring them any benefit. Those people who believe in idols can't see this, and they don't know anything, making them look foolish."
+    },
+    {
+      "num": 10,
+      "text": "신상을 만들며 무익한 우상을 부어 만든 자가 누구뇨",
+      "en": "Who fashions a god or casts an idol which profits him nothing?",
+      "fbv": "Who makes a god, who molds an idol that's no use to them?"
+    },
+    {
+      "num": 11,
+      "text": "보라 그 동류가 다 수치를 당할 것이라 그 장색들은 사람이라 그들이 다 모여 서서 두려워하며 함께 수치를 당할 것이니라",
+      "en": "Behold, all his companions will be put to shame, for the craftsmen themselves are only human. Let them all assemble and take their stand; they will all be brought to terror and shame.",
+      "fbv": "Everyone who makes idols should be ashamed of themselves. Idol-makers are just human beings! Bring them all together and have them stand up, trembling in shame."
+    },
+    {
+      "num": 12,
+      "text": "철공은 철을 숯불에 불리고 메로 치고 강한 팔로 괄리므로 심지어 주려서 기력이 진하며 물을 마시지 아니하여 곤비하며",
+      "en": "The blacksmith takes a tool and labors over the coals; he fashions an idol with hammers and forges it with his strong arms. Yet he grows hungry and loses his strength; he fails to drink water and grows faint.",
+      "fbv": "The blacksmith makes an iron tool for woodcarving. Working over hot coals, he hammers it into shape as hard as he can. He gets hungry and loses his strength, and because he doesn't drink he grows weak."
+    },
+    {
+      "num": 13,
+      "text": "목공은 줄을 늘여 재고 붓으로 긋고 대패로 밀고 정규로 그어 사람의 아름다움을 따라 인형을 새겨 집에 두게 하며",
+      "en": "The woodworker extends a measuring line; he marks it out with a stylus; he shapes it with chisels and outlines it with a compass. He fashions it in the likeness of man, like man in all his glory, that it may dwell in a shrine.",
+      "fbv": "The woodworker measures out a piece of wood, and draws an image on it. He carves it with a chisel and uses a compass to make an outline. He creates an idol that looks like a person, someone beautiful, to be put in a shrine."
+    },
+    {
       "num": 14,
-      "text": "너희의 구속자요 이스라엘의 거룩한 자 여호와가 말하노라 너희를 위하여 내가 바벨론에 보내어 모든 갈대아 사람으로 자기들의 연락하던 배를 타고 도망하여 내려가게 하리라",
-      "en": "Thus says the LORD your Redeemer, the Holy One of Israel: “For your sake, I will send to Babylon and bring them all as fugitives, even the Chaldeans, in the ships in which they rejoice.",
-      "fbv": "This is what the Lord, your Redeemer, the Holy One of Israel, says: For your sake I will send attackers against Babylon and bring them down. All the Babylonians will be like fugitives, escaping in the ships they're so proud of."
+      "text": "그는 혹 백향목을 베이며 혹 디르사나무와 상수리나무를 취하며 혹 삼림 중에 자기를 위하여 한 나무를 택하며 혹 나무를 심고 비에 자라게도 하나니",
+      "en": "He cuts down cedars or retrieves a cypress or oak. He lets it grow strong among the trees of the forest. He plants a laurel, and the rain makes it grow.",
+      "fbv": "He chops down cedars, or takes a cypress or an oak. He lets them grow strong in the forest. He plants a fir tree, and the rain makes it grow."
     },
     {
       "num": 15,
-      "text": "나는 여호와 너희의 거룩한 자요 이스라엘의 창조자요 너희 왕이니라",
-      "en": "I am the LORD, your Holy One, the Creator of Israel, and your King.”",
-      "fbv": "I am the Lord, your Holy One, the Creator of Israel, and your King."
+      "text": "무릇 이 나무는 사람이 화목을 삼는 것이어늘 그가 그것을 가지고 자기 몸을 더웁게도 하고 그것으로 불을 피워서 떡을 굽기도 하고 그것으로 신상을 만들어 숭배하며 우상을 만들고 그 앞에 부복하기도 하는구나",
+      "en": "It serves as fuel for man. He takes some of it to warm himself, and he kindles a fire and bakes his bread. He also fashions it into a god and worships it; he makes an idol and bows down to it.",
+      "fbv": "Some wood he burns, to keep him warm and to bake his bread. Then he uses some of the same wood to make a god to worship, an idol he bows down to!"
     },
     {
       "num": 16,
-      "text": "바다 가운데 길을, 큰 물 가운데 첩경을 내고",
-      "en": "Thus says the LORD, who makes a way in the sea and a path through the surging waters,",
-      "fbv": "This is what the Lord says, the one who makes a way through the sea, a path through the mighty waters;"
+      "text": "그 중에 얼마는 불사르고 얼마는 고기를 삶아 먹기도 하며 고기를 구워 배불리기도 하며 또 몸을 더웁게 하여 이르기를 아하 따뜻하다 내가 불을 보았구나 하면서",
+      "en": "He burns half of it in the fire, and he roasts meat on that half. He eats the roast and is satisfied. Indeed, he warms himself and says, “Ah! I am warm; I see the fire.”",
+      "fbv": "So he burns part of the wood to roast his meat to eat, and to warm him up, and says, “Ah! Look at that fire that keeps me warm!”"
     },
     {
       "num": 17,
-      "text": "병거와 말과 군대의 용사를 이끌어 내어서 그들로 일시에 엎드러져 일지 못하고 소멸하기를 꺼져가는 등불 같게 한 나 여호와가 말하노라",
-      "en": "who brings out the chariots and horses, the armies and warriors together, to lie down, never to rise again; to be extinguished, snuffed out like a wick:",
-      "fbv": "the one who brought out a great army with its horses and chariots and laid them down, never to rise again, snuffed out like a burning wick."
+      "text": "그 나머지로 신상 곧 자기의 우상을 만들고 그 앞에 부복하여 경배하며 그것에게 기도하여 이르기를 너는 나의 신이니 나를 구원하라 하는도다",
+      "en": "From the rest he makes a god, his graven image. He bows down to it and worships; he prays to it and says, “Save me, for you are my god.”",
+      "fbv": "Then he uses the rest of the wood to make himself a god, an idol he bows down to in worship and prays to, saying, “Save me, for you are my god!”"
     },
     {
       "num": 18,
-      "text": "너희는 이전 일을 기억하지 말며 옛적 일을 생각하지 말라",
-      "en": "“Do not call to mind the former things; pay no attention to the things of old.",
-      "fbv": "But don't dwell on the past; don't concentrate on what happened back then."
+      "text": "그들이 알지도 못하고 깨닫지도 못함은 그 눈이 가리워져서 보지 못하며 그 마음이 어두워져서 깨닫지 못함이라",
+      "en": "They do not comprehend or discern, for He has shut their eyes so they cannot see and closed their minds so they cannot understand.",
+      "fbv": "How ignorant they are, how dumb! Their eyes have been plastered over so they can't see, their minds closed so they don't have insight."
     },
     {
       "num": 19,
-      "text": "보라 내가 새 일을 행하리니 이제 나타낼 것이라 너희가 그것을 알지 못하겠느냐 정녕히 내가 광야에 길과 사막에 강을 내리니",
-      "en": "Behold, I am about to do something new; even now it is coming. Do you not see it? Indeed, I will make a way in the wilderness and streams in the desert.",
-      "fbv": "Just look at something new I'm going to do now! In fact it's started already. Can't you see it? Yes, I'm making a way through the wilderness, rivers in the desert!"
+      "text": "마음에 생각도 없고 지식도 없고 총명도 없으므로 내가 그 나무의 얼마로 불을 사르고 그 숯불 위에 떡도 굽고 고기도 구워 먹었거늘 내가 어찌 그 나머지로 가증한 물건을 만들겠으며 내가 어찌 그 나무토막 앞에 굴복하리요 말하지 아니하니",
+      "en": "And no one considers in his heart, no one has the knowledge or insight to say, “I burned half of it in the fire, and I baked bread on its coals; I roasted meat and I ate. Shall I make something detestable with the rest of it? Shall I bow down to a block of wood?”",
+      "fbv": "They can't think things over, they don't have the wisdom or the understanding to say, “Some of the wood I burned in the fire—I used it to bake my bread and roast my meat to eat. The rest of it I used to make a disgusting idol, and I bow down in worship to a block of wood.”"
     },
     {
       "num": 20,
-      "text": "장차 들짐승 곧 시랑과 및 타조도 나를 존경할 것은 내가 광야에 물들을, 사막에 강들을 내어 내 백성, 나의 택한 자로 마시게 할 것임이라",
-      "en": "The beasts of the field will honor Me, the jackals and the ostriches, because I provide water in the wilderness and rivers in the desert, to give drink to My chosen people.",
-      "fbv": "The wild animals will be grateful to me—the jackals and the owls—because I'm providing water in the wilderness, rivers in the desert, so my people, my chosen people, can drink."
-    },
-    {
-      "num": 21,
-      "text": "이 백성은 내가 나를 위하여 지었나니 나의 찬송을 부르게 하려 함이니라",
-      "en": "The people I formed for Myself will declare My praise.",
-      "fbv": "I made this people for myself so that through their praise for me they could make me known."
-    },
-    {
-      "num": 22,
-      "text": "그러나 야곱아 너는 나를 부르지 아니하였고 이스라엘아 너는 나를 괴로와하였으며",
-      "en": "But you have not called on Me, O Jacob, because you have grown weary of Me, O Israel.",
-      "fbv": "But you haven't called on me for help, Jacob. You've grown tired of me, Israel."
-    },
-    {
-      "num": 23,
-      "text": "네 번제의 양을 내게로 가져 오지 아니하였고 네 제물로 나를 공경하지 아니하였느니라 나는 예물로 인하여 너를 수고롭게 아니하였고 유향으로 인하여 너를 괴롭게 아니하였거늘",
-      "en": "You have not brought Me sheep for burnt offerings, nor honored Me with your sacrifices. I have not burdened you with offerings, nor wearied you with frankincense.",
-      "fbv": "You haven't brought me sheep for burnt offerings; you haven't honored me with your sacrifices. I haven't burdened you by asking for grain offerings; I haven't tired you out by demanding incense."
-    },
-    {
-      "num": 24,
-      "text": "너는 나를 위하여 돈으로 향품을 사지 아니하며 희생의 기름으로 나를 흡족케 아니하고 네 죄 짐으로 나를 수고롭게 하며 네 죄악으로 나를 괴롭게 하였느니라",
-      "en": "You have not bought Me sweet cane with your silver, nor satisfied Me with the fat of your sacrifices. But you have burdened Me with your sins; you have wearied Me with your iniquities.",
-      "fbv": "You haven't used your money to buy scented calamus; you have not pleased me with the fat of your sacrifices. Instead you have burdened me with your sins, and tired me out with your guilt."
-    },
-    {
-      "num": 25,
-      "text": "나 곧 나는 나를 위하여 네 허물을 도말하는 자니 네 죄를 기억지 아니하리라",
-      "en": "I, yes I, am He who blots out your transgressions for My own sake and remembers your sins no more.",
-      "fbv": "I, yes I am the God who wipes out your sins because of who I am, and who doesn't remember your sins any more."
-    },
-    {
-      "num": 26,
-      "text": "너는 나로 기억이 나게 하고 서로 변론하자 너는 네 일을 말하여 의를 나타내라",
-      "en": "Remind Me, let us argue the matter together. State your case, so that you may be vindicated.",
-      "fbv": "Remind me of the evidence so we can come to a decision together! Present your case to prove that you're right!"
-    },
-    {
-      "num": 27,
-      "text": "네 시조가 범죄하였고 너의 교사들이 나를 배역하였나니",
-      "en": "Your first father sinned, and your spokesmen rebelled against Me.",
-      "fbv": "Your very first father sinned, and your leaders rebelled against me."
-    },
-    {
-      "num": 28,
-      "text": "그러므로 내가 성소의 어른들로 욕을 보게 하며 야곱으로 저주를 입게 하며 이스라엘로 비방거리가 되게 하리라",
-      "en": "So I will disgrace the princes of your sanctuary, and I will devote Jacob to destruction and Israel to reproach.”",
-      "fbv": "So I treated the priests of the sanctuary with contempt, and I handed Jacob over to be destroyed, and Israel to be scorned.”"
+      "text": "그는 재를 먹고 미혹한 마음에 미혹되어서 스스로 그 영혼을 구원하지 못하며 나의 오른손에 거짓 것이 있지 아니하냐 하지도 못하느니라",
+      "en": "He feeds on ashes. His deluded heart has led him astray, and he cannot deliver himself or say, “Is not this thing in my right hand a lie?”",
+      "fbv": "He is feeding on ashes, seduced by the deceptive thinking of his mind. He can't save himself, and he doesn't even ask, “Isn't this idol I'm holding just a lie?”"
     }
   ],
   "questionSets": {
@@ -141,59 +171,59 @@
         "id": "easy-1",
         "type": "fact",
         "badge": "관찰 · 본문이 말하는 것",
-        "prompt": "19절에서 하나님은 이전 일을 기억하지 말라고 하시며, 장차 광야와 사막에 무엇을 내시겠다고 약속하시나요?",
-        "verseHint": "19절",
-        "leaderNudge": "19절 후반부에서 하나님이 '정녕히' 행하시겠다고 말씀하신 두 가지 구체적인 장면을 찾아보세요.",
+        "prompt": "1–2절에서 하나님은 이스라엘을 어떻게 부르시며, 무엇을 하지 말라고 말씀하시나요?",
+        "verseHint": "1–2절",
+        "leaderNudge": "하나님이 이스라엘을 지칭하시는 애칭들과 반복해서 주시는 위로의 명령을 찾아보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "하나님은 광야에 길을 내시고 사막에 강을 내시겠다고 약속하십니다. 이는 불가능해 보이는 환경 속에서도 백성을 인도하고 살리시겠다는 뜻입니다.",
-          "gospel": "우리 인생의 메마른 광야 한가운데서도 친히 생명의 길이 되어 주시는 예수님의 모습을 미리 보여줍니다."
+          "summary": "하나님은 이스라엘을 '나의 종 야곱', '나의 택한 이스라엘', '여수룬'이라 부르시며, 내가 너를 지었고 도와줄 것이니 두려워하지 말라고 말씀하십니다.",
+          "gospel": "우리를 지으신 하나님은 우리의 연약함을 아시기에 가장 먼저 두려움을 잠재우시는 따뜻한 아버지이십니다."
         }
       },
       {
         "id": "easy-2",
         "type": "fact",
         "badge": "관찰 · 본문이 말하는 것",
-        "prompt": "22절에서 이스라엘 백성은 하나님을 향해 어떤 태도를 보였다고 기록되어 있나요?",
-        "verseHint": "22절",
-        "leaderNudge": "'그러나 야곱아'로 시작하는 22절에서 백성들이 하나님께 하지 않은 일과 하나님을 어떻게 대했는지 살펴보세요.",
+        "prompt": "3–4절에서 하나님은 갈한 자와 마른 땅, 그리고 자손들에게 무엇을 부어주겠다고 약속하시나요?",
+        "verseHint": "3–4절",
+        "leaderNudge": "물이 필요한 마른 땅의 이미지와 그 뒤에 이어지는 영적인 선물이 무엇인지 연결해 보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "이스라엘은 하나님을 부르지 않았고 오히려 하나님을 괴로워했습니다. 은혜를 베푸시는 하나님을 향해 마음을 닫고 멀리한 것입니다.",
-          "gospel": "우리가 먼저 하나님을 찾지 않고 등을 돌렸을 때에도, 하나님은 여전히 우리를 향해 손을 내밀고 계십니다."
+          "summary": "갈한 자에게 물을 주고 마른 땅에 시내가 흐르게 하듯, 자손들에게 하나님의 신(성령)과 복을 내려 시냇가의 버들처럼 자라게 하겠다고 약속하십니다.",
+          "gospel": "우리의 메마른 영혼을 소생시키는 힘은 세상의 조건이 아니라 하나님이 친히 부어주시는 성령의 은혜입니다."
         }
       },
       {
         "id": "easy-3",
         "type": "interpretation",
         "badge": "해석 · 본문의 의미",
-        "prompt": "25절에서 하나님은 백성의 허물과 죄를 어떻게 처리하시겠다고 말씀하시며, 그 이유는 무엇이라고 하시나요?",
-        "verseHint": "25절",
-        "leaderNudge": "25절에서 '나 곧 나는'으로 강조된 하나님의 행동 두 가지와 '누구를 위하여' 그렇게 하시는지 주목해 보세요.",
+        "prompt": "6–8절에서 하나님이 자신을 '처음과 마지막', '반석'이라 소개하신 이유는 무엇일까요?",
+        "verseHint": "6–8절",
+        "leaderNudge": "7절의 장차 올 일을 고하는 능력과 8절의 '나 외에 신이 있겠느냐'는 말씀을 함께 살펴보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "하나님은 백성의 허물을 도말하시고 죄를 다시는 기억하지 않으시겠다고 하십니다. 그 이유는 백성에게 어떤 자격이 있어서가 아니라, 오직 하나님 당신 자신을 위해서입니다.",
-          "gospel": "우리의 조건이나 공로가 아닌, 하나님의 신실하신 사랑과 은혜가 우리 죄 용서의 유일한 근거입니다."
+          "summary": "세상의 모든 역사를 주관하시고 미래를 아시는 유일하고 변함없는 참 신이 오직 여호와뿐임을 분명히 하여 백성이 흔들리지 않게 하시려는 것입니다.",
+          "gospel": "어제나 오늘이나 영원토록 동일하신 하나님만이 우리가 인생의 폭풍 속에서 의지할 수 있는 유일한 반석이십니다."
         }
       },
       {
         "id": "easy-4",
         "type": "christ",
         "badge": "그리스도의 발견",
-        "prompt": "오늘 본문에서 광야에 길을 내시고 죄를 지우시는 하나님은, 연결 말씀 속 예수님 안에서 우리에게 어떤 분으로 가까이 다가오시나요?",
-        "verseHint": "19절, 25절",
-        "crossRef": "요한복음 14:6",
-        "leaderNudge": "사막에 길을 내시겠다고 약속하신 하나님이, 요한복음에서 예수님을 통해 자신을 무엇이라고 소개하시는지 연결해 보세요.",
+        "crossRef": "요한복음 7:37–38",
+        "prompt": "본문 3절에서 갈한 자에게 물을 주시겠다던 약속은, 연결 말씀 속 예수님 안에서 어떻게 우리에게 다가오나요?",
+        "verseHint": "3절, 요한복음 7:37-38",
+        "leaderNudge": "목마른 자들을 향해 누구든지 내게로 와서 마시라고 초청하시는 예수님의 음성에 귀를 기울여 보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "예수님은 친히 '내가 곧 길이요 진리요 생명이니 나로 말미암지 않고는 아버지께로 올 자가 없느니라'고 말씀하셨습니다. 구약에서 약속하신 광야의 새 길은 곧 예수 그리스도 자신입니다.",
-          "gospel": "길 잃은 우리를 위해 친히 길이 되어 주신 예수님을 통해 우리는 하나님 아버지께로 나아갈 수 있습니다.",
-          "keyword": "길(히브리어 '데레크' / 헬라어 '호도스'): 막힌 곳을 뚫고 하나님께 나아가는 유일한 구원의 통로"
+          "summary": "예수님은 누구든지 목마르거든 내게로 와서 마시라 하시며, 믿는 자의 배에서 생수의 강이 흘러나오리라 약속하심으로 구약의 성령 부어주심 약속을 친히 이루십니다.",
+          "gospel": "오늘도 목마르고 지친 우리를 향해 두 팔 벌려 부르시는 예수님께 나아가면, 마르지 않는 생수의 은혜를 누릴 수 있습니다.",
+          "keyword": "성령의 생수(루아흐): 메마른 영혼에 생명을 불어넣는 하나님의 영"
         },
-        "crossRefEn": "John 14:6",
-        "crossRefText": "예수께서 가라사대 내가 곧 길이요 진리요 생명이니 나로 말미암지 않고는 아버지께로 올 자가 없느니라",
-        "crossRefTextEn": "Jesus answered, “I am the way and the truth and the life. No one comes to the Father except through Me.",
-        "crossRefTextFbv": "Jesus replied, “I am the way and the truth and the life. No one comes to the Father except through me."
+        "crossRefEn": "John 7:37-38",
+        "crossRefText": "명절 끝날 곧 큰날에 예수께서 서서 외쳐 가라사대 누구든지 목마르거든 내게로 와서 마시라 나를 믿는 자는 성경에 이름과 같이 그 배에서 생수의 강이 흘러나리라 하시니",
+        "crossRefTextEn": "On the last and greatest day of the feast, Jesus stood up and called out in a loud voice, “If anyone is thirsty, let him come to Me and drink. Whoever believes in Me, as the Scripture has said: ‘Streams of living water will flow from within him.’”",
+        "crossRefTextFbv": "On the last and most important day of the festival, Jesus stood up and shouted out in a loud voice, “If you're thirsty, come to me and drink. If you trust in me, you will have streams of life-giving water flowing out from within you, as Scripture says.”"
       }
     ],
     "medium": [
@@ -201,72 +231,72 @@
         "id": "fact-1",
         "type": "fact",
         "badge": "관찰 · 본문이 말하는 것",
-        "prompt": "16~17절에서 하나님이 과거에 행하신 큰일은 무엇이며, 18~19절에서는 그것을 왜 기억하지 말라고 하시나요?",
-        "verseHint": "16–19절",
-        "leaderNudge": "16~17절의 역사적 사건과 19절에서 하나님이 새롭게 행하실 일을 서로 비교하며 읽어보세요.",
+        "prompt": "5절에서 하나님의 은혜를 입은 자손들은 자신이 누구에게 속했음을 어떻게 표현하나요?",
+        "verseHint": "5절",
+        "leaderNudge": "사람들이 입으로 고백하는 내용과 손에 기록하는 행동을 차례로 살펴보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "16~17절은 과거 출애굽 때 홍해를 가르시고 애굽 군대를 멸하신 사건을 말합니다. 하지만 하나님은 그 놀라운 기적보다 훨씬 더 크고 새로운 구원의 일을 이제 행하실 것이기에 이전 일을 기억하지 말라고 하십니다.",
-          "gospel": "과거의 은혜에 머무르지 않고, 예수 그리스도를 통해 이루실 더 크고 완전한 구원을 바라보게 하십니다."
+          "summary": "어떤 이는 '나는 여호와께 속하였다' 말하고, 어떤 이는 손으로 '여호와께 속하였음'을 기록하며 스스로 이스라엘의 이름을 자랑스레 칭합니다.",
+          "gospel": "하나님의 은혜를 경험한 사람은 자신의 정체성이 세상이 아닌 주님께 속해 있음을 기쁘게 고백하게 됩니다."
         }
       },
       {
         "id": "fact-2",
         "type": "fact",
         "badge": "관찰 · 본문이 말하는 것",
-        "prompt": "23~24절에서 이스라엘이 하나님께 드리지 않은 것과, 대신 하나님께 안겨드린 것은 각각 무엇인가요?",
-        "verseHint": "23–24절",
-        "leaderNudge": "23~24절에 반복되는 '아니하였고'라는 표현 뒤에 나오는 것들과, '그러나' 뒤에 나오는 '죄 짐'을 대조해 보세요.",
+        "prompt": "15–17절에서 목공이 나무 한 그루를 베어 사용하는 두 가지 상반된 용도는 무엇인가요?",
+        "verseHint": "15–17절",
+        "leaderNudge": "나무의 일부로는 무엇을 해 먹는지, 그리고 그 나머지로는 무엇을 만드는지 비교해 보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "이스라엘은 번제의 양이나 유향, 향품 같은 정성스러운 제물을 드리지 않았습니다. 대신 그들은 무거운 죄 짐과 죄악으로 하나님을 수고롭고 괴롭게 만들었습니다.",
-          "gospel": "우리가 하나님께 드릴 수 있는 것은 아무것도 없고 오직 죄 짐뿐이지만, 주님은 그 짐을 외면하지 않으십니다."
+          "summary": "나무의 반은 불을 피워 몸을 덥히고 떡과 고기를 구워 먹는 땔감으로 쓰면서, 그 나머지 조각으로는 신상을 깎아 그 앞에 절하며 구원해 달라고 기도합니다.",
+          "gospel": "자신이 태워 없애는 나무토막에 구원을 비는 모습은 하나님을 떠난 인간의 어리석음을 적나라하게 보여줍니다."
         }
       },
       {
         "id": "interpret-1",
         "type": "interpretation",
         "badge": "해석 · 당시 맥락의 의미",
-        "prompt": "21절에서 하나님이 이 백성을 지으신 목적은 무엇이며, 22~24절의 모습과 어떻게 어긋나고 있나요?",
-        "verseHint": "21–24절",
-        "leaderNudge": "21절의 창조 목적('나의 찬송')과 22절 이하에 나타난 백성의 실제 삶이 어떻게 정반대로 가고 있는지 살펴보세요.",
+        "prompt": "18–20절은 우상을 섬기는 자들의 영적 상태를 어떻게 진단하며, 왜 그들이 스스로 구원받지 못한다고 말하나요?",
+        "verseHint": "18–20절",
+        "leaderNudge": "그들의 눈과 마음의 상태가 어떠한지, 그리고 손에 쥔 것이 무엇이라 표현되는지 주목해 보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "하나님은 당신의 찬송을 부르게 하려고 이스라엘을 지으셨습니다. 하지만 백성은 하나님을 찬양하고 예배하기는커녕, 하나님을 부르지도 않고 죄악으로 그분을 괴롭게 하여 창조 목적을 완전히 잃어버렸습니다.",
-          "gospel": "죄로 인해 본래의 목적을 잃어버린 우리를 다시 찬양의 자리로 회복시키시는 분은 오직 하나님뿐입니다."
+          "summary": "그들의 눈이 가리워지고 마음이 어두워져 지식과 총명이 없기 때문에, 재를 먹듯 허망한 것에 미혹되어 자신의 오른손에 거짓 것이 있음을 깨닫지 못합니다.",
+          "gospel": "영적인 눈이 어두워지면 참된 생명이 아닌 헛된 거짓을 붙잡고도 그것이 자신을 살릴 것이라 착각하게 됩니다."
         }
       },
       {
         "id": "interpret-2",
         "type": "reflection",
         "badge": "성찰 · 말씀 앞의 내 모습",
-        "prompt": "이스라엘처럼 나 역시 하나님의 은혜를 당연하게 여기며, 정작 주님을 부르기보다 내 죄 짐과 불평으로 주님을 괴롭게 한 모습은 무엇인가요?",
-        "verseHint": "22–24절",
-        "leaderNudge": "22절의 '나를 부르지 아니하였고'와 24절의 '죄 짐'이라는 표현을 오늘 나의 일상과 신앙 태도에 비추어 돌아보세요.",
+        "prompt": "나무 조각에 구원을 빌던 모습처럼, 오늘 내가 하나님보다 더 의지하며 '이것이 나를 지켜줄 거야'라고 붙잡고 있는 나만의 우상은 무엇인가요?",
+        "verseHint": "17–20절",
+        "leaderNudge": "돈, 인정, 건강, 혹은 내 계획처럼 내 마음을 가장 불안하게 하거나 안심시키는 대상을 솔직히 떠올려 보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "문제가 생길 때만 주님을 찾고 평소에는 내 힘으로 살려 하거나, 형식적인 신앙생활을 하면서도 마음속의 죄를 가볍게 여긴 적이 많습니다. 주님을 예배하기보다 내 욕심을 채우는 데 더 마음을 쏟았습니다.",
-          "gospel": "우리의 연약함과 죄의 실상을 정직하게 마주할 때, 비로소 주님의 무조건적인 용서가 얼마나 큰 은혜인지 깨닫게 됩니다."
+          "summary": "때로는 하나님보다 통장의 잔고나 타인의 인정, 혹은 내 경험과 노력을 더 신뢰하며 그것이 내 미래를 보장해 줄 것이라 착각하곤 합니다.",
+          "gospel": "우리를 실망시키는 세상의 헛된 우상을 내려놓을 때, 비로소 변함없는 주님의 손길을 붙잡을 수 있습니다."
         }
       },
       {
         "id": "christ-1",
         "type": "christ",
         "badge": "그리스도의 발견",
-        "prompt": "우리가 드린 죄 짐을 친히 지시고 25절처럼 허물을 도말하시는 하나님의 은혜는, 연결 말씀 속 예수님의 십자가를 통해 어떻게 이루어졌나요?",
-        "verseHint": "24–25절",
-        "crossRef": "골로새서 2:13–14",
-        "leaderNudge": "24절에서 우리가 하나님께 안겨드린 '죄 짐'과 25절의 '도말하는 자'를 골로새서의 '십자가에 못 박으시고 지우셨다'는 말씀과 연결해 보세요.",
+        "crossRef": "데살로니가전서 1:9–10",
+        "prompt": "헛된 우상에 미혹되어 스스로를 구원할 수 없던 우리를, 예수님은 어떻게 참된 하나님께로 돌이키셨나요?",
+        "verseHint": "20절, 데살로니가전서 1:9-10",
+        "leaderNudge": "죽은 자 가운데서 다시 살아나신 예수님이 우리를 장래의 진노에서 어떻게 건져내셨는지 연결해 보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "우리가 하나님께 안겨드린 무거운 죄 짐을 예수님께서 십자가에서 친히 담당하셨습니다. 골로새서 말씀처럼 우리를 거스르는 모든 죄의 증서를 십자가에 못 박아 완전히 지워버리심으로 25절의 약속을 이루셨습니다.",
-          "gospel": "내 힘으로는 결코 지울 수 없는 죄의 기록을 예수님께서 당신의 피로 깨끗하게 도말해 주셨습니다.",
-          "keyword": "도말(히브리어 '마하'): 물로 씻어내듯 기록을 완전히 지워 더 이상 법적 효력이 없게 만듦"
+          "summary": "우리를 위해 죽으시고 부활하신 예수님은 헛된 우상을 버리고 살아 계신 참 하나님께로 돌아오게 하셨으며, 장래의 심판에서 우리를 건져내셨습니다.",
+          "gospel": "스스로 구원할 수 없던 우리의 연약함을 아시고, 예수님이 십자가와 부활로 직접 우리의 구속자가 되어 주셨습니다.",
+          "keyword": "구속자(고엘): 값을 치르고 헛된 속박에서 우리를 자유케 하신 예수님"
         },
-        "crossRefEn": "Colossians 2:13-14",
-        "crossRefText": "또 너희의 범죄와 육체의 무할례로 죽었던 너희를 하나님이 그와 함께 살리시고 우리에게 모든 죄를 사하시고 우리를 거스리고 우리를 대적하는 의문에 쓴 증서를 도말하시고 제하여 버리사 십자가에 못 박으시고",
-        "crossRefTextEn": "When you were dead in your trespasses and in the uncircumcision of your sinful nature, God made you alive with Christ. He forgave us all our trespasses, having canceled the debt ascribed to us in the decrees that stood against us. He took it away, nailing it to the cross!",
-        "crossRefTextFbv": "And even though you were dead because of your sins and being physically “uncircumcised,” he brought you to life together with him. He has forgiven us all our sins. He wiped out the record of our debts according to the Law that was written down against us; he took away this barrier by nailing it to the cross."
+        "crossRefEn": "1 Thessalonians 1:9-10",
+        "crossRefText": "저희가 우리에 대하여 스스로 고하기를 우리가 어떻게 너희 가운데 들어간 것과 너희가 어떻게 우상을 버리고 하나님께로 돌아와서 사시고 참되신 하나님을 섬기며 또 죽은 자들 가운데서 다시 살리신 그의 아들이 하늘로부터 강림하심을 기다린다고 말하니 이는 장래 노하심에서 우리를 건지시는 예수시니라",
+        "crossRefTextEn": "For they themselves report what kind of welcome you gave us, and how you turned to God from idols to serve the living and true God and to await His Son from heaven, whom He raised from the dead—Jesus our deliverer from the coming wrath.",
+        "crossRefTextFbv": "In fact they talk about what a marvelous welcome you gave us, how you abandoned idols and turned to God, how you serve the true and living God, as you look forward to the coming of his Son from heaven—Jesus, the one God raised from the dead, who will save us from the judgment to come."
       }
     ],
     "advanced": [
@@ -274,124 +304,120 @@
         "id": "adv-0",
         "type": "outline",
         "badge": "구조 · 문단 나누기",
-        "prompt": "오늘 본문(14~28절)을 흐름에 따라 세 문단으로 나누어 보았습니다. 각 문단의 핵심 내용을 담아 나만의 소제목을 붙여보세요.",
-        "verseHint": "14–28절",
-        "leaderNudge": "각 문단에서 하나님이 행하시는 일(구원, 새 일, 죄 사함과 심판)의 변화에 주목하며 제목을 지어보세요.",
+        "prompt": "본문 전체의 흐름을 파악하기 위해 아래 3개의 문단으로 나누었습니다. 각 문단의 핵심을 담은 나만의 소제목을 붙여보세요.",
+        "verseHint": "1–20절",
+        "leaderNudge": "누가 누구에게 말하고 있는지, 그리고 화제가 '하나님의 약속'에서 '우상'으로 어떻게 전환되는지 살펴보세요.",
         "placeholder": "",
         "sections": [
           {
-            "range": "14–17절",
-            "guide": "바벨론 심판과 과거의 구원"
+            "range": "1–5절",
+            "guide": "이스라엘을 향한 약속"
           },
           {
-            "range": "18–21절",
-            "guide": "광야의 새 일과 창조 목적"
+            "range": "6–8절",
+            "guide": "유일하신 참 하나님"
           },
           {
-            "range": "22–28절",
-            "guide": "이스라엘의 죄와 하나님의 용서"
+            "range": "9–20절",
+            "guide": "우상의 허망함과 어리석음"
           }
         ],
         "sampleAnswer": {
-          "summary": "14–17절: 바벨론을 무너뜨리시는 구속자 하나님 / 18–21절: 광야에 새 길을 내시고 찬송을 받으시는 하나님 / 22–28절: 죄악을 도말하시며 공의로 다루시는 하나님",
-          "gospel": "심판과 절망 속에서도 새 일을 행하시고 죄를 용서하시는 하나님의 구원 계획이 선명하게 드러납니다."
+          "summary": "1–5절: 마른 땅에 성령을 부어주실 하나님의 약속 / 6–8절: 처음과 마지막 되신 유일한 반석 여호와 / 9–20절: 땔감으로 만든 우상의 허망함과 미혹된 인간",
+          "gospel": "본문은 참되신 하나님의 생명의 약속과 거짓된 우상의 허무함을 극명하게 대조하며 우리를 참된 예배로 부릅니다."
         }
       },
       {
         "id": "adv-1",
         "type": "structure",
         "badge": "관찰 · 흐름과 구조",
-        "prompt": "21절까지 이어지던 영광스러운 구원의 약속이 22절의 '그러나'를 기점으로 어떻게 급격하게 전환되나요?",
-        "verseHint": "21–22절",
-        "leaderNudge": "21절에서 하나님이 기대하신 백성의 모습과 22절에서 드러난 현실의 간극을 살펴보세요.",
+        "prompt": "1–8절의 '여호와'와 9–20절의 '우상'은 각각 자신을 믿는 자들에게 어떤 결과를 가져다주나요?",
+        "verseHint": "3–5절, 9–11절",
+        "leaderNudge": "3–5절의 풍성한 생명과 9–11절에서 반복되는 단어('수치', '두려움')를 대조해 보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "21절까지는 하나님이 백성을 위해 행하실 놀라운 구원과 찬양의 회복을 선포하지만, 22절부터는 그 은혜에 전혀 합당하지 않은 이스라엘의 영적 태만과 배역의 실상을 날카롭게 고발합니다.",
-          "gospel": "인간의 불순종이 하나님의 구원 계획을 가로막을 수 없으며, 오히려 하나님의 은혜가 얼마나 값진 것인지를 더욱 부각시킵니다."
+          "summary": "여호와를 의지하는 자는 두려움에서 벗어나 성령의 복을 받아 버들처럼 번성하지만, 우상을 만들고 따르는 자는 모두 두려워하며 함께 수치를 당하게 됩니다.",
+          "gospel": "우리가 누구를 예배하고 의지하느냐에 따라 우리 삶의 열매가 생명의 번성인지, 영적 수치인지가 결정됩니다."
         }
       },
       {
         "id": "adv-2",
         "type": "fact",
         "badge": "관찰 · 본문이 말하는 것",
-        "prompt": "26절에서 하나님은 이스라엘에게 '서로 변론하자'고 하시며 무엇을 나타내라고 요구하시나요? 그리고 27~28절의 결과는 무엇인가요?",
-        "verseHint": "26–28절",
-        "leaderNudge": "법정 장면을 떠올리며, 하나님이 백성에게 요구하신 것과 백성의 실제 역사(27절) 및 그 결과(28절)를 연결해 보세요.",
+        "prompt": "12–13절에서 철공과 목공이 우상을 만들기 위해 기울이는 수고와 정성은 어떻게 묘사되나요?",
+        "verseHint": "12–13절",
+        "leaderNudge": "철공의 육체적 상태(주림, 곤비)와 목공이 사용하는 도구들을 자세히 관찰해 보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "하나님은 백성에게 스스로의 의를 나타내 보라고 요구하시지만, 실제로는 시조부터 교사들까지 모두 범죄하고 배역했습니다. 그 결과 성소의 어른들이 욕을 보고 이스라엘이 저주와 비방거리가 되는 심판을 피할 수 없게 되었습니다.",
-          "gospel": "하나님 앞에서 스스로 의롭다 주장할 수 있는 인간은 아무도 없음을 분명히 보여줍니다."
+          "summary": "철공은 주리고 기력이 진하여 곤비해질 때까지 망치질하고, 목공은 줄과 붓과 대패와 정규로 정교하게 재어 사람의 모양을 따라 우상을 새깁니다.",
+          "gospel": "피조물인 인간이 기력을 다해 자기 손으로 만든 신은 결국 인간의 한계를 넘어서지 못하는 허상일 뿐입니다."
         }
       },
       {
         "id": "adv-3",
         "type": "interpretation",
         "badge": "해석 · 당시 맥락의 의미",
-        "prompt": "25절의 무조건적인 죄 사함의 선포와 28절의 엄중한 심판 예고가 한 본문 안에 함께 놓여 있는 이유는 무엇일까요?",
-        "verseHint": "25–28절",
-        "leaderNudge": "하나님의 '은혜'와 '공의'라는 두 성품이 이스라엘의 죄 앞에서 어떻게 동시에 작동하는지 생각해 보세요.",
+        "prompt": "14절에서 나무가 자라는 과정(심고 비에 자라게 함)을 언급한 것은 우상 숭배의 모순을 어떻게 드러내나요?",
+        "verseHint": "14–15절",
+        "leaderNudge": "그 나무가 자라도록 비를 내리신 분이 누구인지 생각해 보며 우상 제작의 근본적 모순을 짚어보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "하나님의 용서는 죄를 가볍게 여기거나 묵인하는 것이 아닙니다. 죄에 대한 정당한 심판을 통해 백성이 스스로의 무능함을 깨닫게 하시고, 오직 하나님의 주권적인 은혜(25절)만이 유일한 소망임을 가르치시기 위함입니다.",
-          "gospel": "심판과 용서가 만나는 지점은 바로 죄인 대신 심판을 받으신 예수 그리스도의 십자가입니다."
+          "summary": "하나님이 내리신 비로 자란 나무를 베어다가, 정작 창조주 하나님이 아닌 그 나무 조각을 신이라 부르며 절하는 것 자체가 창조 질서를 거스르는 극심한 모순임을 드러냅니다.",
+          "gospel": "피조물을 통해 창조주를 기억해야 할 인간이 오히려 피조물을 신격화할 때 모든 질서가 무너집니다."
         }
       },
       {
         "id": "adv-4",
         "type": "interpretation",
         "badge": "심화 해석 · 본문의 핵심",
-        "prompt": "25절에서 하나님이 '나를 위하여' 네 허물을 도말한다고 말씀하신 것은 하나님의 어떤 성품과 구원 원리를 보여주나요?",
-        "verseHint": "25절",
-        "leaderNudge": "구원의 근거가 '인간의 선행'에 있지 않고 '하나님의 이름과 영광'에 있다는 점이 왜 우리에게 큰 위로가 되는지 생각해 보세요.",
+        "prompt": "8절에서 하나님이 이스라엘을 향해 '너희는 나의 증인이라'고 부르신 것은 어떤 신학적 의미를 담고 있나요?",
+        "verseHint": "8절",
+        "leaderNudge": "9절의 '우상의 증인들'(보지도 알지도 못함)과 대비하여 이스라엘의 사명이 무엇인지 묵상해 보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "만약 우리의 공로나 회개의 크기에 따라 구원이 결정된다면 우리는 결코 안전할 수 없습니다. 하나님이 당신 자신의 이름과 거룩한 성품을 걸고 죄를 도말하시기 때문에, 우리의 구원은 흔들리지 않고 영원히 견고합니다.",
-          "gospel": "복음은 내가 하나님을 위해 무엇을 하는 것이 아니라, 하나님이 나를 위해 이루신 일을 믿고 누리는 것입니다."
+          "summary": "보지도 알지도 못하는 우상의 증인들과 달리, 이스라엘은 하나님의 구원과 예언의 성취를 직접 경험한 자들로서 열방 앞에 여호와만이 참 신이심을 증거할 사명을 지녔습니다.",
+          "gospel": "우리는 먼저 하나님의 은혜를 경험한 증인으로서, 세상에 참된 소망이 오직 하나님께만 있음을 드러내는 통로입니다."
         }
       },
       {
         "id": "adv-5",
         "type": "reflection",
         "badge": "성찰 · 우리의 한계와 우상",
-        "prompt": "26절처럼 나도 모르는 사이에 내 열심이나 신앙 경력을 내세우며 하나님 앞에서 '나의 의'를 증명하려 했던 마음의 우상은 무엇인가요?",
-        "verseHint": "26–27절",
-        "leaderNudge": "은혜로 산다고 말하면서도, 여전히 내 노력이나 도덕적 우월감으로 하나님께 인정받으려는 마음이 있는지 정직하게 살펴보세요.",
+        "prompt": "철공이 기력이 진하도록 우상을 만들듯, 오늘 내가 하나님이 아닌 헛된 만족을 얻기 위해 내 시간과 에너지를 소진하고 있는 영역은 어디인가요?",
+        "verseHint": "12절, 20절",
+        "leaderNudge": "열심히 애쓰고 있지만 정작 내 영혼에는 재를 먹는 것 같은 공허함만 남기는 일이 무엇인지 돌아보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "봉사나 기도 생활을 통해 은근히 내 의를 쌓으려 하고, 다른 사람보다 내가 더 낫다고 여기던 교만이 있었습니다. 하나님 앞에서는 나 역시 배역한 시조와 다를 바 없는 전적인 죄인임을 고백합니다.",
-          "gospel": "내 의를 내려놓고 빈손으로 나아갈 때, 주님은 당신의 완전한 의로 우리를 옷 입혀 주십니다."
+          "summary": "세상의 기준에 맞추기 위해 끊임없이 비교하고 경쟁하며 에너지를 쏟지만, 그 끝에는 참된 안식이 아니라 또 다른 목마름과 공허함만 남는 경우가 많습니다.",
+          "gospel": "우리의 수고와 땀으로 세운 탑은 우리를 구원할 수 없으며, 오직 주님이 주시는 안식 안에 참된 만족이 있습니다."
         }
       },
       {
         "id": "adv-6",
         "type": "christ",
         "badge": "그리스도의 발견",
-        "prompt": "광야에 새 길을 내시고 백성을 새롭게 창조하시며 죄를 기억지 않으시는 하나님의 구원 역사는, 연결 말씀 속 새 하늘과 새 땅에서 어떻게 최종 완성되나요?",
-        "verseHint": "19절, 21절, 25절",
-        "crossRef": "요한계시록 21:4–5",
-        "leaderNudge": "이사야 43:19의 '내가 새 일을 행하리니'라는 선언이 요한계시록 21장의 '보라 내가 만물을 새롭게 하노라'는 말씀과 어떻게 이어지는지 살펴보세요.",
+        "crossRef": "요한계시록 22:1, 13",
+        "prompt": "본문의 '나는 처음이요 마지막이라'는 선언과 '마른 땅의 생수' 약속은, 새 창조를 완성하시는 그리스도 안에서 어떻게 영원히 성취되나요?",
+        "verseHint": "3절, 6절, 요한계시록 22:1, 13",
+        "leaderNudge": "요한계시록의 알파와 오메가 되신 주님과 보좌로부터 흐르는 생명수의 강을 본문과 연결해 보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "이사야에서 약속된 '새 일'과 '죄의 도말'은 예수 그리스도의 십자가로 시작되어, 장차 예수님이 다시 오실 때 새 하늘과 새 땅에서 완전히 성취됩니다. 그때에는 모든 눈물과 사망과 죄의 흔적이 영원히 사라지고, 구원받은 백성이 영원토록 하나님을 찬송하게 됩니다.",
-          "gospel": "우리는 이미 그리스도 안에서 새 창조의 은혜를 맛보고 있으며, 완성될 하나님 나라의 영광을 소망하며 살아갑니다.",
-          "keyword": "새 일(히브리어 '하다샤'): 단순한 개선이 아니라, 그리스도 안에서 이루어지는 종말론적 새 창조"
-        },
-        "crossRefEn": "Revelation 21:4-5",
-        "crossRefText": "모든 눈물을 그 눈에서 씻기시매 다시 사망이 없고 애통하는 것이나 곡하는 것이나 아픈 것이 다시 있지 아니하리니 처음 것들이 다 지나갔음이러라 보좌에 앉으신 이가 가라사대 보라 내가 만물을 새롭게 하노라 하시고 또 가라사대 이 말은 신실하고 참되니 기록하라 하시고",
-        "crossRefTextEn": "‘He will wipe away every tear from their eyes,’ and there will be no more death or mourning or crying or pain, for the former things have passed away.” And the One seated on the throne said, “Behold, I make all things new.” Then He said, “Write this down, for these words are faithful and true.”",
-        "crossRefTextFbv": "He will wipe away every tear from their eyes, and death will never happen again. There will be no mourning or crying or pain ever again for the former world no longer exists.” The one who sits on the throne said, “I am making everything new!” He told me, “Write this down, for these words are trustworthy and true.”"
+          "summary": "알파와 오메가, 처음과 마지막이 되신 예수 그리스도께서 영원한 하나님 나라를 완성하실 때, 보좌로부터 맑은 생명수의 강이 흘러나와 모든 갈증을 영원히 해갈하십니다.",
+          "gospel": "오늘 우리가 맛보는 성령의 은혜는 장차 그리스도와 함께 누릴 영원한 새 창조의 생명수 강을 미리 맛보는 축복입니다.",
+          "keyword": "알파와 오메가(구속사적 완성): 역사의 시작과 끝을 주관하시며 새 창조를 이루시는 그리스도"
+        }
       }
     ]
   },
   "application": {
-    "heartQuestion": "오늘 내가 해결할 수 없어 막막해하는 광야 같은 문제 앞에서, 주님보다 내 염려와 불평을 더 크게 키우고 있지는 않나요?",
-    "yieldPrompt": "내 힘으로 길을 뚫으려는 조급함과 내 죄 짐을 오늘 주님 발 앞에 내려놓고, 주님이 내실 새 길을 신뢰하며 맡겨드릴 한 가지는 무엇인가요?",
-    "actionPrompt": "이미 내 허물을 지우시고 새 일을 행하시는 주님을 신뢰하며, 오늘 하루 찬송과 감사로 반응할 구체적인 한 걸음은 무엇인가요?",
-    "gracePrompt": "오늘 말씀과 그리스도의 발견을 통해 만난 하나님은 어떤 분이신가요?",
-    "defaultVerseRef": "이사야 43:19",
-    "defaultVerseText": "보라 내가 새 일을 행하리니 이제 나타낼 것이라 너희가 그것을 알지 못하겠느냐 정녕히 내가 광야에 길과 사막에 강을 내리니",
-    "defaultVerseTextEn": "Behold, I am about to do something new; even now it is coming. Do you not see it? Indeed, I will make a way in the wilderness and streams in the desert.",
-    "defaultVerseTextFbv": "Just look at something new I'm going to do now! In fact it's started already. Can't you see it? Yes, I'm making a way through the wilderness, rivers in the desert!",
+    "heartQuestion": "요즘 내 마음이 가장 두려워하거나 갈급해하며 하나님 대신 붙잡고 있는 '나무 조각'은 무엇인가요?",
+    "yieldPrompt": "내 힘으로 기력이 진하도록 붙들고 있던 염려와 통제욕을 내려놓고, 오늘 주님께 온전히 맡겨드릴 한 가지는 무엇인가요?",
+    "actionPrompt": "오늘 헛된 의지를 내려놓고, 참된 반석 되신 주님을 신뢰하며 옮길 아주 구체적인 한 걸음은 무엇인가요?",
+    "gracePrompt": "오늘 말씀을 통해 만난 하나님·예수님은 나에게 어떤 분으로 다가오시나요?",
+    "defaultVerseRef": "이사야 44:3",
+    "defaultVerseText": "대저 내가 갈한 자에게 물을 주며 마른 땅에 시내가 흐르게 하며 나의 신을 네 자손에게, 나의 복을 네 후손에게 내리리니",
+    "defaultVerseTextEn": "For I will pour water on the thirsty land, and currents on the dry ground. I will pour out My Spirit on your descendants, and My blessing on your offspring.",
+    "defaultVerseTextFbv": "For I'm going to pour out water on the thirsty land, and streams on the dry ground. I'm going to pour out my Spirit on your descendants, and my blessing on your children.",
     "areas": [
       "내 마음",
       "가정",
@@ -401,26 +427,26 @@
     "suggestions": [
       {
         "area": "내 마음",
-        "when": "불안하고 막막한 생각이 들 때",
-        "action": "이사야 43:19 말씀을 3번 소리 내어 읽으며 주님이 새 길을 내실 것을 선포하기"
+        "when": "불안감이 밀려올 때",
+        "action": "잠시 멈추어 '주님, 저는 주님께 속하였습니다'라고 소리 내어 고백하기"
       },
       {
         "area": "가정",
-        "when": "가족의 연약함이나 실수가 보일 때",
-        "action": "내 죄를 기억지 않으시는 주님의 은혜를 기억하며 먼저 따뜻한 말로 용납하기"
+        "when": "저녁 식사 후",
+        "action": "가족을 위해 '마른 땅에 생수를 부어주시듯 성령의 복을 주소서'라고 1분 축복 기도하기"
       },
       {
         "area": "직장·일터",
-        "when": "업무나 관계가 사막처럼 메마르게 느껴질 때",
-        "action": "불평 대신 잠시 멈추어 주님의 지혜를 구하는 1분 기도 드리기"
+        "when": "업무 중 지치고 막막할 때",
+        "action": "내 힘으로만 해결하려는 조급함을 내려놓고 주님께 지혜를 구하는 짧은 호흡 기도하기"
       },
       {
         "area": "교회·이웃",
-        "when": "지치고 낙심한 지체가 떠오를 때",
-        "action": "오늘 묵상한 새 일과 위로의 말씀을 짧은 안부 메시지로 나누기"
+        "when": "오늘 하루 중",
+        "action": "영적으로 메말라 보이는 지체에게 따뜻한 안부와 위로의 메시지 1통 보내기"
       }
     ],
-    "obstaclePrompt": "오늘 주님의 은혜를 누리지 못하게 가로막는 나의 오래된 불신이나 자기 의의 습관은 무엇인가요?",
-    "prayBackTemplate": "주님, \"{verse}\" 말씀처럼 광야에 길을 내시고 제 죄를 기억지 않으시는 은혜에 감사드립니다. 오늘 주신 다짐({action}) 따라 주님을 찬송하며 걸어가게 하소서. 아멘."
+    "obstaclePrompt": "주님만 의지하는 것을 방해하고 자꾸 내 손의 우상을 바라보게 만드는 마음의 습관은 무엇인가요?",
+    "prayBackTemplate": "주님, \"{verse}\" 말씀처럼 메마른 제 심령에 성령의 생수를 부어주시니 감사합니다. 헛된 우상을 내려놓고 오늘 주신 다짐({action}) 따라 참된 반석이신 주님만 의지하며 걸어가게 하소서. 아멘."
   }
 }
