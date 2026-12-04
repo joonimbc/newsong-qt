@@ -1,12 +1,12 @@
-const STATIC_CACHE = 'daily-qt-static-v43';
-const DATA_CACHE = 'daily-qt-data-v43';
+const STATIC_CACHE = 'daily-qt-static-v44';
+const DATA_CACHE = 'daily-qt-data-v44';
 
 const STATIC_ASSETS = [
   './',
   './index.html',
-  './styles.css?v=43',
-  './app.js?v=43',
-  './data/fallback-data.js?v=43',
+  './styles.css?v=44',
+  './app.js?v=44',
+  './data/fallback-data.js?v=44',
   './manifest.webmanifest',
   './icons/icon.svg',
   './icons/icon-192.png',

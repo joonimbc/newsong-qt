@@ -5731,9 +5731,16 @@
       ctx.fillText(line, W / 2, startY + i * lineH);
     });
 
-    // Reference badge
-    const bookChapter = String(state.day.reference || '').replace(/[:：].*$/, '');
-    const verseRef = bookChapter ? `${bookChapter}:${v.num}` : `${state.day.reference} (${v.num}절)`;
+    // Reference badge (handles both single-chapter "21" and cross-chapter "44:21")
+    const numStr = String(v.num || '').trim();
+    let verseRef = '';
+    if (numStr.includes(':')) {
+      const bookName = String(state.day.reference || '').replace(/\s*\d+[:：].*$/, '').trim();
+      verseRef = bookName ? `${bookName} ${numStr}` : numStr;
+    } else {
+      const bookChapter = String(state.day.reference || '').replace(/[:：].*$/, '').trim();
+      verseRef = bookChapter ? `${bookChapter}:${numStr}` : `${state.day.reference} (${numStr}절)`;
+    }
     ctx.fillStyle = '#8A6547';
     ctx.font = '700 30px -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif';
     ctx.fillText(`— ${verseRef} —`, W / 2, Math.min(820, startY + totalH + 54));
@@ -5783,9 +5790,11 @@
         (state.day.verses[0] && state.day.verses[0].num);
       state.day.verses.forEach((v) => {
         const opt = document.createElement('option');
-        opt.value = String(v.num);
-        opt.textContent = `${v.num}절 · ${clip(v.text, 24)}`;
-        if (String(v.num) === String(defaultNum)) opt.selected = true;
+        const nStr = String(v.num);
+        opt.value = nStr;
+        const numLabel = nStr.includes(':') ? nStr : `${nStr}절`;
+        opt.textContent = `${numLabel} · ${clip(v.text, 24)}`;
+        if (nStr === String(defaultNum)) opt.selected = true;
         sel.appendChild(opt);
       });
     }
