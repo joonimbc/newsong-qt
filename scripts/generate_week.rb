@@ -192,7 +192,7 @@ def build_prompt(date_str, labels, verses, hint_title, season_note = nil, retry_
        - defaultVerseNum: 본문 절 번호 중 핵심 구절 번호 1개(위 성경 본문의 절 표기 그대로)
        - suggestions: "내 마음", "가정", "직장·일터", "교회·이웃" 4개 영역 각각 1개씩 총 4개({area, when, action}) — 추상적 문구 대신 오늘 일상에서 바로 옮길 수 있는 생생한 행동으로 작성
        - obstaclePrompt: 내 힘으로 해결하려 하거나 순종을 방해하는 마음의 습관을 점검하는 질문
-       - prayBackTemplate: 반드시 "{verse}"와 "{action}"을 모두 포함한 자연스러운 한국어 한 줄 기도문 (예: 주님, "{verse}" 말씀처럼 ... 오늘 주신 다짐({action}) 따라 걸어가게 하소서. 아멘.)
+       - prayBackTemplate: 반드시 "{verse}"와 "{action}"을 모두 포함하고 "예수님의 이름으로 기도합니다. 아멘!"으로 끝나는 자연스러운 한국어 한 줄 기도문 (예: 주님, "{verse}" 말씀처럼 ... 오늘 주신 다짐({action}) 따라 걸어가게 하소서. 예수님의 이름으로 기도합니다. 아멘!)
     4. reminders는 성도들의 스마트폰 푸시 알림으로 뜨는 짧고 따뜻한 초대 문구입니다 (숙제 독촉 말투 금지, 말씀의 은혜로 초대하는 부드러운 말투):
        - morningTitle: "본문 장절 · 짧은 제목" (25자 이내)
        - morningBody: 오늘 본문의 핵심 이미지를 담은 아침 초대 1문장 (40~65자)
@@ -216,7 +216,7 @@ def build_prompt(date_str, labels, verses, hint_title, season_note = nil, retry_
       "story": {
         "narrative": "초신자도 한 번에 이해하도록 오늘 본문을 따뜻하게 풀어낸 3~4문장 이야기",
         "takeaway": "오늘 마음에 품을 한 문장 핵심 위로",
-        "prayer": "그대로 따라 읽는 2~3문장 짧은 기도. 아멘."
+        "prayer": "그대로 따라 읽는 2~3문장 짧은 기도. 예수님의 이름으로 기도합니다. 아멘!"
       },
       "openingPrayer": "2문장 이내의 시작 기도",
       "icebreaker": "성경 지식 없이 답할 수 있는 일상 마음 열기 질문",
@@ -245,7 +245,7 @@ def build_prompt(date_str, labels, verses, hint_title, season_note = nil, retry_
           { "area": "교회·이웃", "when": "...", "action": "..." }
         ],
         "obstaclePrompt": "...",
-        "prayBackTemplate": "... \"{verse}\" ... ({action}) ... 아멘."
+        "prayBackTemplate": "... \"{verse}\" ... ({action}) ... 예수님의 이름으로 기도합니다. 아멘!"
       }
     }
   PROMPT
