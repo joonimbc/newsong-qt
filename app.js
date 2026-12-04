@@ -729,6 +729,18 @@
     return { ref, enRef, text, enText };
   }
 
+  function ensureJesusNameAmen(text) {
+    const t = String(text || '').trim();
+    if (!t) return '';
+    if (/예수님의\s*이름으로\s*기도/.test(t)) {
+      return t.replace(/아멘[.!]?\s*$/, '아멘!');
+    }
+    if (/아멘[.!]?\s*$/.test(t)) {
+      return t.replace(/\s*아멘[.!]?\s*$/, ' 예수님의 이름으로 기도합니다. 아멘!');
+    }
+    return `${t} 예수님의 이름으로 기도합니다. 아멘!`;
+  }
+
   function buildPrayBackDraft() {
     if (!state.day) return '';
     const picked = getSelectedVerseSummary();
@@ -736,10 +748,11 @@
       (state.entry.applyAction || '').trim() || '오늘 주신 마음대로 작게 순종';
     const template =
       state.day.application.prayBackTemplate ||
-      '주님, "{verse}" 말씀대로 {action} 할 수 있도록 은혜를 주세요. 아멘.';
-    return template
+      '주님, "{verse}" 말씀대로 {action} 할 수 있도록 은혜를 주세요. 예수님의 이름으로 기도합니다. 아멘!';
+    const raw = template
       .replace('{verse}', picked.text)
       .replace('{action}', actionText);
+    return ensureJesusNameAmen(raw);
   }
 
   function syncPrayBackIfAuto() {
@@ -1441,7 +1454,7 @@
     $('applyActionInput').value = state.entry.applyAction || '';
     $('obstacleInput').value = state.entry.obstacle || '';
 
-    if (!state.entry.prayBack && !state.entry.prayBackCustomized) {
+    if (!state.entry.prayBackCustomized) {
       state.entry.prayBack = buildPrayBackDraft();
     }
     $('prayBackInput').value = state.entry.prayBack || '';
