@@ -5422,6 +5422,460 @@
     }
   }
 
+  // ───── 친구에게 추천·공유하기 (초대 링크 · 순수 JS QR 코드 · 오늘의 말씀 엽서) ─────
+  function getAppInviteUrl() {
+    const loc = window.location;
+    if (loc.protocol === 'https:') {
+      let base = `${loc.origin}${loc.pathname.replace(/index\.html$/, '')}`;
+      if (!base.endsWith('/')) base += '/';
+      return base;
+    }
+    return (
+      (state.schedule && state.schedule.siteUrl) ||
+      'https://joonimbc.github.io/newsong-qt/'
+    );
+  }
+
+  function buildAppInviteMessage() {
+    const url = getAppInviteUrl();
+    const refLine =
+      state.day && state.day.reference
+        ? `오늘 말씀: ${state.day.reference} (${state.day.title})`
+        : '매일 아침 말씀과 만나는 시간';
+    return [
+      '🌱 요즘 「New Song 오늘의 발견」 큐티 앱으로 하루를 열고 있어요.',
+      '로그인·설치 부담 없이 3분 스토리 · 10분 발견 묵상 · 직접 연구까지 무료로 함께할 수 있어서 추천합니다!',
+      '',
+      refLine,
+      `👉 ${url}`
+    ].join('\n');
+  }
+
+  // ISO/IEC 18004 QR Code (Version 3-L / 4-L, single RS block, byte mode, mask 0)
+  function buildQrMatrix(text) {
+    const bytes = Array.from(new TextEncoder().encode(String(text || '')));
+    const ver = bytes.length <= 53 ? 3 : 4;
+    const size = ver === 3 ? 29 : 33;
+    const dataCap = ver === 3 ? 55 : 80;
+    const ecCount = ver === 3 ? 15 : 20;
+    const alignPos = ver === 3 ? 22 : 26;
+
+    // 1. Data bitstream (Byte mode 0100 + 8-bit length + bytes + terminator + pad)
+    const bits = [];
+    const pushBits = (val, len) => {
+      for (let i = len - 1; i >= 0; i--) bits.push((val >> i) & 1);
+    };
+    pushBits(0b0100, 4);
+    pushBits(bytes.length, 8);
+    bytes.forEach((b) => pushBits(b, 8));
+    for (let i = 0; i < 4 && bits.length < dataCap * 8; i++) bits.push(0);
+    while (bits.length % 8 !== 0) bits.push(0);
+
+    const data = [];
+    for (let i = 0; i < bits.length; i += 8) {
+      let b = 0;
+      for (let j = 0; j < 8; j++) b = (b << 1) | bits[i + j];
+      data.push(b);
+    }
+    const pads = [0xec, 0x11];
+    let pIdx = 0;
+    while (data.length < dataCap) {
+      data.push(pads[pIdx % 2]);
+      pIdx += 1;
+    }
+
+    // 2. GF(256) Reed-Solomon ECC
+    const exp = new Uint8Array(512);
+    const log = new Uint8Array(256);
+    let x = 1;
+    for (let i = 0; i < 255; i++) {
+      exp[i] = x;
+      log[x] = i;
+      x = (x << 1) ^ (x & 0x80 ? 0x11d : 0);
+    }
+    for (let i = 255; i < 512; i++) exp[i] = exp[i - 255];
+    const gfMul = (a, b) => (a === 0 || b === 0 ? 0 : exp[log[a] + log[b]]);
+
+    let gen = [1];
+    for (let i = 0; i < ecCount; i++) {
+      const next = new Array(gen.length + 1).fill(0);
+      for (let j = 0; j < gen.length; j++) {
+        next[j] ^= gen[j];
+        next[j + 1] ^= gfMul(gen[j], exp[i]);
+      }
+      gen = next;
+    }
+    const ec = new Array(ecCount).fill(0);
+    data.forEach((d) => {
+      const factor = d ^ ec.shift();
+      ec.push(0);
+      if (factor !== 0) {
+        for (let j = 0; j < ecCount; j++) ec[j] ^= gfMul(gen[j + 1], factor);
+      }
+    });
+
+    const allBytes = [...data, ...ec];
+    const allBits = [];
+    allBytes.forEach((b) => {
+      for (let i = 7; i >= 0; i--) allBits.push((b >> i) & 1);
+    });
+
+    // 3. Matrix & Function Patterns
+    const grid = Array.from({ length: size }, () => new Int8Array(size).fill(-1));
+    const isFunc = Array.from({ length: size }, () => new Uint8Array(size));
+    const setMod = (r, c, val) => {
+      if (r >= 0 && r < size && c >= 0 && c < size) {
+        grid[r][c] = val ? 1 : 0;
+        isFunc[r][c] = 1;
+      }
+    };
+
+    const drawFinder = (r0, c0) => {
+      for (let dr = -1; dr <= 7; dr++) {
+        for (let dc = -1; dc <= 7; dc++) {
+          const r = r0 + dr;
+          const c = c0 + dc;
+          if (r < 0 || r >= size || c < 0 || c >= size) continue;
+          const inBox = dr >= 0 && dr <= 6 && dc >= 0 && dc <= 6;
+          const dark =
+            inBox &&
+            (dr === 0 || dr === 6 || dc === 0 || dc === 6 || (dr >= 2 && dr <= 4 && dc >= 2 && dc <= 4));
+          setMod(r, c, dark);
+        }
+      }
+    };
+    drawFinder(0, 0);
+    drawFinder(0, size - 7);
+    drawFinder(size - 7, 0);
+
+    // Alignment pattern
+    for (let dr = -2; dr <= 2; dr++) {
+      for (let dc = -2; dc <= 2; dc++) {
+        const dark = Math.max(Math.abs(dr), Math.abs(dc)) !== 1;
+        setMod(alignPos + dr, alignPos + dc, dark);
+      }
+    }
+
+    // Timing patterns
+    for (let i = 8; i < size - 8; i++) {
+      setMod(6, i, i % 2 === 0);
+      setMod(i, 6, i % 2 === 0);
+    }
+
+    // Reserve format info + dark module
+    for (let i = 0; i <= 8; i++) {
+      if (!isFunc[8][i]) setMod(8, i, 0);
+      if (!isFunc[i][8]) setMod(i, 8, 0);
+    }
+    for (let i = size - 8; i < size; i++) {
+      if (!isFunc[8][i]) setMod(8, i, 0);
+      if (!isFunc[i][8]) setMod(i, 8, 0);
+    }
+    setMod(size - 8, 8, 1);
+
+    // 4. Zigzag data placement with Mask 0 ((r + c) % 2 === 0)
+    let bitIdx = 0;
+    let upward = true;
+    for (let col = size - 1; col >= 1; col -= 2) {
+      if (col === 6) col = 5;
+      for (let step = 0; step < size; step++) {
+        const r = upward ? size - 1 - step : step;
+        for (let dc = 0; dc < 2; dc++) {
+          const c = col - dc;
+          if (isFunc[r][c]) continue;
+          const bit = bitIdx < allBits.length ? allBits[bitIdx++] : 0;
+          const masked = (r + c) % 2 === 0 ? bit ^ 1 : bit;
+          grid[r][c] = masked;
+        }
+      }
+      upward = !upward;
+    }
+
+    // 5. Format Info (ECC L = 01, Mask 0 = 000)
+    const fmtData = (0b01 << 3) | 0b000;
+    let rem = fmtData << 10;
+    for (let i = 4; i >= 0; i--) {
+      if ((rem >> (i + 10)) & 1) rem ^= 0x537 << i;
+    }
+    const fmt = ((fmtData << 10) | rem) ^ 0x5412;
+    const fmtBit = (i) => (fmt >> i) & 1;
+
+    // Copy 1 (around top-left)
+    for (let i = 0; i <= 5; i++) grid[8][i] = fmtBit(14 - i);
+    grid[8][7] = fmtBit(8);
+    grid[8][8] = fmtBit(7);
+    grid[7][8] = fmtBit(6);
+    for (let i = 0; i <= 5; i++) grid[5 - i][8] = fmtBit(5 - i);
+
+    // Copy 2 (bottom-left & top-right)
+    for (let i = 0; i <= 6; i++) grid[size - 1 - i][8] = fmtBit(14 - i);
+    for (let i = 0; i <= 7; i++) grid[8][size - 8 + i] = fmtBit(7 - i);
+
+    return grid;
+  }
+
+  function drawQrToCanvas(canvas, text) {
+    if (!canvas) return;
+    const matrix = buildQrMatrix(text);
+    const n = matrix.length;
+    const quiet = 4;
+    const total = n + quiet * 2;
+    const scale = Math.max(4, Math.floor(canvas.width / total));
+    const drawSize = total * scale;
+    const offset = Math.floor((canvas.width - drawSize) / 2);
+    const ctx = canvas.getContext('2d');
+    ctx.fillStyle = '#FFFFFF';
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+    ctx.fillStyle = '#221E1A';
+    for (let r = 0; r < n; r++) {
+      for (let c = 0; c < n; c++) {
+        if (matrix[r][c]) {
+          ctx.fillRect(offset + (c + quiet) * scale, offset + (r + quiet) * scale, scale, scale);
+        }
+      }
+    }
+  }
+
+  function wrapCanvasText(ctx, text, maxWidth) {
+    const words = String(text || '').trim().split(/\s+/);
+    const lines = [];
+    let current = '';
+    words.forEach((word) => {
+      const test = current ? `${current} ${word}` : word;
+      if (ctx.measureText(test).width <= maxWidth) {
+        current = test;
+      } else {
+        if (current) lines.push(current);
+        current = word;
+      }
+    });
+    if (current) lines.push(current);
+    return lines;
+  }
+
+  function renderVersePostcard() {
+    const canvas = $('verseCardCanvas');
+    const sel = $('postcardVerseSelect');
+    if (!canvas || !state.day) return;
+    const verses = state.day.verses || [];
+    const selectedNum = sel && sel.value ? String(sel.value) : '';
+    const v =
+      verses.find((item) => String(item.num) === selectedNum) ||
+      verses.find((item) => state.entry && state.entry.highlightedVerses && state.entry.highlightedVerses.includes(item.num)) ||
+      verses.find((item) => String(item.num) === String(state.day.application && state.day.application.defaultVerseNum)) ||
+      verses[0];
+    if (!v) return;
+
+    const W = canvas.width;
+    const H = canvas.height;
+    const ctx = canvas.getContext('2d');
+
+    // Warm editorial ivory background
+    ctx.fillStyle = '#F9F5EC';
+    ctx.fillRect(0, 0, W, H);
+
+    // Soft botanical ambient glows
+    ctx.fillStyle = 'rgba(212, 155, 68, 0.10)';
+    ctx.beginPath();
+    ctx.arc(170, 180, 290, 0, Math.PI * 2);
+    ctx.fill();
+    ctx.fillStyle = 'rgba(62, 88, 69, 0.08)';
+    ctx.beginPath();
+    ctx.arc(W - 150, H - 170, 310, 0, Math.PI * 2);
+    ctx.fill();
+
+    // Inner framed paper card
+    const pad = 64;
+    ctx.fillStyle = '#FFFDF9';
+    ctx.fillRect(pad, pad, W - pad * 2, H - pad * 2);
+    ctx.strokeStyle = 'rgba(62, 88, 69, 0.24)';
+    ctx.lineWidth = 2;
+    ctx.strokeRect(pad, pad, W - pad * 2, H - pad * 2);
+    ctx.strokeStyle = 'rgba(138, 101, 71, 0.16)';
+    ctx.lineWidth = 1.5;
+    ctx.strokeRect(pad + 14, pad + 14, W - (pad + 14) * 2, H - (pad + 14) * 2);
+
+    // Top kicker
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.fillStyle = '#3E5845';
+    ctx.font = '700 24px -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif';
+    ctx.fillText('NEW SONG CHURCH · 오늘의 발견', W / 2, 152);
+
+    // Thin divider
+    ctx.fillStyle = 'rgba(138, 101, 71, 0.42)';
+    ctx.fillRect(W / 2 - 44, 190, 88, 3);
+
+    // Opening quotation mark
+    ctx.fillStyle = 'rgba(138, 101, 71, 0.28)';
+    ctx.font = '700 108px "Gowun Batang", "AppleMyungjo", Georgia, serif';
+    ctx.fillText('“', W / 2, 296);
+
+    // Verse text (auto-fit font size)
+    const verseText = String(v.text || '').trim();
+    let fontSize = verseText.length > 90 ? 38 : verseText.length > 55 ? 44 : 50;
+    const maxTextW = W - 240;
+    let lines = [];
+    while (fontSize >= 30) {
+      ctx.font = `600 ${fontSize}px "Gowun Batang", "AppleMyungjo", Georgia, serif`;
+      lines = wrapCanvasText(ctx, verseText, maxTextW);
+      if (lines.length <= 7) break;
+      fontSize -= 3;
+    }
+
+    const lineH = Math.round(fontSize * 1.62);
+    const totalH = lines.length * lineH;
+    const startY = 540 - totalH / 2 + lineH / 2;
+    ctx.fillStyle = '#221E1A';
+    lines.forEach((line, i) => {
+      ctx.fillText(line, W / 2, startY + i * lineH);
+    });
+
+    // Reference badge
+    const bookChapter = String(state.day.reference || '').replace(/[:：].*$/, '');
+    const verseRef = bookChapter ? `${bookChapter}:${v.num}` : `${state.day.reference} (${v.num}절)`;
+    ctx.fillStyle = '#8A6547';
+    ctx.font = '700 30px -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif';
+    ctx.fillText(`— ${verseRef} —`, W / 2, Math.min(820, startY + totalH + 54));
+
+    // Subtle invite footer
+    const urlDisplay = getAppInviteUrl().replace(/^https?:\/\//, '').replace(/\/$/, '');
+    ctx.fillStyle = '#7E7468';
+    ctx.font = '500 22px -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif';
+    ctx.fillText(`매일 말씀 앞에서 주님과 만나는 시간 · ${urlDisplay}`, W / 2, H - 122);
+  }
+
+  function setInviteTab(tab) {
+    const isCard = tab === 'card';
+    const linkBtn = $('inviteTabLinkBtn');
+    const cardBtn = $('inviteTabCardBtn');
+    const linkPanel = $('invitePanelLink');
+    const cardPanel = $('invitePanelCard');
+    if (linkBtn) {
+      linkBtn.classList.toggle('is-active', !isCard);
+      linkBtn.setAttribute('aria-selected', String(!isCard));
+    }
+    if (cardBtn) {
+      cardBtn.classList.toggle('is-active', isCard);
+      cardBtn.setAttribute('aria-selected', String(isCard));
+    }
+    if (linkPanel) linkPanel.hidden = isCard;
+    if (cardPanel) cardPanel.hidden = !isCard;
+    if (isCard) renderVersePostcard();
+  }
+
+  function openInviteModal() {
+    const url = getAppInviteUrl();
+    const preview = $('invitePreviewText');
+    if (preview) preview.textContent = buildAppInviteMessage();
+    const qrLabel = $('inviteQrUrlText');
+    if (qrLabel) {
+      qrLabel.textContent = `카메라로 비추면 바로 열려요 · ${url.replace(/^https?:\/\//, '').replace(/\/$/, '')}`;
+    }
+    drawQrToCanvas($('inviteQrCanvas'), url);
+
+    const sel = $('postcardVerseSelect');
+    if (sel && state.day && Array.isArray(state.day.verses)) {
+      sel.innerHTML = '';
+      const defaultNum =
+        (state.entry && state.entry.highlightedVerses && state.entry.highlightedVerses[0]) ||
+        (state.day.application && state.day.application.defaultVerseNum) ||
+        (state.day.verses[0] && state.day.verses[0].num);
+      state.day.verses.forEach((v) => {
+        const opt = document.createElement('option');
+        opt.value = String(v.num);
+        opt.textContent = `${v.num}절 · ${clip(v.text, 24)}`;
+        if (String(v.num) === String(defaultNum)) opt.selected = true;
+        sel.appendChild(opt);
+      });
+    }
+
+    setInviteTab('link');
+    $('inviteModal').hidden = false;
+  }
+
+  async function shareAppInvite() {
+    const text = buildAppInviteMessage();
+    const url = getAppInviteUrl();
+    if (navigator.share) {
+      try {
+        await navigator.share({
+          title: 'New Song 오늘의 발견 — 매일 큐티',
+          text,
+          url
+        });
+        return;
+      } catch (err) {
+        if (err && err.name === 'AbortError') return;
+      }
+    }
+    await copyTextWithFallback(text, '친구 초대 문구와 링크가 복사되었습니다.');
+  }
+
+  async function copyTextWithFallback(text, toastMsg) {
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        await navigator.clipboard.writeText(text);
+        showToast(toastMsg);
+        return;
+      }
+    } catch (_err) {}
+    const tmp = document.createElement('textarea');
+    tmp.value = text;
+    tmp.style.position = 'fixed';
+    tmp.style.opacity = '0';
+    document.body.appendChild(tmp);
+    tmp.select();
+    document.execCommand('copy');
+    tmp.remove();
+    showToast(toastMsg);
+  }
+
+  function getPostcardBlob() {
+    return new Promise((resolve) => {
+      const canvas = $('verseCardCanvas');
+      if (!canvas) return resolve(null);
+      canvas.toBlob((blob) => resolve(blob), 'image/png');
+    });
+  }
+
+  async function downloadVersePostcard() {
+    renderVersePostcard();
+    const blob = await getPostcardBlob();
+    if (!blob) return;
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    const dateTag = (state.day && state.day.date) || 'today';
+    a.href = url;
+    a.download = `newsong-qt-${dateTag}.png`;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    URL.revokeObjectURL(url);
+    showToast('오늘의 말씀 엽서 이미지가 저장되었습니다.');
+  }
+
+  async function shareVersePostcard() {
+    renderVersePostcard();
+    const blob = await getPostcardBlob();
+    if (!blob) return;
+    const dateTag = (state.day && state.day.date) || 'today';
+    const file = new File([blob], `newsong-qt-${dateTag}.png`, { type: 'image/png' });
+    if (navigator.share && navigator.canShare && navigator.canShare({ files: [file] })) {
+      try {
+        await navigator.share({
+          title: 'New Song 오늘의 발견 — 오늘의 말씀 엽서',
+          text: `오늘의 말씀과 함께 평안한 하루 보내세요 🌱\n${getAppInviteUrl()}`,
+          files: [file]
+        });
+        return;
+      } catch (err) {
+        if (err && err.name === 'AbortError') return;
+      }
+    }
+    await downloadVersePostcard();
+  }
+
   function registerServiceWorker() {
     const host = window.location.hostname;
     const isSecure =
@@ -5791,6 +6245,23 @@
       state.selectedCalendarDate = '';
       renderCalendarModal();
     });
+
+    $('inviteOpenBtn').addEventListener('click', openInviteModal);
+    $('inviteCloseBtn').addEventListener('click', () => {
+      $('inviteModal').hidden = true;
+    });
+    $('inviteModal').addEventListener('click', (e) => {
+      if (e.target === $('inviteModal')) $('inviteModal').hidden = true;
+    });
+    $('inviteTabLinkBtn').addEventListener('click', () => setInviteTab('link'));
+    $('inviteTabCardBtn').addEventListener('click', () => setInviteTab('card'));
+    $('inviteShareBtn').addEventListener('click', shareAppInvite);
+    $('inviteCopyLinkBtn').addEventListener('click', () =>
+      copyTextWithFallback(getAppInviteUrl(), '앱 주소가 복사되었습니다.')
+    );
+    $('postcardVerseSelect').addEventListener('change', renderVersePostcard);
+    $('postcardShareBtn').addEventListener('click', shareVersePostcard);
+    $('postcardDownloadBtn').addEventListener('click', downloadVersePostcard);
 
     $('feedbackOpenBtn').addEventListener('click', openFeedbackModal);
     $('feedbackCloseBtn').addEventListener('click', () => {

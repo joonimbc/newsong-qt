@@ -4926,3 +4926,185 @@ body {
   border-radius: var(--radius-sm);
   padding: 8px 10px;
 }
+
+/* ───── 친구에게 추천·공유하기 버튼 & 모달 (링크 · QR · 말씀 엽서) ───── */
+.footer-feedback-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.btn-invite-open {
+  width: 100%;
+  border: 1px solid color-mix(in srgb, var(--sage) 30%, var(--border));
+  background: color-mix(in srgb, var(--sage-soft) 72%, var(--surface));
+  color: var(--text);
+  border-radius: var(--radius-md);
+  padding: 12px 14px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  font-family: var(--font-sans);
+  transition: border-color 0.15s ease, background-color 0.15s ease, transform 0.1s ease;
+}
+
+.btn-invite-open:hover {
+  border-color: var(--sage);
+  background: var(--sage-soft);
+}
+
+.btn-invite-open span {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--sage);
+}
+
+.btn-invite-open small {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+
+.modal-sheet-invite {
+  max-height: 88dvh;
+  overflow-y: auto;
+}
+
+.invite-tabs {
+  display: flex;
+  width: 100%;
+  margin: 4px 0 14px;
+  padding: 3.5px;
+}
+
+.invite-tabs .seg-btn {
+  flex: 1;
+  min-height: 34px;
+  font-size: 0.79rem;
+}
+
+.invite-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.invite-panel[hidden] {
+  display: none;
+}
+
+.invite-msg-preview {
+  padding: 12px 13px;
+  border-radius: var(--radius-md);
+  background: var(--surface-soft);
+  border: 1px solid var(--border);
+}
+
+.invite-preview-body {
+  margin: 0;
+  font-size: 0.82rem;
+  line-height: 1.62;
+  color: var(--text);
+  white-space: pre-line;
+  word-break: keep-all;
+}
+
+.invite-btn-row {
+  display: grid;
+  grid-template-columns: 1.45fr 1fr;
+  gap: 8px;
+}
+
+.invite-btn-row .btn-primary,
+.invite-btn-row .btn-outline {
+  width: 100%;
+  min-height: 42px;
+  font-size: 0.82rem;
+  padding: 9px 10px;
+}
+
+.invite-qr-box {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 13px 14px;
+  border-radius: var(--radius-md);
+  background: var(--surface-warm);
+  border: 1px dashed color-mix(in srgb, var(--coffee) 30%, var(--border));
+}
+
+.invite-qr-frame {
+  flex-shrink: 0;
+  padding: 8px;
+  border-radius: 12px;
+  background: #FFFFFF;
+  border: 1px solid rgba(92, 74, 56, 0.14);
+  box-shadow: 0 2px 8px rgba(45, 34, 23, 0.06);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.invite-qr-frame canvas {
+  width: 112px;
+  height: 112px;
+  display: block;
+  image-rendering: pixelated;
+}
+
+.invite-qr-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.invite-qr-copy strong {
+  font-size: 0.85rem;
+  color: var(--text);
+}
+
+.invite-qr-copy small {
+  font-size: 0.74rem;
+  color: var(--text-muted);
+  line-height: 1.45;
+  word-break: break-all;
+}
+
+.postcard-verse-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.postcard-select-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.postcard-select {
+  flex: 1;
+  max-width: none;
+  height: 34px;
+  font-size: 0.78rem;
+}
+
+.postcard-stage {
+  display: flex;
+  justify-content: center;
+  padding: 4px 0;
+}
+
+.postcard-canvas {
+  width: 100%;
+  max-width: 286px;
+  aspect-ratio: 1 / 1;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  box-shadow: 0 10px 26px rgba(45, 34, 23, 0.12);
+  display: block;
+}

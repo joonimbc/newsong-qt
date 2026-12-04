@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>New Song 오늘의 발견 — 이사야 44:21–45:7</title>
+  <title>New Song 오늘의 발견 — 이사야 41:21–29</title>
   <meta name="description" content="설치 없이 매일 말씀 앞에서 스스로 질문하고 삶으로 적용하는 New Song Church 성도용 모바일 큐티">
   <meta name="theme-color" content="#F8F5EE">
   <meta name="apple-mobile-web-app-capable" content="yes">
@@ -12,8 +12,8 @@
 
   <!-- Open Graph (매일 자동 배포 시 scripts/publish_daily.rb가 오늘 본문으로 갱신) -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="12/4 (금) New Song 오늘의 발견 — 이사야 44:21–45:7">
-  <meta property="og:description" content="역사를 주관하시는 나의 구속자 · 본문 앞에서 스스로 발견하고 오늘의 한 걸음으로 적용하는 10분 큐티">
+  <meta property="og:title" content="11/29 (일) New Song 오늘의 발견 — 이사야 41:21–29">
+  <meta property="og:description" content="역사의 주인, 기쁜 소식을 주시는 왕 · 본문 앞에서 스스로 발견하고 오늘의 한 걸음으로 적용하는 10분 큐티">
   <meta property="og:url" content="https://joonimbc.github.io/newsong-qt/">
   <meta property="og:image" content="https://joonimbc.github.io/newsong-qt/icons/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -27,7 +27,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./styles.css?v=42">
+  <link rel="stylesheet" href="./styles.css?v=43">
 </head>
 <body>
   <div class="desktop-stage">
@@ -928,6 +928,10 @@
         <p>모든 묵상 기록은 서버가 아닌 이 기기(브라우저)에만 보관됩니다.</p>
 
         <div class="footer-feedback-wrap">
+          <button id="inviteOpenBtn" type="button" class="btn-invite-open">
+            <span>💌 친구에게 이 앱 추천하기</span>
+            <small>초대 링크 · 현장 QR 코드 · 오늘의 말씀 엽서</small>
+          </button>
           <button id="feedbackOpenBtn" type="button" class="btn-feedback-open">
             <span>💬 익명으로 작은 피드백 남기기</span>
             <small>제안 · 불편한 점 · 감사 나눔 무엇이든 바로 개선에 반영됩니다</small>
@@ -1223,6 +1227,64 @@
     </div>
   </div>
 
+  <!-- 친구에게 추천·공유하기 모달 (링크 + 현장 QR 코드 + 오늘의 말씀 엽서) -->
+  <div id="inviteModal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="inviteTitle">
+    <div class="modal-sheet modal-sheet-invite">
+      <div class="modal-head">
+        <div>
+          <h2 id="inviteTitle" class="modal-title">친구에게 추천하기</h2>
+          <p class="modal-sub">내 묵상 기록은 비공개로 두고, 앱과 말씀만 가볍게 나눕니다</p>
+        </div>
+        <button id="inviteCloseBtn" type="button" class="btn-text-muted">닫기</button>
+      </div>
+
+      <div class="lang-segmented invite-tabs" role="tablist" aria-label="추천 방식 선택">
+        <button id="inviteTabLinkBtn" type="button" class="seg-btn is-active" role="tab" aria-selected="true" data-tab="link">💌 링크 · QR 초대</button>
+        <button id="inviteTabCardBtn" type="button" class="seg-btn" role="tab" aria-selected="false" data-tab="card">🖼️ 오늘의 말씀 엽서</button>
+      </div>
+
+      <!-- TAB 1: 링크 + 현장 QR 코드 -->
+      <div id="invitePanelLink" class="invite-panel">
+        <div class="invite-msg-preview">
+          <span class="mini-label">전달될 초대 문구 (내 묵상 내용 제외)</span>
+          <p id="invitePreviewText" class="invite-preview-body"></p>
+        </div>
+
+        <div class="invite-btn-row">
+          <button id="inviteShareBtn" type="button" class="btn-primary">📤 카톡·문자로 바로 보내기</button>
+          <button id="inviteCopyLinkBtn" type="button" class="btn-outline">🔗 주소만 복사</button>
+        </div>
+
+        <div class="invite-qr-box">
+          <div class="invite-qr-frame">
+            <canvas id="inviteQrCanvas" width="196" height="196" aria-label="오늘의 발견 앱 접속 QR 코드"></canvas>
+          </div>
+          <div class="invite-qr-copy">
+            <strong>옆에 있는 친구에게 바로 스캔</strong>
+            <small id="inviteQrUrlText">카메라로 비추면 1초 만에 바로 열립니다</small>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 2: 오늘의 말씀 엽서 이미지 -->
+      <div id="invitePanelCard" class="invite-panel" hidden>
+        <div class="postcard-verse-row">
+          <label for="postcardVerseSelect" class="postcard-select-label">담을 말씀</label>
+          <select id="postcardVerseSelect" class="pill-select postcard-select" aria-label="엽서에 담을 구절 선택"></select>
+        </div>
+
+        <div class="postcard-stage">
+          <canvas id="verseCardCanvas" width="1080" height="1080" class="postcard-canvas" aria-label="오늘의 말씀 엽서 미리보기"></canvas>
+        </div>
+
+        <div class="invite-btn-row">
+          <button id="postcardShareBtn" type="button" class="btn-primary">📤 말씀 엽서 바로 공유</button>
+          <button id="postcardDownloadBtn" type="button" class="btn-outline">⬇️ 이미지 저장</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <!-- 본문 함께 보기: 휴대폰은 화면 아래 절반, 태블릿은 오른쪽 패널 -->
   <button id="scriptureFab" type="button" class="scripture-fab" hidden>
     <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -1246,7 +1308,7 @@
 
   <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 
-  <script src="./data/fallback-data.js?v=42"></script>
-  <script src="./app.js?v=42"></script>
+  <script src="./data/fallback-data.js?v=43"></script>
+  <script src="./app.js?v=43"></script>
 </body>
 </html>
