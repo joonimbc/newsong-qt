@@ -171,7 +171,37 @@ module BibleLookup
       end
     end
 
-    list
+    merge_krv_bridges(list)
+  end
+
+  # 개역한글판(1961) 합절(예: 사 48:1-2, 시 92:1-3 등 21곳)은 원본 DB에 같은 한글 문장이
+  # 연속 절에 중복 수록되어 있으므로, 실제 개역한글 성경 표기대로 '1–2' 한 항목으로 합치고
+  # 영어(BSB·FBV) 본문은 자연스럽게 이어 붙여 중복 노출을 방지합니다.
+  def merge_krv_bridges(list)
+    merged = []
+    list.each do |v|
+      prev = merged.last
+      ko = v['text'].to_s.strip
+      if prev && !ko.empty? && prev['text'].to_s.strip == ko
+        p_num = prev['num'].to_s
+        c_num = v['num'].to_s
+        same_ch = (!p_num.include?(':') && !c_num.include?(':')) ||
+                  (p_num.include?(':') && c_num.include?(':') && p_num.split(':').first == c_num.split(':').first)
+        if same_ch
+          first_part = p_num.split(/[–-]/).first
+          last_v = c_num.include?(':') ? c_num.split(':').last : c_num
+          prev['num'] = "#{first_part}–#{last_v}"
+          %w[en fbv].each do |k|
+            a = prev[k].to_s.strip
+            b = v[k].to_s.strip
+            prev[k] = [a, b].reject(&:empty?).join(' ') if !b.empty? && a != b
+          end
+          next
+        end
+      end
+      merged << v.dup
+    end
+    merged
   end
 
   def verse_ref(parsed, num)
