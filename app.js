@@ -586,13 +586,49 @@
     }
   }
 
+  // 개역한글 합절(예: 사 48:1-2, 시 92:1-3 등)로 연속 절에 같은 한글 문장이 중복된 경우
+  // 실제 개역한글 성경 표기처럼 '1–2' 한 절로 깔끔하게 합치고 영어 본문은 이어 붙입니다.
+  function normalizeDayMergedVerses(day) {
+    if (!day || !Array.isArray(day.verses) || day.verses.length < 2) return day;
+    const merged = [];
+    day.verses.forEach((v) => {
+      const prev = merged[merged.length - 1];
+      const ko = String((v && v.text) || '').trim();
+      if (prev && ko && String(prev.text || '').trim() === ko) {
+        const pNum = String(prev.num);
+        const cNum = String(v.num);
+        const pHasCh = pNum.includes(':');
+        const cHasCh = cNum.includes(':');
+        const sameCh =
+          (!pHasCh && !cHasCh) ||
+          (pHasCh && cHasCh && pNum.split(':')[0] === cNum.split(':')[0]);
+        if (sameCh) {
+          if (!Array.isArray(prev._mergedNums)) prev._mergedNums = [prev.num];
+          prev._mergedNums.push(v.num);
+          const firstPart = pNum.split(/[–-]/)[0];
+          const lastV = cHasCh ? cNum.split(':')[1] : cNum;
+          prev.num = `${firstPart}–${lastV}`;
+          ['en', 'fbv'].forEach((k) => {
+            const a = String(prev[k] || '').trim();
+            const b = String(v[k] || '').trim();
+            if (b && a !== b) prev[k] = a ? `${a} ${b}` : b;
+          });
+          return;
+        }
+      }
+      merged.push({ ...v });
+    });
+    day.verses = merged;
+    return day;
+  }
+
   async function loadDay(dateStr) {
     const fallbackDays = window.QT_FALLBACK_DATA ? window.QT_FALLBACK_DATA.days : {};
     const dayData = await fetchJsonWithFallback(
       `./data/days/${dateStr}.json`,
       fallbackDays[dateStr] || null
     );
-    state.day = dayData;
+    state.day = normalizeDayMergedVerses(dayData);
     state.entry = loadEntry(dayData.date);
 
     stopListening();
@@ -920,7 +956,19 @@
       }
     });
 
-    return state.day.verses.filter((v) => picked.has(v.num));
+    return state.day.verses.filter((v) => {
+      if (picked.has(v.num)) return true;
+      if (Array.isArray(v._mergedNums) && v._mergedNums.some((n) => picked.has(n))) return true;
+      const m = String(v.num).match(/^(\d+)[–-](\d+)$/);
+      if (m) {
+        const a = Number(m[1]);
+        const b = Number(m[2]);
+        for (let i = a; i <= b; i++) {
+          if (picked.has(i)) return true;
+        }
+      }
+      return false;
+    });
   }
 
   function buildVersePeek(verses) {
