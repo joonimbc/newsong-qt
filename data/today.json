@@ -1,126 +1,138 @@
 {
-  "date": "2026-12-07",
-  "dayLabel": "2026년 12월 7일 월요일",
-  "shortLabel": "12/7 (월)",
-  "reference": "이사야 46:1–13",
-  "englishReference": "Isaiah 46:1-13",
-  "title": "우리를 안고 품으시는 하나님",
-  "englishTitle": "The God Who Carries Us",
+  "date": "2026-12-08",
+  "dayLabel": "2026년 12월 8일 화요일",
+  "shortLabel": "12/8 (화)",
+  "reference": "이사야 47:1–15",
+  "englishReference": "Isaiah 47:1-15",
+  "title": "스스로 높인 자의 추락과 참된 구속자",
+  "englishTitle": "The Fall of the Proud and the True Redeemer",
   "translation": "개역한글판 (저작권 만료 공개본)",
   "englishTranslation": "BSB (Berean Standard Bible, Public Domain)",
   "easyEnglishTranslation": "FBV (Free Bible Version, CC BY-SA 4.0)",
   "officialDailyBibleUrl": "https://sum.su.or.kr:8888/bible/today",
   "reminders": {
-    "morningTitle": "이사야 46:1–13 · 짐이 되는 우상, 품으시는 주님",
-    "morningBody": "인생의 무거운 짐을 홀로 지고 계신가요? 오늘 우리를 끝까지 안아 주시는 주님을 만나 보세요.",
-    "eveningTitle": "하루를 마치기 전 · 이사야 46:4",
-    "eveningBody": "오늘 하루도 애쓰셨어요. 노년에 이르기까지 우리를 품으시는 하나님의 따뜻한 약속을 묵상해 보세요."
+    "morningTitle": "이사야 47:1–15 · 참된 구속자",
+    "morningBody": "세상의 헛된 의지를 내려놓고 우리의 유일한 구속자 되신 주님을 바라보는 아침입니다.",
+    "eveningTitle": "하루를 마치기 전 · 이사야 47:4",
+    "eveningBody": "오늘 하루 내 힘으로 붙들려 했던 염려를 멈추고, 만군의 여호와 품에서 쉼을 얻으세요."
   },
   "story": {
-    "narrative": "사람들이 정성껏 만든 바벨론의 우상 벨과 느보는 정작 나라가 위기에 처하자 짐승의 등에 실려 포로로 끌려가는 무거운 짐이 되고 말았습니다. 반면 이스라엘의 하나님은 우리가 태어날 때부터 백발이 될 때까지 친히 안고 품어 주시는 분입니다. 사람의 손으로 만든 우상은 부르짖어도 응답하지 못하지만, 살아 계신 하나님은 당신의 뜻과 구원을 반드시 이루십니다. 완악하여 의에서 멀리 떠난 우리에게 하나님은 먼저 당신의 의와 구원을 가까이 가져오십니다.",
-    "takeaway": "내가 떠메고 가는 우상이 아니라, 나를 끝까지 품으시는 하나님만 의지합시다.",
-    "prayer": "주님, 내가 헛된 것을 의지하며 무거운 짐을 지지 않게 하소서. 태어날 때부터 지금까지 나를 안고 품어 주신 주님의 사랑만을 신뢰합니다. 예수님의 이름으로 기도합니다. 아멘!"
+    "narrative": "오늘 본문은 영원할 것만 같았던 강대국 바벨론이 한순간에 무너지는 모습을 보여줍니다. 바벨론은 스스로 '나뿐이라, 나 외에 다른 이가 없다'며 교만했고, 점성술과 인간의 지혜가 자신을 지켜줄 것이라 믿었습니다. 하지만 하나님은 그 모든 의지가 불에 타는 초개처럼 헛됨을 드러내시며, 오직 만군의 여호와만이 이스라엘의 참된 구속자이심을 선포하십니다.",
+    "takeaway": "내가 의지하는 모든 것이 무너질 때도, 오직 주님만이 나의 영원한 구속자이십니다.",
+    "prayer": "주님, 내 힘과 지혜를 의지하며 스스로 높아지려 했던 마음을 회개합니다. 세상의 헛된 것들을 내려놓고 오직 나의 구속자 되신 주님만 신뢰하며 살게 하소서. 예수님의 이름으로 기도합니다. 아멘!"
   },
-  "openingPrayer": "우리를 태에서부터 노년까지 안고 품으시는 하나님, 오늘 말씀을 통해 주님만이 참된 구원자이심을 깊이 깨닫게 하소서. 예수님의 이름으로 기도합니다. 아멘!",
-  "icebreaker": "살면서 누군가에게 기대어 큰 안도감을 느꼈거나, 반대로 내가 억지로 짊어지고 가느라 너무 버거웠던 일은 무엇이었나요?",
+  "openingPrayer": "만군의 여호와 하나님, 오늘도 말씀을 통해 세상의 헛된 자랑을 분별하게 하시니 감사합니다. 오직 참된 구속자 되신 주님만을 바라보며 겸손히 말씀 앞에 서게 하소서.",
+  "icebreaker": "내가 '이것만 있으면 든든하다'고 믿었던 것이 의외로 허무하게 무너졌던 경험이 있나요?",
   "context": {
     "redemptiveStage": "심판과 회복의 예언",
-    "genreTip": "우상과 참 하나님을 선명하게 대조하는 예언서의 수사적 표현에 주목하며 읽어 보세요.",
-    "author": "선지자 이사야가 바벨론 포로기 이후의 회복을 내다보며 기록했습니다.",
-    "summary": "바벨론의 멸망을 앞두고 그들이 섬기던 신들(벨과 느보)의 무력함이 드러납니다. 하나님은 헛된 우상과 자신을 대조하시며, 이스라엘을 끝까지 책임지고 구원하실 분은 오직 당신뿐임을 선포하십니다.",
+    "genreTip": "교만한 바벨론을 여인의 모습에 빗대어 심판을 선포하는 시적 예언입니다.",
+    "author": "선지자 이사야가 남유다의 바벨론 포로기 이후를 내다보며 기록한 말씀입니다.",
+    "summary": "하나님은 앞장에서 우상들의 무능함을 드러내신 데 이어, 47장에서는 이스라엘을 괴롭히던 교만한 바벨론 제국의 멸망을 선언하십니다. 이는 자기 백성을 구원하시는 하나님의 주권을 보여줍니다.",
     "glossary": [
       {
-        "term": "벨과 느보",
-        "meaning": "바벨론 사람들이 최고로 섬기던 대표적인 두 우상의 이름입니다."
+        "term": "구속자",
+        "meaning": "값을 치르고 종이나 포로 된 자를 자유롭게 해주는 보호자"
       },
       {
-        "term": "장색",
-        "meaning": "금이나 은 같은 금속을 다루어 우상이나 물건을 만드는 기술자입니다."
+        "term": "사술과 진언",
+        "meaning": "미래를 점치거나 재앙을 막기 위해 쓰던 미신적인 주술"
       },
       {
-        "term": "패역한 자들",
-        "meaning": "하나님의 뜻을 거역하고 고집스럽게 자기 길로 가는 사람들을 말합니다."
+        "term": "초개",
+        "meaning": "불에 금방 타버리는 마른 풀이나 지푸라기"
       }
     ]
   },
   "verses": [
     {
       "num": 1,
-      "text": "벨은 엎드러졌고 느보는 구부러졌도다 그들의 우상들은 짐승과 가축에게 실리웠으니 너희가 떠메고 다니던 그것은 피곤한 짐승의 무거운 짐이 되었도다",
-      "en": "Bel crouches; Nebo cowers. Their idols weigh down beasts and cattle. The images you carry are burdensome, a load to the weary animal.",
-      "fbv": "Bel bows down, Nebo bends low; their idols are carried off on beasts of burden, a heavy weight for the tired animals."
+      "text": "처녀 딸 바벨론이여 내려 티끌에 앉으라 딸 갈대아여 보좌가 없어졌으니 땅에 앉으라 네가 다시는 곱고 아리땁다 칭함을 받지 못할 것임이니라",
+      "en": "“Go down and sit in the dust, O Virgin Daughter of Babylon. Sit on the ground without a throne, O Daughter of the Chaldeans! For you will no longer be called tender or delicate.",
+      "fbv": "Go down and sit in the dust, virgin daughter of Babylon. Sit on the ground without a throne, daughter of Babylonia! No longer will people call you gentle and delicate."
     },
     {
       "num": 2,
-      "text": "그들은 구부러졌고 그들은 일제히 엎드러졌으므로 그 짐을 구하여 내지 못하고 자기도 잡혀 갔느니라",
-      "en": "The gods cower; they crouch together, unable to relieve the burden; but they themselves go into captivity.",
-      "fbv": "They bend low and bow down together—they can't help rescue their idols, and they themselves go off into captivity."
+      "text": "맷돌을 취하여 가루를 갈라 면박을 벗으며 치마를 걷어 다리를 드러내고 강을 건너라",
+      "en": "Take millstones and grind flour; remove your veil; strip off your skirt, bare your thigh, and wade through the streams.",
+      "fbv": "Go to work grinding flour with millstones. Remove your veil. Strip off your skirt, bare your legs, wade through rivers."
     },
     {
       "num": 3,
-      "text": "야곱 집이여 이스라엘 집의 남은 모든 자여 나를 들을찌어다 배에서 남으로부터 내게 안겼고 태에서 남으로부터 내게 품기운 너희여",
-      "en": "“Listen to Me, O house of Jacob, all the remnant of the house of Israel, who have been sustained from the womb, carried along since birth.",
-      "fbv": "Listen to me, descendants of Jacob, all those who are left of the people of Israel. I have looked after you since you were born, carrying you from birth."
+      "text": "네 살이 드러나고 네 부끄러운 것이 보일 것이라 내가 보수하되 사람을 아끼지 아니하리라",
+      "en": "Your nakedness will be uncovered and your shame will be exposed. I will take vengeance; I will spare no one.”",
+      "fbv": "You will be seen naked; what should be kept private will be shamefully exposed. I will take vengeance—I won't spare anyone."
     },
     {
       "num": 4,
-      "text": "너희가 노년에 이르기까지 내가 그리하겠고 백발이 되기까지 내가 너희를 품을 것이라 내가 지었은즉 안을 것이요 품을 것이요 구하여 내리라",
-      "en": "Even to your old age, I will be the same, and I will bear you up when you turn gray. I have made you, and I will carry you; I will sustain you and deliver you.",
-      "fbv": "Even when you're old, I will still be your God; even when your hair turns white, I will still support you. I made you, I will carry you, I will support you, and I will save you."
+      "text": "(우리의 구속자는 그 이름이 만군의 여호와 이스라엘의 거룩한 자시니라)",
+      "en": "Our Redeemer—the LORD of Hosts is His name—is the Holy One of Israel.",
+      "fbv": "Our Redeemer—his name is the Lord Almighty—is the Holy One of Israel."
     },
     {
       "num": 5,
-      "text": "너희가 나를 누구에 비기며 누구와 짝하며 누구와 비교하여 서로 같다 하겠느냐",
-      "en": "To whom will you liken Me or count Me equal? To whom will you compare Me, that we should be alike?",
-      "fbv": "Can you think of anyone is like me? Can you consider anyone to be my equal? Can you compare anyone with me, as if we were alike?"
+      "text": "딸 갈대아여 잠잠히 앉으라 흑암으로 들어가라 네가 다시는 열국의 주모라 칭함을 받지 못하리라",
+      "en": "“Sit in silence and go into darkness, O Daughter of the Chaldeans. For you will no longer be called the queen of kingdoms.",
+      "fbv": "Sit quietly, and go into the darkness, daughter of Babylonia. Never again will you be called queen of all kingdoms."
     },
     {
       "num": 6,
-      "text": "사람들이 주머니에서 금을 쏟아 내며 은을 저울에 달아 장색에게 주고 그것으로 신을 만들게 하고 그것에게 엎드려 경배하고",
-      "en": "They pour out their bags of gold and weigh out silver on scales; they hire a goldsmith to fashion it into a god, so they can bow down and worship.",
-      "fbv": "There are those who extravagantly tip out gold from their bags, and weigh out silver on the scales, and hire a goldsmith to make them a god they can bow down to and worship."
+      "text": "전에 내가 내 백성을 노함으로 내 기업을 욕되게 하여 그들을 네 손에 붙였거늘 네가 그들을 긍휼히 여기지 아니하고 늙은이에게 네 멍에를 심히 무겁게 메우며",
+      "en": "I was angry with My people; I profaned My heritage, and I placed them under your control. You showed them no mercy; even on the elderly you laid a most heavy yoke.",
+      "fbv": "I was angry with my people, and I abandoned those who belonged to me. I handed them over to you. But you didn't show them mercy—you even mistreated old people."
     },
     {
       "num": 7,
-      "text": "그것을 들어 어깨에 메어다가 그의 처소에 두면 그것이 서서 있고 거기서 능히 움직이지 못하며 그에게 부르짖어도 능히 응답지 못하며 고난에서 구하여 내지도 못하느니라",
-      "en": "They lift it to their shoulder and carry it along; they set it in its place, and there it stands, not budging from that spot. They cry out to it, but it does not answer; it saves no one from his troubles.",
-      "fbv": "They lift the idol onto their shoulders, carry it along, and then put it in place. It stays there and doesn't move. Even when people cry out to it for help, it doesn't answer—it can't save them from their troubles."
+      "text": "말하기를 내가 영영히 주모가 되리라 하고 이 일을 네 마음에 두지도 아니하며 그 종말도 생각지 아니하였도다",
+      "en": "You said, ‘I will be queen forever.’ You did not take these things to heart or consider their outcome.",
+      "fbv": "You said, “I will reign forever as the eternal queen.” But you didn't think about what was coming; you didn't remember what would happen to you in the end."
     },
     {
       "num": 8,
-      "text": "너희 패역한 자들아 이 일을 기억하고 장부가 되라 이 일을 다시 생각하라",
-      "en": "Remember this and be brave; take it to heart, you transgressors!",
-      "fbv": "Remember this, and act like men! Think about it, you rebels!"
+      "text": "그러므로 사치하고 평안히 지내며 마음에 이르기를 나 뿐이라 나 외에 다른이가 없도다 나는 과부로 지내지도 아니하며 자녀를 잃어버리는 일도 모르리라 하는 자여 너는 이제 들을찌어다",
+      "en": "So now hear this, O lover of luxury who sits securely, who says to herself, ‘I am, and there is none besides me. I will never be a widow or know the loss of children.’",
+      "fbv": "Now listen to this, you sensual woman, sitting there so sure of yourself, saying to yourself, “I am supreme—there's nobody besides me. I shall never be a widow or experience the loss of my children.”"
     },
     {
       "num": 9,
-      "text": "너희는 옛적 일을 기억하라 나는 하나님이라 나 외에 다른이가 없느니라 나는 하나님이라 나 같은이가 없느니라",
-      "en": "Remember what happened long ago, for I am God, and there is no other; I am God, and there is none like Me.",
-      "fbv": "Remember what I've done for you since the beginning, for I am God, and there is no God apart from me. I am God, and there is none like me."
+      "text": "한 날에 홀연히 자녀를 잃으며 과부가 되는 이 두 일이 네게 임할 것이라 네가 무수한 사술과 많은 진언을 베풀찌라도 이 일이 온전히 네게 임하리라",
+      "en": "These two things will overtake you in a moment, in a single day: loss of children, and widowhood. They will come upon you in full measure, in spite of your many sorceries and the potency of your spells.",
+      "fbv": "But both these things will happen to you in quick succession! In just one day you will lose your children and become a widow. You will have this experience in its totality, in spite of all your witchcraft, in spite of all your magic spells."
     },
     {
       "num": 10,
-      "text": "내가 종말을 처음부터 고하며 아직 이루지 아니한 일을 옛적부터 보이고 이르기를 나의 모략이 설 것이니 내가 나의 모든 기뻐하는 것을 이루리라 하였노라",
-      "en": "I declare the end from the beginning, and from ancient times what is still to come. I say, ‘My purpose will stand, and all My good pleasure I will accomplish.’",
-      "fbv": "I make known the end from the very beginning, declaring from ancient times what the future will bring. Whatever I plan will take place; I will accomplish everything I wish."
+      "text": "네가 네 악을 의지하고 스스로 이르기를 나를 보는 자가 없다 하나니 네 지혜와 네 지식이 너를 유혹하였음이니라 네 마음에 이르기를 나 뿐이라 나 외에 다른이가 없다 하였으므로",
+      "en": "You were secure in your wickedness; you said, ‘No one sees me.’ Your wisdom and knowledge led you astray; you told yourself, ‘I am, and there is none besides me.’",
+      "fbv": "You put your trust in your evil actions, saying, “No one can see what I'm doing.” Your wisdom and knowledge seduced you, and you told yourself, “I am supreme—there's nobody besides me.”"
     },
     {
       "num": 11,
-      "text": "내가 동방에서 독수리를 부르며 먼 나라에서 나의 모략을 이룰 사람을 부를 것이라 내가 말하였은즉 정녕 이룰 것이요 경영하였은즉 정녕 행하리라",
-      "en": "I summon a bird of prey from the east, a man for My purpose from a far-off land. Truly I have spoken, and truly I will bring it to pass. I have planned it, and I will surely do it.",
-      "fbv": "I'm calling a bird of prey from the east, a man from a distant country who will carry out my plan. I have spoken, and I will make sure it happens. I have made my plan, and I will carry it out."
+      "text": "재앙이 네게 임하리라 그러나 네가 그 근본을 알지 못할 것이며 손해가 네게 이르리라 그러나 이를 물리칠 능이 없을 것이며 파멸이 홀연히 네게 임하리라 그러나 네가 헤아리지 못할 것이니라",
+      "en": "But disaster will come upon you; you will not know how to charm it away. A calamity will befall you that you will be unable to ward off. Devastation will happen to you suddenly and unexpectedly.",
+      "fbv": "Evil is going to strike you, and you won't be able to magic it away. Disaster will fall on you that you can't stop by paying a ransom. Destruction will suddenly hit you that you weren't expecting."
     },
     {
       "num": 12,
-      "text": "마음이 완악하여 의에서 멀리 떠난 너희여 나를 들으라",
-      "en": "Listen to Me, you stubborn people, far removed from righteousness:",
-      "fbv": "Listen to me, you stubborn people, who are such a long way from doing what's right!"
+      "text": "이제 너는 젊어서부터 힘쓰던 진언과 많은 사술을 가지고 서서 시험하여 보라 혹시 유익을 얻을 수 있을는지, 혹시 원수를 이길 수 있을는지,",
+      "en": "So take your stand with your spells and with your many sorceries, with which you have wearied yourself from your youth. Perhaps you will succeed; perhaps you will inspire terror!",
+      "fbv": "So keep going with your magic spells and all your witchcraft, which you have worked at since you were young. Maybe you'll be successful, maybe you'll terrify people!"
     },
     {
       "num": 13,
-      "text": "내가 나의 의를 가깝게 할것인즉 상거가 멀지 아니하니 나의 구원이 지체치 아니할 것이라 내가 나의 영광인 이스라엘을 위하여 구원을 시온에 베풀리라",
-      "en": "I am bringing My righteousness near; it is not far away, and My salvation will not be delayed. I will grant salvation to Zion and adorn Israel with My splendor.",
-      "fbv": "Very shortly I am going to make things right—it won't be long. I will come with my salvation without delay—I will save Zion to demonstrate my glory to Israel."
+      "text": "네가 많은 모략을 인하여 피곤케 되었도다 하늘을 살피는 자와 별을 보는 자와 월삭에 예고하는 자들로 일어나 네게 임할 그 일에서 너를 구원케 하여 보라",
+      "en": "You are wearied by your many counselors; let them come forward now and save you—your astrologers who observe the stars, who monthly predict your fate.",
+      "fbv": "All the advice you've received has worn you out! Where are your astrologers, those who look to the stars for guidance, who give you their predictions every month? Let them stand up and save you from what's coming down on you!"
+    },
+    {
+      "num": 14,
+      "text": "보라 그들은 초개 같아서 불에 타리니 그 불꽃의 세력에서 스스로 구원치 못할 것이라 이 불은 더웁게 할 숯불이 아니요 그 앞에 앉을 만한 불도 아니니라",
+      "en": "Surely they are like stubble; the fire will burn them up. They cannot deliver themselves from the power of the flame. There will be no coals to warm them or fire to sit beside.",
+      "fbv": "But look at them! They're like stubble that fire burns up completely—they can't even save their own lives from the flames. This is no fire to sit beside and grow warm!"
+    },
+    {
+      "num": 15,
+      "text": "너의 근로하던 것들이 네게 이같이 되리니 너 어려서부터 너와 함께 무역하던 자들이 각기 소향대로 유리하고 너를 구원할 자 없으리라",
+      "en": "This is what they are to you—those with whom you have labored and traded from youth—each one strays in his own direction; not one of them can save you.",
+      "fbv": "All those people you've worked with, all those you've traded with from when you were young—they will all go their own way, nobody will come and save you."
     }
   ],
   "questionSets": {
@@ -129,54 +141,54 @@
         "id": "easy-1",
         "type": "fact",
         "badge": "관찰 · 본문이 말하는 것",
-        "prompt": "1~2절에서 바벨론의 우상들인 벨과 느보는 결국 어떤 비참한 처지에 놓이게 되나요?",
-        "verseHint": "1-2절",
-        "leaderNudge": "우상들이 짐승에게 어떻게 실려 가는지, 그리고 스스로를 구원할 수 있는지 살펴보세요.",
+        "prompt": "1절과 5절에서 하나님은 바벨론에게 어디에 앉으라고 명령하시나요?",
+        "verseHint": "1절, 5절",
+        "leaderNudge": "보좌에 앉아 있던 바벨론이 이제 어떤 낮은 자리로 내려가야 하는지 본문 표현을 찾아보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "벨과 느보는 엎드러지고 구부러져 짐승과 가축에게 실려 가는 무거운 짐이 되었고, 그 짐을 구해 내지 못한 채 자기도 포로로 잡혀갔습니다.",
-          "gospel": "사람을 지켜줄 것 같던 우상은 정작 위기 앞에서 아무 힘도 쓰지 못하는 무력한 존재일 뿐입니다."
+          "summary": "하나님은 바벨론에게 보좌에서 내려와 티끌과 땅에 앉고, 잠잠히 흑암으로 들어가라고 명령하십니다.",
+          "gospel": "세상의 어떤 높은 자리도 하나님 앞에서는 영원하지 않으며, 오직 주님만이 참된 왕이십니다."
         }
       },
       {
         "id": "easy-2",
         "type": "fact",
         "badge": "관찰 · 본문이 말하는 것",
-        "prompt": "3~4절에서 하나님은 이스라엘 백성을 언제부터 언제까지 안고 품으시겠다고 약속하시나요?",
-        "verseHint": "3-4절",
-        "leaderNudge": "우리의 인생의 시작과 끝을 가리키는 시간 표현에 집중해 보세요.",
+        "prompt": "4절은 우리의 구속자를 누구라고 소개하나요?",
+        "verseHint": "4절",
+        "leaderNudge": "바벨론의 심판이 선포되는 가운데, 괄호 안에 담긴 하나님의 이름과 호칭을 살펴보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "하나님은 백성이 배와 태에서 나올 때부터 노년에 이르고 백발이 될 때까지 변함없이 안고 품어 구원해 내겠다고 약속하십니다.",
-          "gospel": "우리가 하나님을 떠메고 가는 것이 아니라, 하나님께서 우리의 평생을 친히 안고 걸어가십니다."
+          "summary": "우리의 구속자는 그 이름이 만군의 여호와시며 이스라엘의 거룩한 자라고 소개합니다.",
+          "gospel": "세상이 무너질 때도 우리를 건지시는 분은 전능하신 만군의 여호와 하나님이십니다."
         }
       },
       {
         "id": "easy-3",
         "type": "interpretation",
         "badge": "해석 · 본문의 의미",
-        "prompt": "1~4절의 대조를 볼 때, 하나님이 우리에게 진정으로 원하시는 삶의 태도는 무엇일까요?",
-        "verseHint": "1-4절",
-        "leaderNudge": "사람이 우상을 떠메고 다니는 모습과 하나님이 사람을 안아 주시는 모습을 비교해 보세요.",
+        "prompt": "바벨론이 무수한 사술과 진언을 베풀어도 결국 어떻게 된다고 말씀하시나요?",
+        "verseHint": "9절, 14-15절",
+        "leaderNudge": "바벨론이 평생 의지해 온 것들이 재앙 앞에서 어떤 결과를 맞이하는지 9절과 14절을 연결해 보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "우상은 사람이 돈을 들여 만들고 어깨에 메고 다녀야 하는 무거운 짐이지만, 하나님은 우리를 지으시고 친히 품으시는 분이므로 헛된 우상을 버리고 하나님만 의지하기를 원하십니다.",
-          "gospel": "우리의 삶은 내 힘으로 신을 달래며 짐을 지는 삶이 아니라, 창조주 하나님의 품에 안기는 은혜의 삶입니다."
+          "summary": "바벨론이 아무리 많은 주술과 모략을 써도 한 날에 홀연히 재앙이 임하며, 의지하던 것들은 불에 타는 초개처럼 스스로를 구원하지 못합니다.",
+          "gospel": "인간이 만든 어떤 안전장치도 하나님의 심판 앞에서는 우리를 지켜줄 수 없습니다."
         }
       },
       {
         "id": "easy-4",
         "type": "christ",
         "badge": "그리스도의 발견",
-        "crossRef": "마태복음 11:28",
-        "prompt": "우상을 떠메고 다니며 지친 우리를 평생 안아 주시는 하나님의 사랑이, 연결 말씀 속 예수님의 초대에서 어떻게 나타나나요?",
-        "verseHint": "3-4절",
-        "leaderNudge": "예수님께서 수고하고 무거운 짐 진 자들에게 무엇을 약속하시는지 연결해 보세요.",
+        "prompt": "백성에게 무거운 멍에를 메웠던 바벨론(6절)과 달리, 연결 말씀 속 예수님은 우리에게 무엇을 주시겠다고 약속하시나요?",
+        "verseHint": "6절",
+        "leaderNudge": "6절의 '무거운 멍에'와 연결 말씀에서 예수님이 건네시는 초대의 말씀을 비교해 보세요.",
         "placeholder": "",
+        "crossRef": "마태복음 11:28",
         "sampleAnswer": {
-          "summary": "하나님이 우리를 태에서부터 노년까지 안고 품으시겠다고 약속하신 것처럼, 예수님은 수고하고 무거운 짐 진 모든 사람들을 부르시며 참된 쉼을 주시겠다고 약속하십니다.",
-          "gospel": "예수님께 나아갈 때 우리는 스스로 인생의 짐을 져야 하는 두려움에서 벗어나 주님의 품 안에서 참된 안식을 누리게 됩니다.",
-          "keyword": "안식(아나파우시스) — 무거운 짐을 내려놓고 주님 안에서 누리는 영혼의 완전한 쉼"
+          "summary": "바벨론은 늙은이에게도 무거운 멍에를 메웠지만, 예수님은 수고하고 무거운 짐 진 자들을 다 부르시며 참된 쉼을 주시겠다고 약속하십니다.",
+          "gospel": "세상은 우리에게 끝없는 짐을 지우지만, 예수님은 그 짐을 대신 지시고 우리에게 안식을 주시는 참된 구원자이십니다.",
+          "keyword": "쉼(아나파우시스) — 억압과 수고에서 벗어나 그리스도 안에서 누리는 온전한 안식"
         },
         "crossRefEn": "Matthew 11:28",
         "crossRefText": "수고하고 무거운 짐진 자들아 다 내게로 오라 내가 너희를 쉬게 하리라",
@@ -189,72 +201,72 @@
         "id": "fact-1",
         "type": "fact",
         "badge": "관찰 · 본문이 말하는 것",
-        "prompt": "6~7절에서 사람들이 금과 은으로 만든 우상은 어떤 한계를 보이나요?",
+        "prompt": "6절과 7절에서 하나님이 바벨론을 심판하시는 구체적인 이유는 무엇인가요?",
         "verseHint": "6-7절",
-        "leaderNudge": "사람들이 우상을 세워 둔 뒤 부르짖을 때 우상이 어떻게 반응하는지 찾아보세요.",
+        "leaderNudge": "바벨론이 하나님의 백성을 대했던 태도와 스스로의 미래에 대해 품었던 생각을 6-7절에서 찾아보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "사람들이 어깨에 메어다 세워 둔 우상은 그 자리에서 능히 움직이지도 못하고, 부르짖어도 응답하지 못하며, 고난에서 구원해 내지도 못합니다.",
-          "gospel": "인간의 손으로 만든 모든 우상은 생명이 없어 우리의 간절한 부르짖음에 결코 답할 수 없습니다."
+          "summary": "바벨론은 하나님의 백성을 긍휼히 여기지 않고 심히 무거운 멍에를 메웠으며, 자신이 영원히 주모가 될 것이라 여기며 종말을 생각하지 않았습니다.",
+          "gospel": "하나님은 교만하여 자비를 베풀지 않고 자신의 한계를 잊은 자들을 반드시 심판하십니다."
         }
       },
       {
         "id": "fact-2",
         "type": "fact",
         "badge": "관찰 · 본문이 말하는 것",
-        "prompt": "9~11절에서 하나님은 자신을 어떤 분으로 소개하시며, 무엇을 반드시 이루겠다고 말씀하시나요?",
-        "verseHint": "9-11절",
-        "leaderNudge": "'옛적 일', '종말', '모략'이라는 단어들이 하나님의 어떤 능력을 보여주는지 살펴보세요.",
+        "prompt": "8절과 10절에서 바벨론이 마음속으로 반복해서 외친 말은 무엇인가요?",
+        "verseHint": "8절, 10절",
+        "leaderNudge": "두 절에 똑같이 등장하는 바벨론의 독백이 무엇을 의미하는지 주의 깊게 읽어보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "하나님은 자신 외에 다른 신이 없는 유일한 하나님이시며, 종말을 처음부터 고하시고 당신의 모략과 기뻐하시는 뜻을 정녕 이루고 행하시는 분입니다.",
-          "gospel": "역사의 주관자이신 하나님은 말씀하신 구원의 계획을 한 치의 오차도 없이 성취하십니다."
+          "summary": "바벨론은 마음속으로 '나뿐이라, 나 외에 다른 이가 없다'고 말하며, 자신을 보는 자가 없다고 스스로를 속였습니다.",
+          "gospel": "오직 하나님께만 속한 '나 외에 다른 이가 없다'는 고백을 인간이 가로챌 때 교만의 우상이 시작됩니다."
         }
       },
       {
         "id": "interpret-1",
         "type": "interpretation",
         "badge": "해석 · 당시 맥락의 의미",
-        "prompt": "바벨론의 압제와 우상 숭배의 유혹 속에 있던 이스라엘 백성에게, 동방에서 독수리(고레스)를 부르시겠다는 11절 말씀은 어떤 의미였을까요?",
-        "verseHint": "11절",
-        "leaderNudge": "바벨론의 강력한 힘 앞에서 두려워하던 백성에게 하나님이 역사를 움직이신다는 사실이 어떤 위로가 되었을지 생각해 보세요.",
+        "prompt": "포로 생활 중이던 이스라엘 백성에게 4절의 '우리의 구속자'라는 선포는 어떤 의미로 다가왔을까요?",
+        "verseHint": "4절, 13-15절",
+        "leaderNudge": "강대한 바벨론의 멸망이 예고되는 가운데, 이스라엘이 누구의 손에 붙들려 있음을 깨닫게 되는지 생각해 보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "바벨론의 신들이 세상을 지배하는 것처럼 보였지만, 실제로는 하나님이 이방 왕까지도 도구로 부르셔서 이스라엘을 해방하시는 역사의 진정한 주인이심을 보여주어 소망을 갖게 했습니다.",
-          "gospel": "세상의 권세가 아무리 커 보여도 역사의 방향키를 쥐고 계신 분은 오직 우리 아버지 하나님이십니다."
+          "summary": "비록 지금은 바벨론의 무거운 멍에 아래 있지만, 천지를 다스리시는 만군의 여호와가 여전히 자신들의 구속자이심을 확인하며 큰 위로와 소망을 얻었을 것입니다.",
+          "gospel": "고난의 한복판에서도 하나님의 백성은 자신의 힘으로가 아니라 구속자 되신 주님의 신실하심으로 살아갑니다."
         }
       },
       {
         "id": "interpret-2",
         "type": "reflection",
         "badge": "성찰 · 말씀 앞의 내 모습",
-        "prompt": "12절의 '마음이 완악하여 의에서 멀리 떠난' 모습처럼, 고난 중에 하나님을 기다리지 못하고 내가 의지하며 어깨에 메고 다니는 오늘날의 우상은 무엇인가요?",
-        "verseHint": "6-7, 12절",
-        "leaderNudge": "내 시간과 물질을 쏟아부으며 나를 지켜줄 것이라 기대하지만, 정작 위기 때 나를 구원하지 못하는 것이 무엇인지 돌아보세요.",
+        "prompt": "바벨론처럼 '나를 보는 자가 없다'며 내 지혜와 경험을 의지하고(10절) 하나님 없이도 괜찮다고 여기는 내 삶의 영역은 어디인가요?",
+        "verseHint": "10절",
+        "leaderNudge": "직장, 재정, 관계 등 내가 주님의 도우심보다 내 계산과 통제를 더 신뢰하는 부분을 정직하게 돌아보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "불안할 때마다 하나님께 기도하기보다 통장 잔고나 사람들의 인정, 나의 계획과 통제력을 더 의지하며 그것들을 지켜내느라 애쓰는 모습이 있습니다.",
-          "gospel": "내가 붙들고 있는 세상의 안전망은 결국 나를 지치게 만드는 무거운 짐일 뿐임을 인정합니다."
+          "summary": "겉으로는 하나님을 믿는다면서도 실제로는 내 통장 잔고나 인맥, 경험을 더 의지하며 살아가는 연약한 모습을 발견합니다.",
+          "gospel": "내 지혜가 나를 유혹하여 하나님을 떠나게 할 때, 주님은 말씀으로 우리의 헛된 의지를 깨뜨리십니다."
         }
       },
       {
         "id": "christ-1",
         "type": "christ",
         "badge": "그리스도의 발견",
-        "crossRef": "로마서 3:21–22",
-        "prompt": "12~13절에서 의에서 멀리 떠난 우리에게 하나님이 친히 의와 구원을 가까이 가져오신다는 약속이, 예수 그리스도의 복음 안에서 어떻게 성취되었나요?",
-        "verseHint": "12-13절",
-        "leaderNudge": "우리가 의로워져서 하나님께 가는 것이 아니라, 하나님이 예수님을 통해 주시는 의를 살펴보세요.",
+        "prompt": "스스로를 구원할 자가 없는 절망 속에서(15절), 연결 말씀 속 예수님은 우리를 위해 어떻게 참된 구속자가 되어 주셨나요?",
+        "verseHint": "4절, 15절",
+        "leaderNudge": "바벨론을 도울 자가 하나도 없던 15절의 결말과, 연결 말씀이 증언하는 예수님의 피 흘리심을 연결해 보세요.",
         "placeholder": "",
+        "crossRef": "에베소서 1:7",
         "sampleAnswer": {
-          "summary": "죄로 인해 의에서 멀리 떠난 우리가 스스로 구원을 이룰 수 없기에, 하나님은 예수 그리스도를 믿는 모든 자에게 값없이 의롭다 하심을 주시는 구원을 이루셨습니다.",
-          "gospel": "우리가 주님께 다가가기 전에 주님께서 먼저 십자가의 의를 우리에게 가까이 가져오셔서 우리를 구원해 주셨습니다.",
-          "keyword": "하나님의 의(디카이오쉬네) — 인간의 공로가 아니라 예수 그리스도의 십자가를 통해 선물로 주어지는 의로움"
+          "summary": "세상의 어떤 것도 우리를 죄와 심판에서 구원할 수 없지만, 예수님은 십자가에서 자신의 피를 흘리심으로 우리를 죄에서 속량(구속)하시는 영원한 구속자가 되어 주셨습니다.",
+          "gospel": "우리가 스스로를 구원할 수 없기에 예수님이 친히 값을 치르시고 우리를 자유케 하셨습니다.",
+          "keyword": "속량(아폴뤼트로시스) — 죄의 노예 된 우리를 예수님의 피 값으로 사서 자유롭게 하심"
         },
-        "crossRefEn": "Romans 3:21-22",
-        "crossRefText": "이제는 율법 외에 하나님의 한 의가 나타났으니 율법과 선지자들에게 증거를 받은 것이라 곧 예수 그리스도를 믿음으로 말미암아 모든 믿는 자에게 미치는 하나님의 의니 차별이 없느니라",
-        "crossRefTextEn": "But now, apart from the law, the righteousness of God has been revealed, as attested by the Law and the Prophets. And this righteousness from God comes through faith in Jesus Christ to all who believe. There is no distinction,",
-        "crossRefTextFbv": "But now God's character of goodness and right has been demonstrated. It has nothing to do with law-keeping, even though it was spoken of by the law and the prophets. This character of God that is good and right comes to everyone who trusts in Jesus Christ, those who place their confidence in him. It doesn't matter who we are:"
+        "crossRefEn": "Ephesians 1:7",
+        "crossRefText": "우리가 그리스도 안에서 그의 은혜의 풍성함을 따라 그의 피로 말미암아 구속 곧 죄 사함을 받았으니",
+        "crossRefTextEn": "In Him we have redemption through His blood, the forgiveness of our trespasses, according to the riches of His grace",
+        "crossRefTextFbv": "Through him we gain salvation through his blood, the forgiveness of our sins as a result of his priceless grace"
       }
     ],
     "advanced": [
@@ -262,124 +274,124 @@
         "id": "adv-0",
         "type": "outline",
         "badge": "구조 · 문단 나누기",
-        "prompt": "이사야 46장을 아래의 흐름에 따라 세 문단으로 나누어 보고, 각 문단에 나만의 핵심 소제목을 붙여 보세요.",
-        "verseHint": "1-13절",
-        "leaderNudge": "대상(우상 vs 하나님)과 하나님이 백성을 부르시는 호칭의 변화를 중심으로 흐름을 파악해 보세요.",
+        "prompt": "본문을 크게 3개의 흐름으로 나누어 보았습니다. 각 문단의 핵심 내용을 한 줄 소제목으로 정리해 보세요.",
+        "verseHint": "1–15절",
+        "leaderNudge": "각 문단에서 바벨론의 처지가 어떻게 변하고, 어떤 죄와 심판이 강조되는지 살펴보며 제목을 붙여보세요.",
         "placeholder": "",
         "sections": [
           {
-            "range": "1–4절",
-            "guide": "짐이 된 우상과 품으시는 주님"
+            "range": "1–5절",
+            "guide": "보좌에서 티끌로 추락함"
           },
           {
-            "range": "5–11절",
-            "guide": "비교 불가한 유일하신 하나님"
+            "range": "6–11절",
+            "guide": "교만의 죄와 갑작스런 파멸"
           },
           {
-            "range": "12–13절",
-            "guide": "가까이 다가온 하나님의 구원"
+            "range": "12–15절",
+            "guide": "헛된 의지들의 무능함"
           }
         ],
         "sampleAnswer": {
-          "summary": "1–4절: 짐이 된 바벨론의 우상과 평생 안으시는 하나님 / 5–11절: 무력한 우상과 대비되는 역사의 주관자 하나님 / 12–13절: 완악한 자들에게 가까이 임하는 하나님의 의와 구원.",
-          "gospel": "본문은 인간의 헛된 우상 숭배를 폭로하고, 역사를 주관하시는 하나님이 친히 구원을 이루실 것을 선포하며 복음으로 이어집니다."
+          "summary": "1-5절: 처녀 딸 바벨론의 수치와 추락 / 6-11절: 긍휼 없는 교만과 홀연히 임할 재앙 / 12-15절: 사술과 점성술의 무력함과 구원할 자 없음",
+          "gospel": "세상 제국의 영광은 반드시 저물지만, 오직 만군의 여호와만이 영원한 구속자이십니다."
         }
       },
       {
         "id": "adv-1",
         "type": "structure",
         "badge": "관찰 · 흐름과 구조",
-        "prompt": "3절('나를 들을찌어다'), 8절('기억하고 다시 생각하라'), 12절('나를 들으라')에서 하나님이 백성을 부르시는 호칭이 어떻게 변해가나요?",
-        "verseHint": "3, 8, 12절",
-        "leaderNudge": "백성을 부르시는 세 가지 표현을 순서대로 나란히 적어 비교해 보세요.",
+        "prompt": "1–3절에서 바벨론의 신분과 모습이 어떻게 급격히 변화하고 있나요?",
+        "verseHint": "1-3절",
+        "leaderNudge": "'곱고 아리땁다'던 칭호가 맷돌질과 수치를 당하는 모습으로 어떻게 대조되는지 관찰해 보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "3절에서는 '이스라엘 집의 남은 자'로 부르시다가, 8절에서는 '패역한 자들', 12절에서는 '마음이 완악하여 의에서 멀리 떠난 너희'라고 부르십니다.",
-          "gospel": "하나님은 백성의 연약함과 완악함을 정확히 아시면서도 끝까지 포기하지 않고 그들을 향해 말씀하십니다."
+          "summary": "보좌에 앉아 곱고 아리땁다 칭함 받던 여왕이 티끌과 땅에 앉아 맷돌을 갈고 면박을 벗으며 수치가 드러나는 종의 신분으로 전락합니다.",
+          "gospel": "하나님이 낮추시면 세상의 어떤 권세도 하루아침에 가장 낮은 자리로 떨어질 수밖에 없습니다."
         }
       },
       {
         "id": "adv-2",
         "type": "fact",
         "badge": "관찰 · 본문이 말하는 것",
-        "prompt": "4절에서 하나님은 '내가 지었은즉'이라고 말씀하신 뒤, 연이어 어떤 세 가지 행동을 약속하시나요?",
-        "verseHint": "4절",
-        "leaderNudge": "4절 마지막 문장에 나오는 세 개의 동사를 정확히 찾아보세요.",
+        "prompt": "12–14절에서 바벨론이 젊어서부터 힘쓰고 의지했던 대상들은 무엇이며, 그들은 어떤 결말을 맞나요?",
+        "verseHint": "12-14절",
+        "leaderNudge": "바벨론이 위기 속에서 불러 모은 자들의 목록과 14절의 '불' 비유를 자세히 읽어보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "하나님은 친히 지으신 백성을 '안을 것이요, 품을 것이요, 구하여 내리라'고 세 가지로 약속하십니다.",
-          "gospel": "창조주 하나님은 우리를 만드시고 방치하지 않으시며, 구원의 날까지 책임지고 안아 주시는 분입니다."
+          "summary": "진언과 사술, 하늘을 살피는 자와 별을 보는 자, 월삭에 예고하는 자들을 의지했으나, 그들은 모두 불에 타는 초개 같아서 스스로도 구원하지 못합니다.",
+          "gospel": "하나님 외에 우리가 안전을 기대하며 쌓아 올린 모든 우상은 환난의 날에 아무런 힘도 쓰지 못합니다."
         }
       },
       {
         "id": "adv-3",
         "type": "interpretation",
         "badge": "해석 · 당시 맥락의 의미",
-        "prompt": "8절에서 하나님이 패역한 자들에게 '이 일을 기억하고 장부가 되라(담대하라)'고 명령하시는 이유는 무엇일까요?",
-        "verseHint": "8-10절",
-        "leaderNudge": "9~10절에 나오는 하나님의 속성과 연결하여, 무엇을 기억할 때 두려움을 이길 수 있는지 생각해 보세요.",
+        "prompt": "6절에서 하나님은 '내가 내 백성을 노함으로 네 손에 붙였다'고 하시면서 왜 바벨론을 심판하시나요?",
+        "verseHint": "6-7절",
+        "leaderNudge": "하나님의 도구로 쓰임 받은 바벨론이 하나님의 뜻을 넘어 어떤 태도를 취했는지 살펴보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "눈앞의 바벨론 제국과 우상들의 위세에 주눅 들지 말고, 옛적부터 역사를 주관하시고 말씀하신 것을 반드시 이루시는 유일하신 하나님을 기억함으로써 믿음의 용기를 내라는 뜻입니다.",
-          "gospel": "세상의 거짓된 힘 앞에서 흔들리지 않을 수 있는 유일한 근거는 변치 않으시는 하나님의 신실하심입니다."
+          "summary": "하나님이 징계의 도구로 잠시 사용하신 것을 바벨론은 자신의 능력으로 착각했고, 긍휼 없이 과도하게 학대하며 자신이 영원한 주인이 된 것처럼 교만했기 때문입니다.",
+          "gospel": "하나님의 주권을 인정하지 않고 주어진 권한을 남용하는 교만은 반드시 하나님의 심판을 부릅니다."
         }
       },
       {
         "id": "adv-4",
         "type": "interpretation",
         "badge": "심화 해석 · 본문의 핵심",
-        "prompt": "12절의 백성은 '의에서 멀리 떠난' 상태인데, 13절에서 하나님은 어떻게 '나의 의를 가깝게 할 것'이라고 말씀하실 수 있나요?",
-        "verseHint": "12-13절",
-        "leaderNudge": "구원의 주도권이 사람에게 있는지, 아니면 하나님께 있는지에 초점을 맞추어 보세요.",
+        "prompt": "10절의 '네 지혜와 네 지식이 너를 유혹하였음이니라'는 말씀은 인간의 지혜가 어떤 순간에 독이 됨을 보여주나요?",
+        "verseHint": "10절",
+        "leaderNudge": "지혜와 지식이 바벨론을 어떤 잘못된 자기 확신으로 이끌었는지 10절 하반절과 연결해 보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "구원은 백성이 스스로 의를 쌓아 하나님께 다가감으로 얻는 것이 아니라, 하나님께서 당신의 영광을 위하여 지체하지 않고 친히 의와 구원을 베푸시는 전적인 은혜이기 때문입니다.",
-          "gospel": "우리의 완악함보다 크신 하나님의 은혜가 구원의 거리를 단숨에 좁히고 우리를 살리십니다."
+          "summary": "하나님을 경외함에서 떠난 지혜와 지식은 인간으로 하여금 '나뿐이라'며 스스로를 신의 자리에 올려놓게 만들고 결국 파멸로 이끄는 유혹이 됩니다.",
+          "gospel": "참된 지혜는 내 능력을 자랑하는 것이 아니라 창조주 앞에서 나의 한계를 인정하는 것입니다."
         }
       },
       {
         "id": "adv-5",
         "type": "reflection",
         "badge": "성찰 · 우리의 한계와 우상",
-        "prompt": "하나님이 나를 안고 품으시겠다고 약속하심에도 불구하고, 내가 여전히 내 힘으로 삶을 통제하려 들며 우상을 만드는 마음의 불신은 무엇인가요?",
-        "verseHint": "4-7절",
-        "leaderNudge": "하나님의 때와 방법을 기다리지 못하고 내 손에 잡히는 확실한 것을 만들고 싶어 하는 내면의 두려움을 들여다보세요.",
+        "prompt": "내가 평안히 지내며(8절) '이 정도면 안전하다'고 믿고 있는 나만의 '바벨론(우상)'은 무엇이며, 그것이 무너질 때 나는 누구를 찾게 될까요?",
+        "verseHint": "8절, 15절",
+        "leaderNudge": "내 삶의 안정을 보장해 준다고 믿는 물질, 건강, 평판 등이 흔들릴 때 내 마음이 어디로 향하는지 돌아보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "하나님의 선하신 계획을 온전히 신뢰하지 못해, 내 손으로 미래를 보장받으려 재물이나 지위, 사람의 인정을 우상 삼아 애쓰며 살아가는 불신이 있습니다.",
-          "gospel": "내 힘으로 안전을 확보하려는 시도 자체가 하나님을 신뢰하지 못하는 죄의 모습임을 고백합니다."
+          "summary": "안정적인 직장이나 건강, 내가 쌓아온 성취가 영원할 것처럼 안주할 때가 많지만, 그것들이 흔들릴 때 비로소 오직 주님만이 나의 반석이심을 깨닫습니다.",
+          "gospel": "우상이 무너지는 아픔은 오히려 참된 구속자이신 하나님께로 돌아가게 하시는 은혜의 통로가 됩니다."
         }
       },
       {
         "id": "adv-6",
         "type": "christ",
         "badge": "그리스도의 발견",
-        "crossRef": "에베소서 1:11",
-        "prompt": "종말을 처음부터 고하시고 당신의 모든 기뻐하는 뜻을 이루시는 하나님의 모략(10절)이, 예수 그리스도 안에서 온 우주와 우리를 구원하시는 하나님 나라의 계획으로 어떻게 완성되나요?",
-        "verseHint": "10, 13절",
-        "leaderNudge": "예수 그리스도 안에서 모든 것을 뜻대로 일하시는 하나님의 구속사적 계획을 연결해 보세요.",
+        "prompt": "'나뿐이라'며 스스로를 높인 바벨론은 무너지지만(8절), 연결 말씀 속 예수 그리스도는 어떻게 온 세상의 참된 왕으로 높임을 받으시나요?",
+        "verseHint": "8절, 15절",
+        "leaderNudge": "스스로를 높이다 낮아진 바벨론과, 스스로를 낮추심으로 하나님께 높임을 받으신 예수님의 대조를 묵상해 보세요.",
         "placeholder": "",
+        "crossRef": "빌립보서 2:9–11",
         "sampleAnswer": {
-          "summary": "이사야가 예언한 하나님의 모략과 시온의 구원은, 만물을 그분의 뜻대로 일하시는 하나님께서 예수 그리스도를 통해 우리를 기업으로 삼으시고 구원을 완성하심으로 성취되었습니다.",
-          "gospel": "하나님은 창세 전부터 계획하신 구원을 예수 그리스도 안에서 완벽하게 이루셨으며, 우리는 그 영광스러운 하나님 나라의 백성으로 안전하게 품어졌습니다.",
-          "keyword": "하나님의 경륜과 뜻(불레) — 역사의 시작부터 새 창조까지 예수 그리스도 안에서 반드시 성취되는 하나님의 주권적 구원 계획"
+          "summary": "바벨론은 스스로를 높이다 티끌로 추락했지만, 예수님은 십자가까지 스스로를 낮추심으로 하나님께 지극히 높임을 받으셨고 모든 무릎이 그 이름 앞에 꿇는 영원한 주가 되셨습니다.",
+          "gospel": "세상의 모든 나라와 우상은 사라지지만, 겸손히 우리를 구원하신 예수 그리스도의 나라만이 영원히 서게 됩니다.",
+          "keyword": "만유의 주(퀴리오스) — 모든 피조물이 경배하며 순복하는 영원한 왕권"
         },
-        "crossRefEn": "Ephesians 1:11",
-        "crossRefText": "모든 일을 그 마음의 원대로 역사하시는 자의 뜻을 따라 우리가 예정을 입어 그 안에서 기업이 되었으니",
-        "crossRefTextEn": "In Him we were also chosen as God’s own, having been predestined according to the plan of Him who works out everything by the counsel of His will,",
-        "crossRefTextFbv": "In him—we were chosen beforehand, according to the plan of the one who is working everything out according to his will,"
+        "crossRefEn": "Philippians 2:9-11",
+        "crossRefText": "이러므로 하나님이 그를 지극히 높여 모든 이름 위에 뛰어난 이름을 주사 하늘에 있는 자들과 땅에 있는 자들과 땅 아래 있는 자들로 모든 무릎을 예수의 이름에 꿇게 하시고 모든 입으로 예수 그리스도를 주라 시인하여 하나님 아버지께 영광을 돌리게 하셨느니라",
+        "crossRefTextEn": "Therefore God exalted Him to the highest place and gave Him the name above all names, that at the name of Jesus every knee should bow, in heaven and on earth and under the earth, and every tongue confess that Jesus Christ is Lord, to the glory of God the Father.",
+        "crossRefTextFbv": "That's why God placed him in the position of greatest honor and power, and gave him the most prestigious name— so that in the name of Jesus everyone should bow in respect, whether in heaven or on earth or under the earth, and all will declare that Jesus Christ is Lord, to the glory of God the Father."
       }
     ]
   },
   "application": {
-    "heartQuestion": "오늘 나는 하나님께 나를 맡기고 안기기보다, 내 힘으로 떠메고 다니며 불안해하는 '내 안의 우상'은 무엇인가요?",
-    "yieldPrompt": "내 손으로 통제하고 해결하려던 무거운 짐 중, 오늘 태에서부터 노년까지 품으시는 주님께 온전히 내어드릴 한 가지는 무엇인가요?",
-    "actionPrompt": "오늘 그 헛된 의지를 내려놓고, 나를 안으시는 주님을 신뢰하며 옮길 구체적인 한 걸음은 무엇인가요?",
-    "gracePrompt": "오늘 말씀과 그리스도의 발견을 통해 만난 하나님, 예수님은 나에게 어떤 분이신가요?",
-    "defaultVerseRef": "이사야 46:4",
-    "defaultVerseText": "너희가 노년에 이르기까지 내가 그리하겠고 백발이 되기까지 내가 너희를 품을 것이라 내가 지었은즉 안을 것이요 품을 것이요 구하여 내리라",
-    "defaultVerseTextEn": "Even to your old age, I will be the same, and I will bear you up when you turn gray. I have made you, and I will carry you; I will sustain you and deliver you.",
-    "defaultVerseTextFbv": "Even when you're old, I will still be your God; even when your hair turns white, I will still support you. I made you, I will carry you, I will support you, and I will save you.",
+    "heartQuestion": "오늘 나는 하나님 없이도 내 지혜와 경험으로 충분히 잘 살 수 있다고 착각하며 '나뿐이라'고 속삭이는 영역이 있나요?",
+    "yieldPrompt": "내 힘으로 통제하고 지키려다 지쳐버린 염려와 계획을 오늘 참된 구속자 되신 주님께 내어드린다면 무엇인가요?",
+    "actionPrompt": "오늘 헛된 의지를 내려놓고, 주님을 신뢰하며 옮길 아주 구체적인 한 걸음은 무엇인가요?",
+    "gracePrompt": "오늘 말씀을 통해 만난 하나님·예수님은 나에게 어떤 분으로 다가오셨나요?",
+    "defaultVerseRef": "이사야 47:4",
+    "defaultVerseText": "(우리의 구속자는 그 이름이 만군의 여호와 이스라엘의 거룩한 자시니라)",
+    "defaultVerseTextEn": "Our Redeemer—the LORD of Hosts is His name—is the Holy One of Israel.",
+    "defaultVerseTextFbv": "Our Redeemer—his name is the Lord Almighty—is the Holy One of Israel.",
     "areas": [
       "내 마음",
       "가정",
@@ -389,26 +401,26 @@
     "suggestions": [
       {
         "area": "내 마음",
-        "when": "불안감이 밀려와 내 힘으로 무언가를 해결하려 들 때",
-        "action": "잠시 멈추고 이사야 46장 4절을 소리 내어 읽으며 주님께 두 손을 펴고 맡기기"
+        "when": "불안이나 교만이 올라올 때",
+        "action": "잠시 멈추고 '오직 주님만이 나의 구속자이십니다'라고 3번 고백하기"
       },
       {
         "area": "가정",
-        "when": "가족의 미래나 자녀 문제로 과도하게 염려될 때",
-        "action": "가족들을 내 뜻대로 통제하려는 말을 멈추고 주님의 품에 맡기는 축복 기도하기"
+        "when": "저녁 식사 후 가족과 대화할 때",
+        "action": "가족의 연약함을 지적하기보다 따뜻한 격려와 긍휼의 말 건네기"
       },
       {
         "area": "직장·일터",
-        "when": "업무 성과나 사람들의 평가에 마음이 무거워질 때",
-        "action": "사람의 인정이라는 우상을 내려놓고 하나님 앞에서 정직하고 성실하게 일하기"
+        "when": "중요한 업무나 결정을 앞두고",
+        "action": "내 경험만 의지하지 않고 주님의 지혜를 구하는 1분 기도 먼저 드리기"
       },
       {
         "area": "교회·이웃",
-        "when": "인생의 무거운 짐을 지고 지쳐 있는 지체를 만날 때",
-        "action": "조급한 조언 대신 따뜻한 말로 위로하며 함께 짐을 져주는 기도 시간 갖기"
+        "when": "주변의 힘든 지체가 보일 때",
+        "action": "무거운 짐을 진 이웃에게 작은 안부 문자나 따뜻한 커피 한 잔 건네기"
       }
     ],
-    "obstaclePrompt": "주님께 맡기기보다 내가 직접 짊어지고 해결하려 들게 만드는 나의 오랜 습관이나 두려움은 무엇인가요?",
-    "prayBackTemplate": "주님, \"{verse}\" 말씀처럼 나를 평생 안고 품으시는 주님을 신뢰하며, 오늘 주신 다짐({action}) 따라 믿음으로 걸어가게 하소서. 예수님의 이름으로 기도합니다. 아멘!"
+    "obstaclePrompt": "주님보다 내 생각과 세상의 안전장치를 더 신뢰하게 만드는 내 마음의 습관은 무엇인가요?",
+    "prayBackTemplate": "주님, \"{verse}\" 말씀처럼 세상의 헛된 의지를 내려놓고, 오늘 주신 다짐({action}) 따라 겸손히 걸어가게 하소서. 예수님의 이름으로 기도합니다. 아멘!"
   }
 }
