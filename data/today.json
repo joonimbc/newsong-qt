@@ -1,108 +1,114 @@
 {
-  "date": "2026-12-09",
-  "dayLabel": "2026년 12월 9일 수요일",
-  "shortLabel": "12/9 (수)",
-  "reference": "이사야 48:1–11",
-  "englishReference": "Isaiah 48:1-11",
-  "title": "고난의 풀무에서 택하신 이유",
-  "englishTitle": "Chosen in the Furnace of Affliction",
+  "date": "2026-12-10",
+  "dayLabel": "2026년 12월 10일 목요일",
+  "shortLabel": "12/10 (목)",
+  "reference": "이사야 48:12–22",
+  "englishReference": "Isaiah 48:12-22",
+  "title": "강 같은 평강으로 부르시는 주님",
+  "englishTitle": "Called into River-Like Peace",
   "translation": "개역한글판 (저작권 만료 공개본)",
   "englishTranslation": "BSB (Berean Standard Bible, Public Domain)",
   "easyEnglishTranslation": "FBV (Free Bible Version, CC BY-SA 4.0)",
   "officialDailyBibleUrl": "https://sum.su.or.kr:8888/bible/today",
   "reminders": {
-    "morningTitle": "이사야 48:1–11 · 고난의 풀무",
-    "morningBody": "완악한 우리를 멸하지 않으시고 연단하여 붙드시는 주님의 은혜로 오늘을 시작해요.",
-    "eveningTitle": "하루를 마치기 전 · 이사야 48:10",
-    "eveningBody": "오늘 힘든 시간을 지나셨나요? 고난 속에서도 우리를 놓지 않으시는 주님의 음성을 들어보세요."
+    "morningTitle": "이사야 48:12–22 · 강 같은 평강",
+    "morningBody": "처음이요 마지막이신 주님이 오늘도 우리의 유익을 위해 바른 길로 인도하십니다.",
+    "eveningTitle": "하루를 마치기 전 · 이사야 48:17–18",
+    "eveningBody": "분주한 하루 끝에 주님의 세미한 음성에 귀 기울이며 참된 평강을 누려보세요."
   },
   "story": {
-    "narrative": "이스라엘 백성은 겉으로는 거룩한 성 백성이라 불리며 하나님을 의지한다고 말했지만, 속마음은 성실하지 못하고 목이 곧았습니다. 하나님은 그들이 우상에게 공을 돌리지 못하도록 옛적부터 미리 앞일을 알리셨고, 이제는 전혀 새로운 일을 행하시겠다고 말씀하십니다. 비록 그들이 태어날 때부터 패역했으나, 하나님은 당신의 이름과 영광을 위하여 진노를 참으시고 그들을 멸절하지 않으셨습니다. 오히려 고난의 풀무 속에서 그들을 연단하시고 택하셨다고 선언하십니다.",
-    "takeaway": "우리의 연약함에도 불구하고, 하나님은 당신의 신실한 이름을 걸고 우리를 끝까지 붙드십니다.",
-    "prayer": "주님, 겉으로는 주님을 부르면서도 마음은 완악했던 제 모습을 고백합니다. 그럼에도 저를 버리지 않으시고 은혜로 연단해 주셔서 감사합니다. 예수님의 이름으로 기도합니다. 아멘!"
+    "narrative": "포로 생활을 앞둔 이스라엘 백성은 여전히 고집을 부리며 하나님의 말씀을 듣지 않았습니다. 하지만 처음이요 마지막이신 하나님은 그들을 포기하지 않으시고, 바벨론에서 건져내실 구원의 계획을 친히 들려주십니다. 주님은 우리가 잘되기를 바라며 마땅히 행할 길로 인도하시는 분이십니다. 주님의 말씀에 귀를 기울일 때, 사막에서도 바위를 쪼개어 물을 주신 것처럼 강 같은 평강이 우리 삶에 흐르게 됩니다.",
+    "takeaway": "주님의 말씀에 귀 기울일 때 강 같은 평강이 임합니다.",
+    "prayer": "우리를 유익하도록 가르치시는 주님, 내 고집을 내려놓고 주님의 음성에 귀 기울이게 하소서. 사막 같은 현실 속에서도 주님이 주시는 참된 평강을 누리게 하옵소서. 예수님의 이름으로 기도합니다. 아멘!"
   },
-  "openingPrayer": "신실하신 하나님, 겉모습뿐인 신앙이 아니라 진실한 마음으로 주님의 음성을 듣게 하소서. 예수님의 이름으로 기도합니다. 아멘!",
-  "icebreaker": "겉으로는 괜찮은 척했지만, 속으로는 고집을 부리거나 마음이 굳어졌던 적이 있나요?",
+  "openingPrayer": "처음이요 마지막이신 하나님, 오늘 말씀을 통해 우리를 유익한 길로 인도하시는 주님의 음성을 듣기 원합니다. 닫혀 있던 마음의 귀를 여시고 참된 평강으로 채워주소서. 아멘.",
+  "icebreaker": "누군가의 조언을 듣지 않고 내 고집대로 했다가 후회했던 경험이 있다면 나누어 볼까요?",
   "context": {
     "redemptiveStage": "심판과 회복의 예언",
-    "genreTip": "하나님이 백성을 책망하시면서도 끝내 품으시는 예언서의 어조를 따라가 보세요.",
-    "author": "이사야 선지자가 바벨론 포로기 이후의 회복을 내다보며 전한 말씀",
-    "summary": "하나님은 이스라엘 백성이 겉으로만 여호와의 이름을 부르고 실제로는 완악하며 우상을 의지했음을 지적하십니다. 그럼에도 당신의 이름을 위하여 진노를 참으시고, 고난의 풀무에서 그들을 연단하여 새 일을 행하실 것을 선포하십니다.",
+    "genreTip": "하나님의 탄식과 구원의 약속이 교차하는 예언시로, 화자의 어조 변화에 주목해 읽어보세요.",
+    "author": "선지자 이사야가 남유다 백성에게 전한 말씀",
+    "summary": "바벨론 포로라는 심판을 앞둔 완고한 이스라엘 백성에게, 하나님은 자신이 창조주이자 구속자임을 밝히시며 바벨론에서의 해방과 참된 평강의 길로 초대하십니다.",
     "glossary": [
       {
-        "term": "만군의 여호와",
-        "meaning": "하늘과 땅의 모든 군대를 다스리시는 전능하신 하나님"
+        "term": "갈대아인",
+        "meaning": "고대 바벨론 제국을 세우고 다스리던 민족을 가리킵니다."
       },
       {
-        "term": "은비한 일",
-        "meaning": "사람이 미리 알지 못하도록 감추어 두셨던 새롭고 놀라운 계획"
+        "term": "구속자",
+        "meaning": "값을 치르고 종이나 포로 된 사람을 사서 자유롭게 해주는 분을 뜻합니다."
       },
       {
-        "term": "풀무",
-        "meaning": "쇠나 은을 녹여 불순물을 제거하기 위해 불을 피우는 화로"
+        "term": "선파하다",
+        "meaning": "기쁜 소식을 널리 알리고 선포한다는 뜻입니다."
       }
     ]
   },
   "verses": [
     {
-      "num": "1–2",
-      "text": "야곱 집이여 이스라엘의 이름으로 일컬음을 받으며 유다의 근원에서 나왔으며 거룩한 성 백성이라 칭하며 그 이름이 만군의 여호와이신 이스라엘의 하나님을 의지하면서 성실치 아니하고 의로움이 없이 여호와의 이름으로 맹세하며 이스라엘의 하나님을 부르는 너희는 이를 들을지어다",
-      "en": "“Listen to this, O house of Jacob, you who are called by the name of Israel, who have descended from the line of Judah, who swear by the name of the LORD, who invoke the God of Israel—but not in truth or righteousness— who indeed call yourselves after the holy city and lean on the God of Israel; the LORD of Hosts is His name.",
-      "fbv": "Listen to this, descendants of Jacob, called by the name of Israel, and who come from the lineage of Judah. Listen, you people who swear by the name of the Lord, or who invoke the God of Israel, but not truly or sincerely. You say you're from the “Holy City,” and claim you're trusting in the God of Israel, whose name is the Lord Almighty."
+      "num": 12,
+      "text": "야곱아 나의 부른 이스라엘아 나를 들으라 나는 그니 나는 처음이요 또 마지막이라",
+      "en": "Listen to Me, O Jacob, and Israel, whom I have called: I am He; I am the first, and I am the last.",
+      "fbv": "Listen to me, Jacob, and Israel, the one I called. Only I am God. I am the first, and I am the last."
     },
     {
-      "num": 3,
-      "text": "여호와께서 가라사대 내가 옛적에 장래사를 고하였고 내 입에서 내어 보였고 내가 홀연히 그 일을 행하여 이루었느니라",
-      "en": "I foretold the former things long ago; they came out of My mouth and I proclaimed them. Suddenly I acted, and they came to pass.",
-      "fbv": "I predicted long ago what was going to happen—I said it and let people know. Then suddenly I decided to act, and it all came true."
+      "num": 13,
+      "text": "과연 내 손이 땅의 기초를 정하였고 내 오른손이 하늘을 폈나니 내가 부르면 천지가 일제히 서느니라",
+      "en": "Surely My own hand founded the earth, and My right hand spread out the heavens; when I summon them, they stand up together.",
+      "fbv": "I laid the foundations of the earth with my own hands; I personally spread out the heavens. When I call the stars, they all take their positions."
     },
     {
-      "num": 4,
-      "text": "내가 알거니와 너는 완악하며 네 목의 힘줄은 무쇠요 네 이마는 놋이라",
-      "en": "For I knew that you are stubborn; your neck is iron and your forehead is bronze.",
-      "fbv": "I know how stubborn you are, with necks as unbending as iron and foreheads as hard as bronze."
+      "num": 14,
+      "text": "너희는 다 모여 들으라 나 여호와의 사랑하는 자가 나의 뜻을 바벨론에 행하리니 그의 팔이 갈대아인에게 임할 것이라 그들 중에 누가 이 일을 예언하였느뇨",
+      "en": "Come together, all of you, and listen: Which of the idols has foretold these things? The LORD’s chosen ally will carry out His desire against Babylon, and His arm will be against the Chaldeans.",
+      "fbv": "Everyone gather round and listen. Which of your “gods” told you anything like this? The one the Lord loves will carry out the Lord's wishes against Babylon—he will attack the Babylonians."
     },
     {
-      "num": 5,
-      "text": "그러므로 내가 이 일을 옛적부터 네게 고하였고 성사하기 전에 그것을 네게 보였느니라 그렇지 않았더면 네 말이 내 신의 행한바요 내 새긴 신상과 부어만든 신상의 명한바라 하였으리라",
-      "en": "Therefore I declared it to you long ago; I announced it before it came to pass, so that you could not claim, ‘My idol has done this; my carved image and molten god has ordained it.’",
-      "fbv": "I predicted these things to you long ago, before they happened. I explained them to you so that you couldn't say “My idol did this,” or “My image and my metal god ordered this to happen.”"
+      "num": 15,
+      "text": "나 곧 내가 말하였고 또 내가 그를 부르며 그를 인도하였나니 그 길이 형통하리라",
+      "en": "I, even I, have spoken; yes, I have called him. I have brought him, and he will succeed in his mission.",
+      "fbv": "I myself have spoken. I have called him to do this, and he will be successful in what he does."
     },
     {
-      "num": 6,
-      "text": "네가 이미 들었으니 이것을 다 보라 너희가 선전치 아니하겠느뇨 이제부터 내가 새 일 곧 네가 알지 못하던 은비한 일을 네게 보이노니",
-      "en": "You have heard these things; look at them all. Will you not acknowledge them? From now on I will tell you of new things, hidden things unknown to you.",
-      "fbv": "You've heard all I predicted, and seen it happen. Won't you admit it? Now I'm going to tell you new things, secrets you don't know anything about."
+      "num": 16,
+      "text": "너희는 내게 가까이 나아와 이 말을 들으라 내가 처음부터 그것을 비밀히 말하지 아니하였나니 그 말이 있을 때부터 내가 거기 있었노라 하셨느니라 이제는 주 여호와께서 나와 그 신을 보내셨느니라",
+      "en": "Come near to Me and listen to this: From the beginning I have not spoken in secret; from the time it happened, I was there.” And now the Lord GOD has sent me, accompanied by His Spirit.",
+      "fbv": "Come close to me, and listen to this. From the very beginning I haven't spoken in secret; I am always there right when it happens. Now the Lord God and his Spirit has sent me to tell you this:"
     },
     {
-      "num": 7,
-      "text": "이 일들은 이제 창조된 것이요 옛적 것이 아니라 오늘 이전에는 네가 듣지 못하였느니라 그렇지 않았더면 네가 말하기를 내가 이미 알았노라 하였으리라",
-      "en": "They are created now, and not long ago; you have not heard of them before today. So you cannot claim, ‘I already knew them!’",
-      "fbv": "These are brand-new, not something from the past. Before today you won't have heard anything about them, so you can't say, “Oh yes, I know about that.”"
+      "num": 17,
+      "text": "너희의 구속자시요 이스라엘의 거룩하신 자이신 여호와께서 가라사대 나는 네게 유익하도록 가르치고 너를 마땅히 행할 길로 인도하는 너희 하나님 여호와라",
+      "en": "Thus says the LORD your Redeemer, the Holy One of Israel: “I am the LORD your God, who teaches you for your benefit, who directs you in the way you should go.",
+      "fbv": "This is what the Lord says, your Redeemer, the Holy One of Israel, I am the Lord your God. I am the one who teaches you what is good for you, who leads you along the way you should go."
     },
     {
-      "num": 8,
-      "text": "네가 과연 듣지도 못하였고 알지도 못하였으며 네 귀가 옛적부터 열리지 못하였었나니 이는 네가 궤휼하고 궤휼하여 모태에서부터 패역한 자라 칭함을 입은 줄을 내가 알았음이라",
-      "en": "You have never heard; you have never understood; for a long time your ears have not been open. For I knew how deceitful you are; you have been called a rebel from birth.",
-      "fbv": "No, you've never heard that, and you've never known that! Nobody's told you about that before! I know how deviously you operate—you're called “rebels from birth”!"
+      "num": 18,
+      "text": "슬프다 네가 나의 명령을 듣지 아니하였도다 만일 들었더면 네 평강이 강과 같았겠고 네 의가 바다 물결 같았을 것이며",
+      "en": "If only you had paid attention to My commandments, your peace would have been like a river, and your righteousness like waves of the sea.",
+      "fbv": "If you had only listened carefully to what I told you! Then your blessings would have flowed like a river, and goodness would have washed over you like the waves of the sea."
     },
     {
-      "num": 9,
-      "text": "내 이름을 위하여 내가 노하기를 더디 할 것이며 내 영예를 위하여 내가 참고 너를 멸절하지 아니하리라",
-      "en": "For the sake of My name I will delay My wrath; for the sake of My praise I will restrain it, so that you will not be cut off.",
-      "fbv": "But because of my nature I am delaying my punishment; and because of my reputation, I'm not going to destroy you."
+      "num": 19,
+      "text": "네 자손이 모래 같았겠고 네 몸의 소생이 모래 알갱이 같아서 그 이름이 내 앞에서 끊어지지 아니하였겠고 없어지지 아니하였으리라 하셨느니라",
+      "en": "Your descendants would have been as countless as the sand, and your offspring as numerous as its grains; their name would never be cut off or eliminated from My presence.”",
+      "fbv": "Your children, your descendants, would have been like all those grains of sand. They wouldn't have had to be destroyed, wiped out before me."
     },
     {
-      "num": 10,
-      "text": "보라 내가 너를 연단하였으나 은처럼 하지 아니하고 너를 고난의 풀무에서 택하였노라",
-      "en": "See, I have refined you, but not as silver; I have tested you in the furnace of affliction.",
-      "fbv": "Look how I've refined you, but not like silver—I chose you in the furnace of trouble."
+      "num": 20,
+      "text": "너희는 바벨론에서 나와서 갈대아인을 피하고 즐거운 소리로 이를 선파하여 들리며 땅 끝까지 반포하여 이르기를 여호와께서 그 종 야곱을 구속하셨다 하라",
+      "en": "Leave Babylon! Flee from the Chaldeans! Declare it with a shout of joy, proclaim it, let it go out to the ends of the earth, saying, “The LORD has redeemed His servant Jacob!”",
+      "fbv": "Leave Babylon! Run away from Babylonia with happy shouts! Let everyone know, telling the whole earth, “The Lord has redeemed his servant Jacob!”"
     },
     {
-      "num": 11,
-      "text": "내가 나를 위하며 내가 나를 위하여 이를 이룰 것이라 어찌 내 이름을 욕되게 하리요 내 영광을 다른 자에게 주지 아니하리라",
-      "en": "For My own sake, My very own sake, I will act; for how can I let Myself be defamed? I will not yield My glory to another.",
-      "fbv": "The reason I'm doing this is because of who I am, yes, because of my very nature. I won't let my reputation be damaged—I won't let anyone else have it."
+      "num": 21,
+      "text": "여호와께서 그들을 사막으로 통과하게 하시던 때에 그들로 목마르지 않게 하시되 그들을 위하여 바위에서 물이 흘러나게 하시며 바위를 쪼개사 물로 솟아나게 하셨느니라",
+      "en": "They did not thirst when He led them through the deserts; He made water flow for them from the rock; He split the rock, and water gushed out.",
+      "fbv": "They weren't thirsty when he led them through the desert—he made water come out of the rock for them. He split the rock open and water poured out."
+    },
+    {
+      "num": 22,
+      "text": "여호와께서 말씀하시되 악인에게는 평강이 없다 하셨느니라",
+      "en": "“There is no peace,” says the LORD, “for the wicked.”",
+      "fbv": "The wicked have no peace, says the Lord."
     }
   ],
   "questionSets": {
@@ -111,59 +117,59 @@
         "id": "easy-1",
         "type": "fact",
         "badge": "관찰 · 본문이 말하는 것",
-        "prompt": "1–2절에서 이스라엘 백성은 겉으로 누구의 이름을 부르고 의지한다고 말하면서도, 실제로는 어떤 태도를 보이고 있나요?",
-        "verseHint": "1–2절",
-        "leaderNudge": "1절 후반부에서 '성실치 아니하고 의로움이 없이'라는 표현을 살펴보세요.",
+        "prompt": "12절에서 하나님은 자신을 어떤 분이라고 소개하시나요?",
+        "verseHint": "12절",
+        "leaderNudge": "12절 후반부에서 하나님이 자신의 시작과 끝을 어떻게 표현하시는지 찾아보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "그들은 여호와의 이름으로 맹세하고 이스라엘의 하나님을 부르며 의지한다고 말하지만, 실제로는 성실함과 의로움이 없이 거짓되게 행하고 있습니다.",
-          "gospel": "입술의 고백과 삶의 중심이 다른 우리의 연약함을 주님은 이미 다 알고 계십니다."
+          "summary": "하나님은 자신을 '처음이요 또 마지막'이라고 소개하십니다. 이는 역사의 시작과 끝을 모두 주관하시는 유일한 분임을 보여줍니다.",
+          "gospel": "모든 시간과 역사의 주인이신 예수님께서 오늘 우리의 삶도 처음부터 끝까지 책임져 주십니다."
         }
       },
       {
         "id": "easy-2",
         "type": "fact",
         "badge": "관찰 · 본문이 말하는 것",
-        "prompt": "4절에서 하나님은 백성의 완악함을 무엇에 비유하셨나요?",
-        "verseHint": "4절",
-        "leaderNudge": "목의 힘줄과 이마를 각각 어떤 단단한 금속에 빗대었는지 찾아보세요.",
+        "prompt": "17절에서 하나님은 백성들을 위해 어떤 두 가지 일을 하신다고 말씀하시나요?",
+        "verseHint": "17절",
+        "leaderNudge": "17절 후반부에서 하나님이 백성에게 '유익하도록' 하시는 행동과 '마땅히 행할 길'과 관련된 동사를 살펴보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "하나님은 백성의 목의 힘줄이 무쇠 같고, 이마는 놋과 같다고 말씀하시며 그들의 깊은 고집을 표현하셨습니다.",
-          "gospel": "무쇠처럼 굳은 마음도 주님의 은혜 앞에서는 부드럽게 녹아내릴 수 있습니다."
+          "summary": "하나님은 우리에게 유익하도록 가르치시고, 우리가 마땅히 행할 길로 인도하시는 분이십니다.",
+          "gospel": "주님의 가르침과 인도는 우리를 억압하는 것이 아니라, 가장 복되고 생명이 넘치는 길로 이끄시는 사랑입니다."
         }
       },
       {
         "id": "easy-3",
         "type": "interpretation",
         "badge": "해석 · 본문의 의미",
-        "prompt": "이처럼 완악하고 패역한 백성을 향해 9절과 10절에서 하나님이 내리신 결정은 무엇인가요?",
-        "verseHint": "9–10절",
-        "leaderNudge": "하나님이 노하기를 어떻게 하시며, 그들을 어디에서 택하셨는지 살펴보세요.",
+        "prompt": "18절을 볼 때, 하나님이 우리에게 명령을 주시고 가르치시는 진짜 목적은 무엇일까요?",
+        "verseHint": "18절",
+        "leaderNudge": "백성들이 하나님의 명령을 들었더라면 누리게 되었을 두 가지 복이 무엇인지 비유를 통해 확인해 보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "하나님은 당신의 이름을 위하여 노하기를 더디 하시고 멸절하지 않으시며, 오히려 고난의 풀무에서 그들을 연단하여 택하셨습니다.",
-          "gospel": "심판받아 마땅한 우리를 멸하지 않으시고, 고난을 통해서라도 빚어 가시는 것이 하나님의 사랑입니다."
+          "summary": "하나님이 명령을 주신 이유는 우리가 강 같은 평강과 바다 물결 같은 의를 누리게 하시기 위함입니다. 순종은 곧 참된 평안과 복의 통로입니다.",
+          "gospel": "세상이 줄 수 없는 강 같은 평강은 오직 우리를 가장 잘 아시는 하나님의 말씀 안에 거할 때 주어집니다."
         }
       },
       {
         "id": "easy-4",
         "type": "christ",
         "badge": "그리스도의 발견",
-        "prompt": "우리의 완악함에도 불구하고 끝내 멸하지 않으시고 품으시는 하나님의 사랑이, 연결 말씀 속 예수님의 어떤 모습으로 우리에게 다가오나요?",
-        "verseHint": "1–11절",
-        "crossRef": "마태복음 11:28–29",
-        "leaderNudge": "수고하고 무거운 짐을 진 자들을 부르시는 예수님의 온유한 마음을 묵상해 보세요.",
+        "crossRef": "요한복음 10:10–11",
+        "prompt": "연결 말씀 속 예수님은 우리를 유익한 길로 인도하시는 하나님의 마음을 어떻게 보여주셨나요?",
+        "verseHint": "17절, 요한복음 10:10-11",
+        "leaderNudge": "예수님이 스스로를 누구라고 부르시며, 양들을 위해 무엇을 주러 오셨는지 비교해 보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "무쇠처럼 굳은 마음을 가진 우리를 예수님은 정죄하지 않으시고, 온유하고 겸손한 마음으로 부르시며 참된 쉼을 주십니다.",
-          "gospel": "예수님께 나아갈 때, 우리의 완악함은 무너지고 주님의 온유한 멍에 안에서 새 힘을 얻습니다.",
-          "keyword": "구속사 배경: 구약의 '연단하시는 하나님'은 신약에서 '수고한 자를 쉬게 하시는 예수님'으로 다가오십니다."
+          "summary": "예수님은 양들을 위해 목숨을 버리는 선한 목자로 오셔서, 우리가 생명을 얻고 더 풍성히 얻게 하십니다.",
+          "gospel": "우리를 유익하도록 가르치고 인도하시는 하나님 아버지의 사랑이 선한 목자 예수님을 통해 우리 삶에 가장 가까이 다가왔습니다.",
+          "keyword": "선한 목자(헬라어 '호 포이멘 호 칼로스')는 양을 위해 자기 생명을 아끼지 않는 참된 인도자를 뜻합니다."
         },
-        "crossRefEn": "Matthew 11:28-29",
-        "crossRefText": "수고하고 무거운 짐진 자들아 다 내게로 오라 내가 너희를 쉬게 하리라 나는 마음이 온유하고 겸손하니 나의 멍에를 메고 내게 배우라 그러면 너희 마음이 쉼을 얻으리니",
-        "crossRefTextEn": "Come to Me, all you who are weary and burdened, and I will give you rest. Take My yoke upon you and learn from Me, for I am gentle and humble in heart, and you will find rest for your souls.",
-        "crossRefTextFbv": "Come to me, all of you who struggle and who are burdened down. I will give you rest. Accept my yoke, and learn from me. For I am kind and have a humble heart, and in me you will find the rest you need."
+        "crossRefEn": "John 10:10-11",
+        "crossRefText": "도적이 오는 것은 도적질하고 죽이고 멸망시키려는 것뿐이요 내가 온 것은 양으로 생명을 얻게 하고 더 풍성히 얻게 하려는 것이라 나는 선한 목자라 선한 목자는 양들을 위하여 목숨을 버리거니와",
+        "crossRefTextEn": "The thief comes only to steal and kill and destroy. I have come that they may have life, and have it in all its fullness. I am the good shepherd. The good shepherd lays down His life for the sheep.",
+        "crossRefTextFbv": "The thief comes only to steal, kill, and destroy. I've come to bring you life, life full to overflowing. I am the good shepherd. The good shepherd lays down his life for the sheep."
       }
     ],
     "medium": [
@@ -171,72 +177,72 @@
         "id": "fact-1",
         "type": "fact",
         "badge": "관찰 · 본문이 말하는 것",
-        "prompt": "3절과 5절에서 하나님이 옛적부터 장래사를 미리 고하시고 성사하기 전에 보이신 이유는 무엇인가요?",
-        "verseHint": "3, 5절",
-        "leaderNudge": "5절 후반부에서 '그렇지 않았더면' 뒤에 이어지는 백성의 변명을 찾아보세요.",
+        "prompt": "13절에서 하나님은 자신의 손으로 무엇을 정하고 펴셨다고 말씀하시나요?",
+        "verseHint": "13절",
+        "leaderNudge": "하나님의 '손'과 '오른손'이 각각 무엇을 창조하고 다스리는지 살펴보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "백성이 그 일을 보고 '내 신이 행한 바요, 새긴 신상과 부어 만든 신상이 명한 바라'며 우상에게 공을 돌리지 못하게 하려 하심이었습니다.",
-          "gospel": "하나님은 우리의 삶에서 오직 주님만이 참된 주권자이심을 분명히 드러내십니다."
+          "summary": "하나님은 손으로 땅의 기초를 정하시고 오른손으로 하늘을 펴셨으며, 부르시면 천지가 일제히 서는 전능하신 창조주이십니다.",
+          "gospel": "온 우주를 말씀으로 다스리시는 전능하신 주님이 오늘 우리의 작은 신음도 외면하지 않고 들으십니다."
         }
       },
       {
         "id": "fact-2",
         "type": "fact",
         "badge": "관찰 · 본문이 말하는 것",
-        "prompt": "6–7절에서 하나님은 이제부터 무엇을 보이시겠다고 하시며, 그 일을 오늘 이전에 듣지 못하게 하신 이유는 무엇인가요?",
-        "verseHint": "6–7절",
-        "leaderNudge": "7절 끝부분에서 백성이 스스로 자랑할 수 있는 말을 살펴보세요.",
+        "prompt": "20절에서 하나님은 백성들에게 바벨론을 떠나며 어떤 소식을 땅 끝까지 반포하라고 명하시나요?",
+        "verseHint": "20절",
+        "leaderNudge": "20절 마지막 부분에서 '즐거운 소리로 선파하여 들리라'고 하신 구체적인 내용을 찾아보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "하나님은 알지 못하던 새롭고 은비한 일을 보이시겠다고 하시며, 백성이 '내가 이미 알았노라'며 교만하게 말하지 못하도록 오늘 이전에 듣지 못하게 하셨습니다.",
-          "gospel": "구원의 새 일은 인간의 지혜나 예측에서 나오지 않고 오직 하나님의 전적인 은혜로 시작됩니다."
+          "summary": "하나님은 백성들에게 바벨론에서 나와 '여호와께서 그 종 야곱을 구속하셨다'는 기쁜 소식을 땅 끝까지 전하라고 명하십니다.",
+          "gospel": "죄와 사망의 포로 된 우리를 값없이 건져내신 구원의 소식은 우리만 간직할 것이 아니라 온 세상에 전할 기쁨입니다."
         }
       },
       {
         "id": "interpret-1",
         "type": "interpretation",
         "badge": "해석 · 당시 맥락의 의미",
-        "prompt": "8절에서 모태에서부터 패역한 자라 칭함을 입은 이스라엘을, 하나님이 9절과 11절에서 멸절하지 않으시는 궁극적인 근거는 무엇인가요?",
-        "verseHint": "8–9, 11절",
-        "leaderNudge": "9절과 11절에 반복해서 나오는 '내 이름'과 '내 영광'이라는 표현에 주목해 보세요.",
+        "prompt": "18-19절에서 하나님이 '슬프다'고 탄식하시며 과거 이스라엘의 불순종을 언급하시는 이유는 무엇일까요?",
+        "verseHint": "18-19절",
+        "leaderNudge": "백성들이 겪게 될 포로 생활의 고통이 하나님의 무능력 때문인지, 아니면 누구의 선택 때문인지 생각해 보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "백성에게 어떤 자격이나 선함이 있어서가 아니라, 오직 하나님 자신의 이름과 영예, 그리고 다른 자에게 주지 않으실 당신의 영광을 위하여 참고 구원하십니다.",
-          "gospel": "우리의 구원이 흔들리지 않는 이유는 우리의 공로가 아니라 하나님의 변치 않는 이름에 근거하기 때문입니다."
+          "summary": "이스라엘이 고난을 겪는 이유는 하나님이 약해서가 아니라, 그들이 하나님의 명령을 듣지 않았기 때문임을 일깨우시며 안타까워하시는 것입니다.",
+          "gospel": "우리의 불순종 앞에서도 하나님은 냉정하게 돌아서지 않으시고, 우리가 누리지 못한 복을 안타까워하며 다시 부르십니다."
         }
       },
       {
         "id": "interpret-2",
         "type": "reflection",
         "badge": "성찰 · 말씀 앞의 내 모습",
-        "prompt": "겉으로는 주님을 부르면서도 속으로는 내 고집과 우상을 의지하며, 하나님의 은혜를 내 공로로 돌리려 했던 내 모습은 무엇인가요?",
-        "verseHint": "1–8절",
-        "leaderNudge": "1절의 형식적인 신앙 고백과 5절, 7절의 교만한 변명을 내 일상에 비추어 보세요.",
+        "prompt": "22절의 '악인에게는 평강이 없다'는 말씀 앞에서, 요즘 내 안에 하나님의 인도하심보다 내 고집을 따라가느라 평강을 잃어버린 영역은 무엇인가요?",
+        "verseHint": "18절, 22절",
+        "leaderNudge": "하나님의 말씀에 귀 기울이기보다 내 생각과 염려로 해결하려다 오히려 마음이 불안해졌던 부분을 떠올려 보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "기도하고 예배하면서도 정작 중요한 결정은 내 경험과 불안을 따라 내리고, 일이 잘되면 내가 잘해서 된 것처럼 여겼던 교만을 돌아봅니다.",
-          "gospel": "주님 앞에서 나의 완악함을 정직히 인정할 때, 비로소 은혜의 자리가 열립니다."
+          "summary": "내 계획과 욕심대로 상황을 통제하려 할수록 마음에는 쉼이 없고 늘 불안과 두려움이 찾아옵니다.",
+          "gospel": "평강을 잃어버린 우리의 연약함을 정직하게 인정할 때, 비로소 참된 평강을 주시는 주님께 나아갈 수 있습니다."
         }
       },
       {
         "id": "christ-1",
         "type": "christ",
         "badge": "그리스도의 발견",
-        "prompt": "모태에서부터 패역하여 스스로 구원할 수 없는 우리를, 예수님은 십자가에서 어떻게 대신 품으시고 하나님의 영광을 나타내셨나요?",
-        "verseHint": "8–11절",
-        "crossRef": "로마서 5:8",
-        "leaderNudge": "우리가 아직 죄인 되었을 때에 그리스도께서 행하신 일을 본문의 하나님의 참으심과 연결해 보세요.",
+        "crossRef": "에베소서 2:14–17",
+        "prompt": "불순종으로 평강을 잃어버린 우리에게, 연결 말씀 속 예수님은 십자가를 통해 어떻게 참된 화평을 회복해 주셨나요?",
+        "verseHint": "18절, 22절, 에베소서 2:14-17",
+        "leaderNudge": "예수님 자신이 우리의 무엇이 되셨으며, 십자가로 무엇을 소멸하고 평안을 전하셨는지 살펴보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "우리가 아직 죄인이고 완악할 때에, 예수님은 십자가에서 우리 대신 진노를 받으심으로 하나님의 공의와 사랑을 동시에 이루시고 구원을 선물하셨습니다.",
-          "gospel": "십자가는 패역한 우리를 멸하지 않으시고 당신의 이름을 걸고 구원하신 하나님의 가장 큰 영광입니다.",
-          "keyword": "구속사 배경: 고난의 풀무에서 연단하시던 하나님은 친히 아들을 십자가의 풀무에 내어주심으로 우리를 구원하셨습니다."
+          "summary": "예수님은 친히 우리의 화평이 되셔서 십자가로 하나님과 우리 사이의 막힌 담을 허무시고, 죄인에게 없던 참된 평안을 선물로 주셨습니다.",
+          "gospel": "우리가 스스로 만들어낼 수 없었던 강 같은 평강을 예수님께서 십자가의 대속으로 값없이 열어주셨습니다.",
+          "keyword": "화평(헬라어 '에이레네')은 단순한 갈등의 부재가 아니라, 하나님과의 관계가 회복되어 누리는 온전한 평강을 의미합니다."
         },
-        "crossRefEn": "Romans 5:8",
-        "crossRefText": "우리가 아직 죄인 되었을 때에 그리스도께서 우리를 위하여 죽으심으로 하나님께서 우리에게 대한 자기의 사랑을 확증하셨느니라",
-        "crossRefTextEn": "But God proves His love for us in this: While we were still sinners, Christ died for us.",
-        "crossRefTextFbv": "But God demonstrates his love for us in that Christ died for us while we were still sinners."
+        "crossRefEn": "Ephesians 2:14-17",
+        "crossRefText": "그는 우리의 화평이신지라 둘로 하나를 만드사 중간에 막힌 담을 허시고 원수 된 것 곧 의문에 속한 계명의 율법을 자기 육체로 폐하셨으니 이는 이 둘로 자기의 안에서 한 새 사람을 지어 화평하게 하시고 또 십자가로 이 둘을 한 몸으로 하나님과 화목하게 하려 하심이라 원수 된것을 십자가로 소멸하시고 또 오셔서 먼데 있는 너희에게 평안을 전하고 가까운데 있는 자들에게 평안을 전하셨으니",
+        "crossRefTextEn": "For He Himself is our peace, who has made the two one and has torn down the dividing wall of hostility by abolishing in His flesh the law of commandments and decrees. He did this to create in Himself one new man out of the two, thus making peace and reconciling both of them to God in one body through the cross, by which He put to death their hostility. He came and preached peace to you who were far away and peace to those who were near.",
+        "crossRefTextFbv": "Christ is our peace. Through his body he made the two into one, and broke down the separating wall of hostility that divided us, freeing us from the law with its requirements and regulations. He did this so he could create in himself one new person out of the two and so make peace, and completely reconcile both of them to God through the cross as if they were just one body, having destroyed our hostility towards each other. He came and shared the good news of peace with those of you who were far away, and those who were nearby,"
       }
     ],
     "advanced": [
@@ -244,124 +250,120 @@
         "id": "adv-0",
         "type": "outline",
         "badge": "구조 · 문단 나누기",
-        "prompt": "오늘 본문을 3개의 자연스러운 문단으로 나누어 보았습니다. 각 문단의 흐름에 맞는 나만의 소제목을 붙여보세요.",
-        "verseHint": "1–11절",
-        "leaderNudge": "백성의 상태, 하나님의 새로운 선언, 그리고 구원의 근거가 어떻게 이어지는지 살펴보세요.",
+        "prompt": "오늘 본문을 3개의 흐름으로 나누어 보았습니다. 각 문단의 핵심 내용을 담아 나만의 소제목을 붙여보세요.",
         "sections": [
           {
-            "range": "1–5절",
-            "guide": "형식적 신앙과 옛 일"
+            "range": "12–16절",
+            "guide": "주권자 하나님의 선포"
           },
           {
-            "range": "6–8절",
-            "guide": "새 일의 선포와 패역함"
+            "range": "17–19절",
+            "guide": "불순종에 대한 탄식"
           },
           {
-            "range": "9–11절",
-            "guide": "고난의 연단과 하나님의 영광"
+            "range": "20–22절",
+            "guide": "구속과 평강의 대비"
           }
         ],
+        "verseHint": "12-22절 전체",
+        "leaderNudge": "각 단락에서 하나님이 누구이신지, 백성들의 태도는 어떠했는지, 그리고 어떤 결론으로 이어지는지 흐름을 짚어보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "1–5절: 겉만 남은 신앙과 우상을 막으신 옛 예언 / 6–8절: 전혀 새로운 일의 선포와 모태부터의 패역함 / 9–11절: 당신의 이름을 위한 참으심과 고난의 풀무 속 택하심.",
-          "gospel": "인간의 철저한 무능함 위에서 하나님의 전적인 은혜와 영광이 더욱 선명하게 빛납니다."
+          "summary": "12–16절: 처음과 마지막이신 창조주의 구원 계획, 17–19절: 유익한 길로 인도하시는 하나님의 탄식, 20–22절: 바벨론 탈출의 기쁨과 평강의 조건으로 나눌 수 있습니다.",
+          "gospel": "심판과 탄식 속에서도 하나님의 시선은 언제나 백성의 구속과 회복을 향해 있습니다."
         }
       },
       {
         "id": "adv-1",
         "type": "structure",
         "badge": "관찰 · 흐름과 구조",
-        "prompt": "본문에서 '옛적 일'(3, 5절)과 '새 일'(6–7절)이 어떻게 대조되며, 이 두 가지가 공통으로 증명하려는 바는 무엇인가요?",
-        "verseHint": "3–7절",
-        "leaderNudge": "과거의 성취와 미래의 새 일이 각각 백성의 어떤 핑계를 막고 있는지 비교해 보세요.",
+        "prompt": "12절, 14절, 16절에 반복해서 등장하는 명령어는 무엇이며, 하나님이 이토록 강하게 요구하시는 이유는 무엇인가요?",
+        "verseHint": "12절, 14절, 16절",
+        "leaderNudge": "각 절의 앞부분에서 하나님이 백성들에게 반복적으로 촉구하시는 동사를 찾아보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "옛적 일은 미리 알리심으로 우상에게 공을 돌리지 못하게 하고, 새 일은 전혀 듣지 못한 것을 행하심으로 인간의 지식을 자랑하지 못하게 하여 오직 하나님만 참 주권자이심을 증명합니다.",
-          "gospel": "과거의 약속과 새로운 구원의 역사는 모두 오직 예수 그리스도 안에서 하나님께만 영광을 돌리게 합니다."
+          "summary": "'들으라'(나를 들으라, 모여 들으라, 가까이 나아와 들으라)가 반복됩니다. 이는 우상에게 마음을 빼앗긴 백성들이 다시 하나님의 말씀에 집중하게 하려는 부르심입니다.",
+          "gospel": "믿음은 들음에서 나며, 하나님은 오늘도 우리를 말씀의 자리로 부르셔서 생명을 주시기 원하십니다."
         }
       },
       {
         "id": "adv-2",
         "type": "fact",
         "badge": "관찰 · 본문이 말하는 것",
-        "prompt": "10절에서 하나님은 백성을 은처럼 연단하지 아니하시고 어디에서 택하셨다고 말씀하시나요?",
-        "verseHint": "10절",
-        "leaderNudge": "은을 제련하는 과정과 대비되는 10절의 구체적인 장소 표현을 찾아보세요.",
+        "prompt": "14-15절에서 하나님은 바벨론을 심판하기 위해 누구를 부르셨다고 말씀하시며, 그 일은 우상들과 어떤 차이가 있나요?",
+        "verseHint": "14-15절",
+        "leaderNudge": "14절의 '여호와의 사랑하는 자'가 누구를 가리키며, 그 일을 미리 예언한 존재가 누구인지 대조해 보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "은처럼 순수한 것을 얻기 위해 제련하듯 하지 않으시고, '고난의 풀무'에서 그들을 연단하고 택하셨다고 말씀하십니다.",
-          "gospel": "불순물투성이인 우리를 버리지 않으시고, 고난의 시간 속에서도 택하심을 잃지 않으시는 주님의 신실하심이 담겨 있습니다."
+          "summary": "하나님은 자신의 뜻을 행할 자(고레스)를 부르시고 그 길을 형통하게 하시겠다고 말씀하십니다. 반면 어떤 우상도 이 일을 미리 예언하거나 이룰 수 없었습니다.",
+          "gospel": "세상의 헛된 우상들은 미래를 알지도 못하고 우리를 구원할 수도 없지만, 살아계신 하나님은 약속하신 것을 반드시 이루십니다."
         }
       },
       {
         "id": "adv-3",
         "type": "interpretation",
         "badge": "해석 · 당시 맥락의 의미",
-        "prompt": "바벨론 포로라는 '고난의 풀무'를 지나던 이스라엘에게, 하나님이 은처럼 연단하지 않으셨다는 말씀은 어떤 의미와 위로를 주었을까요?",
-        "verseHint": "9–10절",
-        "leaderNudge": "만약 은을 정련하듯 불순물을 다 태워 없앴다면 백성이 어떻게 되었을지 생각해 보세요.",
+        "prompt": "21절에서 하나님이 출애굽 광야 시절 '바위를 쪼개어 물이 솟아나게 하신' 사건을 다시 언급하시는 이유는 무엇일까요?",
+        "verseHint": "20-21절",
+        "leaderNudge": "바벨론에서 돌아오는 길(제2의 출애굽)을 앞둔 백성들에게 과거의 광야 기적이 어떤 확신을 주는지 생각해 보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "은을 제련하듯 엄격히 찌꺼기를 다 태웠다면 이스라엘은 완전히 멸절되었을 것이지만, 하나님은 진노를 참으시고 고난 속에서도 그들을 보존하며 택하셨다는 깊은 위로입니다.",
-          "gospel": "고난은 우리를 파괴하기 위한 심판이 아니라, 은혜로 우리를 붙드시고 빚어가시는 주님의 손길입니다."
+          "summary": "과거 출애굽 때 사막에서 목마르지 않게 하셨던 하나님이, 이제 바벨론에서 돌아오는 새로운 구원의 여정에서도 동일하게 공급하시고 지키실 것임을 보증하시는 것입니다.",
+          "gospel": "과거에 신실하셨던 하나님은 오늘 우리의 광야 같은 삶 속에서도 여전히 생수의 강을 내시는 분이십니다."
         }
       },
       {
         "id": "adv-4",
         "type": "interpretation",
         "badge": "심화 해석 · 본문의 핵심",
-        "prompt": "11절에서 하나님이 '내가 나를 위하며 내가 나를 위하여 이를 이룰 것이라'고 두 번 강조하신 것은 구원의 본질에 대해 무엇을 가르쳐 주나요?",
-        "verseHint": "11절",
-        "leaderNudge": "구원의 동기가 인간에게 있지 않고 하나님께 있음이 어떻게 강조되는지 살펴보세요.",
+        "prompt": "16절 후반부에서 '이제는 주 여호와께서 나와 그 신(성령)을 보내셨느니라'고 말씀하신 것은 구속사적으로 어떤 의미가 있을까요?",
+        "verseHint": "16절",
+        "leaderNudge": "보내시는 분(주 여호와), 보냄을 받는 분(나), 그리고 함께 보내시는 분(그 신)의 관계를 살펴보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "구원은 인간의 자격이나 회개에 대한 보상이 아니라, 전적으로 하나님의 주권과 거룩한 영광을 위해 하나님이 친히 시작하고 완성하시는 일임을 가르쳐 줍니다.",
-          "gospel": "하나님의 영광을 위한 구원이기에, 우리의 연약함도 그분의 구원 계획을 막을 수 없습니다."
+          "summary": "구약 본문 안에서 성부 하나님과 성령 하나님, 그리고 메시아(또는 선지자)의 연합된 사역이 암시되며, 하나님의 구원 계획이 삼위일체 하나님의 신실하심 위에 서 있음을 보여줍니다.",
+          "gospel": "우리의 구원은 우연이 아니라 성부, 성자, 성령 하나님이 함께 계획하고 성취하시는 완전한 은혜입니다."
         }
       },
       {
         "id": "adv-5",
         "type": "reflection",
         "badge": "성찰 · 우리의 한계와 우상",
-        "prompt": "내 삶에 찾아온 '고난의 풀무' 앞에서 하나님의 신실하심을 의심하거나, 내가 이미 다 안다고 여겼던 영적 교만과 마음의 우상은 무엇인가요?",
-        "verseHint": "4–10절",
-        "leaderNudge": "고난을 만날 때 내 마음이 주님보다 더 의지하려 했던 안전한 우상이나 고집을 돌아보세요.",
+        "prompt": "하나님이 우리를 유익하게 하시려 말씀을 주셨음에도(17절), 우리가 여전히 내 힘과 세상의 우상을 의지하며 순종을 주저하는 근본적인 이유는 무엇일까요?",
+        "verseHint": "17-19절, 22절",
+        "leaderNudge": "하나님의 방식보다 내 눈앞의 즉각적인 안전이나 통제권을 놓지 못하려는 죄된 본성을 돌아보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "어려움이 닥치면 하나님의 선하심을 의심하며 내 힘으로 상황을 통제하려 했고, 신앙의 연수가 쌓이면서 말씀을 이미 다 안다고 여긴 교만을 회개합니다.",
-          "gospel": "내 힘과 지혜의 한계를 인정할 때, 주님이 행하시는 새 일을 볼 눈이 열립니다."
+          "summary": "하나님이 주시는 참된 유익보다 내가 원하는 방식의 성공과 안정을 더 신뢰하기 때문입니다. 그러나 그 길의 끝에는 평강이 없습니다.",
+          "gospel": "내 힘으로 삶을 통제하려는 교만을 내려놓을 때, 비로소 하나님의 은혜가 우리를 다스리기 시작합니다."
         }
       },
       {
         "id": "adv-6",
         "type": "christ",
         "badge": "그리스도의 발견",
-        "prompt": "고난의 풀무를 통과하게 하시며 당신의 이름을 위해 새 일을 이루시는 하나님의 계획은, 연결 말씀 속 새 하늘과 새 땅에서 어떻게 최종 완성되나요?",
-        "verseHint": "6–11절",
-        "crossRef": "요한계시록 21:5",
-        "leaderNudge": "보좌에 앉으신 이가 '만물을 새롭게 하노라'고 선포하시는 새 창조의 완성을 묵상해 보세요.",
+        "crossRef": "요한계시록 22:13, 17",
+        "prompt": "이사야 48장의 '처음과 마지막', 그리고 '사막에서 솟아나는 물'의 약속은 연결 말씀 속 예수 그리스도와 새 창조 안에서 어떻게 최종 완성되나요?",
+        "verseHint": "12절, 21절, 요한계시록 22:13, 17",
+        "leaderNudge": "계시록에서 예수님이 자신을 어떻게 소개하시며, 목마른 자들을 어디로 초대하시는지 비교해 보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "이사야가 예언한 '새 일'은 예수 그리스도의 십자가와 부활로 시작되어, 장차 보좌에 앉으신 주님이 만물을 새롭게 하시는 새 하늘과 새 땅에서 영원히 완성됩니다.",
-          "gospel": "오늘 우리가 지나는 고난의 풀무도 결국 만물을 새롭게 하시는 그리스도의 영광스러운 나라로 이어집니다.",
-          "keyword": "구속사 배경: 이사야 48장의 '새 일'은 요한계시록에서 만물을 새롭게 하시는 어린양의 통치로 완성됩니다."
-        },
-        "crossRefEn": "Revelation 21:5",
-        "crossRefText": "보좌에 앉으신 이가 가라사대 보라 내가 만물을 새롭게 하노라 하시고 또 가라사대 이 말은 신실하고 참되니 기록하라 하시고",
-        "crossRefTextEn": "And the One seated on the throne said, “Behold, I make all things new.” Then He said, “Write this down, for these words are faithful and true.”",
-        "crossRefTextFbv": "The one who sits on the throne said, “I am making everything new!” He told me, “Write this down, for these words are trustworthy and true.”"
+          "summary": "예수님은 친히 '알파와 오메가, 처음과 마지막'이 되셔서 역사를 완성하시며, 목마른 모든 자에게 값없이 생명수를 주시는 새 창조의 왕으로 오십니다.",
+          "gospel": "이사야가 예언한 강 같은 평강과 바위에서 솟아나는 생수는 예수 그리스도 안에서 영원한 하나님 나라의 복으로 완성되었습니다.",
+          "keyword": "알파와 오메가(헬라어 알파벳의 첫 글자와 마지막 글자)는 예수 그리스도께서 온 우주와 구속 역사의 시작이자 완성자이심을 선포합니다."
+        }
       }
     ]
   },
   "application": {
-    "heartQuestion": "겉으로는 주님을 부르면서도 내 마음속에 무쇠처럼 굳어져 내려놓지 못하는 고집은 무엇인가요?",
-    "yieldPrompt": "내 힘으로 상황을 통제하려는 마음을 내려놓고, 오늘 고난의 풀무 속에서도 나를 붙드시는 주님께 맡겨 드릴 한 가지는 무엇인가요?",
-    "actionPrompt": "오늘 나의 교만과 불안을 내려놓고, 주님의 신실하심을 신뢰하며 옮길 구체적인 한 걸음은 무엇인가요?",
-    "gracePrompt": "완악한 우리를 멸하지 않으시고 당신의 이름을 위해 끝까지 붙드시는 하나님은 오늘 나에게 어떤 분이신가요?",
-    "defaultVerseRef": "이사야 48:10",
-    "defaultVerseText": "보라 내가 너를 연단하였으나 은처럼 하지 아니하고 너를 고난의 풀무에서 택하였노라",
-    "defaultVerseTextEn": "See, I have refined you, but not as silver; I have tested you in the furnace of affliction.",
-    "defaultVerseTextFbv": "Look how I've refined you, but not like silver—I chose you in the furnace of trouble.",
+    "heartQuestion": "오늘 나는 하나님의 세미한 음성보다 내 생각과 세상의 소리에 더 귀를 기울이며 불안을 키우고 있지는 않나요?",
+    "yieldPrompt": "내 힘으로 통제하려던 삶의 영역을 내려놓고, 오늘 나를 유익하게 인도하시는 주님께 맡겨 드릴 한 가지는 무엇인가요?",
+    "actionPrompt": "오늘 내 고집을 내려놓고, 주님의 말씀에 귀 기울이며 평강을 선택할 구체적인 한 걸음은 무엇인가요?",
+    "gracePrompt": "오늘 말씀과 예수님을 통해 만난 하나님은 나의 어떤 부족함까지도 품으시며 인도하시는 분이신가요?",
+    "defaultVerseRef": "이사야 48:18",
+    "defaultVerseText": "슬프다 네가 나의 명령을 듣지 아니하였도다 만일 들었더면 네 평강이 강과 같았겠고 네 의가 바다 물결 같았을 것이며",
+    "defaultVerseTextEn": "If only you had paid attention to My commandments, your peace would have been like a river, and your righteousness like waves of the sea.",
+    "defaultVerseTextFbv": "If you had only listened carefully to what I told you! Then your blessings would have flowed like a river, and goodness would have washed over you like the waves of the sea.",
     "areas": [
       "내 마음",
       "가정",
@@ -371,26 +373,26 @@
     "suggestions": [
       {
         "area": "내 마음",
-        "when": "불안이나 고집이 올라올 때",
-        "action": "내가 다 안다는 교만을 내려놓고 주님의 인도하심을 구하는 짧은 기도하기"
+        "when": "불안과 염려가 밀려올 때",
+        "action": "잠시 멈추고 17-18절 말씀을 천천히 소리 내어 읽으며 주님의 평강을 구하기"
       },
       {
         "area": "가정",
         "when": "가족과 대화가 엇갈릴 때",
-        "action": "내 주장을 앞세우기보다 먼저 온유한 태도로 끝까지 경청하기"
+        "action": "내 주장부터 내세우기보다 상대의 말을 끝까지 듣고 온유하게 반응하기"
       },
       {
         "area": "직장·일터",
-        "when": "예상치 못한 어려움이 생길 때",
-        "action": "불평 대신 이 상황을 통해 주님이 나를 빚어가심을 신뢰하며 성실히 감당하기"
+        "when": "일처리가 막막하고 답답할 때",
+        "action": "내 경험만 의지하지 않고, 지혜를 주시는 하나님께 1분간 짧게 기도한 뒤 시작하기"
       },
       {
         "area": "교회·이웃",
-        "when": "힘든 시간을 보내는 지체를 볼 때",
-        "action": "정죄나 섣부른 조언 대신 따뜻한 격려의 말과 기도로 곁을 지켜주기"
+        "when": "지쳐 보이는 지체를 만났을 때",
+        "action": "주님이 주신 평강의 말씀을 기억하며 따뜻한 격려의 메시지 한 줄 보내기"
       }
     ],
-    "obstaclePrompt": "고난이나 답답한 상황이 올 때, 주님을 의지하기보다 내 경험과 고집으로 해결하려 드는 습관은 무엇인가요?",
-    "prayBackTemplate": "주님, \"{verse}\" 말씀처럼 고난의 풀무 속에서도 저를 버리지 않으시고 연단하여 택하심을 믿습니다. 완악한 제 마음을 부드럽게 하시고, 오늘 주신 다짐({action}) 따라 겸손히 걸어가게 하소서. 예수님의 이름으로 기도합니다. 아멘!"
+    "obstaclePrompt": "오늘 결단한 순종을 방해할 수 있는 내 안의 급한 마음이나 고집스러운 습관은 무엇인가요?",
+    "prayBackTemplate": "주님, \"{verse}\" 말씀처럼 주님의 음성에 귀 기울여 강 같은 평강을 누리기 원합니다. 오늘 주신 다짐({action}) 따라 순종하며 걸어가게 하소서. 예수님의 이름으로 기도합니다. 아멘!"
   }
 }
