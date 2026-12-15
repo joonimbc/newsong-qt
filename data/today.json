@@ -1,96 +1,162 @@
 {
-  "date": "2026-12-14",
-  "dayLabel": "2026년 12월 14일 월요일",
-  "shortLabel": "12/14 (월)",
-  "reference": "이사야 51:9–16",
-  "englishReference": "Isaiah 51:9-16",
-  "title": "두려움을 이기는 창조주의 위로",
-  "englishTitle": "Comfort of the Creator Who Conquers Fear",
+  "date": "2026-12-15",
+  "dayLabel": "2026년 12월 15일 화요일",
+  "shortLabel": "12/15 (화)",
+  "reference": "이사야 51:17–52:12",
+  "englishReference": "Isaiah 51:17-52:12",
+  "title": "티끌을 털고 일어나라, 하나님이 통치하신다",
+  "englishTitle": "Awake, Shake Off Your Dust, Your God Reigns",
   "translation": "개역한글판 (저작권 만료 공개본)",
   "englishTranslation": "BSB (Berean Standard Bible, Public Domain)",
   "easyEnglishTranslation": "FBV (Free Bible Version, CC BY-SA 4.0)",
   "officialDailyBibleUrl": "https://sum.su.or.kr:8888/bible/today",
   "reminders": {
-    "morningTitle": "이사야 51:9–16 · 두려움을 이기는 위로",
-    "morningBody": "바다에 길을 내신 주님이 오늘도 우리의 두려움을 잠잠케 하십니다.",
-    "eveningTitle": "하루를 마치기 전 · 이사야 51:9–16",
-    "eveningBody": "지친 하루 끝, '너는 내 백성이라' 부르시는 주님의 품으로 초대합니다."
+    "morningTitle": "이사야 51:17–52:12 · 일어나라",
+    "morningBody": "주저앉은 자리에서 티끌을 털고 일어나라 부르시는 주님의 음성을 들어보세요.",
+    "eveningTitle": "하루를 마치기 전 · 이사야 52:7",
+    "eveningBody": "지친 하루 끝, '네 하나님이 통치하신다'는 복된 소식으로 마음을 적셔보세요."
   },
   "story": {
-    "narrative": "포로 생활로 지친 백성들은 옛날 홍해를 가르셨던 하나님의 능력이 다시 나타나기를 간절히 부르짖었습니다. 그러자 하나님은 친히 응답하시며, 너희를 위로하는 이가 바로 하늘과 땅을 지은 나 여호와라고 말씀하십니다. 곧 시들 풀 같은 사람이나 학대자를 두려워하지 말라고 다독이시며, 포로들이 속히 풀려나 영원한 기쁨으로 돌아올 것을 약속하십니다. 주님은 오늘도 우리를 당신의 손 그늘로 덮으시며 '너는 내 백성'이라 불러주십니다.",
-    "takeaway": "사람의 위협보다 크신 창조주 하나님이 오늘 나를 위로하십니다.",
-    "prayer": "주님, 눈앞의 상황과 사람들의 시선 때문에 두려워할 때가 많습니다. 하늘과 땅을 지으신 주님을 기억하며 오늘도 주님의 손 그늘 아래 평안을 누리게 하소서. 예수님의 이름으로 기도합니다. 아멘!"
+    "narrative": "포로 생활의 아픔 속에서 비틀거리며 쓰러진 예루살렘을 향해 하나님이 다정하지만 힘있게 부르십니다. 이제 분노의 잔은 거두어졌으니, 먼지와 사슬을 벗고 아름다운 옷을 입으라고 말씀하십니다. 돈 없이도 값없이 속량하시며, 앞과 뒤에서 친히 호위하시겠다고 약속하십니다. 산을 넘어 달려오는 전령의 외침처럼, 오늘도 우리 하나님이 친히 다스리십니다.",
+    "takeaway": "주님이 분노의 잔을 거두시고 친히 내 앞과 뒤를 지키십니다.",
+    "prayer": "주님, 삶의 무게에 눌려 주저앉아 있던 저를 일으켜 주셔서 감사합니다. 세상의 두려움에서 벗어나 주님의 통치 아래 평안히 걷게 하소서. 예수님의 이름으로 기도합니다. 아멘!"
   },
-  "openingPrayer": "창조주 되신 하나님, 오늘 말씀을 통해 우리를 위로하시는 주님의 음성을 듣기 원합니다. 세상의 두려움을 내려놓고 주님만 바라보는 시간 되게 하소서. 아멘.",
-  "icebreaker": "살면서 '이것만은 정말 피하고 싶다'고 느꼈던 막연한 두려움이나 걱정이 있었다면 무엇인가요?",
+  "openingPrayer": "사랑의 하나님, 지치고 넘어진 우리를 다시 일으키시는 주님의 음성에 귀 기울입니다. 오늘 말씀을 통해 주님의 구원과 통치를 깊이 발견하게 하소서. 아멘.",
+  "icebreaker": "살면서 가장 지치고 무기력해서 아무것도 하기 싫었던 순간, 나를 다시 일으켜 세워준 말이나 작은 계기가 있었나요?",
   "context": {
     "redemptiveStage": "심판과 회복의 예언",
-    "genreTip": "백성의 탄식과 하나님의 응답이 번갈아 나오는 대화 구조에 주목해 보세요.",
-    "author": "선지자 이사야가 바벨론 포로기 백성들에게 전한 위로의 메시지",
-    "summary": "이사야 40장 이후는 바벨론 포로 생활로 낙심한 이스라엘 백성에게 주시는 회복의 약속입니다. 오늘 본문은 백성들이 과거 출애굽의 기적을 회상하며 구원을 간구하자, 하나님이 친히 창조주로서의 권능과 구원의 확신을 들려주시는 장면입니다.",
+    "genreTip": "탄식에서 기쁨과 승리의 노래로 분위기가 극적으로 바뀌는 흐름을 따라가며 읽어보세요.",
+    "author": "이사야 선지자 · 바벨론 포로 시기를 앞둔 이스라엘을 향한 위로와 회복의 메시지",
+    "summary": "하나님의 징계로 황폐해진 예루살렘이 스스로 일어설 힘조차 잃은 상태입니다. 하나님은 이제 심판의 잔을 거두시고, 값없이 백성을 구속하여 시온으로 돌아오게 하실 것을 선포하십니다.",
     "glossary": [
       {
-        "term": "라합",
-        "meaning": "고대 근동 신화 속 바다 괴물로, 성경에서는 하나님께 대적하는 애굽(이집트) 세력을 비유할 때 씁니다."
+        "term": "분노의 잔",
+        "meaning": "죄에 대한 하나님의 심판과 고통을 비유하는 표현입니다."
       },
       {
-        "term": "구속된 자들",
-        "meaning": "값을 치르고 죄와 포로 상태에서 자유롭게 풀려난 하나님의 백성을 뜻합니다."
+        "term": "속량하다",
+        "meaning": "포로나 종의 몸값을 대신 치르고 자유롭게 해준다는 뜻입니다."
       },
       {
-        "term": "학대자",
-        "meaning": "이스라엘 백성을 포로로 잡아 괴롭히던 바벨론 제국 같은 세력을 가리킵니다."
+        "term": "여호와의 기구",
+        "meaning": "예루살렘 성전에서 하나님께 예배드릴 때 사용하던 거룩한 그릇들입니다."
       }
     ]
   },
   "verses": [
     {
-      "num": 9,
-      "text": "여호와의 팔이여 깨소서 깨소서 능력을 베푸소서 옛날 옛시대에 깨신것 같이 하소서 라합을 저미시고 용을 찌르신이가 어찌 주가 아니시며",
-      "en": "Awake, awake, put on strength, O arm of the LORD. Wake up as in days past, as in generations of old. Was it not You who cut Rahab to pieces, who pierced through the dragon?",
-      "fbv": "Please wake up, wake up! Use your strength, powerful Lord! Act as you used to in olden days, in former generations. Weren't you the one who cut Rahab to pieces, who killed that sea monster?"
+      "num": "51:17",
+      "text": "여호와의 손에서 그 분노의 잔을 마신 예루살렘이여 깰찌어다 깰찌어다 일어설찌어다 네가 이미 비틀걸음 치게 하는 큰 잔을 마셔 다하였도다",
+      "en": "Awake, awake! Rise up, O Jerusalem, you who have drunk from the hand of the LORD the cup of His fury; you who have drained the goblet to the dregs—the cup that makes men stagger.",
+      "fbv": "Wake up, wake up! Get up, Jerusalem! You have drunk from the cup of the Lord's anger he handed to you. You have drained it down to the bottom of the cup, the drink that makes people stagger around."
     },
     {
-      "num": 10,
-      "text": "바다를, 넓고 깊은 물을 말리시고 바다 깊은 곳에 길을 내어 구속 얻은 자들로 건너게 하신이가 어찌 주가 아니시니이까",
-      "en": "Was it not You who dried up the sea, the waters of the great deep, who made a road in the depths of the sea for the redeemed to cross over?",
-      "fbv": "Weren't you the one who dried up the sea, making a way through the deep waters for the redeemed to cross over?"
+      "num": "51:18",
+      "text": "네가 낳은 모든 아들 중에 너를 인도할 자가 없고 너의 양육한 모든 아들 중에 그 손으로 너를 이끌 자도 없도다",
+      "en": "Among all the sons she bore, there is no one to guide her; among all the sons she brought up, there is no one to take her hand.",
+      "fbv": "Of all your children you had, there's not one left to guide you. Of all the children you raised, there's not one to take you by the hand."
     },
     {
-      "num": 11,
-      "text": "여호와께 구속된 자들이 돌아와서 노래하며 시온으로 들어와서 그 머리 위에 영영한 기쁨을 쓰고 즐거움과 기쁨을 얻으리니 슬픔과 탄식이 달아나리이다",
-      "en": "So the redeemed of the LORD will return and enter Zion with singing, crowned with everlasting joy. Gladness and joy will overtake them, and sorrow and sighing will flee.",
-      "fbv": "Those the Lord has set free will return, singing as they enter Jerusalem, wearing crowns of everlasting joy. They are overcome with thankfulness and happiness; sorrow and sadness simply disappear."
+      "num": "51:19",
+      "text": "이 두가지 일이 네게 당하였으니 누가 너를 위하여 슬퍼하랴 곧 황폐와 멸망이요 기근과 칼이라 내가 어떻게 너를 위로하랴",
+      "en": "These pairs have befallen you: devastation and destruction, famine and sword. Who will grieve for you? Who can comfort you?",
+      "fbv": "Two tragedies have struck you: devastation caused by famine, and destruction caused by war. Who is going to sympathize with you? Who is going to comfort you?"
     },
     {
-      "num": 12,
-      "text": "가라사대 너희를 위로하는 자는 나여늘 나여늘 너는 어떠한 자이기에 죽을 사람을 두려워하며 풀같이 될 인자를 두려워하느냐",
-      "en": "“I, even I, am He who comforts you. Why should you be afraid of mortal man, of a son of man who withers like grass?",
-      "fbv": "It's me, yes, I am the one who comforts you. Why should you be afraid of mortals who die just like grass?"
+      "num": "51:20",
+      "text": "네 아들들이 곤비하여 그물에 걸린 영양 같이 온 거리 모퉁이에 누웠으니 그들에게 여호와의 분노와 네 하나님의 견책이 가득하였도다",
+      "en": "Your sons have fainted; they lie at the head of every street, like an antelope in a net. They are full of the wrath of the LORD, the rebuke of your God.",
+      "fbv": "Your children have collapsed, lying in every street like antelopes caught in a trap. They experienced the full anger of the Lord, the condemnation of your God."
     },
     {
-      "num": 13,
-      "text": "하늘을 펴고 땅의 기초를 정하고 너를 지은 자 여호와를 어찌하여 잊어버렸느냐 너를 멸하려고 예비하는 저 학대자의 분노를 어찌하여 항상 종일 두려워하느냐 학대자의 분노가 어디 있느냐",
-      "en": "But you have forgotten the LORD, your Maker, who stretched out the heavens and laid the foundations of the earth. You live in terror all day long because of the fury of the oppressor who is bent on destruction. But where is the fury of the oppressor?",
-      "fbv": "You have forgotten the Lord, your Maker, who stretched out the heavens and who laid the foundations of the earth! That's why you shake with fear all day long, because you're threatened by the anger of those who oppress you, wanting to destroy you. But where are your oppressors and their anger now?"
+      "num": "51:21",
+      "text": "그러므로 너 곤고하며 포도주가 아니라도 취한 자여 이 말을 들으라",
+      "en": "Therefore now hear this, you afflicted one, drunken, but not with wine.",
+      "fbv": "So please listen to this, you poor people, sitting there in a drunken state, but not from drinking wine."
     },
     {
-      "num": 14,
-      "text": "결박된 포로가 속히 놓일 것이니 죽지도 아니할 것이요 구덩이로 내려가지도 아니할 것이며 그 양식이 핍절하지도 아니하리라",
-      "en": "The captive will soon be freed; he will not die in the dungeon, and his bread will not be lacking.",
-      "fbv": "The prisoners that are bowed down will soon be set free. They're not going to die; they won't go on being hungry."
+      "num": "51:22",
+      "text": "네 주 여호와, 그 백성을 신원하시는 네 하나님이 이같이 말씀하시되 보라 내가 비틀걸음 치게 하는 잔 곧 나의 분노의 큰 잔을 네 손에서 거두어서 너로 다시는 마시지 않게 하고",
+      "en": "Thus says your Lord, the LORD, even your God, who defends His people: “See, I have removed from your hand the cup of staggering. From that goblet, the cup of My fury, you will never drink again.",
+      "fbv": "This is what your Lord God says, your God, who defends his people's cause: Look! I have taken away from you the cup that made you stagger around. You will never again have to drink from that cup, the cup of my anger."
     },
     {
-      "num": 15,
-      "text": "나는 네 하나님 여호와라 바다를 저어서 그 물결로 흉용케 하는 자니 내 이름은 만군의 여호와니라",
-      "en": "For I am the LORD your God who stirs up the sea so that its waves roar—the LORD of Hosts is His name.",
-      "fbv": "For I am the Lord your God who whips up the sea so its waves roar. The Lord Almighty is his name."
+      "num": "51:23",
+      "text": "그 잔을 너를 곤고케 하던 자들의 손에 두리라 그들은 일찌기 네게 이르기를 엎드리라 우리가 넘어가리라 하던 자들이라 너를 넘어가려는 그들의 앞에 네가 네 허리를 펴서 땅 같게, 거리 같게 하였느니라 하시니라",
+      "en": "I will place it in the hands of your tormentors, who told you: ‘Lie down, so we can walk over you,’ so that you made your back like the ground, like a street to be traversed.”",
+      "fbv": "Instead I will give that cup to the people who tormented you, to those who said to you, “Lie facedown so we can walk all over you.” You had to make your backs like the ground, like a street to be walked on."
     },
     {
-      "num": 16,
-      "text": "내가 내 말을 네 입에 두고 내 손 그늘로 너를 덮었나니 이는 내가 하늘을 펴며 땅의 기초를 정하며 시온에게 이르기를 너는 내 백성이라 하려 하였음이니라",
-      "en": "I have put My words in your mouth, and covered you with the shadow of My hand, to establish the heavens, to found the earth, and to say to Zion, ‘You are My people.’”",
-      "fbv": "I have told you what to say, and I have protected you with my hand. I created the heavens and founded the earth, and told Zion, “You are my people.”"
+      "num": "52:1",
+      "text": "시온이여 깰찌어다 깰찌어다 네 힘을 입을찌어다 거룩한 성 예루살렘이여 네 아름다운 옷을 입을찌어다 이제부터 할례 받지 않은 자와 부정한 자가 다시는 네게로 들어옴이 없을 것임이니라",
+      "en": "Awake, awake, clothe yourself with strength, O Zion! Put on your garments of splendor, O Jerusalem, holy city! For the uncircumcised and unclean will no longer enter you.",
+      "fbv": "Wake up, wake up, Zion! Be strong! Put on your best clothes, Jerusalem, the holy city. Heathen foreigners won't ever enter you again."
+    },
+    {
+      "num": "52:2",
+      "text": "너는 티끌을 떨어버릴찌어다 예루살렘이여 일어나 보좌에 앉을찌어다 사로잡힌 딸 시온이여 네 목의 줄을 스스로 풀찌어다",
+      "en": "Shake off your dust! Rise up and sit on your throne, O Jerusalem. Remove the chains from your neck, O captive Daughter of Zion.",
+      "fbv": "Shake yourself free from the dust and get up. Sit on your throne, Jerusalem. Throw off the chains around your neck, captive daughter of Zion."
+    },
+    {
+      "num": "52:3",
+      "text": "여호와께서 이같이 말씀하시되 너희가 값 없이 팔렸으니 돈 없이 속량되리라",
+      "en": "For this is what the LORD says: “You were sold for nothing, and without money you will be redeemed.”",
+      "fbv": "This is what the Lord says: You were sold for nothing, and you will be bought back without money."
+    },
+    {
+      "num": "52:4",
+      "text": "주 여호와께서 이같이 말씀하시되 내 백성이 이왕에 애굽에 내려가서 거기 우거하였었고 앗수르인은 공연히 그들을 압박하였도다",
+      "en": "For this is what the Lord GOD says: “At first My people went down to Egypt to live, then Assyria oppressed them without cause.",
+      "fbv": "This is what the Lord God says: First of all, my people went to live in Egypt, then Assyria conquered them for no reason."
+    },
+    {
+      "num": "52:5",
+      "text": "여호와께서 말씀하시되 내 백성이 까닭 없이 잡혀갔으니 내가 여기서 어떻게 할꼬 여호와께서 말씀하시되 그들을 관할하는 자들이 떠들며 내 이름을 항상 종일 더럽히도다",
+      "en": "And now what have I here? declares the LORD. For My people have been taken without cause; those who rule them taunt, declares the LORD, and My name is blasphemed continually all day long.",
+      "fbv": "What do I have to do now? asks the Lord. My people have been taken into captivity for no reason. Those who rule them mock them, and I'm treated with contempt that whole time, says the Lord."
+    },
+    {
+      "num": "52:6",
+      "text": "그러므로 내 백성은 내 이름을 알리라 그러므로 그 날에는 그들이 이 말을 하는 자가 나인줄 알리라 곧 내니라",
+      "en": "Therefore My people will know My name; therefore they will know on that day that I am He who speaks. Here I am!”",
+      "fbv": "So I'm going to make sure my people know me; at that time they will know that I am the one who means what he says. Yes, it's me!"
+    },
+    {
+      "num": "52:7",
+      "text": "좋은 소식을 가져오며 평화를 공포하며 복된 좋은 소식을 가져오며 구원을 공포하며 시온을 향하여 이르기를 네 하나님이 통치하신다 하는 자의 산을 넘는 발이 어찌 그리 아름다운고",
+      "en": "How beautiful on the mountains are the feet of those who bring good news, who proclaim peace, who bring good tidings, who proclaim salvation, who say to Zion, “Your God reigns!”",
+      "fbv": "What a wonderful sight in the mountains is the one running to bring good news, announcing peace and good news, announcing salvation, telling Zion, “Your God reigns!”"
+    },
+    {
+      "num": "52:8",
+      "text": "들을찌어다 너의 파숫군들의 소리로다 그들이 소리를 높여 일제히 노래하니 이는 여호와께서 시온으로 돌아오실 때에 그들의 눈이 마주 봄이로다",
+      "en": "Listen! Your watchmen lift up their voices, together they shout for joy. For every eye will see when the LORD returns to Zion.",
+      "fbv": "The city watchmen shout loudly and sing for joy together; they all see the Lord returning to Jerusalem."
+    },
+    {
+      "num": "52:9",
+      "text": "너 예루살렘의 황폐한 곳들아 기쁜 소리를 발하여 함께 노래할찌어다 이는 여호와께서 그 백성을 위로하셨고 예루살렘을 구속하셨음이라",
+      "en": "Break forth in joy, sing together, O ruins of Jerusalem, for the LORD has comforted His people; He has redeemed Jerusalem.",
+      "fbv": "Let Jerusalem's ruins all sing for joy for the Lord has come to care for his people; he has set Jerusalem free."
+    },
+    {
+      "num": "52:10",
+      "text": "여호와께서 열방의 목전에서 그 거룩한 팔을 나타내셨으므로 모든 땅 끝까지도 우리 하나님의 구원을 보았도다",
+      "en": "The LORD has bared His holy arm in the sight of all the nations; all the ends of the earth will see the salvation of our God.",
+      "fbv": "The Lord has demonstrated his holy power to all the nations; the whole world will see our God's salvation."
+    },
+    {
+      "num": "52:11",
+      "text": "너희는 떠날찌어다 떠날찌어다 거기서 나오고 부정한 것을 만지지 말찌어다 그 가운데서 나올찌어다 여호와의 기구를 메는 자여 스스로 정결케 할찌어다",
+      "en": "Depart, depart, go out from there! Touch no unclean thing; come out from it, purify yourselves, you who carry the vessels of the LORD.",
+      "fbv": "Leave, leave, get out of there! Don't bring anything pagan; come out and leave it all behind. Those of you who carry the Lord's sacred articles are to purify yourselves."
+    },
+    {
+      "num": "52:12",
+      "text": "여호와께서 너희 앞에 행하시며 이스라엘의 하나님이 너희 뒤에 호위하시리니 너희가 황급히 나오지 아니하며 도망하여 행하지 아니하리라",
+      "en": "For you will not leave in a hurry nor flee in haste, for the LORD goes before you, and the God of Israel is your rear guard.",
+      "fbv": "But don't leave in a hurry, don't be in a rush as if you're running away, for the Lord will go ahead of you, and he will also protect those at the back."
     }
   ],
   "questionSets": {
@@ -99,59 +165,59 @@
         "id": "easy-1",
         "type": "fact",
         "badge": "관찰 · 본문이 말하는 것",
-        "prompt": "9~10절에서 백성들은 하나님께 무엇을 기억하며 능력을 베풀어 달라고 부르짖고 있나요?",
-        "verseHint": "9–10절",
-        "leaderNudge": "9절의 '라합'과 10절의 '바다 깊은 곳에 길을 내어'라는 표현이 어떤 사건을 떠올리게 하는지 살펴보세요.",
+        "prompt": "51장 17절에서 하나님은 예루살렘을 향해 무엇을 마셨다고 말씀하시며, 이제 어떻게 하라고 부르시나요?",
+        "verseHint": "이사야 51:17",
+        "leaderNudge": "예루살렘이 손에서 마신 잔의 이름과, 그 뒤에 이어지는 세 가지 명령을 찾아보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "백성들은 옛날 애굽에서 이스라엘을 구원하시고 홍해를 말려 길을 내셨던 하나님의 놀라운 능력을 다시 베풀어 달라고 간구하고 있습니다.",
-          "gospel": "하나님은 과거에 멈춰 계신 분이 아니라, 오늘도 동일한 능력으로 우리를 구원하시는 살아 계신 분입니다."
+          "summary": "예루살렘은 여호와의 손에서 비틀걸음 치게 하는 분노의 큰 잔을 마셔 다했습니다. 하나님은 그런 예루살렘을 향해 '깰지어다 깰지어다 일어설지어다'라고 부르십니다.",
+          "gospel": "우리가 죄의 결과로 쓰러져 있을 때도, 주님은 먼저 다가와 우리를 깨우시고 일으키십니다."
         }
       },
       {
         "id": "easy-2",
         "type": "fact",
         "badge": "관찰 · 본문이 말하는 것",
-        "prompt": "12~13절에서 하나님은 백성들이 두려워하는 '사람'과 하나님 자신을 어떻게 대조하고 계신가요?",
-        "verseHint": "12–13절",
-        "leaderNudge": "사람을 비유한 '풀'이라는 표현과 하나님을 설명하는 '하늘을 펴고 땅의 기초를 정하고'라는 표현을 비교해 보세요.",
+        "prompt": "51장 22절에서 하나님은 백성의 손에 있던 '분노의 큰 잔'을 어떻게 하겠다고 약속하시나요?",
+        "verseHint": "이사야 51:22",
+        "leaderNudge": "하나님이 자신의 백성을 어떤 분으로 소개하시는지, 그리고 그 잔을 어떻게 처리하시는지 살펴보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "사람은 결국 죽고 풀처럼 시들어버릴 유한한 존재이지만, 하나님은 하늘과 땅을 지으시고 백성을 위로하시는 영원한 창조주이십니다.",
-          "gospel": "유한한 세상의 힘보다 무한하신 창조주 하나님이 우리의 편이 되어 주십니다."
+          "summary": "백성을 신원하시는 하나님께서 그 분노의 큰 잔을 백성의 손에서 거두어서 다시는 마시지 않게 하겠다고 약속하십니다.",
+          "gospel": "하나님은 끝까지 벌주시는 분이 아니라, 마침내 심판의 잔을 거두시는 은혜의 하나님이십니다."
         }
       },
       {
         "id": "easy-3",
         "type": "interpretation",
         "badge": "해석 · 본문의 의미",
-        "prompt": "하나님이 14~16절에서 포로 된 백성들에게 약속하시는 구원과 정체성은 무엇인가요?",
-        "verseHint": "14–16절",
-        "leaderNudge": "14절의 '놓일 것'과 16절 마지막에 하나님이 시온에게 직접 부르시는 호칭에 주목해 보세요.",
+        "prompt": "52장 1~2절에서 하나님이 시온(예루살렘)에게 티끌을 떨어버리고 아름다운 옷을 입으라고 하신 이유는 무엇인가요?",
+        "verseHint": "이사야 52:1–2",
+        "leaderNudge": "1절 후반부에서 '이제부터' 다시는 어떤 일이 없을 것이라고 말씀하시는지 연결해 보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "하나님은 포로들이 속히 풀려나 죽지 않고 양식이 부족하지 않을 것이라 약속하시며, 그들을 향해 '너는 내 백성이라'고 선언하십니다.",
-          "gospel": "하나님의 구원은 단순한 위기 모면이 아니라, 우리를 당신의 사랑받는 백성으로 삼으시는 언약의 회복입니다."
+          "summary": "이제부터는 할례받지 않은 자와 부정한 자가 다시는 예루살렘에 들어오지 못할 것이기 때문입니다. 포로와 수치의 시대가 끝나고 거룩한 성으로 회복됨을 뜻합니다.",
+          "gospel": "주님은 우리의 과거 수치를 벗기시고, 거룩하고 영광스러운 새 옷을 입혀주십니다."
         }
       },
       {
         "id": "easy-4",
         "type": "christ",
         "badge": "그리스도의 발견",
-        "crossRef": "마가복음 4:39",
-        "prompt": "바다를 저어 물결을 일으키고 잠잠케 하시는 하나님(15절)의 모습이, 연결 말씀 속 예수님의 어떤 모습과 이어지나요?",
-        "verseHint": "15절, 마가복음 4:39",
-        "leaderNudge": "거친 파도 앞에서 두려워 떨던 제자들에게 예수님이 말씀으로 행하신 일을 떠올려 보세요.",
+        "crossRef": "마태복음 11:28",
+        "prompt": "무거운 짐과 수치 아래 쓰러진 예루살렘을 깨워 일으키신 하나님처럼, 연결 말씀 속 예수님은 지친 우리를 어떻게 초대하시나요?",
+        "verseHint": "이사야 51:17, 52:2 / 마태복음 11:28",
+        "leaderNudge": "수고하고 무거운 짐 진 자들을 향해 예수님이 건네시는 약속에 주목해 보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "예수님은 거친 바람과 바다를 향해 '잠잠하라 고요하라' 명하심으로, 자신이 바로 온 우주와 자연을 다스리시는 창조주 하나님이심을 보여주셨습니다.",
-          "gospel": "우리 삶의 거친 풍랑과 두려움 속에서도 예수님은 한 말씀으로 평안을 주시는 구원자이십니다.",
-          "keyword": "만군의 여호와(야웨 체바오트): 하늘과 땅의 모든 권세를 다스리시는 전능하신 하나님"
+          "summary": "예수님은 수고하고 무거운 짐 진 자들을 모두 내게로 오라고 부르시며, 우리를 쉬게 하겠다고 약속하십니다.",
+          "gospel": "우리의 힘으로는 티끌을 털고 일어설 수 없지만, 예수님께 나아갈 때 참된 쉼과 회복이 시작됩니다.",
+          "keyword": "쉼(아나파우오) — 고된 노동과 억압에서 벗어나 완전히 안식하게 하시는 그리스도의 은혜"
         },
-        "crossRefEn": "Mark 4:39",
-        "crossRefText": "예수께서 깨어 바람을 꾸짖으시며 바다더러 이르시되 잠잠하라 고요하라 하시니 바람이 그치고 아주 잔잔하여지더라",
-        "crossRefTextEn": "Then Jesus got up and rebuked the wind and the sea. “Silence!” He commanded. “Be still!” And the wind died down, and it was perfectly calm.",
-        "crossRefTextFbv": "Jesus woke up. He told the wind to die down and told the waves, “Be quiet! Be still.” The wind stopped, and the water became completely calm."
+        "crossRefEn": "Matthew 11:28",
+        "crossRefText": "수고하고 무거운 짐진 자들아 다 내게로 오라 내가 너희를 쉬게 하리라",
+        "crossRefTextEn": "Come to Me, all you who are weary and burdened, and I will give you rest.",
+        "crossRefTextFbv": "Come to me, all of you who struggle and who are burdened down. I will give you rest."
       }
     ],
     "medium": [
@@ -159,72 +225,72 @@
         "id": "fact-1",
         "type": "fact",
         "badge": "관찰 · 본문이 말하는 것",
-        "prompt": "11절에서 여호와께 구속된 자들이 시온으로 돌아올 때 어떤 감정과 변화를 경험하게 된다고 말하나요?",
-        "verseHint": "11절",
-        "leaderNudge": "11절 앞부분의 '노래하며', '기쁨'과 뒷부분에서 사라지는 것들이 무엇인지 대조해 보세요.",
+        "prompt": "51장 18~20절에서 예루살렘과 그 아들들이 처한 비참한 상황은 어떻게 묘사되고 있나요?",
+        "verseHint": "이사야 51:18–20",
+        "leaderNudge": "예루살렘을 인도할 자가 있는지, 그리고 아들들의 모습이 어떤 동물에 비유되었는지 살펴보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "구속된 자들은 노래하며 시온으로 돌아와 영영한 기쁨과 즐거움을 얻고, 그동안 그들을 짓누르던 슬픔과 탄식은 완전히 달아나게 됩니다.",
-          "gospel": "하나님이 주시는 구원은 슬픔을 억지로 참는 것이 아니라, 영원한 기쁨으로 완전히 뒤바뀌는 은혜입니다."
+          "summary": "낳고 기른 모든 아들 중에 예루살렘을 인도하거나 손으로 이끌 자가 아무도 없습니다. 아들들은 여호와의 분노와 견책이 가득하여 그물에 걸린 영양처럼 온 거리 모퉁이에 쓰러져 있습니다.",
+          "gospel": "인간의 어떤 힘이나 도움으로도 하나님의 심판과 절망에서 스스로를 구원할 수 없습니다."
         }
       },
       {
         "id": "fact-2",
         "type": "fact",
         "badge": "관찰 · 본문이 말하는 것",
-        "prompt": "13절에서 하나님은 백성들이 학대자의 분노를 항상 종일 두려워하게 된 근본적인 원인이 무엇이라고 지적하시나요?",
-        "verseHint": "13절",
-        "leaderNudge": "13절 첫 문장에 나오는 '어찌하여 잊어버렸느냐'의 대상이 누구인지 살펴보세요.",
+        "prompt": "52장 3절과 12절에서 하나님은 백성을 구원하시는 방법과 그 길을 지키시는 모습을 각각 어떻게 말씀하시나요?",
+        "verseHint": "이사야 52:3, 12",
+        "leaderNudge": "속량에 필요한 대가가 무엇인지(3절), 그리고 떠날 때 누가 앞과 뒤를 지키시는지(12절) 찾아보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "백성들이 하늘과 땅을 지으신 창조주 여호와를 잊어버렸기 때문에, 유한한 학대자의 분노를 보며 하루 종일 두려움에 떨게 되었습니다.",
-          "gospel": "두려움의 뿌리는 문제의 크기가 아니라, 하나님이 누구신지를 잊어버리는 우리의 망각에 있습니다."
+          "summary": "너희가 값없이 팔렸으니 돈 없이 속량되리라고 하시며, 떠날 때는 황급히 도망하지 않도록 여호와께서 앞에서 행하시고 뒤에서 호위하시겠다고 말씀하십니다.",
+          "gospel": "하나님의 구원은 우리의 공로나 대가가 아닌 전적인 은혜이며, 완벽한 보호하심 속에서 이루어집니다."
         }
       },
       {
         "id": "interpret-1",
         "type": "interpretation",
         "badge": "해석 · 당시 맥락의 의미",
-        "prompt": "바벨론 포로로 잡혀 있던 이스라엘 백성들에게 '내 손 그늘로 너를 덮었나니'(16절)라는 말씀은 어떤 의미로 다가왔을까요?",
-        "verseHint": "16절",
-        "leaderNudge": "강대국 바벨론의 지배 아래 무력하게 살아가던 포로들의 처지와 '손 그늘'이라는 보호의 이미지를 연결해 보세요.",
+        "prompt": "52장 5~6절에서 하나님이 친히 나서서 백성을 구원하시기로 결단하신 핵심 이유는 무엇인가요?",
+        "verseHint": "이사야 52:5–6",
+        "leaderNudge": "백성을 관할하는 자들이 하나님의 이름을 어떻게 대하고 있는지, 그리고 '그러므로' 뒤에 나오는 하나님의 목표가 무엇인지 보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "강대국의 압제 속에서 버림받은 것 같던 백성들에게, 하나님이 친히 손 그늘로 자신들을 보호하고 계시며 여전히 언약의 백성으로 품고 계신다는 큰 위로가 되었습니다.",
-          "gospel": "세상의 그 어떤 권세도 하나님의 손 그늘 아래 있는 성도를 빼앗을 수 없습니다."
+          "summary": "백성이 까닭 없이 잡혀가고 대적들이 하나님의 이름을 종일 더럽히고 있기 때문입니다. 하나님은 백성이 자신의 이름을 알고, 친히 말씀하시는 분이 바로 하나님이심을 알게 하려고 구원을 이루십니다.",
+          "gospel": "하나님은 자신의 거룩한 이름과 영광을 위해서라도 자기 백성을 결코 포기하지 않으십니다."
         }
       },
       {
         "id": "interpret-2",
         "type": "reflection",
         "badge": "성찰 · 말씀 앞의 내 모습",
-        "prompt": "오늘 내 삶에서 하나님을 잊어버리게 만들고, 나를 '항상 종일 두려워하게'(13절) 만드는 사람이나 상황은 무엇인가요?",
-        "verseHint": "12–13절",
-        "leaderNudge": "내 마음을 가장 많이 빼앗고 불안에 떨게 하는 현실의 '학대자'가 무엇인지 솔직하게 떠올려 보세요.",
+        "prompt": "값없이 구원하시는 하나님의 은혜 앞에서도, 내 삶의 문제나 죄책감을 내 힘과 대가로 해결하려고 애쓰며 지쳐있는 영역은 무엇인가요?",
+        "verseHint": "이사야 52:2–3",
+        "leaderNudge": "스스로 목의 줄을 풀 수 없으면서도 하나님께 맡기지 못하고 붙들고 있는 무거운 짐을 떠올려 보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "직장에서의 평가, 경제적인 압박, 혹은 가까운 사람들의 시선 때문에 창조주 하나님보다 눈앞의 문제를 더 크게 여기며 불안해할 때가 많습니다.",
-          "gospel": "우리가 두려워하는 그 모든 것도 주님의 손안에서는 곧 시들 풀과 같음을 기억해야 합니다."
+          "summary": "실패나 죄책감 앞에서 스스로를 증명하려 애쓰고, 하나님의 은혜를 값없이 받기보다 내 노력으로 자격을 얻으려 할 때가 많습니다.",
+          "gospel": "돈 없이 속량하시는 주님의 은혜를 인정할 때 비로소 참된 자유가 시작됩니다."
         }
       },
       {
         "id": "christ-1",
         "type": "christ",
         "badge": "그리스도의 발견",
-        "crossRef": "히브리서 2:14–15",
-        "prompt": "죽음과 포로의 두려움에 매여 있던 우리를(13~14절), 연결 말씀 속 예수님은 십자가를 통해 어떻게 자유하게 하셨나요?",
-        "verseHint": "13–14절, 히브리서 2:14–15",
-        "leaderNudge": "예수님이 죽음을 통해 누구의 세력을 멸하시고, 어떤 두려움에 종노릇하던 우리를 놓아주셨는지 살펴보세요.",
+        "crossRef": "베드로전서 1:18–19",
+        "prompt": "52장 3절의 '돈 없이 속량되리라'는 약속을, 연결 말씀 속 예수님은 무엇을 대가로 치르심으로 이루어 주셨나요?",
+        "verseHint": "이사야 52:3 / 베드로전서 1:18-19",
+        "leaderNudge": "은이나 금 같이 없어질 것이 아니라 무엇으로 우리를 대속하셨는지 비교해 보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "예수님은 친히 십자가에서 죽으심으로 죽음의 세력을 잡은 마귀를 멸하시고, 평생 죽음과 죄의 두려움에 매여 종노릇하던 우리를 완전히 해방하셨습니다.",
-          "gospel": "십자가의 대속을 통해 우리는 더 이상 죄와 죽음의 포로가 아닌, 자유한 하나님의 자녀로 살아갑니다.",
-          "keyword": "속량(Redemption): 죄와 죽음의 노예 상태에서 예수님의 피 값으로 완전히 풀려남"
+          "summary": "예수님은 은이나 금 같은 세상의 돈이 아니라, 흠 없고 점 없는 어린 양 같은 자신의 보배로운 피로 우리를 속량하셨습니다.",
+          "gospel": "우리가 값없이 받은 구원은 예수님께서 십자가에서 생명을 내어주신 가장 값비싼 은혜의 선물입니다.",
+          "keyword": "속량(가알) — 기업 무를 자가 친족의 빚을 대신 갚고 자유를 되찾아주는 구속의 사랑"
         },
-        "crossRefEn": "Hebrews 2:14-15",
-        "crossRefText": "자녀들은 혈육에 함께 속하였으매 그도 또한 한 모양으로 혈육에 함께 속하심은 사망으로 말미암아 사망의 세력을 잡은 자 곧 마귀를 없이 하시며 또 죽기를 무서워하므로 일생에 매여 종노릇하는 모든 자들을 놓아 주려 하심이니",
-        "crossRefTextEn": "Now since the children have flesh and blood, He too shared in their humanity, so that by His death He might destroy him who holds the power of death, that is, the devil, and free those who all their lives were held in slavery by their fear of death.",
-        "crossRefTextFbv": "Because the children share flesh and blood in common, he shared in this in the same way so that through death he could destroy the one that had the power of death—the devil— and free everyone who through fear of death were enslaved all their lives."
+        "crossRefEn": "1 Peter 1:18-19",
+        "crossRefText": "너희가 알거니와 너희 조상의 유전한 망령된 행실에서 구속된 것은 은이나 금 같이 없어질 것으로 한 것이 아니요 오직 흠 없고 점 없는 어린양 같은 그리스도의 보배로운 피로 한 것이니라",
+        "crossRefTextEn": "For you know that it was not with perishable things such as silver or gold that you were redeemed from the empty way of life you inherited from your forefathers, but with the precious blood of Christ, a lamb without blemish or spot.",
+        "crossRefTextFbv": "You already know that you were not set free from your pointless way of living that you inherited from your forefathers by things that don't have lasting value, like silver or gold. You were set free by the costly blood of Christ, who was like a lamb with no flaw or defect."
       }
     ],
     "advanced": [
@@ -232,124 +298,124 @@
         "id": "adv-0",
         "type": "outline",
         "badge": "구조 · 문단 나누기",
-        "prompt": "본문의 흐름을 따라 아래 3개 문단에 나만의 소제목을 붙여 보세요.",
-        "verseHint": "9–16절",
-        "leaderNudge": "화자가 백성에서 하나님으로 바뀌는 지점과, 각 문단에서 강조되는 핵심 약속을 살펴보세요.",
+        "prompt": "본문을 아래 세 문단으로 나누어 읽고, 각 문단의 흐름을 가장 잘 보여주는 나만의 소제목을 붙여보세요.",
+        "verseHint": "이사야 51:17–52:12",
+        "leaderNudge": "각 문단에서 하나님이 예루살렘을 부르시는 호칭과 분위기가 어떻게 달라지는지 살펴보세요.",
         "placeholder": "",
         "sections": [
           {
-            "range": "9–11절",
-            "guide": "백성의 간구와 구원의 노래"
+            "range": "51:17–23",
+            "guide": "분노의 잔을 거두심"
           },
           {
-            "range": "12–14절",
-            "guide": "두려움에 대한 책망과 해방 약속"
+            "range": "52:1–6",
+            "guide": "티끌을 털고 일어남"
           },
           {
-            "range": "15–16절",
-            "guide": "창조주의 권능과 언약의 확증"
+            "range": "52:7–12",
+            "guide": "여호와의 통치와 귀환"
           }
         ],
         "sampleAnswer": {
-          "summary": "9–11절: 과거의 구원을 기억하며 부르짖는 백성 / 12–14절: 창조주를 잊고 사람을 두려워하는 백성을 위로하심 / 15–16절: 만군의 여호와께서 세우시는 언약과 보호.",
-          "gospel": "백성의 부르짖음으로 시작된 본문이 하나님의 신실한 언약 선언으로 완성됩니다."
+          "summary": "1) 51:17–23: 분노의 잔을 거두시는 하나님 / 2) 52:1–6: 포로의 사슬을 풀고 회복되는 시온 / 3) 52:7–12: 하나님의 통치 선포와 거룩한 행진.",
+          "gospel": "심판의 자리에서 구원의 행진으로 이끄시는 하나님의 구속 드라마가 선명하게 드러납니다."
         }
       },
       {
         "id": "adv-1",
         "type": "structure",
         "badge": "관찰 · 흐름과 구조",
-        "prompt": "9절의 '깨소서 깨소서'라는 백성의 외침과 12절의 '나여늘 나여늘'이라는 하나님의 응답이 어떻게 호응하고 있나요?",
-        "verseHint": "9절, 12절",
-        "leaderNudge": "두 구절 모두 같은 단어를 두 번씩 반복하며 강조하는 어조에 주목해 보세요.",
+        "prompt": "51장 17절과 52장 1절에 반복되는 '깰지어다 깰지어다'라는 외침은 각각 어떤 상황의 변화를 기점으로 선포되고 있나요?",
+        "verseHint": "이사야 51:17, 52:1",
+        "leaderNudge": "51장 17절은 무엇을 마신 뒤의 부르심인지, 52장 1절은 무엇을 입으라는 부르심인지 대조해 보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "백성이 절박하게 '깨소서'를 두 번 외치자, 하나님은 '나여늘 나여늘'이라며 당신이 바로 위로자이심을 두 번 강조하여 즉각적이고 확실하게 응답하십니다.",
-          "gospel": "우리의 간절한 부르짖음에 하나님은 언제나 당신의 존재 자체로 응답하십니다."
+          "summary": "51:17은 분노의 잔을 다 마신 절망의 바닥에서 깨어나라는 부르심이고, 52:1은 이제 그 잔이 거두어진 뒤 힘과 아름다운 옷을 입으라는 승리의 부르심입니다.",
+          "gospel": "하나님의 부르심은 언제나 절망을 끝내고 새로운 정체성을 입히시는 전환점이 됩니다."
         }
       },
       {
         "id": "adv-2",
         "type": "fact",
         "badge": "관찰 · 본문이 말하는 것",
-        "prompt": "16절에서 하나님이 '내 말을 네 입에 두고 내 손 그늘로 너를 덮었나니'라고 말씀하신 목적은 무엇인가요?",
-        "verseHint": "16절",
-        "leaderNudge": "16절 후반부 '이는 ~ 하려 하였음이니라'에 담긴 세 가지 동사를 찾아보세요.",
+        "prompt": "52장 7~10절에서 '좋은 소식'을 전하는 자의 외침과 그 소식을 들은 파수꾼 및 황폐한 곳들의 반응은 어떠한가요?",
+        "verseHint": "이사야 52:7–10",
+        "leaderNudge": "전령이 외치는 핵심 선언이 무엇이며, 열방의 목전에서 나타난 하나님의 행동은 무엇인지 찾아보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "하늘을 펴고 땅의 기초를 정하며, 무엇보다 시온에게 '너는 내 백성이라'고 선언하시기 위함입니다.",
-          "gospel": "하나님의 온 우주적 창조와 섭리의 중심에는 당신의 백성을 향한 사랑의 언약이 있습니다."
+          "summary": "전령은 평화와 구원을 공포하며 '네 하나님이 통치하신다'고 외칩니다. 파수꾼들은 일제히 기뻐 소리치며, 예루살렘의 황폐한 곳들까지 함께 노래하고, 모든 땅 끝이 하나님의 구원을 봅니다.",
+          "gospel": "하나님의 통치가 회복될 때, 황폐한 자리까지 기쁨의 노래로 변하고 온 세상이 구원을 목격합니다."
         }
       },
       {
         "id": "adv-3",
         "type": "interpretation",
         "badge": "해석 · 당시 맥락의 의미",
-        "prompt": "9~10절에서 출애굽의 홍해 사건을 '라합을 저미고 용을 찌른 것'으로 묘사한 신학적 의미는 무엇일까요?",
-        "verseHint": "9–10절",
-        "leaderNudge": "단순한 역사적 사건을 넘어, 하나님이 악과 혼돈의 세력을 완전히 정복하시는 우주적 승리로 어떻게 표현했는지 생각해 보세요.",
+        "prompt": "52장 11~12절에서 하나님은 바벨론을 떠나며 '부정한 것을 만지지 말고 스스로 정결케 하라'고 명하신 뒤, 왜 '황급히 도망하지 않을 것'이라 하셨나요?",
+        "verseHint": "이사야 52:11–12",
+        "leaderNudge": "과거 출애굽 때의 급박한 탈출과 비교할 때, 이번 귀환이 갖는 거룩한 예배자적 성격과 안전함을 생각해 보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "출애굽은 단순한 민족 해방이 아니라, 하나님이 혼돈과 악의 세력을 완전히 꺾으시고 구속된 백성을 위해 새 길을 여신 우주적 승리임을 보여줍니다.",
-          "gospel": "하나님의 구원은 부분적인 도움이 아니라 악의 권세를 뿌리째 꺾으시는 완전한 승리입니다."
+          "summary": "여호와의 기구를 메고 돌아가는 거룩한 제사장 나라로서 바벨론의 우상과 부정을 끊어내야 하기 때문입니다. 또한 하나님이 친히 앞뒤를 호위하시기에 쫓기듯 도망칠 필요가 없는 당당한 행진입니다.",
+          "gospel": "구원받은 성도는 세상의 죄악에서 구별되지만, 두려움에 쫓기는 자가 아니라 주님의 호위 속에 당당히 걷는 순례자입니다."
         }
       },
       {
         "id": "adv-4",
         "type": "interpretation",
         "badge": "심화 해석 · 본문의 핵심",
-        "prompt": "13절의 '학대자의 분노가 어디 있느냐'라는 반문은, 창조주 앞에서 세상의 권세가 어떤 위치에 있음을 보여주나요?",
-        "verseHint": "13절",
-        "leaderNudge": "하늘과 땅을 지으신 창조주의 시선에서 볼 때, 학대자의 분노가 얼마나 허무하고 일시적인지 살펴보세요.",
+        "prompt": "51장 22절의 '분노의 잔을 거두심'과 52장 7절의 '네 하나님이 통치하신다'는 선언은 구원 역사에서 어떻게 하나로 연결되나요?",
+        "verseHint": "이사야 51:22, 52:7",
+        "leaderNudge": "하나님이 왕으로서 통치하실 때, 그 백성을 향한 진노와 대적들의 압제가 어떻게 처리되는지 연결해 보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "당장에는 우리를 삼킬 듯 맹렬해 보이는 세상의 위협도, 창조주 하나님 앞에서는 흔적조차 찾을 수 없을 만큼 무력하고 일시적인 것에 불과합니다.",
-          "gospel": "하나님의 주권을 인정할 때, 우리를 위협하던 세상의 권세는 그 힘을 잃어버립니다."
+          "summary": "하나님의 통치는 단순한 권력 과시가 아니라, 자기 백성을 향한 진노를 거두시고 대적의 압제에서 건져내어 평화와 구원을 회복하시는 은혜의 통치입니다.",
+          "gospel": "하나님 나라의 통치는 심판을 넘어 죄 사함과 평화를 가져오는 복된 소식(복음)입니다."
         }
       },
       {
         "id": "adv-5",
         "type": "reflection",
         "badge": "성찰 · 우리의 한계와 우상",
-        "prompt": "하나님의 말씀을 입에 두고 손 그늘 아래 있으면서도(16절), 우리가 자꾸만 눈에 보이는 '학대자'를 더 크게 여기는 마음의 우상은 무엇일까요?",
-        "verseHint": "13절, 16절",
-        "leaderNudge": "보이지 않는 하나님보다 당장 눈앞에서 나를 해치거나 도울 수 있어 보이는 대상에 의지하려는 심리를 돌아보세요.",
+        "prompt": "하나님이 앞뒤로 호위하시며 통치하신다는 약속을 믿기보다, 여전히 세상의 부정한 타협을 붙들거나 조급함과 두려움에 쫓겨 살아가는 내 마음의 우상은 무엇인가요?",
+        "verseHint": "이사야 52:11–12",
+        "leaderNudge": "내가 스스로 안전을 확보하려다 포기하지 못하는 세상의 방식이나 염려가 무엇인지 정직히 들여다보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "눈에 보이지 않는 하나님의 약속보다 당장 내 삶을 좌우할 것처럼 보이는 돈, 권력, 사람의 인정을 더 실제적인 힘으로 믿는 불신앙이 우리 안의 우상입니다.",
-          "gospel": "우리의 연약한 믿음을 책망하지 않으시고 다시 창조주의 권능을 일깨워 주시는 주님의 은혜가 필요합니다."
+          "summary": "하나님의 선하신 통치를 온전히 신뢰하지 못할 때, 물질이나 사람의 인정을 안전장치로 삼으며 조급하게 흔들리곤 합니다.",
+          "gospel": "우리의 참된 안전은 세상의 보험이 아니라, 앞과 뒤를 지키시는 하나님의 임재에 있습니다."
         }
       },
       {
         "id": "adv-6",
         "type": "christ",
         "badge": "그리스도의 발견",
-        "crossRef": "요한계시록 21:3–4",
-        "prompt": "구속된 자들의 슬픔과 탄식이 달아나고 '너는 내 백성이라' 하시는 오늘의 약속(11, 16절)이, 연결 말씀 속 새 창조에서 어떻게 최종 완성되나요?",
-        "verseHint": "11절, 16절, 요한계시록 21:3–4",
-        "leaderNudge": "새 하늘과 새 땅에서 하나님이 백성들과 함께 거하시며 친히 닦아주시는 것과 사라지는 것들을 연결해 보세요.",
+        "crossRef": "요한계시록 21:2–3",
+        "prompt": "거룩한 성 예루살렘의 회복과 하나님의 임재를 노래한 오늘 본문은, 연결 말씀 속 새 하늘과 새 땅에서 어떻게 최종 완성되나요?",
+        "verseHint": "이사야 52:1, 8 / 요한계시록 21:2-3",
+        "leaderNudge": "거룩한 성 새 예루살렘이 누구를 위해 준비되었으며, 하나님이 백성과 어떻게 함께 계시는지 살펴보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "예수 그리스도 안에서 이루어질 새 하늘과 새 땅에서 하나님은 친히 우리와 함께 거하시며 '그들은 내 백성이 되고' 모든 눈물을 닦아주시어 사망과 애통이 다시는 없게 하십니다.",
-          "gospel": "오늘 우리가 맛보는 주님의 위로는 장차 그리스도와 함께 누릴 영원한 하나님 나라의 영광스러운 예고편입니다.",
-          "keyword": "새 창조(New Creation): 그리스도 안에서 모든 슬픔과 탄식이 사라지고 하나님과 영원히 함께 거하는 언약의 완성"
+          "summary": "예수 그리스도의 구속으로 완성될 새 예루살렘은 신부처럼 단장되어 내려오고, 하나님이 친히 사람들과 함께 거하시며 영원한 위로와 통치를 이루십니다.",
+          "gospel": "오늘 우리가 맛보는 구원과 평화는 장차 예수 그리스도 안에서 완성될 영원한 하나님 나라의 기쁨으로 이어집니다.",
+          "keyword": "거룩한 성 새 예루살렘 — 그리스도의 신부로 단장되어 하나님과 영원히 함께 거하는 구속사의 최종 완성"
         },
-        "crossRefEn": "Revelation 21:3-4",
-        "crossRefText": "내가 들으니 보좌에서 큰 음성이 나서 가로되 보라 하나님의 장막이 사람들과 함께 있으매 하나님이 저희와 함께 거하시리니 저희는 하나님의 백성이 되고 하나님은 친히 저희와 함께 계셔서 모든 눈물을 그 눈에서 씻기시매 다시 사망이 없고 애통하는 것이나 곡하는 것이나 아픈 것이 다시 있지 아니하리니 처음 것들이 다 지나갔음이러라",
-        "crossRefTextEn": "And I heard a loud voice from the throne saying: “Behold, the dwelling place of God is with man, and He will dwell with them. They will be His people, and God Himself will be with them as their God. ‘He will wipe away every tear from their eyes,’ and there will be no more death or mourning or crying or pain, for the former things have passed away.”",
-        "crossRefTextFbv": "I heard a loud voice from the throne say, “Now God's home is with human beings and he will live with them. They will be his people. God himself will be with them as their God. He will wipe away every tear from their eyes, and death will never happen again. There will be no mourning or crying or pain ever again for the former world no longer exists.”"
+        "crossRefEn": "Revelation 21:2-3",
+        "crossRefText": "또 내가 보매 거룩한 성 새 예루살렘이 하나님께로부터 하늘에서 내려오니 그 예비한 것이 신부가 남편을 위하여 단장한 것 같더라 내가 들으니 보좌에서 큰 음성이 나서 가로되 보라 하나님의 장막이 사람들과 함께 있으매 하나님이 저희와 함께 거하시리니 저희는 하나님의 백성이 되고 하나님은 친히 저희와 함께 계셔서",
+        "crossRefTextEn": "I saw the holy city, the new Jerusalem, coming down out of heaven from God, prepared as a bride adorned for her husband. And I heard a loud voice from the throne saying: “Behold, the dwelling place of God is with man, and He will dwell with them. They will be His people, and God Himself will be with them as their God.",
+        "crossRefTextFbv": "I saw the holy city, New Jerusalem, descending from God out of heaven, prepared like a bride made beautiful for her husband. I heard a loud voice from the throne say, “Now God's home is with human beings and he will live with them. They will be his people. God himself will be with them as their God."
       }
     ]
   },
   "application": {
-    "heartQuestion": "오늘 내 마음속에서 창조주 하나님보다 더 크게 자리 잡고 나를 불안하게 만드는 '사람이나 상황'은 무엇인가요?",
-    "yieldPrompt": "내 힘으로 통제하려다 지쳐버린 두려움의 문제를, 오늘 하늘과 땅을 지으신 주님의 손에 어떻게 맡겨 드릴까요?",
-    "actionPrompt": "오늘 그 막연한 두려움을 내려놓고, '너는 내 백성이라' 하시는 주님을 신뢰하며 옮길 구체적인 한 걸음은 무엇인가요?",
-    "gracePrompt": "오늘 말씀을 통해 만난 하나님·예수님은 어떤 분이신가요?",
-    "defaultVerseRef": "이사야 51:12",
-    "defaultVerseText": "가라사대 너희를 위로하는 자는 나여늘 나여늘 너는 어떠한 자이기에 죽을 사람을 두려워하며 풀같이 될 인자를 두려워하느냐",
-    "defaultVerseTextEn": "“I, even I, am He who comforts you. Why should you be afraid of mortal man, of a son of man who withers like grass?",
-    "defaultVerseTextFbv": "It's me, yes, I am the one who comforts you. Why should you be afraid of mortals who die just like grass?",
+    "heartQuestion": "지금 내 마음속에 '아무도 나를 도울 수 없다'며 주저앉아 있는 절망의 자리나, 벗어버리지 못한 수치의 티끌은 무엇인가요?",
+    "yieldPrompt": "내 힘으로 앞길을 열려던 조급함을 내려놓고, 내 앞과 뒤를 호위하시는 주님께 오늘 온전히 맡겨드릴 한 가지는 무엇인가요?",
+    "actionPrompt": "오늘 '네 하나님이 통치하신다'는 복된 소식을 믿으며, 두려움 대신 평안으로 옮길 구체적인 한 걸음은 무엇인가요?",
+    "gracePrompt": "오늘 말씀을 통해 만난 하나님은 나의 어떤 형편을 아시고, 어떻게 나를 일으켜 세우시는 분이신가요?",
+    "defaultVerseRef": "이사야 52:7",
+    "defaultVerseText": "좋은 소식을 가져오며 평화를 공포하며 복된 좋은 소식을 가져오며 구원을 공포하며 시온을 향하여 이르기를 네 하나님이 통치하신다 하는 자의 산을 넘는 발이 어찌 그리 아름다운고",
+    "defaultVerseTextEn": "How beautiful on the mountains are the feet of those who bring good news, who proclaim peace, who bring good tidings, who proclaim salvation, who say to Zion, “Your God reigns!”",
+    "defaultVerseTextFbv": "What a wonderful sight in the mountains is the one running to bring good news, announcing peace and good news, announcing salvation, telling Zion, “Your God reigns!”",
     "areas": [
       "내 마음",
       "가정",
@@ -359,26 +425,26 @@
     "suggestions": [
       {
         "area": "내 마음",
-        "when": "불안한 생각이 밀려올 때",
-        "action": "눈을 감고 '나를 위로하는 이는 창조주 여호와이시다'라고 세 번 고백하기"
+        "when": "아침에 눈을 뜨거나 불안이 찾아올 때",
+        "action": "이사야 52장 12절을 소리 내어 읽으며 '주님이 내 앞과 뒤를 지키신다'고 고백하기"
       },
       {
         "area": "가정",
         "when": "저녁 식사 후 가족과 대화할 때",
-        "action": "서로의 걱정거리를 나누고 주님의 손 그늘로 덮어주시길 함께 기도하기"
+        "action": "가족 중 지쳐 있는 이에게 비난 대신 따뜻한 위로와 평안의 말 한마디 건네기"
       },
       {
         "area": "직장·일터",
-        "when": "사람의 시선이나 평가가 두려울 때",
-        "action": "결과에 연연하기보다 내 입에 주신 주님의 말씀을 기억하며 정직하게 일하기"
+        "when": "업무가 밀려 조급하고 쫓기는 마음이 들 때",
+        "action": "잠시 멈춰 호흡하며 '황급히 하지 아니하리라'는 말씀을 떠올리고 차분히 일 처리하기"
       },
       {
         "area": "교회·이웃",
-        "when": "슬픔과 탄식 속에 있는 지체가 떠오를 때",
-        "action": "이사야 51:12 말씀을 담아 따뜻한 위로의 문자 메시지 보내기"
+        "when": "오늘 만나는 지체나 이웃과 인사할 때",
+        "action": "어려움을 겪는 지체에게 '하나님이 함께하시니 힘내세요'라는 짧은 안부 메시지 보내기"
       }
     ],
-    "obstaclePrompt": "오늘 말씀에 순종하는 것을 방해하는 내 안의 조급함이나 불신앙의 습관은 무엇인가요?",
-    "prayBackTemplate": "주님, \"{verse}\" 말씀처럼 창조주 되신 주님을 기억하며, 오늘 주신 다짐({action}) 따라 두려움 없이 걸어가게 하소서. 예수님의 이름으로 기도합니다. 아멘!"
+    "obstaclePrompt": "주님이 주신 자유와 평안을 누리지 못하게 만들고, 자꾸만 과거의 후회나 세상의 염려로 나를 끌어당기는 습관은 무엇인가요?",
+    "prayBackTemplate": "주님, \"{verse}\" 말씀처럼 오늘도 주님이 친히 통치하심을 믿습니다. 내 힘으로 애쓰던 염려를 내려놓고 주신 다짐({action}) 따라 평안히 걷게 하소서. 예수님의 이름으로 기도합니다. 아멘!"
   }
 }
