@@ -1,162 +1,138 @@
 {
-  "date": "2026-12-15",
-  "dayLabel": "2026년 12월 15일 화요일",
-  "shortLabel": "12/15 (화)",
-  "reference": "이사야 51:17–52:12",
-  "englishReference": "Isaiah 51:17-52:12",
-  "title": "티끌을 털고 일어나라, 하나님이 통치하신다",
-  "englishTitle": "Awake, Shake Off Your Dust, Your God Reigns",
+  "date": "2026-12-16",
+  "dayLabel": "2026년 12월 16일 수요일",
+  "shortLabel": "12/16 (수)",
+  "reference": "이사야 52:13–53:12",
+  "englishReference": "Isaiah 52:13-53:12",
+  "title": "우리를 대신해 찔리신 종",
+  "englishTitle": "The Servant Pierced for Us",
   "translation": "개역한글판 (저작권 만료 공개본)",
   "englishTranslation": "BSB (Berean Standard Bible, Public Domain)",
   "easyEnglishTranslation": "FBV (Free Bible Version, CC BY-SA 4.0)",
   "officialDailyBibleUrl": "https://sum.su.or.kr:8888/bible/today",
   "reminders": {
-    "morningTitle": "이사야 51:17–52:12 · 일어나라",
-    "morningBody": "주저앉은 자리에서 티끌을 털고 일어나라 부르시는 주님의 음성을 들어보세요.",
-    "eveningTitle": "하루를 마치기 전 · 이사야 52:7",
-    "eveningBody": "지친 하루 끝, '네 하나님이 통치하신다'는 복된 소식으로 마음을 적셔보세요."
+    "morningTitle": "이사야 52:13–53:12 · 대신 찔리신 종",
+    "morningBody": "우리의 슬픔과 허물을 친히 짊어지신 주님의 깊은 사랑을 묵상하며 하루를 열어요.",
+    "eveningTitle": "하루를 마치기 전 · 이사야 53:5",
+    "eveningBody": "지친 마음을 안고 주님께 나아와, 채찍에 맞으심으로 주신 참된 평화를 누려보세요."
   },
   "story": {
-    "narrative": "포로 생활의 아픔 속에서 비틀거리며 쓰러진 예루살렘을 향해 하나님이 다정하지만 힘있게 부르십니다. 이제 분노의 잔은 거두어졌으니, 먼지와 사슬을 벗고 아름다운 옷을 입으라고 말씀하십니다. 돈 없이도 값없이 속량하시며, 앞과 뒤에서 친히 호위하시겠다고 약속하십니다. 산을 넘어 달려오는 전령의 외침처럼, 오늘도 우리 하나님이 친히 다스리십니다.",
-    "takeaway": "주님이 분노의 잔을 거두시고 친히 내 앞과 뒤를 지키십니다.",
-    "prayer": "주님, 삶의 무게에 눌려 주저앉아 있던 저를 일으켜 주셔서 감사합니다. 세상의 두려움에서 벗어나 주님의 통치 아래 평안히 걷게 하소서. 예수님의 이름으로 기도합니다. 아멘!"
+    "narrative": "이사야 선지자는 장차 오실 하나님의 종이 겪을 고난을 미리 보았습니다. 그분은 겉보기에 초라하고 사람들에게 멸시를 당하며 마치 죄인처럼 취급받으셨습니다. 하지만 사실 그분이 겪으신 아픔과 찔림은 모두 자신의 죄 때문이 아니라, 길 잃은 양 같은 우리의 허물과 죄악을 대신 짊어지신 것이었습니다. 하나님은 그분의 희생을 통해 우리에게 평화와 치유를 선물로 주셨습니다.",
+    "takeaway": "주님이 대신 찔리고 상하심으로 우리가 평화와 나음을 입었습니다.",
+    "prayer": "우리를 위해 기꺼이 고난을 당하신 주님, 그 크신 사랑에 감사합니다. 오늘도 주님이 주신 평화 안에서 감사하며 살아가게 하소서. 예수님의 이름으로 기도합니다. 아멘!"
   },
-  "openingPrayer": "사랑의 하나님, 지치고 넘어진 우리를 다시 일으키시는 주님의 음성에 귀 기울입니다. 오늘 말씀을 통해 주님의 구원과 통치를 깊이 발견하게 하소서. 아멘.",
-  "icebreaker": "살면서 가장 지치고 무기력해서 아무것도 하기 싫었던 순간, 나를 다시 일으켜 세워준 말이나 작은 계기가 있었나요?",
+  "openingPrayer": "사랑의 하나님, 오늘 말씀을 통해 우리를 대신해 고난받으신 주님의 마음을 깊이 깨닫게 하소서. 그 은혜에 합당한 감사와 순종으로 반응하게 하옵소서.",
+  "icebreaker": "살면서 누군가가 나의 실수나 잘못을 대신 감당해 주어 크게 고마웠던 기억이 있나요?",
   "context": {
     "redemptiveStage": "심판과 회복의 예언",
-    "genreTip": "탄식에서 기쁨과 승리의 노래로 분위기가 극적으로 바뀌는 흐름을 따라가며 읽어보세요.",
-    "author": "이사야 선지자 · 바벨론 포로 시기를 앞둔 이스라엘을 향한 위로와 회복의 메시지",
-    "summary": "하나님의 징계로 황폐해진 예루살렘이 스스로 일어설 힘조차 잃은 상태입니다. 하나님은 이제 심판의 잔을 거두시고, 값없이 백성을 구속하여 시온으로 돌아오게 하실 것을 선포하십니다.",
+    "genreTip": "고난받는 종의 모습을 그린 예언시이므로, '그'와 '우리'의 대조에 주목하며 천천히 읽어보세요.",
+    "author": "이사야 선지자 (바벨론 포로기 이후의 회복을 내다보며 기록)",
+    "summary": "이사야 52장 후반부부터 53장까지는 '여호와의 종의 노래' 중 네 번째 시입니다. 포로 생활로 절망하던 이스라엘 백성에게, 하나님이 보내실 종이 어떻게 백성의 죄를 대신 지고 고난을 당하신 후 마침내 지극히 존귀하게 되실지를 예언합니다.",
     "glossary": [
       {
-        "term": "분노의 잔",
-        "meaning": "죄에 대한 하나님의 심판과 고통을 비유하는 표현입니다."
+        "term": "질고",
+        "meaning": "육체적, 정신적으로 겪는 깊은 병과 고통을 뜻합니다."
       },
       {
-        "term": "속량하다",
-        "meaning": "포로나 종의 몸값을 대신 치르고 자유롭게 해준다는 뜻입니다."
+        "term": "속건제물",
+        "meaning": "하나님이나 사람에게 지은 죄를 갚고 용서받기 위해 대신 바치는 제물입니다."
       },
       {
-        "term": "여호와의 기구",
-        "meaning": "예루살렘 성전에서 하나님께 예배드릴 때 사용하던 거룩한 그릇들입니다."
+        "term": "궤사",
+        "meaning": "남을 속이려는 거짓된 말이나 교활한 꾀를 뜻합니다."
       }
     ]
   },
   "verses": [
     {
-      "num": "51:17",
-      "text": "여호와의 손에서 그 분노의 잔을 마신 예루살렘이여 깰찌어다 깰찌어다 일어설찌어다 네가 이미 비틀걸음 치게 하는 큰 잔을 마셔 다하였도다",
-      "en": "Awake, awake! Rise up, O Jerusalem, you who have drunk from the hand of the LORD the cup of His fury; you who have drained the goblet to the dregs—the cup that makes men stagger.",
-      "fbv": "Wake up, wake up! Get up, Jerusalem! You have drunk from the cup of the Lord's anger he handed to you. You have drained it down to the bottom of the cup, the drink that makes people stagger around."
+      "num": "52:13",
+      "text": "여호와께서 가라사대 보라 내 종이 형통하리니 받들어 높이 들려서 지극히 존귀하게 되리라",
+      "en": "Behold, My Servant will prosper; He will be raised and lifted up and highly exalted.",
+      "fbv": "Look: my servant will act wisely; he will be praised highly, he will be elevated in position, and seen as someone people look up to."
     },
     {
-      "num": "51:18",
-      "text": "네가 낳은 모든 아들 중에 너를 인도할 자가 없고 너의 양육한 모든 아들 중에 그 손으로 너를 이끌 자도 없도다",
-      "en": "Among all the sons she bore, there is no one to guide her; among all the sons she brought up, there is no one to take her hand.",
-      "fbv": "Of all your children you had, there's not one left to guide you. Of all the children you raised, there's not one to take you by the hand."
+      "num": "52:14",
+      "text": "이왕에는 그 얼굴이 타인보다 상하였고 그 모양이 인생보다 상하였으므로 무리가 그를 보고 놀랐거니와",
+      "en": "Just as many were appalled at Him—His appearance was disfigured beyond that of any man, and His form was marred beyond human likeness—",
+      "fbv": "But many were horrified by him, so disfigured in appearance, no longer looking like a man, so unlike anyone human."
     },
     {
-      "num": "51:19",
-      "text": "이 두가지 일이 네게 당하였으니 누가 너를 위하여 슬퍼하랴 곧 황폐와 멸망이요 기근과 칼이라 내가 어떻게 너를 위로하랴",
-      "en": "These pairs have befallen you: devastation and destruction, famine and sword. Who will grieve for you? Who can comfort you?",
-      "fbv": "Two tragedies have struck you: devastation caused by famine, and destruction caused by war. Who is going to sympathize with you? Who is going to comfort you?"
+      "num": "52:15",
+      "text": "후에는 그가 열방을 놀랠 것이며 열왕은 그를 인하여 입을 봉하리니 이는 그들이 아직 전파되지 않은 것을 볼 것이요 아직 듣지 못한 것을 깨달을 것임이라 하시니라",
+      "en": "so He will sprinkle many nations. Kings will shut their mouths because of Him. For they will see what they have not been told, and they will understand what they have not heard.",
+      "fbv": "He will surprise many nations, and kings will keep quiet because of him—for they'll see what they haven't been told, and they'll understand what they hadn't heard."
     },
     {
-      "num": "51:20",
-      "text": "네 아들들이 곤비하여 그물에 걸린 영양 같이 온 거리 모퉁이에 누웠으니 그들에게 여호와의 분노와 네 하나님의 견책이 가득하였도다",
-      "en": "Your sons have fainted; they lie at the head of every street, like an antelope in a net. They are full of the wrath of the LORD, the rebuke of your God.",
-      "fbv": "Your children have collapsed, lying in every street like antelopes caught in a trap. They experienced the full anger of the Lord, the condemnation of your God."
+      "num": "53:1",
+      "text": "우리의 전한 것을 누가 믿었느뇨 여호와의 팔이 뉘게 나타났느뇨",
+      "en": "Who has believed our message? And to whom has the arm of the LORD been revealed?",
+      "fbv": "Has anyone believed our news? Who has the Lord shown his power to?"
     },
     {
-      "num": "51:21",
-      "text": "그러므로 너 곤고하며 포도주가 아니라도 취한 자여 이 말을 들으라",
-      "en": "Therefore now hear this, you afflicted one, drunken, but not with wine.",
-      "fbv": "So please listen to this, you poor people, sitting there in a drunken state, but not from drinking wine."
+      "num": "53:2",
+      "text": "그는 주 앞에서 자라나기를 연한 순 같고 마른 땅에서 나온 줄기 같아서 고운 모양도 없고 풍채도 없은즉 우리의 보기에 흠모할만한 아름다운 것이 없도다",
+      "en": "He grew up before Him like a tender shoot, and like a root out of dry ground. He had no stately form or majesty to attract us, no beauty that we should desire Him.",
+      "fbv": "Like a young shoot he grew up before him, like a root growing up from dry ground. He had no beauty or glory to make us look at him; nothing about his appearance attracted us to him."
     },
     {
-      "num": "51:22",
-      "text": "네 주 여호와, 그 백성을 신원하시는 네 하나님이 이같이 말씀하시되 보라 내가 비틀걸음 치게 하는 잔 곧 나의 분노의 큰 잔을 네 손에서 거두어서 너로 다시는 마시지 않게 하고",
-      "en": "Thus says your Lord, the LORD, even your God, who defends His people: “See, I have removed from your hand the cup of staggering. From that goblet, the cup of My fury, you will never drink again.",
-      "fbv": "This is what your Lord God says, your God, who defends his people's cause: Look! I have taken away from you the cup that made you stagger around. You will never again have to drink from that cup, the cup of my anger."
+      "num": "53:3",
+      "text": "그는 멸시를 받아서 사람에게 싫어 버린바 되었으며 간고를 많이 겪었으며 질고를 아는 자라 마치 사람들에게 얼굴을 가리우고 보지 않음을 받는 자 같아서 멸시를 당하였고 우리도 그를 귀히 여기지 아니하였도다",
+      "en": "He was despised and rejected by men, a man of sorrows, acquainted with grief. Like one from whom men hide their faces, He was despised, and we esteemed Him not.",
+      "fbv": "People despised him and rejected him. He was a man who really suffered and who experienced the deepest pain. We treated him like someone you turn away from in disgust—we despised him and had no respect for him."
     },
     {
-      "num": "51:23",
-      "text": "그 잔을 너를 곤고케 하던 자들의 손에 두리라 그들은 일찌기 네게 이르기를 엎드리라 우리가 넘어가리라 하던 자들이라 너를 넘어가려는 그들의 앞에 네가 네 허리를 펴서 땅 같게, 거리 같게 하였느니라 하시니라",
-      "en": "I will place it in the hands of your tormentors, who told you: ‘Lie down, so we can walk over you,’ so that you made your back like the ground, like a street to be traversed.”",
-      "fbv": "Instead I will give that cup to the people who tormented you, to those who said to you, “Lie facedown so we can walk all over you.” You had to make your backs like the ground, like a street to be walked on."
+      "num": "53:4",
+      "text": "그는 실로 우리의 질고를 지고 우리의 슬픔을 당하였거늘 우리는 생각하기를 그는 징벌을 받아서 하나님에게 맞으며 고난을 당한다 하였노라",
+      "en": "Surely He took up our infirmities and carried our sorrows; yet we considered Him stricken, struck down by God, and afflicted.",
+      "fbv": "However, he was the one who took up our weaknesses and loaded himself down with our pain—but we assumed he was being hit, beaten, and humiliated by God."
     },
     {
-      "num": "52:1",
-      "text": "시온이여 깰찌어다 깰찌어다 네 힘을 입을찌어다 거룩한 성 예루살렘이여 네 아름다운 옷을 입을찌어다 이제부터 할례 받지 않은 자와 부정한 자가 다시는 네게로 들어옴이 없을 것임이니라",
-      "en": "Awake, awake, clothe yourself with strength, O Zion! Put on your garments of splendor, O Jerusalem, holy city! For the uncircumcised and unclean will no longer enter you.",
-      "fbv": "Wake up, wake up, Zion! Be strong! Put on your best clothes, Jerusalem, the holy city. Heathen foreigners won't ever enter you again."
+      "num": "53:5",
+      "text": "그가 찔림은 우리의 허물을 인함이요 그가 상함은 우리의 죄악을 인함이라 그가 징계를 받음으로 우리가 평화를 누리고 그가 채찍에 맞음으로 우리가 나음을 입었도다",
+      "en": "But He was pierced for our transgressions, He was crushed for our iniquities; the punishment that brought us peace was upon Him, and by His stripes we are healed.",
+      "fbv": "But he was wounded because of our rebellious acts, he was crushed because of our guilt. He experienced the discipline that brings us peace, and his wounds heal us."
     },
     {
-      "num": "52:2",
-      "text": "너는 티끌을 떨어버릴찌어다 예루살렘이여 일어나 보좌에 앉을찌어다 사로잡힌 딸 시온이여 네 목의 줄을 스스로 풀찌어다",
-      "en": "Shake off your dust! Rise up and sit on your throne, O Jerusalem. Remove the chains from your neck, O captive Daughter of Zion.",
-      "fbv": "Shake yourself free from the dust and get up. Sit on your throne, Jerusalem. Throw off the chains around your neck, captive daughter of Zion."
+      "num": "53:6",
+      "text": "우리는 다 양 같아서 그릇 행하여 각기 제 길로 갔거늘 여호와께서는 우리 무리의 죄악을 그에게 담당시키셨도다",
+      "en": "We all like sheep have gone astray, each one has turned to his own way; and the LORD has laid upon Him the iniquity of us all.",
+      "fbv": "All of us have wandered off, just like sheep. Each of us has gone our own way, and the Lord allowed all our guilt to fall on him."
     },
     {
-      "num": "52:3",
-      "text": "여호와께서 이같이 말씀하시되 너희가 값 없이 팔렸으니 돈 없이 속량되리라",
-      "en": "For this is what the LORD says: “You were sold for nothing, and without money you will be redeemed.”",
-      "fbv": "This is what the Lord says: You were sold for nothing, and you will be bought back without money."
+      "num": "53:7",
+      "text": "그가 곤욕을 당하여 괴로울 때에도 그 입을 열지 아니하였음이여 마치 도수장으로 끌려가는 어린 양과 털 깎는 자 앞에 잠잠한 양 같이 그 입을 열지 아니하였도다",
+      "en": "He was oppressed and afflicted, yet He did not open His mouth. He was led like a lamb to the slaughter, and as a sheep before her shearers is silent, so He did not open His mouth.",
+      "fbv": "He was persecuted and mistreated, but he didn't say anything. He was led like a lamb to be killed, and in the same way that a sheep about to be sheared is silent, he didn't say a word."
     },
     {
-      "num": "52:4",
-      "text": "주 여호와께서 이같이 말씀하시되 내 백성이 이왕에 애굽에 내려가서 거기 우거하였었고 앗수르인은 공연히 그들을 압박하였도다",
-      "en": "For this is what the Lord GOD says: “At first My people went down to Egypt to live, then Assyria oppressed them without cause.",
-      "fbv": "This is what the Lord God says: First of all, my people went to live in Egypt, then Assyria conquered them for no reason."
+      "num": "53:8",
+      "text": "그가 곤욕과 심문을 당하고 끌려 갔으니 그 세대 중에 누가 생각하기를 그가 산 자의 땅에서 끊어짐은 마땅히 형벌 받을 내 백성의 허물을 인함이라 하였으리요",
+      "en": "By oppression and judgment He was taken away, and who can recount His descendants? For He was cut off from the land of the living; He was stricken for the transgression of My people.",
+      "fbv": "Through force and a death sentence he was killed—who cared what happened to him? He was executed, removed from the land of the living; he was killed because of my people's wickedness."
     },
     {
-      "num": "52:5",
-      "text": "여호와께서 말씀하시되 내 백성이 까닭 없이 잡혀갔으니 내가 여기서 어떻게 할꼬 여호와께서 말씀하시되 그들을 관할하는 자들이 떠들며 내 이름을 항상 종일 더럽히도다",
-      "en": "And now what have I here? declares the LORD. For My people have been taken without cause; those who rule them taunt, declares the LORD, and My name is blasphemed continually all day long.",
-      "fbv": "What do I have to do now? asks the Lord. My people have been taken into captivity for no reason. Those who rule them mock them, and I'm treated with contempt that whole time, says the Lord."
+      "num": "53:9",
+      "text": "그는 강포를 행치 아니하였고 그 입에 궤사가 없었으나 그 무덤이 악인과 함께 되었으며 그 묘실이 부자와 함께 되었도다",
+      "en": "He was assigned a grave with the wicked, and with a rich man in His death, although He had done no violence, nor was any deceit in His mouth.",
+      "fbv": "They buried him as if he was someone evil, giving him a rich man's grave, even though he hadn't done anything wrong, and he hadn't told any lies."
     },
     {
-      "num": "52:6",
-      "text": "그러므로 내 백성은 내 이름을 알리라 그러므로 그 날에는 그들이 이 말을 하는 자가 나인줄 알리라 곧 내니라",
-      "en": "Therefore My people will know My name; therefore they will know on that day that I am He who speaks. Here I am!”",
-      "fbv": "So I'm going to make sure my people know me; at that time they will know that I am the one who means what he says. Yes, it's me!"
+      "num": "53:10",
+      "text": "여호와께서 그로 상함을 받게 하시기를 원하사 질고를 당케 하셨은즉 그 영혼을 속건제물로 드리기에 이르면 그가 그 씨를 보게 되며 그 날은 길 것이요 또 그의 손으로 여호와의 뜻을 성취하리로다",
+      "en": "Yet it was the LORD’s will to crush Him and to cause Him to suffer; and when His soul is made a guilt offering, He will see His offspring, He will prolong His days, and the good pleasure of the LORD will prosper in His hand.",
+      "fbv": "However, it was the Lord's will for him to be crushed and to suffer, for when he gives his life as a guilt offering he will see his descendants, he will have a long life, and what the Lord wants will be achieved through him."
     },
     {
-      "num": "52:7",
-      "text": "좋은 소식을 가져오며 평화를 공포하며 복된 좋은 소식을 가져오며 구원을 공포하며 시온을 향하여 이르기를 네 하나님이 통치하신다 하는 자의 산을 넘는 발이 어찌 그리 아름다운고",
-      "en": "How beautiful on the mountains are the feet of those who bring good news, who proclaim peace, who bring good tidings, who proclaim salvation, who say to Zion, “Your God reigns!”",
-      "fbv": "What a wonderful sight in the mountains is the one running to bring good news, announcing peace and good news, announcing salvation, telling Zion, “Your God reigns!”"
+      "num": "53:11",
+      "text": "가라사대 그가 자기 영혼의 수고한 것을 보고 만족히 여길 것이라 나의 의로운 종이 자기 지식으로 많은 사람을 의롭게 하며 또 그들의 죄악을 친히 담당하리라",
+      "en": "After the anguish of His soul, He will see the light of life and be satisfied. By His knowledge My righteous Servant will justify many, and He will bear their iniquities.",
+      "fbv": "After his suffering, he will see the results and be satisfied. Through his knowledge my servant who does what is right will set many right, and he will bear their sins."
     },
     {
-      "num": "52:8",
-      "text": "들을찌어다 너의 파숫군들의 소리로다 그들이 소리를 높여 일제히 노래하니 이는 여호와께서 시온으로 돌아오실 때에 그들의 눈이 마주 봄이로다",
-      "en": "Listen! Your watchmen lift up their voices, together they shout for joy. For every eye will see when the LORD returns to Zion.",
-      "fbv": "The city watchmen shout loudly and sing for joy together; they all see the Lord returning to Jerusalem."
-    },
-    {
-      "num": "52:9",
-      "text": "너 예루살렘의 황폐한 곳들아 기쁜 소리를 발하여 함께 노래할찌어다 이는 여호와께서 그 백성을 위로하셨고 예루살렘을 구속하셨음이라",
-      "en": "Break forth in joy, sing together, O ruins of Jerusalem, for the LORD has comforted His people; He has redeemed Jerusalem.",
-      "fbv": "Let Jerusalem's ruins all sing for joy for the Lord has come to care for his people; he has set Jerusalem free."
-    },
-    {
-      "num": "52:10",
-      "text": "여호와께서 열방의 목전에서 그 거룩한 팔을 나타내셨으므로 모든 땅 끝까지도 우리 하나님의 구원을 보았도다",
-      "en": "The LORD has bared His holy arm in the sight of all the nations; all the ends of the earth will see the salvation of our God.",
-      "fbv": "The Lord has demonstrated his holy power to all the nations; the whole world will see our God's salvation."
-    },
-    {
-      "num": "52:11",
-      "text": "너희는 떠날찌어다 떠날찌어다 거기서 나오고 부정한 것을 만지지 말찌어다 그 가운데서 나올찌어다 여호와의 기구를 메는 자여 스스로 정결케 할찌어다",
-      "en": "Depart, depart, go out from there! Touch no unclean thing; come out from it, purify yourselves, you who carry the vessels of the LORD.",
-      "fbv": "Leave, leave, get out of there! Don't bring anything pagan; come out and leave it all behind. Those of you who carry the Lord's sacred articles are to purify yourselves."
-    },
-    {
-      "num": "52:12",
-      "text": "여호와께서 너희 앞에 행하시며 이스라엘의 하나님이 너희 뒤에 호위하시리니 너희가 황급히 나오지 아니하며 도망하여 행하지 아니하리라",
-      "en": "For you will not leave in a hurry nor flee in haste, for the LORD goes before you, and the God of Israel is your rear guard.",
-      "fbv": "But don't leave in a hurry, don't be in a rush as if you're running away, for the Lord will go ahead of you, and he will also protect those at the back."
+      "num": "53:12",
+      "text": "이러므로 내가 그로 존귀한 자와 함께 분깃을 얻게 하며 강한 자와 함께 탈취한 것을 나누게 하리니 이는 그가 자기 영혼을 버려 사망에 이르게 하며 범죄자 중 하나로 헤아림을 입었음이라 그러나 실상은 그가 많은 사람의 죄를 지며 범죄자를 위하여 기도하였느니라 하시니라",
+      "en": "Therefore I will allot Him a portion with the great, and He will divide the spoils with the strong, because He has poured out His life unto death, and He was numbered with the transgressors. Yet He bore the sin of many and made intercession for the transgressors.",
+      "fbv": "That's why I'm going to grant him a place among the great, and give him the prize of the victorious, because he poured out his life in death and was counted as one of the rebels. He took on himself the sins of many and asked forgiveness for the rebels."
     }
   ],
   "questionSets": {
@@ -165,59 +141,59 @@
         "id": "easy-1",
         "type": "fact",
         "badge": "관찰 · 본문이 말하는 것",
-        "prompt": "51장 17절에서 하나님은 예루살렘을 향해 무엇을 마셨다고 말씀하시며, 이제 어떻게 하라고 부르시나요?",
-        "verseHint": "이사야 51:17",
-        "leaderNudge": "예루살렘이 손에서 마신 잔의 이름과, 그 뒤에 이어지는 세 가지 명령을 찾아보세요.",
+        "prompt": "여호와의 종은 사람들에게 어떤 대우와 취급을 받으셨나요?",
+        "verseHint": "53:3",
+        "leaderNudge": "3절에서 사람들이 그분을 보며 보인 태도와 감정을 나타내는 표현들을 찾아보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "예루살렘은 여호와의 손에서 비틀걸음 치게 하는 분노의 큰 잔을 마셔 다했습니다. 하나님은 그런 예루살렘을 향해 '깰지어다 깰지어다 일어설지어다'라고 부르십니다.",
-          "gospel": "우리가 죄의 결과로 쓰러져 있을 때도, 주님은 먼저 다가와 우리를 깨우시고 일으키십니다."
+          "summary": "그는 멸시를 받아 사람에게 싫어 버린 바 되었고, 사람들이 얼굴을 가리고 보지 않으려 할 만큼 귀히 여기지 않았습니다.",
+          "gospel": "우리의 구원자께서는 가장 낮은 자리에서 사람들의 외면을 감당하며 우리를 찾아오셨습니다."
         }
       },
       {
         "id": "easy-2",
         "type": "fact",
         "badge": "관찰 · 본문이 말하는 것",
-        "prompt": "51장 22절에서 하나님은 백성의 손에 있던 '분노의 큰 잔'을 어떻게 하겠다고 약속하시나요?",
-        "verseHint": "이사야 51:22",
-        "leaderNudge": "하나님이 자신의 백성을 어떤 분으로 소개하시는지, 그리고 그 잔을 어떻게 처리하시는지 살펴보세요.",
+        "prompt": "그분이 찔리고 상하며 징계를 받으신 이유는 누구 때문이며, 그 결과 우리는 무엇을 얻었나요?",
+        "verseHint": "53:5",
+        "leaderNudge": "5절에서 '그가' 당한 일과 '우리가' 얻은 결과를 나란히 비교하며 읽어보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "백성을 신원하시는 하나님께서 그 분노의 큰 잔을 백성의 손에서 거두어서 다시는 마시지 않게 하겠다고 약속하십니다.",
-          "gospel": "하나님은 끝까지 벌주시는 분이 아니라, 마침내 심판의 잔을 거두시는 은혜의 하나님이십니다."
+          "summary": "그분이 찔리고 상하신 것은 모두 우리의 허물과 죄악 때문이며, 그분이 징계와 채찍을 맞으심으로 우리는 평화와 나음을 입었습니다.",
+          "gospel": "십자가의 고난은 우리가 받아야 할 형벌을 주님이 대신 받으신 사랑의 교환입니다."
         }
       },
       {
         "id": "easy-3",
         "type": "interpretation",
         "badge": "해석 · 본문의 의미",
-        "prompt": "52장 1~2절에서 하나님이 시온(예루살렘)에게 티끌을 떨어버리고 아름다운 옷을 입으라고 하신 이유는 무엇인가요?",
-        "verseHint": "이사야 52:1–2",
-        "leaderNudge": "1절 후반부에서 '이제부터' 다시는 어떤 일이 없을 것이라고 말씀하시는지 연결해 보세요.",
+        "prompt": "하나님께서는 왜 죄가 없으신 종에게 우리 무리의 죄악을 담당시키셨을까요?",
+        "verseHint": "53:6, 10-11",
+        "leaderNudge": "6절에 묘사된 우리의 모습과, 11절에서 종의 수고를 통해 하나님이 이루시려는 결과를 연결해 보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "이제부터는 할례받지 않은 자와 부정한 자가 다시는 예루살렘에 들어오지 못할 것이기 때문입니다. 포로와 수치의 시대가 끝나고 거룩한 성으로 회복됨을 뜻합니다.",
-          "gospel": "주님은 우리의 과거 수치를 벗기시고, 거룩하고 영광스러운 새 옷을 입혀주십니다."
+          "summary": "우리는 다 양 같아서 각기 제 길로 가는 죄인이기에 스스로를 구원할 수 없습니다. 하나님은 의로운 종을 통해 많은 사람을 의롭게 하시려고 그에게 죄악을 담당시키셨습니다.",
+          "gospel": "하나님의 뜻은 심판이 아니라, 아들을 내어주셔서라도 우리를 살리고 의롭게 하시는 것입니다."
         }
       },
       {
         "id": "easy-4",
         "type": "christ",
         "badge": "그리스도의 발견",
-        "crossRef": "마태복음 11:28",
-        "prompt": "무거운 짐과 수치 아래 쓰러진 예루살렘을 깨워 일으키신 하나님처럼, 연결 말씀 속 예수님은 지친 우리를 어떻게 초대하시나요?",
-        "verseHint": "이사야 51:17, 52:2 / 마태복음 11:28",
-        "leaderNudge": "수고하고 무거운 짐 진 자들을 향해 예수님이 건네시는 약속에 주목해 보세요.",
+        "prompt": "길 잃은 양 같은 우리를 위해 목숨을 버리신 여호와의 종의 모습은, 연결 말씀 속 예수님의 어떤 모습과 이어지나요?",
+        "verseHint": "53:6-7",
+        "crossRef": "요한복음 10:11",
+        "leaderNudge": "양을 위해 기꺼이 목숨을 버리시는 선한 목자 예수님의 마음을 떠올려 보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "예수님은 수고하고 무거운 짐 진 자들을 모두 내게로 오라고 부르시며, 우리를 쉬게 하겠다고 약속하십니다.",
-          "gospel": "우리의 힘으로는 티끌을 털고 일어설 수 없지만, 예수님께 나아갈 때 참된 쉼과 회복이 시작됩니다.",
-          "keyword": "쉼(아나파우오) — 고된 노동과 억압에서 벗어나 완전히 안식하게 하시는 그리스도의 은혜"
+          "summary": "각기 제 길로 가던 우리를 위해 잠잠히 도수장으로 끌려가신 종은, 양들을 위하여 목숨을 버리시는 선한 목자 예수 그리스도를 가리킵니다.",
+          "gospel": "예수님은 오늘도 길 잃은 우리를 포기하지 않으시고 자신의 생명으로 품어주시는 선한 목자이십니다.",
+          "keyword": "선한 목자(헬라어: 호 포이멘 호 칼로스) — 양을 위해 자신의 생명을 내어주는 참된 목자를 뜻합니다."
         },
-        "crossRefEn": "Matthew 11:28",
-        "crossRefText": "수고하고 무거운 짐진 자들아 다 내게로 오라 내가 너희를 쉬게 하리라",
-        "crossRefTextEn": "Come to Me, all you who are weary and burdened, and I will give you rest.",
-        "crossRefTextFbv": "Come to me, all of you who struggle and who are burdened down. I will give you rest."
+        "crossRefEn": "John 10:11",
+        "crossRefText": "나는 선한 목자라 선한 목자는 양들을 위하여 목숨을 버리거니와",
+        "crossRefTextEn": "I am the good shepherd. The good shepherd lays down His life for the sheep.",
+        "crossRefTextFbv": "I am the good shepherd. The good shepherd lays down his life for the sheep."
       }
     ],
     "medium": [
@@ -225,72 +201,72 @@
         "id": "fact-1",
         "type": "fact",
         "badge": "관찰 · 본문이 말하는 것",
-        "prompt": "51장 18~20절에서 예루살렘과 그 아들들이 처한 비참한 상황은 어떻게 묘사되고 있나요?",
-        "verseHint": "이사야 51:18–20",
-        "leaderNudge": "예루살렘을 인도할 자가 있는지, 그리고 아들들의 모습이 어떤 동물에 비유되었는지 살펴보세요.",
+        "prompt": "사람들은 여호와의 종이 고난을 당할 때 처음에는 무엇이라고 오해했나요?",
+        "verseHint": "53:4",
+        "leaderNudge": "4절 후반부에서 '우리는 생각하기를' 뒤에 나오는 내용을 주목해 보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "낳고 기른 모든 아들 중에 예루살렘을 인도하거나 손으로 이끌 자가 아무도 없습니다. 아들들은 여호와의 분노와 견책이 가득하여 그물에 걸린 영양처럼 온 거리 모퉁이에 쓰러져 있습니다.",
-          "gospel": "인간의 어떤 힘이나 도움으로도 하나님의 심판과 절망에서 스스로를 구원할 수 없습니다."
+          "summary": "사람들은 그가 자신의 죄로 인해 징벌을 받아 하나님에게 맞으며 고난을 당한다고 오해했습니다.",
+          "gospel": "세상의 눈에는 저주처럼 보였던 십자가가 실상은 우리를 살리는 하나님의 구원이었습니다."
         }
       },
       {
         "id": "fact-2",
         "type": "fact",
         "badge": "관찰 · 본문이 말하는 것",
-        "prompt": "52장 3절과 12절에서 하나님은 백성을 구원하시는 방법과 그 길을 지키시는 모습을 각각 어떻게 말씀하시나요?",
-        "verseHint": "이사야 52:3, 12",
-        "leaderNudge": "속량에 필요한 대가가 무엇인지(3절), 그리고 떠날 때 누가 앞과 뒤를 지키시는지(12절) 찾아보세요.",
+        "prompt": "그분은 곤욕과 심문을 당하고 끌려갈 때 어떤 태도를 보이셨으며, 본문은 이를 무엇에 비유하나요?",
+        "verseHint": "53:7",
+        "leaderNudge": "7절에서 반복되는 행동과 두 가지 동물의 비유를 찾아보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "너희가 값없이 팔렸으니 돈 없이 속량되리라고 하시며, 떠날 때는 황급히 도망하지 않도록 여호와께서 앞에서 행하시고 뒤에서 호위하시겠다고 말씀하십니다.",
-          "gospel": "하나님의 구원은 우리의 공로나 대가가 아닌 전적인 은혜이며, 완벽한 보호하심 속에서 이루어집니다."
+          "summary": "그분은 괴로울 때도 입을 열지 않으셨으며, 도수장으로 끌려가는 어린 양과 털 깎는 자 앞에 잠잠한 양에 비유되었습니다.",
+          "gospel": "변명할 수 있었으나 우리를 구원하기 위해 끝까지 침묵하며 순종하신 주님의 마음이 담겨 있습니다."
         }
       },
       {
         "id": "interpret-1",
         "type": "interpretation",
         "badge": "해석 · 당시 맥락의 의미",
-        "prompt": "52장 5~6절에서 하나님이 친히 나서서 백성을 구원하시기로 결단하신 핵심 이유는 무엇인가요?",
-        "verseHint": "이사야 52:5–6",
-        "leaderNudge": "백성을 관할하는 자들이 하나님의 이름을 어떻게 대하고 있는지, 그리고 '그러므로' 뒤에 나오는 하나님의 목표가 무엇인지 보세요.",
+        "prompt": "52장 13절과 15절에 나타난 종의 최종 운명은, 53장의 처참한 고난과 어떻게 대조되며 무엇을 의미하나요?",
+        "verseHint": "52:13-15",
+        "leaderNudge": "14절의 상한 모습과 13절, 15절에서 열방과 열왕 앞에서 높임 받는 모습을 비교해 보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "백성이 까닭 없이 잡혀가고 대적들이 하나님의 이름을 종일 더럽히고 있기 때문입니다. 하나님은 백성이 자신의 이름을 알고, 친히 말씀하시는 분이 바로 하나님이심을 알게 하려고 구원을 이루십니다.",
-          "gospel": "하나님은 자신의 거룩한 이름과 영광을 위해서라도 자기 백성을 결코 포기하지 않으십니다."
+          "summary": "사람들에게 멸시받고 얼굴이 상할 만큼 낮아지셨던 종은 결국 받들어 높이 들려 지극히 존귀하게 되시며, 열방과 열왕이 그 앞에서 놀라 입을 봉하게 됩니다.",
+          "gospel": "고난과 죽음으로 끝나는 것이 아니라, 부활과 승귀를 통해 온 세상의 주인이 되심을 보여줍니다."
         }
       },
       {
         "id": "interpret-2",
         "type": "reflection",
         "badge": "성찰 · 말씀 앞의 내 모습",
-        "prompt": "값없이 구원하시는 하나님의 은혜 앞에서도, 내 삶의 문제나 죄책감을 내 힘과 대가로 해결하려고 애쓰며 지쳐있는 영역은 무엇인가요?",
-        "verseHint": "이사야 52:2–3",
-        "leaderNudge": "스스로 목의 줄을 풀 수 없으면서도 하나님께 맡기지 못하고 붙들고 있는 무거운 짐을 떠올려 보세요.",
+        "prompt": "'각기 제 길로 갔다'는 말씀 앞에서, 요즘 내가 주님의 뜻보다 내 생각과 방식을 고집하며 걸어가는 영역은 어디인가요?",
+        "verseHint": "53:6",
+        "leaderNudge": "일상의 크고 작은 선택 속에서 내 마음대로 통제하려 했던 부분을 정직하게 돌아보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "실패나 죄책감 앞에서 스스로를 증명하려 애쓰고, 하나님의 은혜를 값없이 받기보다 내 노력으로 자격을 얻으려 할 때가 많습니다.",
-          "gospel": "돈 없이 속량하시는 주님의 은혜를 인정할 때 비로소 참된 자유가 시작됩니다."
+          "summary": "내 계획과 욕심을 따라 고집스럽게 걸어가며, 하나님 없이도 잘 살 수 있다고 착각했던 나의 교만을 돌아보게 됩니다.",
+          "gospel": "그럼에도 우리를 정죄하지 않으시고 다시 품어주시는 주님의 은혜가 우리를 돌이키게 합니다."
         }
       },
       {
         "id": "christ-1",
         "type": "christ",
         "badge": "그리스도의 발견",
-        "crossRef": "베드로전서 1:18–19",
-        "prompt": "52장 3절의 '돈 없이 속량되리라'는 약속을, 연결 말씀 속 예수님은 무엇을 대가로 치르심으로 이루어 주셨나요?",
-        "verseHint": "이사야 52:3 / 베드로전서 1:18-19",
-        "leaderNudge": "은이나 금 같이 없어질 것이 아니라 무엇으로 우리를 대속하셨는지 비교해 보세요.",
+        "prompt": "각기 제 길로 가던 우리의 죄악을 친히 담당하신 종의 희생은, 연결 말씀 속 예수님의 십자가 사건과 어떻게 연결되나요?",
+        "verseHint": "53:5-6",
+        "crossRef": "베드로전서 2:24",
+        "leaderNudge": "예수님이 나무에 달리신 이유와 그 결과 우리가 얻게 된 새로운 삶을 살펴보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "예수님은 은이나 금 같은 세상의 돈이 아니라, 흠 없고 점 없는 어린 양 같은 자신의 보배로운 피로 우리를 속량하셨습니다.",
-          "gospel": "우리가 값없이 받은 구원은 예수님께서 십자가에서 생명을 내어주신 가장 값비싼 은혜의 선물입니다.",
-          "keyword": "속량(가알) — 기업 무를 자가 친족의 빚을 대신 갚고 자유를 되찾아주는 구속의 사랑"
+          "summary": "이사야가 예언한 대로 예수님은 친히 나무에 달려 그 몸으로 우리 죄를 담당하심으로, 우리가 죄에 대해 죽고 의에 대해 살게 하셨습니다.",
+          "gospel": "예수님의 채찍에 맞으심으로 우리가 나음을 입었다는 약속이 십자가 위에서 온전히 이루어졌습니다.",
+          "keyword": "대속(히브리어: 아샴 / 속건제물) — 죄인이 치러야 할 죗값을 의인이 대신 갚아주는 은혜의 원리입니다."
         },
-        "crossRefEn": "1 Peter 1:18-19",
-        "crossRefText": "너희가 알거니와 너희 조상의 유전한 망령된 행실에서 구속된 것은 은이나 금 같이 없어질 것으로 한 것이 아니요 오직 흠 없고 점 없는 어린양 같은 그리스도의 보배로운 피로 한 것이니라",
-        "crossRefTextEn": "For you know that it was not with perishable things such as silver or gold that you were redeemed from the empty way of life you inherited from your forefathers, but with the precious blood of Christ, a lamb without blemish or spot.",
-        "crossRefTextFbv": "You already know that you were not set free from your pointless way of living that you inherited from your forefathers by things that don't have lasting value, like silver or gold. You were set free by the costly blood of Christ, who was like a lamb with no flaw or defect."
+        "crossRefEn": "1 Peter 2:24",
+        "crossRefText": "친히 나무에 달려 그 몸으로 우리 죄를 담당하셨으니 이는 우리로 죄에 대하여 죽고 의에 대하여 살게 하려 하심이라 저가 채찍에 맞음으로 너희는 나음을 얻었나니",
+        "crossRefTextEn": "He Himself bore our sins in His body on the tree, so that we might die to sin and live to righteousness. “By His stripes you are healed.”",
+        "crossRefTextFbv": "He took the consequences of our sins on himself in his body on the cross, so that we could die to sin and live rightly. “By his wounds you are healed.”"
       }
     ],
     "advanced": [
@@ -298,124 +274,124 @@
         "id": "adv-0",
         "type": "outline",
         "badge": "구조 · 문단 나누기",
-        "prompt": "본문을 아래 세 문단으로 나누어 읽고, 각 문단의 흐름을 가장 잘 보여주는 나만의 소제목을 붙여보세요.",
-        "verseHint": "이사야 51:17–52:12",
-        "leaderNudge": "각 문단에서 하나님이 예루살렘을 부르시는 호칭과 분위기가 어떻게 달라지는지 살펴보세요.",
+        "prompt": "오늘 본문(52:13–53:12)을 내용의 흐름에 따라 세 문단으로 나누어 보고, 각 문단에 어울리는 나만의 소제목을 붙여보세요.",
+        "verseHint": "52:13-53:12",
+        "leaderNudge": "종의 높임 받음, 고난과 대속, 그리고 고난 후의 승리와 보상이 어떻게 이어지는지 살펴보세요.",
         "placeholder": "",
         "sections": [
           {
-            "range": "51:17–23",
-            "guide": "분노의 잔을 거두심"
+            "range": "52:13–15",
+            "guide": "종의 높임과 열방의 놀람"
           },
           {
-            "range": "52:1–6",
-            "guide": "티끌을 털고 일어남"
+            "range": "53:1–9",
+            "guide": "멸시와 대속의 고난"
           },
           {
-            "range": "52:7–12",
-            "guide": "여호와의 통치와 귀환"
+            "range": "53:10–12",
+            "guide": "속건제물과 종의 승리"
           }
         ],
         "sampleAnswer": {
-          "summary": "1) 51:17–23: 분노의 잔을 거두시는 하나님 / 2) 52:1–6: 포로의 사슬을 풀고 회복되는 시온 / 3) 52:7–12: 하나님의 통치 선포와 거룩한 행진.",
-          "gospel": "심판의 자리에서 구원의 행진으로 이끄시는 하나님의 구속 드라마가 선명하게 드러납니다."
+          "summary": "1문단(52:13–15)은 고난 후 지극히 존귀하게 될 종에 대한 선포, 2문단(53:1–9)은 우리의 죄를 대신 지고 멸시와 죽음을 당하신 종의 모습, 3문단(53:10–12)은 속건제물이 되신 후 많은 사람을 의롭게 하시고 승리하시는 종의 영광을 다룹니다.",
+          "gospel": "낮아짐과 높아짐이라는 복음의 핵심 구조가 이 한 편의 시 안에 선명하게 담겨 있습니다."
         }
       },
       {
         "id": "adv-1",
         "type": "structure",
         "badge": "관찰 · 흐름과 구조",
-        "prompt": "51장 17절과 52장 1절에 반복되는 '깰지어다 깰지어다'라는 외침은 각각 어떤 상황의 변화를 기점으로 선포되고 있나요?",
-        "verseHint": "이사야 51:17, 52:1",
-        "leaderNudge": "51장 17절은 무엇을 마신 뒤의 부르심인지, 52장 1절은 무엇을 입으라는 부르심인지 대조해 보세요.",
+        "prompt": "53장 10절에서 여호와께서 종이 상함과 질고를 당하게 하시기를 '원하셨다'고 말씀하시는 이유는 무엇인가요?",
+        "verseHint": "53:10",
+        "leaderNudge": "10절 후반부에서 종의 영혼이 속건제물로 드려진 이후에 일어나는 세 가지 결과를 찾아보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "51:17은 분노의 잔을 다 마신 절망의 바닥에서 깨어나라는 부르심이고, 52:1은 이제 그 잔이 거두어진 뒤 힘과 아름다운 옷을 입으라는 승리의 부르심입니다.",
-          "gospel": "하나님의 부르심은 언제나 절망을 끝내고 새로운 정체성을 입히시는 전환점이 됩니다."
+          "summary": "그 영혼이 속건제물로 드려짐으로 그가 그 씨(영적 자손)를 보게 되며, 그 날이 길 것이요, 그의 손으로 여호와의 뜻을 성취하게 하기 위함입니다.",
+          "gospel": "하나님의 구원 계획은 아들의 희생을 통해 새로운 백성을 낳으시는 가장 깊고 지혜로운 사랑의 섭리였습니다."
         }
       },
       {
         "id": "adv-2",
         "type": "fact",
         "badge": "관찰 · 본문이 말하는 것",
-        "prompt": "52장 7~10절에서 '좋은 소식'을 전하는 자의 외침과 그 소식을 들은 파수꾼 및 황폐한 곳들의 반응은 어떠한가요?",
-        "verseHint": "이사야 52:7–10",
-        "leaderNudge": "전령이 외치는 핵심 선언이 무엇이며, 열방의 목전에서 나타난 하나님의 행동은 무엇인지 찾아보세요.",
+        "prompt": "53장 11–12절에서 의로운 종이 자기 영혼을 버려 사망에 이르게 함으로써 얻게 되는 결과와 상급은 무엇인가요?",
+        "verseHint": "53:11-12",
+        "leaderNudge": "종이 '만족히 여길 것'과 하나님이 그에게 주시는 '분깃'을 중심으로 살펴보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "전령은 평화와 구원을 공포하며 '네 하나님이 통치하신다'고 외칩니다. 파수꾼들은 일제히 기뻐 소리치며, 예루살렘의 황폐한 곳들까지 함께 노래하고, 모든 땅 끝이 하나님의 구원을 봅니다.",
-          "gospel": "하나님의 통치가 회복될 때, 황폐한 자리까지 기쁨의 노래로 변하고 온 세상이 구원을 목격합니다."
+          "summary": "그는 자기 영혼의 수고한 것을 보고 만족히 여기며, 자기 지식으로 많은 사람을 의롭게 하고, 존귀한 자와 함께 분깃을 얻으며 강한 자와 함께 탈취한 것을 나누게 됩니다.",
+          "gospel": "죽기까지 순종하신 주님은 이제 부활의 승리를 통해 우리에게 의로움과 영원한 기업을 나누어 주십니다."
         }
       },
       {
         "id": "adv-3",
         "type": "interpretation",
         "badge": "해석 · 당시 맥락의 의미",
-        "prompt": "52장 11~12절에서 하나님은 바벨론을 떠나며 '부정한 것을 만지지 말고 스스로 정결케 하라'고 명하신 뒤, 왜 '황급히 도망하지 않을 것'이라 하셨나요?",
-        "verseHint": "이사야 52:11–12",
-        "leaderNudge": "과거 출애굽 때의 급박한 탈출과 비교할 때, 이번 귀환이 갖는 거룩한 예배자적 성격과 안전함을 생각해 보세요.",
+        "prompt": "바벨론 포로기라는 절망적인 상황 속에서, 죄 없는 종이 대신 고난받는다는 예언은 이스라엘 백성에게 어떤 소망을 주었을까요?",
+        "verseHint": "53:8, 11",
+        "leaderNudge": "자신들의 죄 때문에 포로가 되었다고 좌절하던 백성들에게 '대신 담당하리라'는 약속이 어떤 의미였을지 생각해 보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "여호와의 기구를 메고 돌아가는 거룩한 제사장 나라로서 바벨론의 우상과 부정을 끊어내야 하기 때문입니다. 또한 하나님이 친히 앞뒤를 호위하시기에 쫓기듯 도망칠 필요가 없는 당당한 행진입니다.",
-          "gospel": "구원받은 성도는 세상의 죄악에서 구별되지만, 두려움에 쫓기는 자가 아니라 주님의 호위 속에 당당히 걷는 순례자입니다."
+          "summary": "자신들의 힘으로는 죄와 심판에서 벗어날 수 없던 백성들에게, 하나님이 친히 보내실 종이 죄악을 담당하시고 의롭게 하실 것이라는 확실한 구원의 소망을 주었습니다.",
+          "gospel": "인간의 노력으로 구원을 얻을 수 없기에 하나님이 친히 구원자를 보내신다는 복음의 본질이 여기에 있습니다."
         }
       },
       {
         "id": "adv-4",
         "type": "interpretation",
         "badge": "심화 해석 · 본문의 핵심",
-        "prompt": "51장 22절의 '분노의 잔을 거두심'과 52장 7절의 '네 하나님이 통치하신다'는 선언은 구원 역사에서 어떻게 하나로 연결되나요?",
-        "verseHint": "이사야 51:22, 52:7",
-        "leaderNudge": "하나님이 왕으로서 통치하실 때, 그 백성을 향한 진노와 대적들의 압제가 어떻게 처리되는지 연결해 보세요.",
+        "prompt": "53장 12절 끝부분에 '범죄자를 위하여 기도하였느니라'는 말씀은, 고난받는 종의 사역이 단순한 희생을 넘어 어떤 성격임을 보여주나요?",
+        "verseHint": "53:12",
+        "leaderNudge": "자신을 죽인 죄인들을 향해 중보하시는 종의 모습에서 대제사장의 사역을 떠올려 보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "하나님의 통치는 단순한 권력 과시가 아니라, 자기 백성을 향한 진노를 거두시고 대적의 압제에서 건져내어 평화와 구원을 회복하시는 은혜의 통치입니다.",
-          "gospel": "하나님 나라의 통치는 심판을 넘어 죄 사함과 평화를 가져오는 복된 소식(복음)입니다."
+          "summary": "종은 단순히 수동적으로 죽임을 당한 것이 아니라, 죄인들을 대신하여 하나님께 간구하는 참된 중보자이자 대제사장으로서의 사역을 감당하셨습니다.",
+          "gospel": "십자가 위에서도 우리를 위해 기도하신 주님은 지금도 하나님 우편에서 우리를 위해 간구하십니다."
         }
       },
       {
         "id": "adv-5",
         "type": "reflection",
         "badge": "성찰 · 우리의 한계와 우상",
-        "prompt": "하나님이 앞뒤로 호위하시며 통치하신다는 약속을 믿기보다, 여전히 세상의 부정한 타협을 붙들거나 조급함과 두려움에 쫓겨 살아가는 내 마음의 우상은 무엇인가요?",
-        "verseHint": "이사야 52:11–12",
-        "leaderNudge": "내가 스스로 안전을 확보하려다 포기하지 못하는 세상의 방식이나 염려가 무엇인지 정직히 들여다보세요.",
+        "prompt": "우리가 예수님의 대속 은혜를 알면서도, 여전히 내 공로나 의로움으로 하나님과 사람 앞에 인정받으려 애쓰는 마음의 우상은 무엇인가요?",
+        "verseHint": "53:6, 11",
+        "leaderNudge": "은혜로 의롭다 함을 받았음에도 자꾸만 내 행위로 나를 증명하려는 습관을 돌아보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "하나님의 선하신 통치를 온전히 신뢰하지 못할 때, 물질이나 사람의 인정을 안전장치로 삼으며 조급하게 흔들리곤 합니다.",
-          "gospel": "우리의 참된 안전은 세상의 보험이 아니라, 앞과 뒤를 지키시는 하나님의 임재에 있습니다."
+          "summary": "주님이 이미 다 이루신 의로움을 온전히 신뢰하지 못하고, 나의 열심이나 성취로 내 가치를 증명하려는 자기 의(self-righteousness)가 우리의 깊은 우상입니다.",
+          "gospel": "복음은 우리가 무엇을 해서가 아니라, 오직 주님의 수고로 의롭게 되었음을 믿는 데서 시작됩니다."
         }
       },
       {
         "id": "adv-6",
         "type": "christ",
         "badge": "그리스도의 발견",
-        "crossRef": "요한계시록 21:2–3",
-        "prompt": "거룩한 성 예루살렘의 회복과 하나님의 임재를 노래한 오늘 본문은, 연결 말씀 속 새 하늘과 새 땅에서 어떻게 최종 완성되나요?",
-        "verseHint": "이사야 52:1, 8 / 요한계시록 21:2-3",
-        "leaderNudge": "거룩한 성 새 예루살렘이 누구를 위해 준비되었으며, 하나님이 백성과 어떻게 함께 계시는지 살펴보세요.",
+        "prompt": "속건제물이 되어 많은 사람을 의롭게 하시고 존귀한 분깃을 얻으신 종의 승리는, 연결 말씀 속 어린 양 예수 그리스도의 찬양과 어떻게 완성되나요?",
+        "verseHint": "52:13, 53:10-12",
+        "crossRef": "요한계시록 5:9",
+        "leaderNudge": "일찍이 죽임을 당하신 어린 양이 피로 사서 하나님께 드린 백성들과 그분이 받으시는 영광을 보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "예수 그리스도의 구속으로 완성될 새 예루살렘은 신부처럼 단장되어 내려오고, 하나님이 친히 사람들과 함께 거하시며 영원한 위로와 통치를 이루십니다.",
-          "gospel": "오늘 우리가 맛보는 구원과 평화는 장차 예수 그리스도 안에서 완성될 영원한 하나님 나라의 기쁨으로 이어집니다.",
-          "keyword": "거룩한 성 새 예루살렘 — 그리스도의 신부로 단장되어 하나님과 영원히 함께 거하는 구속사의 최종 완성"
+          "summary": "이사야가 예언한 고난받는 종은 일찍이 죽임을 당하사 각 족속과 방언과 백성과 나라 가운데서 사람들을 피로 사서 하나님께 드리신 어린 양 예수 그리스도 안에서 온전히 성취되었습니다.",
+          "gospel": "그분의 십자가 희생은 영원한 하나님 나라의 찬양과 승리로 완성되었습니다.",
+          "keyword": "피로 사서(헬라어: 에고라사스) — 값을 치르고 노예 상태에서 완전히 해방하여 소유로 삼으셨다는 구속사적 선언입니다."
         },
-        "crossRefEn": "Revelation 21:2-3",
-        "crossRefText": "또 내가 보매 거룩한 성 새 예루살렘이 하나님께로부터 하늘에서 내려오니 그 예비한 것이 신부가 남편을 위하여 단장한 것 같더라 내가 들으니 보좌에서 큰 음성이 나서 가로되 보라 하나님의 장막이 사람들과 함께 있으매 하나님이 저희와 함께 거하시리니 저희는 하나님의 백성이 되고 하나님은 친히 저희와 함께 계셔서",
-        "crossRefTextEn": "I saw the holy city, the new Jerusalem, coming down out of heaven from God, prepared as a bride adorned for her husband. And I heard a loud voice from the throne saying: “Behold, the dwelling place of God is with man, and He will dwell with them. They will be His people, and God Himself will be with them as their God.",
-        "crossRefTextFbv": "I saw the holy city, New Jerusalem, descending from God out of heaven, prepared like a bride made beautiful for her husband. I heard a loud voice from the throne say, “Now God's home is with human beings and he will live with them. They will be his people. God himself will be with them as their God."
+        "crossRefEn": "Revelation 5:9",
+        "crossRefText": "새 노래를 노래하여 가로되 책을 가지시고 그 인봉을 떼기에 합당하시도다 일찍 죽임을 당하사 각 족속과 방언과 백성과 나라 가운데서 사람들을 피로 사서 하나님께 드리시고",
+        "crossRefTextEn": "And they sang a new song: “Worthy are You to take the scroll and open its seals, because You were slain, and by Your blood You purchased for God those from every tribe and tongue and people and nation.",
+        "crossRefTextFbv": "They sang a new song, “You are worthy to take the scroll and open its seals, for you were slain and with your blood you redeemed for God people from every tribe, language, people, and nation."
       }
     ]
   },
   "application": {
-    "heartQuestion": "지금 내 마음속에 '아무도 나를 도울 수 없다'며 주저앉아 있는 절망의 자리나, 벗어버리지 못한 수치의 티끌은 무엇인가요?",
-    "yieldPrompt": "내 힘으로 앞길을 열려던 조급함을 내려놓고, 내 앞과 뒤를 호위하시는 주님께 오늘 온전히 맡겨드릴 한 가지는 무엇인가요?",
-    "actionPrompt": "오늘 '네 하나님이 통치하신다'는 복된 소식을 믿으며, 두려움 대신 평안으로 옮길 구체적인 한 걸음은 무엇인가요?",
-    "gracePrompt": "오늘 말씀을 통해 만난 하나님은 나의 어떤 형편을 아시고, 어떻게 나를 일으켜 세우시는 분이신가요?",
-    "defaultVerseRef": "이사야 52:7",
-    "defaultVerseText": "좋은 소식을 가져오며 평화를 공포하며 복된 좋은 소식을 가져오며 구원을 공포하며 시온을 향하여 이르기를 네 하나님이 통치하신다 하는 자의 산을 넘는 발이 어찌 그리 아름다운고",
-    "defaultVerseTextEn": "How beautiful on the mountains are the feet of those who bring good news, who proclaim peace, who bring good tidings, who proclaim salvation, who say to Zion, “Your God reigns!”",
-    "defaultVerseTextFbv": "What a wonderful sight in the mountains is the one running to bring good news, announcing peace and good news, announcing salvation, telling Zion, “Your God reigns!”",
+    "heartQuestion": "나를 대신해 찔리신 주님의 사랑 앞에서, 오늘 내가 내려놓아야 할 자기 의와 고집은 무엇인가요?",
+    "yieldPrompt": "내 힘으로 문제를 해결하거나 나를 증명하려던 마음을 멈추고, 주님께 온전히 맡겨 드릴 한 가지는 무엇인가요?",
+    "actionPrompt": "주님이 채찍에 맞으심으로 주신 평화를 누리며, 오늘 내가 먼저 다가가 화해하거나 품어줄 한 사람은 누구인가요?",
+    "gracePrompt": "오늘 말씀을 통해 만난 예수님은 어떤 분이시며, 그분의 사랑이 내 마음에 어떤 위로를 주나요?",
+    "defaultVerseRef": "이사야 53:5",
+    "defaultVerseText": "그가 찔림은 우리의 허물을 인함이요 그가 상함은 우리의 죄악을 인함이라 그가 징계를 받음으로 우리가 평화를 누리고 그가 채찍에 맞음으로 우리가 나음을 입었도다",
+    "defaultVerseTextEn": "But He was pierced for our transgressions, He was crushed for our iniquities; the punishment that brought us peace was upon Him, and by His stripes we are healed.",
+    "defaultVerseTextFbv": "But he was wounded because of our rebellious acts, he was crushed because of our guilt. He experienced the discipline that brings us peace, and his wounds heal us.",
     "areas": [
       "내 마음",
       "가정",
@@ -425,26 +401,26 @@
     "suggestions": [
       {
         "area": "내 마음",
-        "when": "아침에 눈을 뜨거나 불안이 찾아올 때",
-        "action": "이사야 52장 12절을 소리 내어 읽으며 '주님이 내 앞과 뒤를 지키신다'고 고백하기"
+        "when": "스스로를 자책하거나 불안할 때",
+        "action": "주님이 이미 내 죄와 슬픔을 대신 지셨음을 선포하며 감사 기도 드리기"
       },
       {
         "area": "가정",
-        "when": "저녁 식사 후 가족과 대화할 때",
-        "action": "가족 중 지쳐 있는 이에게 비난 대신 따뜻한 위로와 평안의 말 한마디 건네기"
+        "when": "가족의 허물이나 실수가 보일 때",
+        "action": "비난의 말을 멈추고 주님이 나를 품어주신 것처럼 따뜻한 말 한마디 건네기"
       },
       {
         "area": "직장·일터",
-        "when": "업무가 밀려 조급하고 쫓기는 마음이 들 때",
-        "action": "잠시 멈춰 호흡하며 '황급히 하지 아니하리라'는 말씀을 떠올리고 차분히 일 처리하기"
+        "when": "억울하거나 오해받는 상황이 생길 때",
+        "action": "즉각 감정적으로 맞서기보다 잠시 침묵하며 주님께 상황을 맡겨 드리기"
       },
       {
         "area": "교회·이웃",
-        "when": "오늘 만나는 지체나 이웃과 인사할 때",
-        "action": "어려움을 겪는 지체에게 '하나님이 함께하시니 힘내세요'라는 짧은 안부 메시지 보내기"
+        "when": "지치고 소외된 지체가 눈에 띌 때",
+        "action": "먼저 다가가 안부를 묻고 그 사람의 짐을 함께 지는 작은 섬김 실천하기"
       }
     ],
-    "obstaclePrompt": "주님이 주신 자유와 평안을 누리지 못하게 만들고, 자꾸만 과거의 후회나 세상의 염려로 나를 끌어당기는 습관은 무엇인가요?",
-    "prayBackTemplate": "주님, \"{verse}\" 말씀처럼 오늘도 주님이 친히 통치하심을 믿습니다. 내 힘으로 애쓰던 염려를 내려놓고 주신 다짐({action}) 따라 평안히 걷게 하소서. 예수님의 이름으로 기도합니다. 아멘!"
+    "obstaclePrompt": "주님의 은혜를 잊고 다시 내 힘으로 상황을 통제하려는 습관이 올라올 때 어떻게 대처할까요?",
+    "prayBackTemplate": "주님, \"{verse}\" 말씀처럼 나를 대신해 고난당하신 사랑을 기억하며, 오늘 주신 다짐({action}) 따라 겸손히 걸어가게 하소서. 예수님의 이름으로 기도합니다. 아멘!"
   }
 }
