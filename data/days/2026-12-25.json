@@ -1,0 +1,402 @@
+{
+  "date": "2026-12-25",
+  "dayLabel": "2026년 12월 25일 금요일",
+  "shortLabel": "12/25 (금)",
+  "reference": "이사야 61:1–11",
+  "englishReference": "Isaiah 61:1-11",
+  "title": "재를 대신하여 화관을 주시는 은혜",
+  "englishTitle": "A Crown of Beauty for Ashes",
+  "translation": "개역한글판 (저작권 만료 공개본)",
+  "englishTranslation": "BSB (Berean Standard Bible, Public Domain)",
+  "easyEnglishTranslation": "FBV (Free Bible Version, CC BY-SA 4.0)",
+  "officialDailyBibleUrl": "https://sum.su.or.kr:8888/bible/today",
+  "reminders": {
+    "morningTitle": "이사야 61:1–11 · 은혜의 해",
+    "morningBody": "마음이 상하고 지친 영혼에게 아름다운 소식과 기쁨을 주시는 주님의 아침 초대입니다.",
+    "eveningTitle": "하루를 마치기 전 · 이사야 61:3",
+    "eveningBody": "오늘 하루의 슬픔과 근심을 내려놓고, 찬송의 옷을 입혀주시는 주님 품에서 쉼을 얻으세요."
+  },
+  "story": {
+    "narrative": "포로 생활로 지치고 마음이 무너진 이스라엘 백성에게 하나님이 놀라운 약속을 들려주십니다. 하나님의 영이 임한 기름 부음 받은 자가 와서 가난한 자에게 기쁜 소식을 전하고, 상한 마음을 고치며, 갇힌 자들에게 자유를 선포할 것이라 하십니다. 슬픔의 재를 뒤집어쓴 사람들에게 아름다운 화관을 씌워 주시고, 황폐한 땅을 다시 일으키시겠다고 약속하십니다. 이 놀라운 회복은 훗날 예수님을 통해 우리 삶에 실제로 이루어졌습니다.",
+    "takeaway": "주님은 우리의 슬픔과 수치를 기쁨과 영광으로 바꾸시는 분입니다.",
+    "prayer": "사랑의 하나님, 오늘도 지치고 상한 제 마음을 주님께 올려드립니다. 슬픔 대신 기쁨의 옷을 입혀주시는 은혜를 누리며 살아가게 하소서. 예수님의 이름으로 기도합니다. 아멘!"
+  },
+  "openingPrayer": "주님, 오늘 말씀을 통해 상한 마음을 고치시고 자유를 주시는 하나님의 따뜻한 은혜를 깊이 발견하게 하소서. 예수님의 이름으로 기도합니다. 아멘!",
+  "icebreaker": "살면서 가장 마음이 지치고 무너졌을 때, 누군가의 따뜻한 말 한마디나 행동으로 큰 위로를 받았던 경험이 있나요?",
+  "context": {
+    "redemptiveStage": "심판과 회복의 예언",
+    "genreTip": "선지자의 시적 언어로 선포되는 회복과 구원의 약속에 귀를 기울여 보세요.",
+    "author": "선지자 이사야 (포로기 이후의 회복을 내다보며 기록)",
+    "summary": "이스라엘이 바벨론 포로 생활의 고통과 황폐함을 겪은 후, 하나님께서 메시아를 보내시어 백성을 위로하시고 무너진 성읍을 재건하시며 열방 앞에 영광을 회복시키실 것을 예언하는 말씀입니다.",
+    "glossary": [
+      {
+        "term": "은혜의 해",
+        "meaning": "빚을 탕감받고 종들이 자유를 얻으며 땅을 되찾는 희년처럼, 하나님이 베푸시는 완전한 구원과 회복의 때"
+      },
+      {
+        "term": "화관",
+        "meaning": "슬플 때 머리에 쓰던 재 대신, 기쁨과 승리의 날에 쓰는 아름다운 꽃관이나 장식"
+      },
+      {
+        "term": "신원의 날",
+        "meaning": "하나님께서 백성을 억압하던 불의를 심판하시고 공의를 바로 세우시는 날"
+      }
+    ]
+  },
+  "verses": [
+    {
+      "num": 1,
+      "text": "주 여호와의 신이 내게 임하셨으니 이는 여호와께서 내게 기름을 부으사 가난한 자에게 아름다운 소식을 전하게 하려 하심이라 나를 보내사 마음이 상한 자를 고치며 포로된 자에게 자유를, 갇힌 자에게 놓임을 전파하며",
+      "en": "The Spirit of the Lord GOD is on Me, because the LORD has anointed Me to preach good news to the poor. He has sent Me to bind up the brokenhearted, to proclaim liberty to the captives and freedom to the prisoners,",
+      "fbv": "The Spirit of the Lord God is on me, because the Lord has anointed me to bring good news to the poor. He has sent me to heal the brokenhearted, to announce liberation to the captives, to set the prisoners free,"
+    },
+    {
+      "num": 2,
+      "text": "여호와의 은혜의 해와 우리 하나님의 신원의 날을 전파하여 모든 슬픈 자를 위로하되",
+      "en": "to proclaim the year of the LORD’s favor and the day of our God’s vengeance, to comfort all who mourn,",
+      "fbv": "to declare the year of the Lord's grace and the day of our God's punishment, to comfort those who mourn."
+    },
+    {
+      "num": 3,
+      "text": "무릇 시온에서 슬퍼하는 자에게 화관을 주어 그 재를 대신하며 희락의 기름으로 그 슬픔을 대신하며 찬송의 옷으로 그 근심을 대신하시고 그들로 의의 나무 곧 여호와의 심으신바 그 영광을 나타낼 자라 일컬음을 얻게 하려 하심이니라",
+      "en": "to console the mourners in Zion—to give them a crown of beauty for ashes, the oil of joy for mourning, and a garment of praise for a spirit of despair. So they will be called oaks of righteousness, the planting of the LORD, that He may be glorified.",
+      "fbv": "The Lord will give to everyone who mourns in Zion a crown instead of ashes on their head, the oil of happiness instead of mourning, clothes of praise instead of a spirit of despair. They will be called oaks of integrity, planted by the Lord to reveal his glory."
+    },
+    {
+      "num": 4,
+      "text": "그들은 오래 황폐하였던 곳을 다시 쌓을 것이며 예로부터 무너진 곳을 다시 일으킬 것이며 황폐한 성읍 곧 대대로 무너져 있던 것들을 중수할 것이며",
+      "en": "They will rebuild the ancient ruins; they will restore the places long devastated; they will renew the ruined cities, the desolations of many generations.",
+      "fbv": "They will rebuild the old ruins; they will restore places abandoned long ago; they will restore towns that were destroyed, places left desolate for generation after generation."
+    },
+    {
+      "num": 5,
+      "text": "외인은 서서 너희 양떼를 칠 것이요 이방 사람은 너희 농부와 포도원지기가 될 것이나",
+      "en": "Strangers will stand and feed your flocks, and foreigners will be your plowmen and vinedressers.",
+      "fbv": "Foreigners will shepherd your flocks, and take care of your fields, and look after your vineyards."
+    },
+    {
+      "num": 6,
+      "text": "오직 너희는 여호와의 제사장이라 일컬음을 얻을 것이라 사람들이 너희를 우리 하나님의 봉사자라 할 것이며 너희가 열방의 재물을 먹으며 그들의 영광을 얻어 자랑할 것이며",
+      "en": "But you will be called the priests of the LORD; they will speak of you as ministers of our God; you will feed on the wealth of nations, and you will boast in their riches.",
+      "fbv": "You will be called priests of the Lord, identified as ministers of our God. You will enjoy the wealth of nations and be proud that you have it."
+    },
+    {
+      "num": 7,
+      "text": "너희가 수치 대신에 배나 얻으며 능욕 대신에 분깃을 인하여 즐거워할 것이라 그리하여 고토에서 배나 얻고 영영한 기쁨이 있으리라",
+      "en": "Instead of shame, My people will have a double portion, and instead of humiliation, they will rejoice in their share; and so they will inherit a double portion in their land, and everlasting joy will be theirs.",
+      "fbv": "Instead of shame you will receive a double blessing; instead of insults, you will be happy to have a double amount of land given to you, and your joy will last forever."
+    },
+    {
+      "num": 8,
+      "text": "대저 나 여호와는 공의를 사랑하며 불의의 강탈을 미워하여 성실히 그들에게 갚아 주고 그들과 영영한 언약을 세울 것이라",
+      "en": "For I, the LORD, love justice; I hate robbery and iniquity; in My faithfulness I will give them their recompense and make an everlasting covenant with them.",
+      "fbv": "I, the Lord, love what is right. I hate robbery and injustice. I will faithfully reward my people and make an everlasting agreement with them."
+    },
+    {
+      "num": 9,
+      "text": "그 자손을 열방 중에, 그 후손을 만민 중에 알리리니 무릇 이를 보는 자가 그들은 여호와께 복 받은 자손이라 인정하리라",
+      "en": "Their descendants will be known among the nations, and their offspring among the peoples. All who see them will acknowledge that they are a people the LORD has blessed.",
+      "fbv": "Their descendants will be acknowledged among the nations, and their children among the peoples. Everyone who sees them will agree that they are people that the Lord has blessed."
+    },
+    {
+      "num": 10,
+      "text": "내가 여호와로 인하여 크게 기뻐하며 내 영혼이 나의 하나님으로 인하여 즐거워하리니 이는 그가 구원의 옷으로 내게 입히시며 의의 겉옷으로 내게 더하심이 신랑이 사모를 쓰며 신부가 자기 보물로 단장함 같게 하셨음이라",
+      "en": "I will rejoice greatly in the LORD, my soul will exult in my God; for He has clothed me with garments of salvation and wrapped me in a robe of righteousness, as a bridegroom wears a priestly headdress, as a bride adorns herself with her jewels.",
+      "fbv": "I will happily celebrate in the Lord! My whole being will shout praises to my God. For he has dressed me with the clothing of salvation, and has wrapped around me a robe of goodness. I am like a bridegroom dressed for the wedding, like a bride wearing her jewels."
+    },
+    {
+      "num": 11,
+      "text": "땅이 싹을 내며 동산이 거기 뿌린 것을 움돋게 함 같이 주 여호와께서 의와 찬송을 열방 앞에 발생하게 하시리라",
+      "en": "For as the earth brings forth its growth, and as a garden enables seed to spring up, so the Lord GOD will cause righteousness and praise to spring up before all the nations.",
+      "fbv": "Just as the earth sends up shoots, and plants grow in a garden, so the Lord makes goodness and praise grow before all nations."
+    }
+  ],
+  "questionSets": {
+    "easy": [
+      {
+        "id": "easy-1",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "1절에서 여호와께서 기름을 부어 보내신 분은 누구에게 어떤 일을 하도록 부르심을 받았나요?",
+        "verseHint": "1절",
+        "leaderNudge": "1절에 나오는 '가난한 자', '마음이 상한 자', '포로된 자', '갇힌 자'에게 각각 무엇을 전하고 행하시는지 찾아보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "가난한 자에게 아름다운 소식을 전하고, 마음이 상한 자를 고치며, 포로된 자에게 자유를, 갇힌 자에게 놓임을 전파하도록 부르심을 받았습니다.",
+          "gospel": "하나님은 스스로의 힘으로 일어설 수 없는 연약하고 상한 영혼들을 가장 먼저 찾아와 회복시키시는 분입니다."
+        }
+      },
+      {
+        "id": "easy-2",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "3절에서 하나님은 시온에서 슬퍼하는 자들에게 기존의 슬픔 대신 무엇을 주시겠다고 약속하시나요?",
+        "verseHint": "3절",
+        "leaderNudge": "'재', '슬픔', '근심'이라는 단어와 짝을 이루어 대신 주어지는 세 가지 선물이 무엇인지 살펴보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "재 대신에 화관을, 슬픔 대신에 희락의 기름을, 근심 대신에 찬송의 옷을 주시겠다고 약속하십니다.",
+          "gospel": "주님이 주시는 위로는 단순한 말에 그치지 않고, 우리의 내면과 삶의 모습을 완전히 새롭게 바꾸어 놓습니다."
+        }
+      },
+      {
+        "id": "easy-3",
+        "type": "interpretation",
+        "badge": "해석 · 본문의 의미",
+        "prompt": "1~3절에서 하나님이 상한 마음을 고치시고 화관과 찬송의 옷을 입혀주시는 궁극적인 목적은 무엇이라고 말씀하시나요?",
+        "verseHint": "3절 끝부분",
+        "leaderNudge": "3절 마지막 문장에서 그들이 무엇이라 일컬음을 얻게 되는지, 그리고 누구의 영광을 위함인지 확인해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "그들이 '의의 나무' 곧 여호와의 심으신 바 되어 하나님의 영광을 나타내는 자로 세움받게 하려 하심입니다.",
+          "gospel": "우리가 회복되는 것은 우리 자신의 기쁨일 뿐만 아니라, 우리를 통해 하나님의 놀라운 사랑과 영광이 세상에 드러나기 위함입니다."
+        }
+      },
+      {
+        "id": "easy-4",
+        "type": "christ",
+        "badge": "그리스도의 발견",
+        "prompt": "연결 말씀에서 예수님은 회당에서 이사야 61장 말씀을 읽으신 후 무엇이라 선포하셨으며, 오늘 내 삶의 어떤 상처와 묶임에 주님의 자유가 필요한가요?",
+        "verseHint": "1-2절",
+        "crossRef": "누가복음 4:18–21",
+        "leaderNudge": "예수님께서 성경을 덮으시고 사람들에게 '오늘 이 글이 너희 귀에 응하였느니라'고 하신 의미를 생각하며 내 삶과 연결해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "예수님은 자신이 바로 성령의 기름 부음을 받아 가난한 자에게 복음을 전하고 포로된 자에게 자유를 주러 온 메시아임을 선포하셨습니다.",
+          "gospel": "죄와 슬픔에 매여 있던 우리에게 예수님은 오늘도 친히 찾아오셔서 참된 자유와 은혜의 해를 열어주십니다.",
+          "keyword": "기름 부음 받은 자(히브리어 '마쉬아흐', 헬라어 '크리스토스' — 그리스도)"
+        },
+        "crossRefEn": "Luke 4:18-21",
+        "crossRefText": "주의 성령이 내게 임하셨으니 이는 가난한 자에게 복음을 전하게 하시려고 내게 기름을 부으시고 나를 보내사 포로 된 자에게 자유를, 눈먼 자에게 다시 보게 함을 전파하며 눌린 자를 자유케 하고 주의 은혜의 해를 전파하게 하려 하심이라 하였더라 책을 덮어 그 맡은 자에게 주시고 앉으시니 회당에 있는 자들이 다 주목하여 보더라 이에 예수께서 저희에게 말씀하시되 이 글이 오늘날 너희 귀에 응하였느니라 하시니",
+        "crossRefTextEn": "“The Spirit of the Lord is on Me, because He has anointed Me to preach good news to the poor. He has sent Me to proclaim liberty to the captives and recovery of sight to the blind, to release the oppressed, to proclaim the year of the Lord’s favor.” Then He rolled up the scroll, returned it to the attendant, and sat down. The eyes of everyone in the synagogue were fixed on Him, and He began by saying, “Today this Scripture is fulfilled in your hearing.”",
+        "crossRefTextFbv": "“The Spirit of the Lord is upon me, for he has anointed me to announce good news to the destitute. He has sent me to proclaim that prisoners will be released, the blind will see, the oppressed will be freed, and to proclaim the time of the Lord's favor.” He rolled up the scroll and gave it back to the attendant. Then he sat down. Everybody in the synagogue was staring at him. “This Scripture you've just heard has been fulfilled today!” he told them."
+      }
+    ],
+    "medium": [
+      {
+        "id": "fact-1",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "4~6절에서 회복된 백성들은 무너진 곳을 어떻게 다시 일으키며, 이방인들과의 관계 속에서 어떤 새로운 지위를 얻게 되나요?",
+        "verseHint": "4-6절",
+        "leaderNudge": "백성들이 직접 재건할 곳들과, 6절에서 사람들이 그들을 부르게 될 두 가지 호칭에 주목해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "오래 황폐하고 대대로 무너져 있던 성읍들을 다시 쌓아 중수하며, 외인들이 양 떼를 치고 농사짓는 가운데 백성들은 '여호와의 제사장'과 '하나님의 봉사자'라 불리게 됩니다.",
+          "gospel": "하나님은 수치와 패배 속에 있던 백성을 다시 세우실 뿐만 아니라, 열방 앞에서 하나님을 섬기는 영광스러운 제사장으로 높이십니다."
+        }
+      },
+      {
+        "id": "fact-2",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "7~9절에서 하나님이 백성에게 수치 대신 배나 갚아 주시고 영영한 언약을 세우시는 근거가 되는 하나님의 성품은 무엇인가요?",
+        "verseHint": "8절",
+        "leaderNudge": "8절에서 '대저 나 여호와는'으로 시작하며 하나님이 무엇을 사랑하시고 무엇을 미워하시는지 살펴보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "여호와는 공의를 사랑하시며 불의의 강탈을 미워하시고, 성실하심으로 그들에게 갚아 주시는 분입니다.",
+          "gospel": "우리의 회복은 막연한 기대가 아니라, 공의롭고 신실하신 하나님의 변치 않는 성품 위에 든든히 서 있습니다."
+        }
+      },
+      {
+        "id": "interpret-1",
+        "type": "interpretation",
+        "badge": "해석 · 당시 맥락의 의미",
+        "prompt": "포로 생활로 모든 것을 잃고 수치와 능욕을 당했던 당시 이스라엘 백성에게 '제사장'의 직분과 '배나 얻는 복'의 약속은 어떤 의미로 다가왔을까요?",
+        "verseHint": "6-7절",
+        "leaderNudge": "남의 나라에 포로로 끌려가 비천한 취급을 받던 현실과, 열방의 재물을 먹으며 하나님의 봉사자로 서는 모습을 대조해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "단순히 물질적 회복을 넘어, 잃어버렸던 선민으로서의 정체성과 존엄을 되찾고 열방을 하나님께로 이끄는 사명이 회복됨을 의미했습니다.",
+          "gospel": "하나님은 우리가 겪은 아픔과 수치의 크기보다 훨씬 더 큰 은혜와 존귀함으로 우리를 다시 빚어가십니다."
+        }
+      },
+      {
+        "id": "interpret-2",
+        "type": "reflection",
+        "badge": "성찰 · 말씀 앞의 내 모습",
+        "prompt": "10절처럼 하나님이 입혀주시는 '구원의 옷'과 '의의 겉옷'을 바라보기보다, 내가 스스로의 노력이나 세상의 인정으로 내 수치와 불안을 가리려 했던 모습은 무엇인가요?",
+        "verseHint": "10절",
+        "leaderNudge": "내 힘으로 나를 단장하고 방어하려 애쓰느라 지쳐있던 마음의 영역을 정직하게 돌아보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "하나님이 주시는 의로움과 사랑으로 만족하기보다, 사람들의 칭찬이나 성취로 내 가치를 증명하려 하며 불안해하던 모습을 발견합니다.",
+          "gospel": "우리가 만든 낡은 옷으로는 결코 우리의 연약함을 가릴 수 없으며, 오직 주님이 입혀주시는 옷만이 우리를 온전하게 합니다."
+        }
+      },
+      {
+        "id": "christ-1",
+        "type": "christ",
+        "badge": "그리스도의 발견",
+        "prompt": "연결 말씀에서 하나님은 죄 없으신 예수님을 어떻게 대하셨으며, 그 결과 우리가 입게 된 '의의 겉옷'은 어떤 은혜의 선물인가요?",
+        "verseHint": "10절",
+        "crossRef": "고린도후서 5:21",
+        "leaderNudge": "예수님이 우리 대신 죄를 짊어지심과 우리가 예수님 안에서 얻게 된 '하나님의 의'가 어떻게 맞바꾸어졌는지 묵상해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "하나님은 죄를 알지도 못하신 예수님을 우리 대신 죄로 삼으셨고, 그로 인해 우리가 예수님 안에서 하나님의 의가 되게 하셨습니다.",
+          "gospel": "십자가에서 우리의 수치와 죄를 다 담당하신 예수님 덕분에, 우리는 오늘 구원의 옷과 의의 겉옷을 값없이 입고 기뻐할 수 있습니다.",
+          "keyword": "의의 겉옷(전가된 의 — 그리스도의 의로움이 우리에게 덧입혀짐)"
+        },
+        "crossRefEn": "2 Corinthians 5:21",
+        "crossRefText": "하나님이 죄를 알지도 못하신 자로 우리를 대신하여 죄를 삼으신 것은 우리로 하여금 저의 안에서 하나님의 의가 되게 하려 하심이니라",
+        "crossRefTextEn": "God made Him who knew no sin to be sin on our behalf, so that in Him we might become the righteousness of God.",
+        "crossRefTextFbv": "God made Jesus, who never personally sinned, experience the consequences of sin so that we could have a character that is good and right just as God is good and right."
+      }
+    ],
+    "advanced": [
+      {
+        "id": "adv-0",
+        "type": "outline",
+        "badge": "구조 · 문단 나누기",
+        "prompt": "오늘 본문(1–11절)을 3개의 자연스러운 흐름으로 나누어 보았습니다. 각 문단의 핵심 내용을 한눈에 볼 수 있는 나만의 소제목을 붙여보세요.",
+        "verseHint": "1-11절 전체",
+        "leaderNudge": "1-3절의 선포자, 4-9절의 회복되는 백성, 10-11절의 찬양과 결실에 초점을 맞춰 제목을 지어보세요.",
+        "placeholder": "",
+        "sections": [
+          {
+            "range": "1–3절",
+            "guide": "기름 부음 받은 자의 사명"
+          },
+          {
+            "range": "4–9절",
+            "guide": "백성의 회복과 영원한 언약"
+          },
+          {
+            "range": "10–11절",
+            "guide": "구원의 기쁨과 열방의 찬송"
+          }
+        ],
+        "sampleAnswer": {
+          "summary": "1–3절: 은혜의 해를 선포하는 기름 부음 받은 자 / 4–9절: 황폐함을 딛고 일어서는 여호와의 제사장들 / 10–11절: 구원의 옷을 입고 열방 앞에 피어나는 의와 찬송",
+          "gospel": "메시아의 오심으로 시작된 회복이 백성의 삶을 바꾸고, 마침내 온 열방이 하나님을 찬양하는 데까지 확장되는 구속사의 아름다운 흐름입니다."
+        }
+      },
+      {
+        "id": "adv-1",
+        "type": "structure",
+        "badge": "관찰 · 흐름과 구조",
+        "prompt": "본문 전체에서 '대신하여(for)' 또는 '대신에(instead of)'라는 표현이 반복되는 곳들을 찾아보면, 하나님이 이루시는 역전(반전)의 특징은 무엇인가요?",
+        "verseHint": "3절, 7절",
+        "leaderNudge": "3절의 세 가지 대조와 7절의 두 가지 대조를 나란히 놓고, 부정적인 현실이 어떤 긍정적인 선물로 바뀌는지 살펴보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "재·슬픔·근심이 화관·희락의 기름·찬송의 옷으로, 수치·능욕이 배나 얻는 분깃과 영영한 기쁨으로 완전히 역전됩니다.",
+          "gospel": "복음은 단순히 과거를 지우는 것이 아니라, 아픔과 수치의 자리를 오히려 더 큰 기쁨과 영광의 자리로 바꾸어 놓는 능력입니다."
+        }
+      },
+      {
+        "id": "adv-2",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "10절에서 화자는 자신이 입은 구원의 옷과 의의 겉옷을 무엇에 비유하고 있으며, 11절에서는 주 여호와께서 의와 찬송을 어떻게 발생하게 하신다고 묘사하나요?",
+        "verseHint": "10-11절",
+        "leaderNudge": "10절의 혼인 예식 이미지와 11절의 자연(땅과 동산) 이미지를 각각 구체적으로 관찰해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "10절에서는 신랑이 사모를 쓰며 신부가 보물로 단장함 같다고 비유하고, 11절에서는 땅이 싹을 내며 동산이 뿌린 것을 움돋게 함 같이 열방 앞에 의와 찬송이 발생하리라 묘사합니다.",
+          "gospel": "구원의 기쁨은 가장 영광스러운 혼인 잔치와 같으며, 하나님의 말씀이 심긴 곳마다 생명의 싹이 돋듯 자연스럽고도 확실하게 열매를 맺습니다."
+        }
+      },
+      {
+        "id": "adv-3",
+        "type": "interpretation",
+        "badge": "해석 · 당시 맥락의 의미",
+        "prompt": "2절에서 '여호와의 은혜의 해'와 '우리 하나님의 신원의 날'이 나란히 선포되는 이유는 무엇이며, 이 두 가지가 백성의 위로와 어떤 관련이 있나요?",
+        "verseHint": "2절",
+        "leaderNudge": "하나님의 백성이 참된 자유와 위로를 얻기 위해, 억압하던 악의 세력에 대한 공의로운 심판이 왜 필요한지 생각해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "하나님의 구원은 백성에게는 무조건적인 은혜의 해이지만, 백성을 억압하고 불의를 행하던 세력에게는 공의로운 심판의 날이 되어야 비로소 완전한 회복과 위로가 이루어지기 때문입니다.",
+          "gospel": "하나님의 사랑과 공의는 충돌하지 않으며, 십자가와 최후의 심판을 통해 악을 멸하시고 백성을 온전히 구원하십니다."
+        }
+      },
+      {
+        "id": "adv-4",
+        "type": "interpretation",
+        "badge": "심화 해석 · 본문의 핵심",
+        "prompt": "9절과 11절을 볼 때, 이스라엘이 회복되어 복을 받는 것이 단순히 그들만의 축복으로 끝나지 않고 '열방과 만민'에게 어떤 영향을 미치게 되나요?",
+        "verseHint": "9절, 11절",
+        "leaderNudge": "'열방 중에', '만민 중에', '열방 앞에'라는 표현을 통해 하나님의 시선이 어디까지 향하고 있는지 살펴보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "열방과 만민이 그들을 보며 여호와께 복 받은 자손임을 인정하게 되고, 온 열방 앞에 하나님의 의와 찬송이 싹트게 됩니다.",
+          "gospel": "하나님이 한 사람과 교회를 회복시키시는 것은, 그들을 통해 온 세상이 하나님을 알고 찬양하게 하려는 선교적 목적을 담고 있습니다."
+        }
+      },
+      {
+        "id": "adv-5",
+        "type": "reflection",
+        "badge": "성찰 · 우리의 한계와 우상",
+        "prompt": "우리가 삶의 황폐함과 슬픔을 마주할 때, 하나님의 영원한 언약과 성실하심을 기다리기보다 내 힘으로 상황을 통제하거나 세상의 헛된 위로에 기대려 하는 마음의 우상은 무엇인가요?",
+        "verseHint": "4절, 8절",
+        "leaderNudge": "내 안의 불안과 공허함을 채우기 위해 하나님 외에 가장 먼저 의지하게 되는 것들을 정직하게 돌아보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "상황이 내 뜻대로 풀리지 않을 때 하나님의 때를 신뢰하지 못하고, 물질적 안정이나 일시적인 쾌락, 혹은 자기 연민 속에 숨어버리려는 마음이 있습니다.",
+          "gospel": "세상의 위로는 금세 시들지만, 공의롭고 성실하신 하나님과 맺은 영원한 언약만이 우리 영혼을 영원히 지탱해 줍니다."
+        }
+      },
+      {
+        "id": "adv-6",
+        "type": "christ",
+        "badge": "그리스도의 발견",
+        "prompt": "연결 말씀에서 보여지는 새 하늘과 새 땅의 모습은, 이사야 61장에서 약속된 '모든 슬픈 자의 위로'와 '구원의 옷', '영영한 기쁨'이 예수 그리스도 안에서 어떻게 최종 완성됨을 보여주나요?",
+        "verseHint": "3절, 7절, 10-11절",
+        "crossRef": "요한계시록 21:2–4",
+        "leaderNudge": "신부처럼 단장한 새 예루살렘과 모든 눈물을 씻기시는 하나님의 모습이 오늘 본문의 약속과 어떻게 이어지는지 묵상해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "예수 그리스도의 재림으로 완성될 새 창조에서는 교회가 신부처럼 단장하여 주님을 맞이하고, 하나님께서 모든 눈물을 닦아주시며 다시는 사망이나 애통함이 없는 영원한 기쁨이 이루어집니다.",
+          "gospel": "이사야의 예언은 예수님의 초림으로 시작되어, 주님이 다시 오실 날 온 우주적 회복과 영원한 혼인 잔치로 완전히 성취될 것입니다.",
+          "keyword": "새 창조와 어린 양의 혼인 잔치(구속사의 최종 완성)"
+        },
+        "crossRefEn": "Revelation 21:2-4",
+        "crossRefText": "또 내가 보매 거룩한 성 새 예루살렘이 하나님께로부터 하늘에서 내려오니 그 예비한 것이 신부가 남편을 위하여 단장한 것 같더라 내가 들으니 보좌에서 큰 음성이 나서 가로되 보라 하나님의 장막이 사람들과 함께 있으매 하나님이 저희와 함께 거하시리니 저희는 하나님의 백성이 되고 하나님은 친히 저희와 함께 계셔서 모든 눈물을 그 눈에서 씻기시매 다시 사망이 없고 애통하는 것이나 곡하는 것이나 아픈 것이 다시 있지 아니하리니 처음 것들이 다 지나갔음이러라",
+        "crossRefTextEn": "I saw the holy city, the new Jerusalem, coming down out of heaven from God, prepared as a bride adorned for her husband. And I heard a loud voice from the throne saying: “Behold, the dwelling place of God is with man, and He will dwell with them. They will be His people, and God Himself will be with them as their God. ‘He will wipe away every tear from their eyes,’ and there will be no more death or mourning or crying or pain, for the former things have passed away.”",
+        "crossRefTextFbv": "I saw the holy city, New Jerusalem, descending from God out of heaven, prepared like a bride made beautiful for her husband. I heard a loud voice from the throne say, “Now God's home is with human beings and he will live with them. They will be his people. God himself will be with them as their God. He will wipe away every tear from their eyes, and death will never happen again. There will be no mourning or crying or pain ever again for the former world no longer exists.”"
+      }
+    ]
+  },
+  "application": {
+    "heartQuestion": "지금 내 마음속에 재를 뒤집어쓴 것처럼 무겁고 슬프거나, 스스로의 힘으로는 풀 수 없어 주님의 자유가 필요한 영역은 어디인가요?",
+    "yieldPrompt": "내 방식대로 상황을 해결하거나 수치를 가리려던 애씀을 내려놓고, 오늘 구원의 옷을 입혀주시는 주님께 온전히 맡겨 드릴 한 가지는 무엇인가요?",
+    "actionPrompt": "오늘 주님이 주신 화관과 찬송의 옷을 입고, 내 삶의 자리에서 기쁨과 회복의 소식을 흘려보낼 아주 구체적인 한 걸음은 무엇인가요?",
+    "gracePrompt": "오늘 말씀과 그리스도의 발견을 통해 만난 하나님과 예수님은 어떤 분이신가요?",
+    "defaultVerseRef": "이사야 61:3",
+    "defaultVerseText": "무릇 시온에서 슬퍼하는 자에게 화관을 주어 그 재를 대신하며 희락의 기름으로 그 슬픔을 대신하며 찬송의 옷으로 그 근심을 대신하시고 그들로 의의 나무 곧 여호와의 심으신바 그 영광을 나타낼 자라 일컬음을 얻게 하려 하심이니라",
+    "defaultVerseTextEn": "to console the mourners in Zion—to give them a crown of beauty for ashes, the oil of joy for mourning, and a garment of praise for a spirit of despair. So they will be called oaks of righteousness, the planting of the LORD, that He may be glorified.",
+    "defaultVerseTextFbv": "The Lord will give to everyone who mourns in Zion a crown instead of ashes on their head, the oil of happiness instead of mourning, clothes of praise instead of a spirit of despair. They will be called oaks of integrity, planted by the Lord to reveal his glory.",
+    "areas": [
+      "내 마음",
+      "가정",
+      "직장·일터",
+      "교회·이웃"
+    ],
+    "suggestions": [
+      {
+        "area": "내 마음",
+        "when": "오늘 하루 중 문득 과거의 후회나 미래에 대한 근심이 밀려올 때",
+        "action": "잠시 멈추고 '주님이 내게 화관과 찬송의 옷을 주셨다'고 소리 내어 고백하며 감사 기도 드리기"
+      },
+      {
+        "area": "가정",
+        "when": "저녁 식사 시간이나 가족과 마주 앉았을 때",
+        "action": "지치고 상한 가족의 마음을 다그치기보다, 따뜻한 말 한마디로 위로하고 꼭 안아주기"
+      },
+      {
+        "area": "직장·일터",
+        "when": "업무나 관계 속에서 무너진 듯한 막막함과 스트레스를 느낄 때",
+        "action": "내 힘으로 통제하려 하지 말고, '오래 황폐한 곳을 다시 일으키시는' 주님께 지혜를 구하며 차분히 한 가지 일부터 시작하기"
+      },
+      {
+        "area": "교회·이웃",
+        "when": "주변에 슬픔이나 어려움 중에 있는 지체가 생각날 때",
+        "action": "짧은 안부 문자나 따뜻한 커피 한 잔을 건네며 주님의 위로와 소망의 마음을 나누기"
+      }
+    ],
+    "obstaclePrompt": "오늘 주신 은혜를 따라 기뻐하고 순종하는 것을 방해하는 내 안의 습관(불평, 자기 연민, 조급함 등)은 무엇인가요?",
+    "prayBackTemplate": "주님, \"{verse}\" 말씀처럼 슬픔 대신 기쁨의 옷을 입혀주시는 은혜를 감사합니다. 오늘 주신 다짐({action}) 따라 주님의 자유와 위로를 누리며 살아가게 하소서. 예수님의 이름으로 기도합니다. 아멘!"
+  }
+}

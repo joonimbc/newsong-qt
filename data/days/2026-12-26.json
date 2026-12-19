@@ -1,0 +1,408 @@
+{
+  "date": "2026-12-26",
+  "dayLabel": "2026년 12월 26일 토요일",
+  "shortLabel": "12/26 (토)",
+  "reference": "이사야 62:1–12",
+  "englishReference": "Isaiah 62:1-12",
+  "title": "버리지 아니한 성읍, 기쁨의 새 이름",
+  "englishTitle": "A City Not Forsaken, A New Name of Delight",
+  "translation": "개역한글판 (저작권 만료 공개본)",
+  "englishTranslation": "BSB (Berean Standard Bible, Public Domain)",
+  "easyEnglishTranslation": "FBV (Free Bible Version, CC BY-SA 4.0)",
+  "officialDailyBibleUrl": "https://sum.su.or.kr:8888/bible/today",
+  "reminders": {
+    "morningTitle": "이사야 62:1–12 · 기쁨의 새 이름",
+    "morningBody": "스스로를 초라하게 여기는 날에도, 주님은 당신을 ‘나의 기쁨’이라 부르십니다.",
+    "eveningTitle": "하루를 마치기 전 · 이사야 62:1–12",
+    "eveningBody": "지친 하루 끝에 잠잠하지 않으시는 하나님의 약속을 잠시 묵상해 보세요."
+  },
+  "story": {
+    "narrative": "포로 생활과 무너진 성벽 앞에서 이스라엘 백성은 자신들이 하나님께 버림받았다고 느꼈습니다. 그때 하나님은 시온의 구원이 횃불처럼 빛날 때까지 결코 쉬지 않겠다고 선언하십니다. 더 이상 ‘버리운 자’나 ‘황무지’가 아니라, 하나님이 기뻐하시는 ‘헵시바’와 ‘쁄라’라는 새 이름으로 불러 주시겠다고 약속하십니다. 마침내 땅 끝까지 구원자가 오신다는 소식이 울려 퍼지며, 백성은 ‘찾은바 된 자’로 회복됩니다.",
+    "takeaway": "주님은 나를 버리지 않으시고, 기쁨의 새 이름으로 부르시는 분입니다.",
+    "prayer": "주님, 때로 내 삶이 황무지처럼 느껴질 때도 나를 포기하지 않으시니 감사합니다. 오늘도 주님이 부르시는 ‘나의 기쁨’이라는 이름 안에서 평안을 누리게 하소서. 예수님의 이름으로 기도합니다. 아멘!"
+  },
+  "openingPrayer": "잠잠하지 않으시고 우리를 위해 일하시는 하나님, 오늘 말씀 속에서 우리를 향한 주님의 깊은 사랑과 기쁨을 발견하게 하소서. 예수님의 이름으로 기도합니다. 아멘!",
+  "icebreaker": "살면서 누군가에게 들었던 별명이나 호칭 중 가장 기분 좋았던 것은 무엇인가요?",
+  "context": {
+    "redemptiveStage": "심판과 회복의 예언",
+    "genreTip": "하나님의 뜨거운 열정과 약속을 담은 선지자의 시적 선포에 귀를 기울여 보세요.",
+    "author": "선지자 이사야 (포로기 이후 회복을 바라보는 시온의 백성에게)",
+    "summary": "바벨론 포로 이후 예루살렘은 여전히 초라하고 백성은 버림받은 듯한 상실감에 젖어 있었습니다. 하나님은 선지자 이사야를 통해 시온을 향한 변함없는 사랑과 영광스러운 회복을 다시금 선포하십니다.",
+    "glossary": [
+      {
+        "term": "헵시바",
+        "meaning": "‘나의 기쁨이 그녀에게 있다’라는 뜻의 히브리어 이름입니다."
+      },
+      {
+        "term": "쁄라",
+        "meaning": "‘결혼한 바 된 자’라는 뜻으로, 하나님과 언약으로 묶인 땅을 가리킵니다."
+      },
+      {
+        "term": "파숫군",
+        "meaning": "성벽 위에서 적을 감시하고 밤낮으로 백성을 지키는 경비병입니다."
+      }
+    ]
+  },
+  "verses": [
+    {
+      "num": 1,
+      "text": "나는 시온의 공의가 빛 같이, 예루살렘의 구원이 횃불 같이 나타나도록 시온을 위하여 잠잠하지 아니하며 예루살렘을 위하여 쉬지 아니할 것인즉",
+      "en": "For Zion’s sake I will not keep silent, and for Jerusalem’s sake I will not keep still, until her righteousness shines like a bright light, her salvation like a blazing torch.",
+      "fbv": "I can't remain silent because of my love for Zion, I can't keep quiet because of my love for Jerusalem, until her integrity shines like a beam of light, until her salvation blazes like a burning torch."
+    },
+    {
+      "num": 2,
+      "text": "열방이 네 공의를, 열왕이 다 네 영광을 볼 것이요 너는 여호와의 입으로 정하실 새 이름으로 일컬음이 될 것이며",
+      "en": "Nations will see your righteousness, and all kings your glory. You will be called by a new name that the mouth of the LORD will bestow.",
+      "fbv": "The nations will see the way you live right, and all the kings will see how you are blessed, and you will be called by a new name that the Lord gives you."
+    },
+    {
+      "num": 3,
+      "text": "너는 또 여호와의 손의 아름다운 면류관, 네 하나님의 손의 왕관이 될 것이라",
+      "en": "You will be a crown of glory in the hand of the LORD, a royal diadem in the palm of your God.",
+      "fbv": "You will be a crown of beauty in the Lord's hand; a royal head-dress in the hand of your God."
+    },
+    {
+      "num": 4,
+      "text": "다시는 너를 버리운 자라 칭하지 아니하며 다시는 네 땅을 황무지라 칭하지 아니하고 오직 너를 헵시바라 하며 네 땅을 쁄라라 하리니 이는 여호와께서 너를 기뻐하실 것이며 네 땅이 결혼한바가 될 것임이라",
+      "en": "No longer will you be called Forsaken, nor your land named Desolate; but you will be called Hephzibah, and your land Beulah; for the LORD will take delight in you, and your land will be His bride.",
+      "fbv": "You won't be called Abandoned anymore; your land won't be called Desolate. Instead you will be called She Makes Me Happy, and your land will be called Married, because you make the Lord happy, and your land will be married."
+    },
+    {
+      "num": 5,
+      "text": "마치 청년이 처녀와 결혼함 같이 네 아들들이 너를 취하겠고 신랑이 신부를 기뻐함 같이 네 하나님이 너를 기뻐하시리라",
+      "en": "For as a young man marries a young woman, so your sons will marry you; and as a bridegroom rejoices over his bride, so your God will rejoice over you.",
+      "fbv": "For just like a young man marries a young woman, so your sons will marry you; and like a groom is happy with his bride, so your God will be happy with you."
+    },
+    {
+      "num": 6,
+      "text": "예루살렘이여 내가 너의 성벽 위에 파숫군을 세우고 그들로 종일 종야에 잠잠치 않게 하였느니라 너희 여호와로 기억하시게 하는 자들아 너희는 쉬지 말며",
+      "en": "On your walls, O Jerusalem, I have posted watchmen; they will never be silent day or night. You who call on the LORD shall take no rest for yourselves,",
+      "fbv": "I have placed watchmen on your walls, Jerusalem; they won't ever be silent, day or night. You who pray to the Lord, don't ever stop and take a rest."
+    },
+    {
+      "num": 7,
+      "text": "또 여호와께서 예루살렘을 세워 세상에서 찬송을 받게 하시기까지 그로 쉬지 못하시게 하라",
+      "en": "nor give Him any rest until He establishes Jerusalem and makes her the praise of the earth.",
+      "fbv": "Don't give the Lord a rest either, until he finishes his work, until he makes Jerusalem the most praiseworthy place on earth."
+    },
+    {
+      "num": 8,
+      "text": "여호와께서 그 오른손, 그 능력의 팔로 맹세하시되 내가 다시는 네 곡식을 네 원수들에게 식물로 주지 아니하겠고 너의 수고하여 얻은 포도주를 이방인으로 마시지 않게 할 것인즉",
+      "en": "The LORD has sworn by His right hand and by His mighty arm: “Never again will I give your grain to your enemies for food, nor will foreigners drink the new wine for which you have toiled.",
+      "fbv": "The Lord has made a solemn promise, swearing by his power and might: I won't ever again let your enemies have your grain to eat, or let foreigners drink the new wine you worked hard for."
+    },
+    {
+      "num": 9,
+      "text": "오직 추수한 자가 그것을 먹고 나 여호와를 찬송할 것이요 거둔 자가 그것을 나의 성소 뜰에서 마시리라 하셨느니라",
+      "en": "For those who harvest grain will eat it and praise the LORD, and those who gather grapes will drink the wine in My holy courts.”",
+      "fbv": "Instead, those who harvest the grain will eat it and praise the Lord, and those who harvest the grapes for the wine will drink it in the courts of my Temple."
+    },
+    {
+      "num": 10,
+      "text": "성문으로 나아가라 나아가라 백성의 길을 예비하라 대로를 수축하고 수축하라 돌을 제하라 만민을 위하여 기를 들라",
+      "en": "Go out, go out through the gates; prepare the way for the people! Build it up, build up the highway; clear away the stones; raise a banner for the nations!",
+      "fbv": "Exit! Exit through the gates! Clear the way for the people! Build the highway! Get rid of any rocks on the road! Lift up a flag so the nations can see!"
+    },
+    {
+      "num": 11,
+      "text": "여호와께서 땅 끝까지 반포하시되 너희는 딸 시온에게 이르라 보라 네 구원이 임하느니라 보라 상급이 그에게 있고 보응이 그 앞에 있느니라 하셨느니라",
+      "en": "Behold, the LORD has proclaimed to the ends of the earth, “Say to Daughter Zion: See, your Savior comes! Look, His reward is with Him, and His recompense goes before Him.”",
+      "fbv": "See! The Lord has announced to everyone on earth, Tell the Daughter of Zion: Look! Your Savior is coming. He's bringing his reward with him, coming to give his gift!"
+    },
+    {
+      "num": 12,
+      "text": "사람들이 너를 일컬어 거룩한 백성이라 여호와의 구속하신 자라 하겠고 또 너를 일컬어 찾은바 된 자요 버리지 아니한 성읍이라 하리라",
+      "en": "And they will be called the Holy People, the Redeemed of The LORD; and you will be called Sought Out, A City Not Forsaken.",
+      "fbv": "They will be called the Holy People, the Redeemed of the Lord; and you will be called the Sought-After Place, A City No Longer Abandoned."
+    }
+  ],
+  "questionSets": {
+    "easy": [
+      {
+        "id": "easy-1",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "1절에서 하나님은 시온과 예루살렘을 위하여 무엇을 하지 않겠다고 말씀하시나요?",
+        "verseHint": "1절",
+        "leaderNudge": "1절 끝부분에 나오는 두 가지 행동 표현을 그대로 찾아보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "하나님은 시온의 공의가 빛 같이, 예루살렘의 구원이 횃불 같이 나타날 때까지 잠잠하지 아니하며 쉬지 아니하겠다고 말씀하십니다.",
+          "gospel": "우리의 구원을 위해 지금도 쉬지 않고 일하시는 하나님의 열심을 보여 줍니다."
+        }
+      },
+      {
+        "id": "easy-2",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "4절에서 예전의 이름('버리운 자', '황무지') 대신 하나님이 새로 주시는 두 가지 이름은 무엇인가요?",
+        "verseHint": "4절",
+        "leaderNudge": "‘다시는 ~라 칭하지 아니하고’ 뒤에 이어지는 두 이름을 살펴보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "하나님은 ‘버리운 자’ 대신 ‘헵시바’라 하시고, ‘황무지’ 대신 ‘쁄라’라고 부르겠다고 하십니다.",
+          "gospel": "과거의 상처와 실패의 이름표를 떼어 내고, 하나님이 기뻐하시는 새 정체성을 주시는 은혜입니다."
+        }
+      },
+      {
+        "id": "easy-3",
+        "type": "interpretation",
+        "badge": "해석 · 본문의 의미",
+        "prompt": "5절에서 하나님이 신랑에 비유될 만큼 백성을 기뻐하신다는 것은, 당시 낙심한 백성에게 어떤 위로가 되었을까요?",
+        "verseHint": "5절",
+        "leaderNudge": "신랑이 신부를 바라보는 마음과, 포로 생활로 지친 백성의 처지를 연결해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "자신들이 하나님께 버림받았다고 생각하던 백성에게, 하나님이 여전히 그들을 가장 사랑하고 기뻐하신다는 확신을 주어 큰 위로가 되었을 것입니다.",
+          "gospel": "하나님은 우리를 의무로 대하시는 분이 아니라, 신랑처럼 기쁨으로 품으시는 분입니다."
+        }
+      },
+      {
+        "id": "easy-4",
+        "type": "christ",
+        "badge": "그리스도의 발견",
+        "prompt": "마가복음 2장 19절에서 예수님은 자신을 누구로 소개하시며, 오늘 본문 5절의 신랑 되신 하나님과 어떻게 연결되나요?",
+        "verseHint": "5절, 마가복음 2:19",
+        "crossRef": "마가복음 2:19",
+        "leaderNudge": "예수님이 제자들과 함께 계신 모습을 어떤 비유로 말씀하시는지 읽어 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "예수님은 자신을 ‘혼인집의 신랑’으로 소개하시며, 그분과 함께하는 것이 기쁨과 잔치의 시간임을 보여 주십니다.",
+          "gospel": "이사야가 예언한 ‘기뻐하시는 신랑’ 하나님은 바로 예수 그리스도를 통해 우리 곁에 오셨습니다.",
+          "keyword": "신랑(Bridegroom): 언약 백성을 기쁨으로 맞이하고 끝까지 책임지시는 예수님의 정체성"
+        },
+        "crossRefEn": "Mark 2:19",
+        "crossRefText": "예수께서 저희에게 이르시되 혼인집 손님들이 신랑과 함께 있을 때에 금식할 수 있느냐 신랑과 함께 있을 동안에는 금식할 수 없나니",
+        "crossRefTextEn": "Jesus replied, “How can the guests of the bridegroom fast while He is with them? As long as He is with them, they cannot fast.",
+        "crossRefTextFbv": "“Do wedding guests fast while the bridegroom is with them?” Jesus asked them. “No. While the bridegroom's with them, they can't fast."
+      }
+    ],
+    "medium": [
+      {
+        "id": "fact-1",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "6~7절에서 하나님이 성벽 위에 세우신 파숫군들은 언제까지 쉬지 말아야 하나요?",
+        "verseHint": "6–7절",
+        "leaderNudge": "7절에 나오는 ‘~까지’라는 시간적 목표를 찾아보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "여호와께서 예루살렘을 세워 세상에서 찬송을 받게 하시기까지 종일 종야에 잠잠치 말고, 여호와로 쉬지 못하시게 하라고 명하십니다.",
+          "gospel": "하나님의 약속을 붙들고 끊임없이 기도하는 중보의 사명을 보여 줍니다."
+        }
+      },
+      {
+        "id": "fact-2",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "8~9절에서 하나님은 백성이 수고하여 얻은 곡식과 포도주를 누가 먹고 마시게 하겠다고 맹세하시나요?",
+        "verseHint": "8–9절",
+        "leaderNudge": "‘원수들/이방인’과 대조되는 9절의 주어를 확인해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "다시는 원수나 이방인에게 빼앗기지 않고, 오직 추수하고 거둔 자가 직접 먹고 마시며 성소 뜰에서 여호와를 찬송하리라 맹세하십니다.",
+          "gospel": "수고의 열매를 빼앗기던 저주가 끝나고, 하나님 앞에서 누리는 참된 안식과 예배가 회복됩니다."
+        }
+      },
+      {
+        "id": "interpret-1",
+        "type": "interpretation",
+        "badge": "해석 · 당시 맥락의 의미",
+        "prompt": "10절에서 성문으로 나아가 대로를 수축하고 돌을 제하라고 명령하신 것은, 돌아올 백성을 위해 무엇을 준비하라는 뜻일까요?",
+        "verseHint": "10절",
+        "leaderNudge": "‘만민을 위하여 기를 들라’는 표현과 함께, 11절의 소식을 기다리는 자세를 생각해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "흩어졌던 백성이 시온으로 돌아오는 길의 장애물을 치우고, 열방이 하나님의 구원을 볼 수 있도록 믿음으로 길을 예비하라는 뜻입니다.",
+          "gospel": "구원의 주님이 오실 길을 기쁨과 순종으로 준비하는 공동체의 모습을 보여 줍니다."
+        }
+      },
+      {
+        "id": "interpret-2",
+        "type": "reflection",
+        "badge": "성찰 · 말씀 앞의 내 모습",
+        "prompt": "오늘 나는 스스로를 ‘버리운 자’나 ‘황무지’처럼 느끼며 위축될 때가 있나요? 그때 내 마음을 지배하는 생각은 무엇인가요?",
+        "verseHint": "4절, 12절",
+        "leaderNudge": "하나님이 주시는 이름 대신 내가 나에게 붙이고 있는 부정적인 이름표를 떠올려 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "실패나 외로움, 비교 의식 속에서 스스로를 가치 없다고 여기며 하나님의 사랑을 의심할 때가 있습니다.",
+          "gospel": "내 감정이 아니라 하나님의 말씀이 나의 진짜 이름과 가치를 결정한다는 사실을 기억해야 합니다."
+        }
+      },
+      {
+        "id": "christ-1",
+        "type": "christ",
+        "badge": "그리스도의 발견",
+        "prompt": "에베소서 5장 25~27절에서 예수님은 신부 된 교회를 어떻게 거룩하고 영광스럽게 세우셨나요?",
+        "verseHint": "3–4절, 에베소서 5:25–27",
+        "crossRef": "에베소서 5:25–27",
+        "leaderNudge": "그리스도께서 교회를 위하여 자신을 어떻게 내어주셨는지 살펴보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "그리스도는 교회를 사랑하사 자신을 주시고 말씀으로 씻어 흠이나 주름 잡힌 것이 없는 거룩한 신부로 세우셨습니다.",
+          "gospel": "십자가의 희생으로 우리의 부끄러움을 덮으시고, 우리를 ‘여호와의 구속하신 자’로 삼아 주셨습니다.",
+          "keyword": "구속(Redemption): 예수님이 자신의 생명을 값으로 치르시고 우리를 되사신 은혜"
+        },
+        "crossRefEn": "Ephesians 5:25-27",
+        "crossRefText": "남편들아 아내 사랑하기를 그리스도께서 교회를 사랑하시고 위하여 자신을 주심 같이 하라 이는 곧 물로 씻어 말씀으로 깨끗하게 하사 거룩하게 하시고 자기 앞에 영광스러운 교회로 세우사 티나 주름잡힌 것이나 이런 것들이 없이 거룩하고 흠이 없게 하려 하심이니라",
+        "crossRefTextEn": "Husbands, love your wives, just as Christ loved the church and gave Himself up for her to sanctify her, cleansing her by the washing with water through the word, and to present her to Himself as a glorious church, without stain or wrinkle or any such blemish, but holy and blameless.",
+        "crossRefTextFbv": "Husbands, you should love your wives in the same way as Christ loved the church and gave himself for it. He made it holy, he made it clean by washing in the water of the word, so that he could make the church his own, with no flaw or blemish or any kind of fault, but holy and blameless."
+      }
+    ],
+    "advanced": [
+      {
+        "id": "adv-0",
+        "type": "outline",
+        "badge": "구조 · 문단 나누기",
+        "prompt": "오늘 본문(1–12절)을 흐름에 따라 세 문단으로 나누었습니다. 각 문단의 핵심 내용을 담아 나만의 소제목을 붙여 보세요.",
+        "verseHint": "1–12절",
+        "leaderNudge": "각 절 범위에서 반복되는 핵심 단어나 주체의 변화를 눈여겨보세요.",
+        "placeholder": "",
+        "sections": [
+          {
+            "range": "1–5절",
+            "guide": "회복과 새 이름"
+          },
+          {
+            "range": "6–9절",
+            "guide": "파숫군과 맹세"
+          },
+          {
+            "range": "10–12절",
+            "guide": "구원자의 오심"
+          }
+        ],
+        "sampleAnswer": {
+          "summary": "1–5절: 기쁨의 새 이름을 주시는 하나님 / 6–9절: 파숫군의 기도와 하나님의 맹세 / 10–12절: 구원자의 오심과 거룩한 백성의 회복.",
+          "gospel": "하나님의 열심에서 시작된 구원이 기도와 예배를 거쳐 마침내 온 세상에 선포되는 흐름입니다."
+        }
+      },
+      {
+        "id": "adv-1",
+        "type": "structure",
+        "badge": "관찰 · 흐름과 구조",
+        "prompt": "1절의 ‘잠잠하지 아니하며 쉬지 아니할 것’과 6~7절의 ‘잠잠치 않게… 쉬지 말며’가 누구의 행동으로 연결되는지 비교해 보세요.",
+        "verseHint": "1절, 6–7절",
+        "leaderNudge": "1절의 주어와 6~7절에서 부름받은 사람들의 역할을 나란히 놓아 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "1절에서는 하나님께서 시온을 위해 쉬지 않으신다고 하시고, 6~7절에서는 파숫군들이 하나님께서 약속을 이루실 때까지 쉬지 말고 기도하라고 하십니다.",
+          "gospel": "하나님의 일하심과 성도의 기도는 서로 맞물려 하나님의 뜻을 이 땅에 이루어 갑니다."
+        }
+      },
+      {
+        "id": "adv-2",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "12절에서 사람들이 시온 백성을 부르는 네 가지 새로운 호칭은 무엇인가요?",
+        "verseHint": "12절",
+        "leaderNudge": "12절에 나열된 네 가지 표현을 차례로 짚어 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "‘거룩한 백성’, ‘여호와의 구속하신 자’, ‘찾은바 된 자’, ‘버리지 아니한 성읍’입니다.",
+          "gospel": "열방이 조롱하던 백성이 이제는 하나님의 소유이자 은혜의 증거로 불리게 됩니다."
+        }
+      },
+      {
+        "id": "adv-3",
+        "type": "interpretation",
+        "badge": "해석 · 당시 맥락의 의미",
+        "prompt": "2~3절에서 시온이 ‘여호와의 손의 아름다운 면류관’이 된다는 것은 하나님과 시온의 관계가 어떻게 달라졌음을 뜻하나요?",
+        "verseHint": "2–3절",
+        "leaderNudge": "왕관이 머리 위에 있지 않고 ‘여호와의 손’에 들려 있다는 이미지를 묵상해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "수치와 멸시의 대상이었던 시온이 이제는 하나님께서 가장 자랑스럽게 여기시며 소중히 간직하시는 영광의 보배가 되었음을 뜻합니다.",
+          "gospel": "우리의 영광은 스스로 빛나는 데 있지 않고, 하나님의 손에 들려 있을 때 비로소 완성됩니다."
+        }
+      },
+      {
+        "id": "adv-4",
+        "type": "interpretation",
+        "badge": "심화 해석 · 본문의 핵심",
+        "prompt": "11절에서 ‘네 구원이 임하느니라 보라 상급이 그에게 있고 보응이 그 앞에 있느니라’는 선포는 어떤 날을 가리키나요?",
+        "verseHint": "11절",
+        "leaderNudge": "땅 끝까지 반포되는 이 소식이 단순한 정치적 해방을 넘어 무엇을 가리키는지 생각해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "하나님께서 직접 구원자로 오셔서 모든 불의를 갚으시고 자기 백성에게 영원한 상급과 안식을 주시는 종말론적 구원의 날을 가리킵니다.",
+          "gospel": "이 예언은 예수 그리스도의 초림으로 시작되어 다시 오실 재림 때에 온전히 성취됩니다."
+        }
+      },
+      {
+        "id": "adv-5",
+        "type": "reflection",
+        "badge": "성찰 · 우리의 한계와 우상",
+        "prompt": "하나님이 주시는 ‘헵시바’라는 이름에 만족하지 못하고, 세상의 인정이나 성취로 나만의 ‘면류관’을 만들려 했던 모습은 없었나요?",
+        "verseHint": "3–4절",
+        "leaderNudge": "내가 남들 앞에서 인정받기 위해 과도하게 애쓰고 있는 영역을 돌아보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "하나님이 나를 기뻐하신다는 사실보다 사람들의 평가와 눈에 보이는 성과에 내 가치를 걸고 불안해할 때가 많습니다.",
+          "gospel": "세상의 면류관은 시들지만, 주님의 손에 들린 면류관은 영원히 변하지 않습니다."
+        }
+      },
+      {
+        "id": "adv-6",
+        "type": "christ",
+        "badge": "그리스도의 발견",
+        "prompt": "요한계시록 21장 2절에서 새 예루살렘이 신부처럼 단장하고 내려오는 모습은, 오늘 본문의 약속이 어떻게 최종 완성됨을 보여 주나요?",
+        "verseHint": "4–5절, 요한계시록 21:2",
+        "crossRef": "요한계시록 21:2",
+        "leaderNudge": "이사야 62장의 ‘거룩한 성읍’과 ‘신부’의 이미지가 계시록에서 어떻게 하나로 합쳐지는지 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "거룩한 성 새 예루살렘이 신랑을 위하여 단장한 신부처럼 내려옴으로써, 하나님과 백성이 영원히 함께 기뻐하는 새 창조가 완성됩니다.",
+          "gospel": "그리스도 안에서 우리는 결코 버림받지 않는 영원한 하나님의 도성이자 사랑받는 신부로 완성됩니다.",
+          "keyword": "새 예루살렘(New Jerusalem): 그리스도와 교회의 영원한 연합이 완성되는 하나님 나라"
+        },
+        "crossRefEn": "Revelation 21:2",
+        "crossRefText": "또 내가 보매 거룩한 성 새 예루살렘이 하나님께로부터 하늘에서 내려오니 그 예비한 것이 신부가 남편을 위하여 단장한 것 같더라",
+        "crossRefTextEn": "I saw the holy city, the new Jerusalem, coming down out of heaven from God, prepared as a bride adorned for her husband.",
+        "crossRefTextFbv": "I saw the holy city, New Jerusalem, descending from God out of heaven, prepared like a bride made beautiful for her husband."
+      }
+    ]
+  },
+  "application": {
+    "heartQuestion": "오늘 나는 내 삶의 어떤 영역을 스스로 ‘황무지’라 여기며 하나님의 기쁨을 의심하고 있나요?",
+    "yieldPrompt": "내 힘으로 인정받으려 애쓰던 마음의 무거운 짐을 오늘 주님께 어떻게 맡겨 드릴까요?",
+    "actionPrompt": "‘나의 기쁨(헵시바)’이라 부르시는 주님의 음성을 기억하며 오늘 내가 옮길 한 걸음은 무엇인가요?",
+    "gracePrompt": "오늘 말씀을 통해 만난 하나님·예수님은 나에게 어떤 분이신가요?",
+    "defaultVerseRef": "이사야 62:4",
+    "defaultVerseText": "다시는 너를 버리운 자라 칭하지 아니하며 다시는 네 땅을 황무지라 칭하지 아니하고 오직 너를 헵시바라 하며 네 땅을 쁄라라 하리니 이는 여호와께서 너를 기뻐하실 것이며 네 땅이 결혼한바가 될 것임이라",
+    "defaultVerseTextEn": "No longer will you be called Forsaken, nor your land named Desolate; but you will be called Hephzibah, and your land Beulah; for the LORD will take delight in you, and your land will be His bride.",
+    "defaultVerseTextFbv": "You won't be called Abandoned anymore; your land won't be called Desolate. Instead you will be called She Makes Me Happy, and your land will be called Married, because you make the Lord happy, and your land will be married.",
+    "areas": [
+      "내 마음",
+      "가정",
+      "직장·일터",
+      "교회·이웃"
+    ],
+    "suggestions": [
+      {
+        "area": "내 마음",
+        "when": "스스로가 초라하게 느껴질 때",
+        "action": "“주님이 나를 기뻐하신다”고 소리 내어 고백하기"
+      },
+      {
+        "area": "가정",
+        "when": "저녁 식사 후 가족과 대화할 때",
+        "action": "가족 한 사람에게 따뜻한 칭찬과 격려의 말 건네기"
+      },
+      {
+        "area": "직장·일터",
+        "when": "업무 중 지치고 막막할 때",
+        "action": "잠시 멈추고 1분간 파숫군처럼 일터를 위해 기도하기"
+      },
+      {
+        "area": "교회·이웃",
+        "when": "외로워 보이는 지체가 생각날 때",
+        "action": "당신을 위해 기도하고 있다는 짧은 안부 문자 보내기"
+      }
+    ],
+    "obstaclePrompt": "주님이 주신 새 이름을 누리지 못하게 가로막는 내 안의 비교 의식이나 두려움은 무엇인가요?",
+    "prayBackTemplate": "주님, \"{verse}\" 말씀처럼 나를 버리지 않으시고 기뻐하시니 감사합니다. 오늘 주신 다짐({action}) 따라 믿음으로 걸어가게 하소서. 예수님의 이름으로 기도합니다. 아멘!"
+  }
+}

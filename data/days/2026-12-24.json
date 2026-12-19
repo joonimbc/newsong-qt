@@ -1,0 +1,468 @@
+{
+  "date": "2026-12-24",
+  "dayLabel": "2026년 12월 24일 목요일",
+  "shortLabel": "12/24 (목)",
+  "reference": "이사야 60:1–22",
+  "englishReference": "Isaiah 60:1-22",
+  "title": "어둠을 뚫고 임하는 영원한 빛",
+  "englishTitle": "The Everlasting Light Breaking Through Darkness",
+  "translation": "개역한글판 (저작권 만료 공개본)",
+  "englishTranslation": "BSB (Berean Standard Bible, Public Domain)",
+  "easyEnglishTranslation": "FBV (Free Bible Version, CC BY-SA 4.0)",
+  "officialDailyBibleUrl": "https://sum.su.or.kr:8888/bible/today",
+  "reminders": {
+    "morningTitle": "이사야 60:1–22 · 어둠을 이기는 빛",
+    "morningBody": "캄캄한 세상 한가운데 주님의 영광이 비칩니다. 오늘 그 빛을 따라 일어나 걸어볼까요?",
+    "eveningTitle": "하루를 마치기 전 · 이사야 60:1",
+    "eveningBody": "지친 하루 끝, 여전히 우리를 비추시는 주님의 영원한 빛 아래 잠시 쉬어가세요."
+  },
+  "story": {
+    "narrative": "오랜 포로 생활과 버림받음 속에서 지쳐 있던 이스라엘 백성에게 하나님이 놀라운 약속을 들려주십니다. 온 땅을 짙은 어둠이 덮고 있지만, 오직 하나님의 백성 위에는 여호와의 영광이 아침 해처럼 떠오를 것이라 말씀하십니다. 그 빛을 보고 멀리 흩어졌던 자녀들이 돌아오고, 열방과 왕들까지 주님께로 나아오게 됩니다. 더 이상 해나 달이 필요 없을 만큼 하나님 친히 우리의 영원한 빛이 되어 주시겠다는 따뜻한 회복의 이야기입니다.",
+    "takeaway": "내 힘으로 빛을 내지 않아도, 주님이 나의 영원한 빛이 되어 주십니다.",
+    "prayer": "주님, 어둡고 막막한 현실 앞에서도 주님의 영광이 내 위에 임함을 믿습니다. 스스로 빛을 내려고 애쓰던 마음을 내려놓고, 주님의 빛을 받아 살아가게 하소서. 예수님의 이름으로 기도합니다. 아멘!"
+  },
+  "openingPrayer": "어둠 속에서도 소망의 빛을 비추시는 하나님, 오늘 말씀을 통해 우리를 향한 주님의 회복과 사랑을 깊이 발견하게 하소서. 예수님의 이름으로 기도합니다. 아멘!",
+  "icebreaker": "살면서 가장 캄캄하고 막막했던 순간에, 작은 희망이나 도움을 만났던 기억이 있다면 나누어 보세요.",
+  "context": {
+    "redemptiveStage": "심판과 회복의 예언",
+    "genreTip": "어둠과 빛의 강렬한 대조, 그리고 회복의 그림 언어에 주목하며 읽어보세요.",
+    "author": "선지자 이사야가 포로기 이후 회복될 시온을 바라보며 선포한 예언",
+    "summary": "이사야 59장에서 죄로 인해 빛이 없고 캄캄함 속에 있던 백성에게, 60장은 여호와의 영광이 임하여 회복될 미래를 선포합니다. 버림받았던 시온이 열방의 중심이 되는 장엄한 약속입니다.",
+    "glossary": [
+      {
+        "term": "열방",
+        "meaning": "이스라엘을 제외한 세상의 모든 민족과 나라들을 가리키는 말입니다."
+      },
+      {
+        "term": "시온",
+        "meaning": "예루살렘 성전이 있는 언덕으로, 하나님이 거하시는 백성 공동체를 뜻합니다."
+      },
+      {
+        "term": "유향",
+        "meaning": "하나님께 제사를 드릴 때 태우던 귀하고 향기로운 수지입니다."
+      }
+    ]
+  },
+  "verses": [
+    {
+      "num": 1,
+      "text": "일어나라 빛을 발하라 이는 네 빛이 이르렀고 여호와의 영광이 네 위에 임하였음이니라",
+      "en": "Arise, shine, for your light has come, and the glory of the LORD rises upon you.",
+      "fbv": "Stand up and shine, for your light has come; the glory of the Lord has risen on you."
+    },
+    {
+      "num": 2,
+      "text": "보라 어두움이 땅을 덮을 것이며 캄캄함이 만민을 가리우려니와 오직 여호와께서 네 위에 임하실 것이며 그 영광이 네 위에 나타나리니",
+      "en": "For behold, darkness covers the earth, and thick darkness is over the peoples; but the LORD will rise upon you, and His glory will appear over you.",
+      "fbv": "Even though darkness covers the earth, and deep darkness covers the people, the Lord has risen to shine on you, and his glory appears over you."
+    },
+    {
+      "num": 3,
+      "text": "열방은 네 빛으로, 열왕은 비취는 네 광명으로 나아오리라",
+      "en": "Nations will come to your light, and kings to the brightness of your dawn.",
+      "fbv": "Nations will come to your light, and kings will come to the brightness of your shining dawn."
+    },
+    {
+      "num": 4,
+      "text": "네 눈을 들어 사면을 보라 무리가 다 모여 네게로 오느니라 네 아들들은 원방에서 오겠고 네 딸들은 안기워 올것이라",
+      "en": "Lift up your eyes and look around: They all gather and come to you; your sons will come from afar, and your daughters will be carried on the arm.",
+      "fbv": "Look all around you, and see everyone gathering and coming to you—your sons returning from far away, your young daughters being carried on the hip."
+    },
+    {
+      "num": 5,
+      "text": "그 때에 네가 보고 희색을 발하며 네 마음이 놀라고 또 화창하리니 이는 바다의 풍부가 네게로 돌아오며 열방의 재물이 네게로 옴이라",
+      "en": "Then you will look and be radiant, and your heart will tremble and swell with joy, because the riches of the sea will be brought to you, and the wealth of the nations will come to you.",
+      "fbv": "Then you will see and shine brilliantly, your heart will beat wildly for joy, for the riches that cross the sea, the wealth of the nations, will be brought to you."
+    },
+    {
+      "num": 6,
+      "text": "허다한 약대, 미디안과 에바의 젊은 약대가 네 가운데 편만할 것이며 스바의 사람들은 다 금과 유향을 가지고 와서 여호와의 찬송을 전파할 것이며",
+      "en": "Caravans of camels will cover your land, young camels of Midian and Ephah, and all from Sheba will come, bearing gold and frankincense and proclaiming the praises of the LORD.",
+      "fbv": "Long caravans of camels will cover the land, young camels of Midian and Ephah. All the people of Sheba will come to you carrying gold and frankincense, shouting praises to the Lord."
+    },
+    {
+      "num": 7,
+      "text": "게달의 양 무리는 다 네게로 모여지고 느바욧의 수양은 네게 공급되고 내 단에 올라 기꺼이 받음이 되리니 내가 내 영광의 집을 영화롭게 하리라",
+      "en": "All the flocks of Kedar will be gathered to you; the rams of Nebaioth will serve you and go up on My altar with acceptance; I will adorn My glorious house.",
+      "fbv": "All the flocks of Kedar will be brought to you, the rams of Nebaioth will be placed at your disposal. I will accept them as they are sacrificed on my altar, and I will glorify the Temple where I'm honored."
+    },
+    {
+      "num": 8,
+      "text": "저 구름 같이, 비둘기가 그 보금자리로 날아 오는 것 같이 날아 오는 자들이 누구뇨",
+      "en": "Who are these who fly like clouds, like doves to their shelters?",
+      "fbv": "What are these flying like a cloud, flying like pigeons returning to their roost?"
+    },
+    {
+      "num": 9,
+      "text": "곧 섬들이 나를 앙망하고 다시스의 배들이 먼저 이르되 원방에서 네 자손과 그 은금을 아울러 싣고 와서 네 하나님 여호와의 이름에 드리려 하며 이스라엘의 거룩한 자에게 드리려 하는 자들이라 이는 내가 너를 영화롭게 하였음이니라",
+      "en": "Surely the islands will wait for Me, with the ships of Tarshish in the lead, to bring your children from afar, with their silver and gold, to the honor of the LORD your God, the Holy One of Israel, for He has glorified you.",
+      "fbv": "These are ships led by those of Tarshish, coming from the islands that trust in me, bringing your children home from far away, and carrying with them silver and gold. They come to honor the Lord your God, the Holy One of Israel, for he has made you glorious."
+    },
+    {
+      "num": 10,
+      "text": "내가 노하여 너를 쳤으나 이제는 나의 은혜로 너를 긍휼히 여겼은즉 이방인들이 네 성벽을 쌓을 것이요 그 왕들이 너를 봉사할 것이며",
+      "en": "Foreigners will rebuild your walls, and their kings will serve you. Although I struck you in anger, yet in favor I will show you mercy.",
+      "fbv": "Foreigners will rebuild your walls, and their kings will work for you. Even though I did hit you when I was angry with you, now I will be kind and merciful to you."
+    },
+    {
+      "num": 11,
+      "text": "네 성문이 항상 열려 주야로 닫히지 아니하리니 이는 사람들이 네게로 열방의 재물을 가져오며 그 왕들을 포로로 이끌어 옴이라",
+      "en": "Your gates will always stand open; they will never be shut, day or night, so that the wealth of the nations may be brought into you, with their kings being led in procession.",
+      "fbv": "Your gates will always be kept open. They won't ever be shut, day or night, so the wealth of the nations can be brought to you, with their kings being led along in a procession."
+    },
+    {
+      "num": 12,
+      "text": "너를 섬기지 아니하는 백성과 나라는 파멸하리니 그 백성들은 반드시 진멸되리라",
+      "en": "For the nation or kingdom that will not serve you will perish; it will be utterly destroyed.",
+      "fbv": "Any nation or kingdom that does not serve you will be completely destroyed."
+    },
+    {
+      "num": 13,
+      "text": "레바논의 영광 곧 잣나무와 소나무와 황양목이 함께 네게 이르러 내 거룩한 곳을 아름답게 할 것이며 내가 나의 발 둘 곳을 영화롭게 할것이라",
+      "en": "The glory of Lebanon will come to you—its cypress, elm, and boxwood together—to adorn the place of My sanctuary, and I will glorify the place of My feet.",
+      "fbv": "The glory of Lebanon will come to you: cedars, acacias, and myrtle trees, to make my Temple beautiful and to honor the place I choose to live."
+    },
+    {
+      "num": 14,
+      "text": "너를 괴롭게 하던 자의 자손이 몸을 굽혀 네게 나아오며 너를 멸시하던 모든 자가 네 발 아래 엎드리어 너를 일컬어 여호와의 성읍이라, 이스라엘의 거룩한 자의 시온이라 하리라",
+      "en": "The sons of your oppressors will come and bow down to you; all who reviled you will fall facedown at your feet and call you the City of the LORD, Zion of the Holy One of Israel.",
+      "fbv": "The children of those who persecuted you will come and bow before you; everyone who looked down on you will bow down at your feet and will call you the City of the Lord, Zion of the Holy One of Israel."
+    },
+    {
+      "num": 15,
+      "text": "전에는 네가 버림을 입으며 미움을 당하였으므로 네게로 지나는 자가 없었으나 이제는 내가 너로 영영한 아름다움과 대대의 기쁨이 되게 하리니",
+      "en": "Whereas you have been forsaken and despised, with no one passing through, I will make you an everlasting pride, a joy from age to age.",
+      "fbv": "Once you were abandoned and despised, somewhere people didn't go, but now I will make you a place to be proud of forever, a joy to every generation."
+    },
+    {
+      "num": 16,
+      "text": "네가 열방의 젖을 빨며 열왕의 유방을 빨고 나 여호와는 네 구원자, 네 구속자, 야곱의 전능자인줄 알리라",
+      "en": "You will drink the milk of nations and nurse at the breasts of royalty; you will know that I, the LORD, am your Savior and your Redeemer, the Mighty One of Jacob.",
+      "fbv": "Nations will provide you with what you need, kings will take care of you as if you were their own children. You will know that I, the Lord, am your Savior and Redeemer, the Mighty One of Jacob."
+    },
+    {
+      "num": 17,
+      "text": "내가 금을 가져 놋을 대신하며 은을 가져 철을 대신하며 놋으로 나무를 대신하며 철로 돌을 대신하며 화평을 세워 관원을 삼으며 의를 세워 감독을 삼으리니",
+      "en": "Instead of bronze I will bring you gold; I will bring silver in place of iron, bronze instead of wood, and iron instead of stones. I will appoint peace as your governor and righteousness as your ruler.",
+      "fbv": "I will bring you gold instead of bronze, silver instead of iron, bronze instead of wood, and iron instead of stone. I will appoint Peace as your watchman, and Goodness as your leader."
+    },
+    {
+      "num": 18,
+      "text": "다시는 강포한 일이 네 땅에 들리지 않을 것이요 황폐와 파멸이 네 경내에 다시 없을 것이며 네가 네 성벽을 구원이라, 네 성문을 찬송이라 칭할 것이라",
+      "en": "No longer will violence be heard in your land, nor ruin or destruction within your borders. But you will name your walls Salvation and your gates Praise.",
+      "fbv": "There won't be any more violence in your land, no more devastation and destruction within your borders. You will call your walls Salvation, and your gates Praise."
+    },
+    {
+      "num": 19,
+      "text": "다시는 낮에 해가 네 빛이 되지 아니하며 달도 네게 빛을 비취지 않을 것이요 오직 여호와가 네게 영영한 빛이 되며 네 하나님이 네 영광이 되리니",
+      "en": "No longer will the sun be your light by day, nor the brightness of the moon shine on your night; for the LORD will be your everlasting light, and your God will be your splendor.",
+      "fbv": "You won't need the light of the sun during the day, or the light of the moon at night, for the Lord your God will be your everlasting light, and your God will be your glory."
+    },
+    {
+      "num": 20,
+      "text": "다시는 네 해가 지지 아니하며 네 달이 물러가지 아니할 것은 여호와가 네 영영한 빛이 되고 네 슬픔의 날이 마칠 것임이니라",
+      "en": "Your sun will no longer set, and your moon will not wane; for the LORD will be your everlasting light, and the days of your sorrow will cease.",
+      "fbv": "Your sun will never set, and your moon will never wane, for the Lord will be your everlasting light, and your time of mourning will end."
+    },
+    {
+      "num": 21,
+      "text": "네 백성이 다 의롭게 되어 영영히 땅을 차지하리니 그들은 나의 심은 가지요 나의 손으로 만든 것으로서 나의 영광을 나타낼 것인즉",
+      "en": "Then all your people will be righteous; they will possess the land forever; they are the branch of My planting, the work of My hands, so that I may be glorified.",
+      "fbv": "All your people will be good, and they will own the land forever. They are the shoot I have planted with my hands, and they will reveal my glory."
+    },
+    {
+      "num": 22,
+      "text": "그 작은 자가 천을 이루겠고 그 약한 자가 강국을 이룰 것이라 때가 되면 나 여호와가 속히 이루리라",
+      "en": "The least of you will become a thousand, and the smallest a mighty nation. I am the LORD; in its time I will accomplish it quickly.",
+      "fbv": "The smallest of your families will increase to a thousand, and the most insignificant will become a great nation. I am the Lord; at the right time I will do this quickly."
+    }
+  ],
+  "questionSets": {
+    "easy": [
+      {
+        "id": "easy-1",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "1–2절에서 온 땅을 어두움과 캄캄함이 덮고 있을 때, '네 위'에 임하고 나타나는 것은 무엇인가요?",
+        "verseHint": "1–2절",
+        "leaderNudge": "어두움이 덮은 세상과 대조되는 '네 위'에 임하는 두 가지 표현을 찾아보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "여호와의 영광과 네 빛이 임합니다. 온 땅이 캄캄할 때에도 오직 여호와께서 자기 백성 위에 임하시고 그 영광이 나타나십니다.",
+          "gospel": "우리의 빛은 스스로 만들어내는 것이 아니라, 어둠 속에 먼저 찾아오시는 하나님께로부터 옵니다."
+        }
+      },
+      {
+        "id": "easy-2",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "3–5절을 보면, 비추는 광명을 보고 누가 나아오며 어떤 일들이 일어나나요?",
+        "verseHint": "3–5절",
+        "leaderNudge": "빛을 보고 모여드는 대상들과, 그들을 맞이하는 '너'의 마음 변화를 살펴보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "열방과 열왕이 빛으로 나아오고, 멀리 있던 아들들과 딸들이 돌아옵니다. 이를 보고 기뻐하며 마음이 놀라고 화창해집니다.",
+          "gospel": "주님의 빛이 임할 때 흩어졌던 관계가 회복되고, 슬픔이 기쁨으로 변하는 역사가 일어납니다."
+        }
+      },
+      {
+        "id": "easy-3",
+        "type": "interpretation",
+        "badge": "해석 · 본문의 의미",
+        "prompt": "19–20절에서 하나님은 낮의 해와 밤의 달 대신 무엇이 되어 주겠다고 약속하시나요?",
+        "verseHint": "19–20절",
+        "leaderNudge": "해와 달이 더 이상 필요 없는 이유를 '여호와가 네게 ~이 되며'라는 구절에서 찾아보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "여호와 하나님 친히 영원한 빛과 영광이 되어 주시겠다고 약속하십니다. 그래서 다시는 해가 지지 않고 슬픔의 날이 마칩니다.",
+          "gospel": "세상의 빛은 시간이 지나면 지지만, 하나님이 친히 주시는 빛은 결코 꺼지지 않는 영원한 소망입니다."
+        }
+      },
+      {
+        "id": "easy-4",
+        "type": "christ",
+        "badge": "그리스도의 발견",
+        "crossRef": "요한복음 8:12",
+        "prompt": "연결 말씀(요한복음 8:12)에서 예수님은 자신을 누구라고 소개하시며, 우리에게 어떤 약속을 주시나요?",
+        "verseHint": "요한복음 8:12",
+        "leaderNudge": "이사야 60장의 '영영한 빛' 약속이 예수님 안에서 어떻게 우리에게 가까이 다가오는지 연결해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "예수님은 자신을 '세상의 빛'이라 부르시며, 나를 따르는 자는 어둠에 다니지 않고 생명의 빛을 얻으리라 약속하십니다.",
+          "gospel": "이사야가 예언한 그 영원한 빛이 바로 예수 그리스도이십니다. 오늘 예수님을 따를 때 우리는 어둠에서 벗어나 생명의 빛을 누립니다.",
+          "keyword": "세상의 빛(헬라어: 토 포스 투 코스무) — 죄와 죽음의 어둠을 깨뜨리고 생명을 주시는 유일한 구원자 예수님을 가리킵니다."
+        },
+        "crossRefEn": "John 8:12",
+        "crossRefText": "예수께서 또 일러 가라사대 나는 세상의 빛이니 나를 따르는 자는 어두움에 다니지 아니하고 생명의 빛을 얻으리라",
+        "crossRefTextEn": "Once again, Jesus spoke to the people and said, “I am the light of the world. Whoever follows Me will never walk in the darkness, but will have the light of life.”",
+        "crossRefTextFbv": "Jesus spoke again to the people, telling them, “I am the light of the world. If you follow me you won't walk in darkness for you will have the life-giving light.”"
+      }
+    ],
+    "medium": [
+      {
+        "id": "fact-1",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "10절과 15절에서 하나님은 백성의 과거와 현재의 모습을 어떻게 대조하여 말씀하시나요?",
+        "verseHint": "10절, 15절",
+        "leaderNudge": "'전에는 ~하였으나 이제는 ~'라는 시간의 변화와 하나님의 태도 변화를 비교해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "전에는 노하여 치시고 버림과 미움을 당해 지나는 자가 없었으나, 이제는 은혜로 긍휼히 여기시고 영원한 아름다움과 대대의 기쁨이 되게 하십니다.",
+          "gospel": "하나님의 징계는 끝이 아니라, 은혜와 긍휼로 회복시키시려는 사랑의 과정입니다."
+        }
+      },
+      {
+        "id": "fact-2",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "17–18절에서 하나님이 가져오시는 변화(재료, 관원, 성벽과 성문 이름)는 무엇인가요?",
+        "verseHint": "17–18절",
+        "leaderNudge": "놋·철·나무·돌이 무엇으로 바뀌는지, 그리고 성벽과 성문의 새 이름이 무엇인지 짚어보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "놋 대신 금을, 철 대신 은을 주시며 화평을 관원으로, 의를 감독으로 세우십니다. 강포와 황폐가 사라지고 성벽은 '구원', 성문은 '찬송'이라 불립니다.",
+          "gospel": "하나님의 회복은 단순한 복구가 아니라, 구원과 찬송이 넘치는 완전히 새로운 질서의 창조입니다."
+        }
+      },
+      {
+        "id": "interpret-1",
+        "type": "interpretation",
+        "badge": "해석 · 당시 맥락의 의미",
+        "prompt": "포로 생활과 폐허 속에서 위축되어 있던 이스라엘 백성에게 '네 성문이 항상 열려 주야로 닫히지 아니하리라'(11절)는 말씀은 어떤 의미였을까요?",
+        "verseHint": "11절",
+        "leaderNudge": "고대 도시에서 밤에 성문을 닫는 이유와, 반대로 밤낮으로 열어두어도 안전한 상태를 생각해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "적의 침입을 두려워해 문을 걸어 잠그던 불안에서 완전히 해방됨을 뜻합니다. 하나님이 친히 지키시기에 두려움 없이 열방의 복을 받아들이는 안전과 번영의 약속입니다.",
+          "gospel": "우리의 진정한 안전은 스스로 쌓은 담장이 아니라, 하나님이 성벽이 되어 주시는 구원에 있습니다."
+        }
+      },
+      {
+        "id": "interpret-2",
+        "type": "reflection",
+        "badge": "성찰 · 말씀 앞의 내 모습",
+        "prompt": "하나님이 친히 영광과 빛을 비추시겠다고 약속하심에도, 내가 여전히 스스로 빛을 내려고 애쓰거나 두려움에 성문을 닫아걸고 있는 영역은 무엇인가요?",
+        "verseHint": "1–2절, 11절",
+        "leaderNudge": "내 힘으로 인정받으려 하거나, 상처받을까 봐 마음을 닫아둔 현실을 정직하게 돌아보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "사람들의 인정을 얻기 위해 무리하게 애쓰거나, 실패와 거절이 두려워 마음을 닫고 스스로를 방어하며 지칠 때가 많습니다.",
+          "gospel": "우리가 스스로 빛을 만들어내려 할수록 마음은 더 어두워지고 지칠 뿐입니다."
+        }
+      },
+      {
+        "id": "christ-1",
+        "type": "christ",
+        "badge": "그리스도의 발견",
+        "crossRef": "고린도후서 4:6",
+        "prompt": "연결 말씀(고린도후서 4:6)은 어두운 우리 마음속에 하나님의 영광의 빛이 누구의 얼굴을 통해 비쳤다고 말씀하나요?",
+        "verseHint": "고린도후서 4:6",
+        "leaderNudge": "스스로 빛을 낼 수 없는 연약한 우리에게 하나님이 예수 그리스도를 통해 무엇을 비추셨는지 살펴보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "어두운 데에 빛이 비치라 말씀하신 하나님께서, 예수 그리스도의 얼굴에 있는 하나님의 영광을 아는 빛을 우리 마음에 비추셨습니다.",
+          "gospel": "십자가와 부활로 우리를 대신해 어둠을 이기신 예수님을 바라볼 때, 우리의 연약함은 주님의 영광을 담는 통로가 됩니다.",
+          "keyword": "예수 그리스도의 얼굴에 있는 영광 — 십자가에서 완성하신 구원의 은혜가 곧 우리를 비추는 하나님의 영광입니다."
+        },
+        "crossRefEn": "2 Corinthians 4:6",
+        "crossRefText": "어두운데서 빛이 비취리라 하시던 그 하나님께서 예수 그리스도의 얼굴에 있는 하나님의 영광을 아는 빛을 우리 마음에 비취셨느니라",
+        "crossRefTextEn": "For God, who said, “Let light shine out of darkness,” made His light shine in our hearts to give us the light of the knowledge of the glory of God in the face of Jesus Christ.",
+        "crossRefTextFbv": "For God who said, “Let light shine out of the darkness,” shone in our minds to illuminate the knowledge of God's glory in the face of Jesus Christ."
+      }
+    ],
+    "advanced": [
+      {
+        "id": "adv-0",
+        "type": "outline",
+        "badge": "구조 · 문단 나누기",
+        "prompt": "이사야 60장 전체를 3개의 문단으로 나누어 보고, 각 문단에 나만의 소제목을 붙여보세요.",
+        "verseHint": "1–22절",
+        "leaderNudge": "빛의 선포(1–9절), 성읍의 회복(10–18절), 영원한 빛과 완성(19–22절)의 흐름을 따라 제목을 지어보세요.",
+        "placeholder": "",
+        "sections": [
+          {
+            "range": "1–9절",
+            "guide": "빛으로 모이는 열방"
+          },
+          {
+            "range": "10–18절",
+            "guide": "은혜로 회복되는 성읍"
+          },
+          {
+            "range": "19–22절",
+            "guide": "영원한 빛과 의로운 백성"
+          }
+        ],
+        "sampleAnswer": {
+          "summary": "1–9절: 어둠 속에 임한 빛과 모여드는 열방 / 10–18절: 버림받음에서 구원과 찬송의 성읍으로의 회복 / 19–22절: 영원한 빛 되신 하나님과 의로운 백성의 완성.",
+          "gospel": "심판과 어둠으로 끝날 것 같던 역사가 하나님의 주도적인 은혜로 영원한 영광의 나라로 완성됩니다."
+        }
+      },
+      {
+        "id": "adv-1",
+        "type": "structure",
+        "badge": "관찰 · 흐름과 구조",
+        "prompt": "1절의 명령('일어나라 빛을 발하라')과 22절의 결론('나 여호와가 속히 이루리라') 사이에서, 이 모든 회복을 실제로 이루시는 주체는 누구인가요?",
+        "verseHint": "1절, 21–22절",
+        "leaderNudge": "본문 전체에 반복되는 '내가 ~하리라'는 하나님의 선언에 주목해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "백성에게 일어나 빛을 발하라 명하시지만, 그 빛이 임하게 하시고 백성을 심은 가지로 만드시며 때가 되면 속히 이루시는 주체는 오직 여호와 하나님이십니다.",
+          "gospel": "우리의 순종조차 하나님이 먼저 베푸신 은혜와 능력에 대한 응답입니다."
+        }
+      },
+      {
+        "id": "adv-2",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "6–9절과 13절에서 열방이 가져오는 예물들(금, 유향, 양 무리, 레바논의 나무 등)은 모두 어디를 영화롭게 하는 데 쓰이나요?",
+        "verseHint": "6–9절, 13절",
+        "leaderNudge": "7절, 9절, 13절 끝부분에서 하나님이 아름답게 하시려는 장소가 어디인지 찾아보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "여호와의 찬송을 전파하고, 하나님의 제단과 영광의 집(거룩한 곳, 발 둘 곳)을 아름답고 영화롭게 하는 데 쓰입니다.",
+          "gospel": "모든 부와 영광의 최종 목적지는 인간이 아니라 하나님을 예배하는 성전입니다."
+        }
+      },
+      {
+        "id": "adv-3",
+        "type": "interpretation",
+        "badge": "해석 · 당시 맥락의 의미",
+        "prompt": "21절에서 하나님이 백성을 '나의 심은 가지요 나의 손으로 만든 것'이라 부르시는 이유는 무엇인가요?",
+        "verseHint": "21절",
+        "leaderNudge": "백성이 '다 의롭게 되어 영영히 땅을 차지'하는 근거가 그들의 공로인지, 하나님의 손길인지 살펴보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "백성이 의롭게 되는 것은 그들 스스로의 의로움이 아니라, 하나님이 친히 심으시고 빚으신 새 창조의 결과임을 보여줍니다. 이를 통해 오직 하나님만 영광을 받으십니다.",
+          "gospel": "우리는 스스로를 구원할 수 없으며, 오직 하나님의 은혜로 빚어진 새로운 피조물입니다."
+        }
+      },
+      {
+        "id": "adv-4",
+        "type": "interpretation",
+        "badge": "심화 해석 · 본문의 핵심",
+        "prompt": "22절의 '그 작은 자가 천을 이루겠고 그 약한 자가 강국을 이룰 것이라'는 약속은 세상의 성공 방식과 어떻게 다른가요?",
+        "verseHint": "22절",
+        "leaderNudge": "인간의 크기와 힘을 의지하는 세상과, '작고 약한 자'를 통해 일하시는 하나님의 방식을 비교해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "세상은 크고 강한 자를 통해 역사를 이루려 하지만, 하나님은 작고 약한 자를 통해 하나님의 때에 하나님의 능력으로 나라를 이루십니다.",
+          "gospel": "우리의 약함은 하나님의 능력이 머무는 자리가 됩니다."
+        }
+      },
+      {
+        "id": "adv-5",
+        "type": "reflection",
+        "badge": "성찰 · 우리의 한계와 우상",
+        "prompt": "하나님이 주시는 영원한 빛과 화평보다, 내가 여전히 붙들고 의지하려는 세상의 '작은 빛'(재물, 성취, 사람의 인정 등)은 무엇인가요?",
+        "verseHint": "5절, 17–19절",
+        "leaderNudge": "해와 달처럼 언젠가 지고 말 세상의 것들을 하나님보다 더 의지하고 있지는 않은지 돌아보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "경제적 안정이나 직장에서의 성과, 타인의 칭찬이 나의 가치를 증명해 줄 것이라 믿으며 그것에 일희일비할 때가 많습니다.",
+          "gospel": "피조물을 빛으로 삼을 때 우리는 늘 불안하지만, 창조주를 빛으로 삼을 때 참된 안식을 얻습니다."
+        }
+      },
+      {
+        "id": "adv-6",
+        "type": "christ",
+        "badge": "그리스도의 발견",
+        "crossRef": "요한계시록 21:23–24",
+        "prompt": "연결 말씀(요한계시록 21:23-24)에서 이사야 60장의 '영원한 빛과 열방의 나아옴'은 새 예루살렘에서 어떻게 최종 완성되나요?",
+        "verseHint": "요한계시록 21:23-24",
+        "leaderNudge": "성 안에 해와 달의 비침이 쓸데없는 이유와, 어린 양 예수님이 어떤 역할을 하시는지 확인해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "하나님의 영광이 비치고 어린 양 예수님이 그 성의 등불이 되시므로 해와 달이 필요 없으며, 만국이 그 빛 가운데로 다니며 영광을 돌립니다.",
+          "gospel": "이사야가 바라본 회복의 절정은 어린 양 예수 그리스도와 함께 거하는 새 하늘과 새 땅에서 영원히 완성됩니다.",
+          "keyword": "어린 양이 그 등불(헬라어: 호 뤼크노스) — 구속사를 완성하신 예수 그리스도께서 새 창조의 영원한 빛의 근원이 되십니다."
+        },
+        "crossRefEn": "Revelation 21:23-24",
+        "crossRefText": "그 성은 해나 달의 비췸이 쓸데 없으니 이는 하나님의 영광이 비취고 어린 양이 그 등이 되심이라 만국이 그 빛 가운데로 다니고 땅의 왕들이 자기 영광을 가지고 그리로 들어오리라",
+        "crossRefTextEn": "And the city has no need of sun or moon to shine on it, because the glory of God illuminates the city, and the Lamb is its lamp. By its light the nations will walk, and into it the kings of the earth will bring their glory.",
+        "crossRefTextFbv": "The city does not need the sun or the moon to shine on it because the glory of God provides its light—the Lamb is its lamp. The nations will walk by its light, and the kings of the earth bring their glory into the city."
+      }
+    ]
+  },
+  "application": {
+    "heartQuestion": "오늘 어둠 속에서 스스로 빛을 내려고 지쳐 있는 내 마음의 모습은 어떠한가요?",
+    "yieldPrompt": "내 힘으로 통제하고 증명하려던 불안을 내려놓고, 영원한 빛 되신 주님께 맡겨 드릴 한 가지는 무엇인가요?",
+    "actionPrompt": "오늘 주님의 빛을 받아 세상으로 나아가며 옮길 아주 구체적인 사랑의 한 걸음은 무엇인가요?",
+    "gracePrompt": "오늘 말씀을 통해 만난 하나님과 예수님은 나에게 어떤 분으로 다가오시나요?",
+    "defaultVerseRef": "이사야 60:1",
+    "defaultVerseText": "일어나라 빛을 발하라 이는 네 빛이 이르렀고 여호와의 영광이 네 위에 임하였음이니라",
+    "defaultVerseTextEn": "Arise, shine, for your light has come, and the glory of the LORD rises upon you.",
+    "defaultVerseTextFbv": "Stand up and shine, for your light has come; the glory of the Lord has risen on you.",
+    "areas": [
+      "내 마음",
+      "가정",
+      "직장·일터",
+      "교회·이웃"
+    ],
+    "suggestions": [
+      {
+        "area": "내 마음",
+        "when": "불안하고 막막한 생각이 들 때",
+        "action": "스스로 해결하려 애쓰기 전, '여호와가 나의 영원한 빛'임을 1분간 고백하며 기도하기"
+      },
+      {
+        "area": "가정",
+        "when": "저녁 식사 후 가족과 대화할 때",
+        "action": "오늘 하루 지친 가족에게 다가가 따뜻한 위로의 말과 축복 한 마디 건네기"
+      },
+      {
+        "area": "직장·일터",
+        "when": "업무나 인간관계로 예민해질 때",
+        "action": "날카로운 반응 대신 화평을 세우는 온유한 태도로 먼저 인사하고 배려하기"
+      },
+      {
+        "area": "교회·이웃",
+        "when": "주변에 외롭거나 소외된 지체가 떠오를 때",
+        "action": "짧은 안부 문자나 작은 선물로 주님의 따뜻한 빛을 전하기"
+      }
+    ],
+    "obstaclePrompt": "오늘 이 순종을 방해하는 내 안의 조급함이나 자기 연민은 무엇이며, 어떻게 주님께 맡길까요?",
+    "prayBackTemplate": "주님, \"{verse}\" 말씀처럼 어둠 속에서도 영원한 빛으로 임하시는 주님을 바라봅니다. 오늘 주신 다짐({action}) 따라 빛의 자녀로 걸어가게 하소서. 예수님의 이름으로 기도합니다. 아멘!"
+  }
+}
