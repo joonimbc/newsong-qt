@@ -1,132 +1,174 @@
 {
-  "date": "2026-12-22",
-  "dayLabel": "2026년 12월 22일 화요일",
-  "shortLabel": "12/22 (화)",
-  "reference": "이사야 58:1–14",
-  "englishReference": "Isaiah 58:1-14",
-  "title": "주님이 기뻐하시는 참된 금식과 안식",
-  "englishTitle": "The Fast and Sabbath the Lord Chooses",
+  "date": "2026-12-23",
+  "dayLabel": "2026년 12월 23일 수요일",
+  "shortLabel": "12/23 (수)",
+  "reference": "이사야 59:1–21",
+  "englishReference": "Isaiah 59:1-21",
+  "title": "막힌 담을 허무시고 친히 오신 구속자",
+  "englishTitle": "The Redeemer Who Breaks Down the Barrier",
   "translation": "개역한글판 (저작권 만료 공개본)",
   "englishTranslation": "BSB (Berean Standard Bible, Public Domain)",
   "easyEnglishTranslation": "FBV (Free Bible Version, CC BY-SA 4.0)",
   "officialDailyBibleUrl": "https://sum.su.or.kr:8888/bible/today",
   "reminders": {
-    "morningTitle": "이사야 58:1–14 · 참된 금식",
-    "morningBody": "겉모습보다 마음의 긍휼과 주님 안의 기쁨을 원하시는 하나님을 만나보세요.",
-    "eveningTitle": "하루를 마치기 전 · 이사야 58:11",
-    "eveningBody": "메마른 하루를 보내셨나요? 물 댄 동산처럼 채우시는 주님의 음성을 들어보세요."
+    "morningTitle": "이사야 59:1–21 · 친히 오신 구원자",
+    "morningBody": "하나님의 손이 짧아서가 아닙니다. 오늘 막힌 담을 허무시는 주님의 은혜를 만나보세요.",
+    "eveningTitle": "하루를 마치기 전 · 이사야 59:1–21",
+    "eveningBody": "오늘 하루 지친 마음을 주님께 내려놓고, 우리를 위해 친히 오신 구속자의 약속을 품어보세요."
   },
   "story": {
-    "narrative": "이스라엘 백성은 열심히 금식하고 기도했지만, 하나님이 응답하지 않으신다고 불평했습니다. 그러자 하나님은 그들의 금식이 겉모습뿐이고, 정작 이웃과 일꾼들을 억압하며 다투고 있음을 지적하셨습니다. 하나님이 진짜 기뻐하시는 금식은 굶주린 자에게 음식을 나누고 억눌린 자를 자유롭게 하는 사랑의 실천입니다. 또한 주일을 내 욕심대로 보내지 않고 주님 안에서 즐거워할 때, 하나님은 우리를 물 댄 동산처럼 풍성하게 인도하시겠다고 약속하십니다.",
-    "takeaway": "주님은 겉으로 꾸민 종교적 열심보다, 은혜로 빚어진 긍휼과 주님 안의 기쁨을 원하십니다.",
-    "prayer": "주님, 겉모습만 그럴듯한 신앙이 아니라 주님의 마음을 닮은 참된 예배자가 되게 하소서. 오늘 만나는 이웃에게 작은 사랑을 나누며 주님 안에서 참된 기쁨을 누리게 하소서. 예수님의 이름으로 기도합니다. 아멘!"
+    "narrative": "백성들은 하나님이 자신들의 기도를 듣지 않으신다고 생각했습니다. 하지만 하나님은 내 손이 짧거나 귀가 어두운 것이 아니라, 너희의 죄악이 하나님과 너희 사이를 가로막았다고 말씀하십니다. 사람들은 어둠 속에서 앞을 못 보는 사람처럼 헤매며 스스로를 구할 힘이 없었습니다. 그때 하나님은 중재자가 없음을 보시고 친히 구원의 갑옷을 입으시며, 구속자로 오셔서 성령과 말씀을 영원히 주시겠다고 약속하십니다.",
+    "takeaway": "스스로 구원할 수 없는 우리를 위해 하나님이 친히 구속자로 찾아오셨습니다.",
+    "prayer": "주님, 제 힘으로는 어둠에서 벗어날 수 없음을 고백합니다. 죄의 담을 허무시고 친히 찾아와 주신 예수님의 은혜를 의지하며 오늘을 살아가게 하소서. 예수님의 이름으로 기도합니다. 아멘!"
   },
-  "openingPrayer": "하나님 아버지, 오늘 말씀을 통해 우리의 겉모습이 아닌 중심을 보시는 주님의 마음을 깨닫게 하소서. 주님이 기뻐하시는 참된 예배와 사랑의 삶을 살아갈 지혜를 주옵소서.",
-  "icebreaker": "누군가에게 정성을 다해 선물을 준비했는데, 정작 상대방이 원하던 것과는 달라서 어색했던 경험이 있나요?",
+  "openingPrayer": "하나님 아버지, 우리의 연약함과 죄악을 정직하게 보게 하시고, 친히 구원의 팔을 펴신 주님의 은혜를 깊이 깨닫는 시간 되게 하소서. 예수님의 이름으로 기도합니다. 아멘.",
+  "icebreaker": "살면서 누군가와 오해가 생겨 대화가 꽉 막혔다가, 먼저 손 내밀어 준 사람 덕분에 풀렸던 경험이 있나요?",
   "context": {
     "redemptiveStage": "심판과 회복의 예언",
-    "genreTip": "선지자의 책망과 하나님의 따뜻한 약속이 대조되는 시적 예언문으로 읽어보세요.",
-    "author": "선지자 이사야 (포로기 이후 공동체를 향한 회복의 메시지)",
-    "summary": "하나님을 매일 찾는 듯 보이지만 실제로는 이웃을 억압하며 형식적인 금식만 하던 이스라엘 백성을 향해, 하나님이 원하시는 참된 경건과 안식일의 회복을 선포하는 말씀입니다.",
+    "genreTip": "선지자의 책망과 백성의 탄식, 하나님의 구원 약속이 이어지는 흐름을 따라가며 읽어보세요.",
+    "author": "선지자 이사야가 유다 백성의 죄악과 하나님의 구원 약속을 선포한 말씀",
+    "summary": "이사야 58장에서 참된 금식과 안식일을 말씀하신 하나님은, 59장에서 왜 구원이 더딘지 백성의 죄악을 구체적으로 지적하십니다. 이어 백성의 회개와 함께 친히 구속자로 오실 하나님의 언약을 선포하십니다.",
     "glossary": [
       {
-        "term": "굵은 베와 재",
-        "meaning": "고대 이스라엘에서 깊은 슬픔이나 회개를 겉으로 표현할 때 입던 거친 옷과 머리에 뿌리던 재를 말합니다."
+        "term": "호심경",
+        "meaning": "전쟁에서 가슴과 심장을 보호하기 위해 입는 갑옷"
       },
       {
-        "term": "멍에",
-        "meaning": "소나 짐승이 수레나 쟁기를 끌도록 목에 씌우는 나무 틀로, 여기서는 남을 억압하고 괴롭히는 무거운 짐을 뜻합니다."
+        "term": "중재자",
+        "meaning": "사이에서 화해를 이루거나 대신 나서서 돕는 사람"
       },
       {
-        "term": "물 댄 동산",
-        "meaning": "사막이나 메마른 땅에서도 물이 끊이지 않아 늘 푸르고 생명력이 넘치는 정원을 가리킵니다."
+        "term": "구속자",
+        "meaning": "값을 치르고 죄와 억압에서 건져 내어 자유하게 하시는 분"
       }
     ]
   },
   "verses": [
     {
       "num": 1,
-      "text": "크게 외치라 아끼지 말라 네 목소리를 나팔 같이 날려 내 백성에게 그 허물을, 야곱 집에 그 죄를 고하라",
-      "en": "“Cry aloud, do not hold back! Raise your voice like a ram’s horn. Declare to My people their transgression and to the house of Jacob their sins.",
-      "fbv": "Give a roar from the throat! Don't hold back! Shout out like a trumpet! Announce to my people how rebellious they are; denounce to the descendants of Jacob their sins."
+      "text": "여호와의 손이 짧아 구원치 못하심도 아니요 귀가 둔하여 듣지 못하심도 아니라",
+      "en": "Surely the arm of the LORD is not too short to save, nor His ear too dull to hear.",
+      "fbv": "Don't you see? The Lord's arm isn't too weak to save you, and his ear isn't too deaf to hear you!"
     },
     {
       "num": 2,
-      "text": "그들이 날마다 나를 찾아 나의 길 알기를 즐거워함이 마치 의를 행하여 그 하나님의 규례를 폐하지 아니하는 나라 같아서 의로운 판단을 내게 구하며 하나님과 가까이 하기를 즐겨하며",
-      "en": "For day after day they seek Me and delight to know My ways, like a nation that does what is right and does not forsake the justice of their God. They ask Me for righteous judgments; they delight in the nearness of God.”",
-      "fbv": "Every day they come to me, pleased to know my ways as if they were a nation that does what is right and follows the laws of their God! They ask me to treat them right; they like to be close to their God."
+      "text": "오직 너희 죄악이 너희와 너희 하나님 사이를 내었고 너희 죄가 그 얼굴을 가리워서 너희를 듣지 않으시게 함이니",
+      "en": "But your iniquities have built barriers between you and your God, and your sins have hidden His face from you, so that He does not hear.",
+      "fbv": "It's your guilt that has created a barrier between you and your God; your sins have hidden his face from you so he can't hear you."
     },
     {
       "num": 3,
-      "text": "이르기를 우리가 금식하되 주께서 보지 아니하심은 어찜이오며 우리가 마음을 괴롭게 하되 주께서 알아주지 아니하심은 어찜이니이까 하느니라 보라 너희가 금식하는 날에 오락을 찾아 얻으며 온갖 일을 시키는도다",
-      "en": "“Why have we fasted, and You have not seen? Why have we humbled ourselves, and You have not noticed?” “Behold, on the day of your fast, you do as you please, and you oppress all your workers.",
-      "fbv": "“Didn't you see that we fasted?” they ask. “Didn't you notice how we denied ourselves?” That's because whenever you fast you still do whatever you want, and you treat your workers badly."
+      "text": "이는 너희 손이 피에, 너희 손가락이 죄악에 더러웠으며 너희 입술은 거짓을 말하며 너희 혀는 악독을 발함이라",
+      "en": "For your hands are stained with blood, and your fingers with iniquity; your lips have spoken lies, and your tongue mutters injustice.",
+      "fbv": "Your hands are covered in blood and your fingers tainted with guilt, your lips speak lies and your mouth whispers evil things."
     },
     {
       "num": 4,
-      "text": "보라 너희가 금식하면서 다투며 싸우며 악한 주먹으로 치는도다 너희의 오늘 금식하는 것은 너희 목소리로 상달케 하려 하는 것이 아니라",
-      "en": "You fast with contention and strife to strike viciously with your fist. You cannot fast as you do today and have your voice be heard on high.",
-      "fbv": "Can't you see that when you're fasting you quarrel and argue, and end up having a vicious fistfight? When you fast like this you can't expect your prayers to be heard on high!"
+      "text": "공의대로 소송하는 자도 없고 진리대로 판결하는 자도 없으며 허망한 것을 의뢰하며 거짓을 말하며 잔해를 잉태하여 죄악을 생산하며",
+      "en": "No one calls for justice; no one pleads his case honestly. They rely on empty pleas; they tell lies; they conceive mischief and give birth to iniquity.",
+      "fbv": "Nobody wants justice, nobody pleads their case with honesty. They rely on false testimony, and tell lies. They conceive evil plans, and give birth to trouble."
     },
     {
       "num": 5,
-      "text": "이것이 어찌 나의 기뻐하는 금식이 되겠으며 이것이 어찌 사람이 그 마음을 괴롭게 하는 날이 되겠느냐 그 머리를 갈대 같이 숙이고 굵은 베와 재를 펴는 것을 어찌 금식이라 하겠으며 여호와께 열납될 날이라 하겠느냐",
-      "en": "Is this the fast I have chosen: a day for a man to deny himself, to bow his head like a reed, and to spread out sackcloth and ashes? Will you call this a fast and a day acceptable to the LORD?",
-      "fbv": "Is this the kind of fast I want when people act out their humility by bowing their heads down like a reed and by lying around in sackcloth and ashes? Is that what you call a fast, a day the Lord appreciates?"
+      "text": "독사의 알을 품으며 거미줄을 짜나니 그 알을 먹는 자는 죽을 것이요 그 알이 밟힌즉 터져서 독사가 나올 것이니라",
+      "en": "They hatch the eggs of vipers and weave a spider’s web. Whoever eats their eggs will die; crack one open, and a viper is hatched.",
+      "fbv": "They hatch viper's eggs, and weave a spider's web. If you eat their eggs you'll die; if you crush their eggs you'll only hatch snakes."
     },
     {
       "num": 6,
-      "text": "나의 기뻐하는 금식은 흉악의 결박을 풀어 주며 멍에의 줄을 끌러주며 압제 당하는 자를 자유케 하며 모든 멍에를 꺾는 것이 아니겠느냐",
-      "en": "Isn’t this the fast that I have chosen: to break the chains of wickedness, to untie the cords of the yoke, to set the oppressed free and tear off every yoke?",
-      "fbv": "No, this is the fast I want: set free those who have been unjustly imprisoned, untie the cords of the yoke used to burden people, set free those who are oppressed, and get rid of every form of abuse."
+      "text": "그 짠 것으로는 옷을 이룰 수 없을 것이요 그 행위로는 자기를 가리울 수 없을 것이며 그 행위는 죄악의 행위라 그 손에는 강포한 행습이 있으며",
+      "en": "Their cobwebs cannot be made into clothing, and they cannot cover themselves with their works. Their deeds are sinful deeds, and acts of violence are in their hands.",
+      "fbv": "Their webs can't be made into clothes; they can't cover themselves by what they produce. What they do is wicked; they use their hands to commit violence."
     },
     {
       "num": 7,
-      "text": "또 주린 자에게 네 식물을 나눠 주며 유리하는 빈민을 네 집에 들이며 벗은 자를 보면 입히며 또 네 골육을 피하여 스스로 숨지 아니하는 것이 아니겠느냐",
-      "en": "Isn’t it to share your bread with the hungry, to bring the poor and homeless into your home, to clothe the naked when you see him, and not to turn away from your own flesh and blood?",
-      "fbv": "Share your food with the hungry, take the poor and homeless into your house. When you see people naked, give them clothes, and don't reject your own relatives."
+      "text": "그 발은 행악하기에 빠르고 무죄한 피를 흘리기에 신속하며 그 사상은 죄악의 사상이라 황폐와 파멸이 그 길에 끼쳐졌으며",
+      "en": "Their feet run to evil; they are swift to shed innocent blood. Their thoughts are sinful thoughts; ruin and destruction lie in their wake.",
+      "fbv": "They run to do evil; they're quick to murder innocent people. Their minds are full of sinful thoughts; they only cause havoc and destruction."
     },
     {
       "num": 8,
-      "text": "그리하면 네 빛이 아침 같이 비췰 것이며 네 치료가 급속할 것이며 네 의가 네 앞에 행하고 여호와의 영광이 네 뒤에 호위하리니",
-      "en": "Then your light will break forth like the dawn, and your healing will come quickly. Your righteousness will go before you, and the glory of the LORD will be your rear guard.",
-      "fbv": "Then your light will shine out like the dawn, and you will be healed quickly; your salvation will go before you, and the glory of the Lord will go behind you."
+      "text": "그들은 평강의 길을 알지 못하며 그들의 행하는 곳에는 공의가 없으며 굽은 길을 스스로 만드나니 무릇 이 길을 밟는 자는 평강을 알지 못하느니라",
+      "en": "The way of peace they have not known, and there is no justice in their tracks. They have turned them into crooked paths; no one who treads on them will know peace.",
+      "fbv": "They don't know how to live in peace; they're not straight and fair with others. Their way is totally crooked, and anyone who follows them won't experience any peace."
     },
     {
       "num": 9,
-      "text": "네가 부를 때에는 나 여호와가 응답하겠고 네가 부르짖을 때에는 말하기를 내가 여기 있다 하리라 만일 네가 너희 중에서 멍에와 손가락질과 허망한 말을 제하여 버리고",
-      "en": "Then you will call, and the LORD will answer; you will cry out, and He will say, ‘Here I am.’ If you remove the yoke from your midst, the pointing of the finger and malicious talk,",
-      "fbv": "Then when you call, the Lord will answer; when you cry out for help, the Lord will say, “I'm here.” If you get rid of oppression among you, if you stop pointing the finger and slandering others,"
+      "text": "그러므로 공평이 우리에게서 멀고 의가 우리에게 미치지 못한즉 우리가 빛을 바라나 어두움 뿐이요 밝은 것을 바라나 캄캄한 가운데 행하므로",
+      "en": "Therefore justice is far from us, and righteousness does not reach us. We hope for light, but there is darkness; for brightness, but we walk in gloom.",
+      "fbv": "So that's why we don't have justice, and we don't do what's right. We look for the light, but only find the dark; we look for bright light, but we walk in deep darkness."
     },
     {
       "num": 10,
-      "text": "주린 자에게 네 심정을 동하며 괴로와하는 자의 마음을 만족케 하면 네 빛이 흑암 중에서 발하여 네 어두움이 낮과 같이 될 것이며",
-      "en": "and if you give yourself to the hungry and satisfy the afflicted soul, then your light will go forth in the darkness, and your night will be like noonday.",
-      "fbv": "if you dedicate yourselves to helping the hungry and give the poor what they need, then your light will shine out in the darkness, and your night will be like the sun at noon."
+      "text": "우리가 소경 같이 담을 더듬으며 눈 없는 자 같이 두루 더듬으며 낮에도 황혼때 같이 넘어지니 우리는 강장한 자 중에서도 죽은 자 같은지라",
+      "en": "Like the blind, we feel our way along the wall, groping like those without eyes. We stumble at midday as in the twilight; among the vigorous we are like the dead.",
+      "fbv": "We grope like blind people along a wall, feeling with our hands as if we have no eyes. We stumble at noon as if it were the evening. Among those who are full of life, we are like the dead."
     },
     {
       "num": 11,
-      "text": "나 여호와가 너를 항상 인도하여 마른 곳에서도 네 영혼을 만족케 하며 네 뼈를 견고케 하리니 너는 물 댄 동산 같겠고 물이 끊어지지 아니하는 샘 같을 것이라",
-      "en": "The LORD will always guide you; He will satisfy you in a sun-scorched land and strengthen your frame. You will be like a well-watered garden, like a spring whose waters never fail.",
-      "fbv": "The Lord will always lead you; he will give you all you need in you in a desolate land; he will make you strong again. You will be like a well-watered garden, like a spring that never runs dry."
+      "text": "우리가 곰 같이 부르짖으며 비둘기 같이 슬피 울며 공평을 바라나 없고 구원을 바라나 우리에게서 멀도다",
+      "en": "We all growl like bears and moan like doves. We hope for justice, but find none, for salvation, but it is far from us.",
+      "fbv": "All of us growl like bears and coo like doves as we wait for justice to be done, but it never happens; we wait for salvation, but never receive it."
     },
     {
       "num": 12,
-      "text": "네게서 날 자들이 오래 황폐된 곳들을 다시 세울 것이며 너는 역대의 파괴된 기초를 쌓으리니 너를 일컬어 무너진데를 수보하는 자라 할 것이며 길을 수축하여 거할 곳이 되게 하는 자라 하리라",
-      "en": "Your people will rebuild the ancient ruins; you will restore the age-old foundations; you will be called Repairer of the Breach, Restorer of the Streets of Dwelling.",
-      "fbv": "Some among you will rebuild the ancient ruins; you will restore generations-old foundations. You will be called the Repairer of the Break in the Wall, the Restorer of Life's Pathways."
+      "text": "대저 우리의 허물이 주의 앞에 심히 많으며 우리의 죄가 우리를 쳐서 증거하오니 이는 우리의 허물이 우리와 함께 있음이라 우리의 죄악을 우리가 아나이다",
+      "en": "For our transgressions are multiplied before You, and our sins testify against us. Our transgressions are indeed with us, and we know our iniquities:",
+      "fbv": "You are aware of all our rebellious acts; our sins witness against us. Yes, we acknowledge our rebellious acts; we know all about our sins."
     },
     {
       "num": 13,
-      "text": "만일 안식일에 네 발을 금하여 내 성일에 오락을 행치 아니하고 안식일을 일컬어 즐거운 날이라, 여호와의 성일을 존귀한 날이라 하여 이를 존귀히 여기고 네 길로 행치 아니하며 네 오락을 구치 아니하며 사사로운 말을 하지 아니하면",
-      "en": "If you turn your foot from breaking the Sabbath, from doing as you please on My holy day, if you call the Sabbath a delight, and the LORD’s holy day honorable, if you honor it by not going your own way or seeking your own pleasure or speaking idle words,",
-      "fbv": "If you make sure you don't break the Sabbath by doing whatever you please on my holy day, if you say the Sabbath brings you pleasure and the Lord's day is to be honored, and if you honor it by leaving aside your own ways, by not doing whatever you please, and by avoiding chatting about ordinary things,"
+      "text": "우리가 여호와를 배반하고 인정치 아니하며 우리 하나님을 좇는데서 돌이켜 포학과 패역을 말하며 거짓말을 마음에 잉태하여 발하니",
+      "en": "rebelling and denying the LORD, turning away from our God, speaking oppression and revolt, conceiving and uttering lies from the heart.",
+      "fbv": "We have disobeyed and denied you, Lord; we have turned our backs on our God. We have encouraged oppression and rebellion, telling lies we've carefully thought out."
     },
     {
       "num": 14,
-      "text": "네가 여호와의 안에서 즐거움을 얻을 것이라 내가 너를 땅의 높은 곳에 올리고 네 조상 야곱의 업으로 기르리라 여호와의 입의 말이니라",
-      "en": "then you will delight yourself in the LORD, and I will make you ride on the heights of the land and feed you with the heritage of your father Jacob.” For the mouth of the LORD has spoken.",
-      "fbv": "then you'll find the Lord is the one who truly makes you happy, and I will give you high positions on the earth and give you what I promised to Jacob, your forefather. I, the Lord, have spoken."
+      "text": "공평이 뒤로 물리침이 되고 의가 멀리 섰으며 성실이 거리에 엎드러지고 정직이 들어가지 못하는도다",
+      "en": "So justice is turned away, and righteousness stands at a distance. For truth has stumbled in the public square, and honesty cannot enter.",
+      "fbv": "Justice is rejected, and doing right never happens. Truth falls down in the street, and honesty is banned."
+    },
+    {
+      "num": 15,
+      "text": "성실이 없어지므로 악을 떠나는 자가 탈취를 당하는도다 여호와께서 이를 감찰하시고 그 공평이 없은 것을 기뻐 아니하시고",
+      "en": "Truth is missing, and whoever turns from evil becomes prey. The LORD looked and was displeased that there was no justice.",
+      "fbv": "There's no truth anywhere, and anyone who does give up evil is robbed. The Lord saw what was going on, and was upset that there was no justice."
+    },
+    {
+      "num": 16,
+      "text": "사람이 없음을 보시며 중재자 없음을 이상히 여기셨으므로 자기 팔로 스스로 구원을 베푸시며 자기의 의를 스스로 의지하사",
+      "en": "He saw that there was no man; He was amazed that there was no one to intercede. So His own arm brought salvation, and His own righteousness sustained Him.",
+      "fbv": "He looked around, and he was appalled to find there was no one who would do anything about it, so he intervened himself, and his sense of what was right kept him going."
+    },
+    {
+      "num": 17,
+      "text": "의로 호심경을 삼으시며 구원을 그 머리에 써서 투구를 삼으시며 보수로 속옷을 삼으시며 열심을 입어 겉옷을 삼으시고",
+      "en": "He put on righteousness like a breastplate, and the helmet of salvation on His head; He put on garments of vengeance and wrapped Himself in a cloak of zeal.",
+      "fbv": "He put on integrity as a breastplate, and a helmet of salvation on his head. He put on clothes of vengeance and wrapped himself with determination as a cloak."
+    },
+    {
+      "num": 18,
+      "text": "그들의 행위대로 갚으시되 그 대적에게 분노하시며 그 원수에게 보응하시며 섬들에게 보복하실 것이라",
+      "en": "So He will repay according to their deeds: fury to His enemies, retribution to His foes, and recompense to the islands.",
+      "fbv": "He will repay everyone for what they've done: fury to his enemies, revenge to those who oppose him, payback to the distant lands."
+    },
+    {
+      "num": 19,
+      "text": "서방에서 여호와의 이름을 두려워하겠고 해돋는 편에서 그의 영광을 두려워할 것은 여호와께서 그 기운에 몰려 급히 흐르는 하수 같이 오실 것임이로다",
+      "en": "So shall they fear the name of the LORD where the sun sets, and His glory where it rises. For He will come like a raging flood, driven by the breath of the LORD.",
+      "fbv": "Those in the west will be in awe of the Lord, and those in the east will be amazed at his glory, for he will arrive like a raging flood, driven by the Spirit of the Lord."
+    },
+    {
+      "num": 20,
+      "text": "여호와께서 가라사대 구속자가 시온에 임하며 야곱 중에 죄과를 떠나는 자에게 임하리라",
+      "en": "“The Redeemer will come to Zion, to those in Jacob who turn from transgression,” declares the LORD.",
+      "fbv": "The Redeemer will come to Zion, to Jacob's descendants who turn from their sins, declares the Lord."
+    },
+    {
+      "num": 21,
+      "text": "여호와께서 또 가라사대 내가 그들과 세운 나의 언약이 이러하니 곧 네 위에 있는 나의 신과 네 입에 둔 나의 말이 이제부터 영영토록 네 입에서와 네 후손의 입에서와 네 후손의 후손의 입에서 떠나지 아니하리라 하시니라 여호와의 말씀이니라",
+      "en": "“As for Me, this is My covenant with them,” says the LORD. “My Spirit will not depart from you, and My words that I have put in your mouth will not depart from your mouth or from the mouths of your children and grandchildren, from now on and forevermore,” says the LORD.",
+      "fbv": "This is my agreement with them, says the Lord. My Spirit, who is upon you, won't leave you, and my words that I have given you to speak will always be on your lips, on the lips of your children, and on the lips of your descendants, from now until forever, says the Lord."
     }
   ],
   "questionSets": {
@@ -135,59 +177,59 @@
         "id": "easy-1",
         "type": "fact",
         "badge": "관찰 · 본문이 말하는 것",
-        "prompt": "3절에서 백성들은 하나님께 무엇을 하며 불평하고 있나요?",
-        "verseHint": "3절",
-        "leaderNudge": "백성들이 하나님께 던진 두 가지 질문의 핵심 단어를 찾아보세요.",
+        "prompt": "1–2절에서 하나님과 백성 사이를 가로막아 하나님이 듣지 않으시게 만든 원인은 무엇이라고 말하나요?",
+        "verseHint": "1–2절",
+        "leaderNudge": "1절의 부정하는 표현과 2절의 '오직'으로 시작하는 문장을 나란히 비교해 보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "백성들은 자신들이 금식하고 마음을 괴롭게 하는데도 하나님이 보지 않으시고 알아주지 않으신다고 불평했습니다.",
-          "gospel": "우리도 신앙생활의 열심을 내면서 하나님이 내 수고를 알아주시길 바랄 때가 많습니다."
+          "summary": "여호와의 손이 짧거나 귀가 둔해서가 아니라, 백성들의 죄악이 하나님과 백성 사이를 내고 그 얼굴을 가렸기 때문이라고 말합니다.",
+          "gospel": "하나님은 언제나 들을 준비가 되어 계시지만, 죄가 우리와 하나님 사이의 친밀한 교제를 가로막습니다."
         }
       },
       {
         "id": "easy-2",
         "type": "fact",
         "badge": "관찰 · 본문이 말하는 것",
-        "prompt": "6–7절에서 하나님이 기뻐하시는 금식은 구체적으로 어떤 행동이라고 말씀하시나요?",
-        "verseHint": "6–7절",
-        "leaderNudge": "어려움을 겪는 이웃을 향해 어떤 손길을 내밀라고 하시는지 차례로 살펴보세요.",
+        "prompt": "9–10절에서 백성들은 빛과 밝은 것을 바라지만, 실제로 어떤 모습으로 살아가고 있다고 고백하나요?",
+        "verseHint": "9–10절",
+        "leaderNudge": "백성들이 기대한 것과 실제 처한 상황을 대조하며 10절의 비유를 살펴보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "압제당하는 자를 자유롭게 하고, 주린 자에게 먹을 것을 나누며, 집 없는 빈민을 집에 들이고 벗은 자를 입히며 가족을 외면하지 않는 것입니다.",
-          "gospel": "하나님은 굶는 행위 자체보다 이웃을 향한 따뜻한 사랑과 섬김을 기뻐하십니다."
+          "summary": "빛을 바라지만 어두움과 캄캄한 가운데 행하며, 앞을 보지 못하는 사람처럼 담을 더듬고 낮에도 넘어지는 죽은 자 같은 모습이라고 고백합니다.",
+          "gospel": "하나님을 떠난 인생은 스스로 빛을 찾으려 해도 영적인 어둠 속에서 길을 잃고 넘어질 수밖에 없습니다."
         }
       },
       {
         "id": "easy-3",
         "type": "interpretation",
         "badge": "해석 · 본문의 의미",
-        "prompt": "하나님이 원하시는 참된 금식을 실천할 때, 8절과 11절에서 주님은 어떤 복을 약속하시나요?",
-        "verseHint": "8절, 11절",
-        "leaderNudge": "빛, 치료, 인도하심, 그리고 동산에 비유된 표현들을 중심으로 정리해 보세요.",
+        "prompt": "16절과 20절을 볼 때, 스스로 구원할 수 없는 백성들을 위해 하나님은 어떤 결단을 내리시나요?",
+        "verseHint": "16절, 20절",
+        "leaderNudge": "16절에서 하나님이 보신 상황과 그에 따른 하나님의 행동을 20절의 약속과 연결해 보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "아침 빛처럼 회복이 임하고 치료가 빠르며, 주님이 항상 인도하셔서 메마른 곳에서도 영혼을 만족케 하시고 물 댄 동산처럼 풍성하게 하십니다.",
-          "gospel": "내가 무언가를 얻어내려 애쓰지 않아도, 주님의 마음을 따를 때 주님이 친히 우리의 삶을 채우십니다."
+          "summary": "중재자가 없음을 보신 하나님이 친히 자기 팔로 구원을 베푸시기로 결단하시고, 죄과를 떠나는 자들에게 구속자로 임하시겠다고 약속하십니다.",
+          "gospel": "우리가 하나님께 나아갈 수 없을 때, 하나님이 먼저 우리를 찾아와 구원의 손을 내밀어 주십니다."
         }
       },
       {
         "id": "easy-4",
         "type": "christ",
         "badge": "그리스도의 발견",
-        "crossRef": "마태복음 11:28–29",
-        "prompt": "무거운 종교적 짐 대신 참된 쉼과 만족을 주시겠다고 약속하신 하나님은, 연결 말씀 속 예수님을 통해 우리를 어떻게 초대하시나요?",
-        "verseHint": "마태복음 11:28–29",
-        "leaderNudge": "수고하고 무거운 짐 진 자들을 부르시는 예수님의 따뜻한 음성에 귀를 기울여 보세요.",
+        "prompt": "어둠 속에서 길을 잃은 우리를 위해 친히 구속자로 오신 하나님은, 연결 말씀 속 예수님을 통해 우리에게 어떻게 다가오시나요?",
+        "verseHint": "16절, 20절",
+        "crossRef": "요한복음 14:6",
+        "leaderNudge": "죄로 막힌 하나님과의 관계를 예수님이 어떤 모습으로 다시 열어주시는지 연결 말씀을 통해 묵상해 보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "예수님은 무거운 짐을 지고 지친 우리를 부르셔서, 당신의 온유하고 겸손한 멍에를 메고 참된 쉼을 얻으라고 초대하십니다.",
-          "gospel": "억지로 버티는 신앙의 짐을 내려놓고 예수님 품에 안길 때, 우리는 비로소 영혼의 참된 안식을 누립니다.",
-          "keyword": "쉼(아나파우시스) — 영혼이 억압과 수고에서 벗어나 하나님 안에서 누리는 완전한 평안"
+          "summary": "예수님은 스스로 하나님께 갈 수 없는 우리에게 친히 길과 진리와 생명이 되셔서 아버지께로 나아가는 길을 열어주셨습니다.",
+          "gospel": "막힌 담을 넘을 힘이 없던 우리에게 예수님이 친히 다리가 되어 주셔서 하나님을 만나는 기쁨을 회복하게 하셨습니다.",
+          "keyword": "구속자(고엘, Goel): 기업 무를 자로서 친족의 빚을 대신 갚고 자유를 회복시켜 주는 분을 뜻합니다."
         },
-        "crossRefEn": "Matthew 11:28-29",
-        "crossRefText": "수고하고 무거운 짐진 자들아 다 내게로 오라 내가 너희를 쉬게 하리라 나는 마음이 온유하고 겸손하니 나의 멍에를 메고 내게 배우라 그러면 너희 마음이 쉼을 얻으리니",
-        "crossRefTextEn": "Come to Me, all you who are weary and burdened, and I will give you rest. Take My yoke upon you and learn from Me, for I am gentle and humble in heart, and you will find rest for your souls.",
-        "crossRefTextFbv": "Come to me, all of you who struggle and who are burdened down. I will give you rest. Accept my yoke, and learn from me. For I am kind and have a humble heart, and in me you will find the rest you need."
+        "crossRefEn": "John 14:6",
+        "crossRefText": "예수께서 가라사대 내가 곧 길이요 진리요 생명이니 나로 말미암지 않고는 아버지께로 올 자가 없느니라",
+        "crossRefTextEn": "Jesus answered, “I am the way and the truth and the life. No one comes to the Father except through Me.",
+        "crossRefTextFbv": "Jesus replied, “I am the way and the truth and the life. No one comes to the Father except through me."
       }
     ],
     "medium": [
@@ -195,72 +237,72 @@
         "id": "fact-1",
         "type": "fact",
         "badge": "관찰 · 본문이 말하는 것",
-        "prompt": "3–4절을 보면 백성들이 금식하는 날에 실제로 행한 일들은 무엇이었나요?",
-        "verseHint": "3–4절",
-        "leaderNudge": "금식이라는 거룩한 날과 정반대되는 그들의 태도와 행동을 찾아보세요.",
+        "prompt": "3–8절에서 백성들의 손과 입술, 발과 사상은 구체적으로 어떤 죄악들을 행하고 있나요?",
+        "verseHint": "3–8절",
+        "leaderNudge": "3절과 7절에 등장하는 신체 부위(손, 입술, 혀, 발)가 각각 무엇을 하고 있는지 차례로 찾아보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "금식하는 날에 자기 오락을 찾고, 일꾼들에게 온갖 일을 시키며, 다투고 싸우며 악한 주먹으로 쳤습니다.",
-          "gospel": "하나님 앞에서의 경건과 사람 앞에서의 태도가 분리될 때 우리의 예배는 왜곡됩니다."
+          "summary": "손은 피와 죄악에 더러웠고 입술은 거짓과 악독을 말하며, 발은 악을 행하고 무죄한 피를 흘리는 데 빠르고, 생각은 죄악으로 가득해 평강의 길을 알지 못합니다.",
+          "gospel": "죄는 단순한 실수가 아니라 우리의 전인격(생각, 말, 행동)을 깊이 오염시켜 평강을 빼앗아 갑니다."
         }
       },
       {
         "id": "fact-2",
         "type": "fact",
         "badge": "관찰 · 본문이 말하는 것",
-        "prompt": "13–14절에서 안식일을 존귀히 여기며 지키는 자에게 주님은 어떤 즐거움을 주시겠다고 하시나요?",
-        "verseHint": "13–14절",
-        "leaderNudge": "안식일에 멈추어야 할 것과 그 결과로 얻게 되는 즐거움의 대상을 비교해 보세요.",
+        "prompt": "17절에서 구원을 베푸시는 하나님은 어떤 갑옷과 옷을 입고 전투에 나서시나요?",
+        "verseHint": "17절",
+        "leaderNudge": "17절에 나오는 네 가지 무장(호심경, 투구, 속옷, 겉옷)이 각각 무엇을 상징하는지 살펴보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "자기 길과 오락, 사사로운 말을 그치고 안식일을 즐거운 날로 여기면, 여호와 안에서 즐거움을 얻고 땅의 높은 곳에 오르게 하십니다.",
-          "gospel": "안식일은 규율에 매이는 날이 아니라, 창조주 하나님 안에서 기쁨을 회복하는 복된 날입니다."
+          "summary": "하나님은 의로 호심경을 삼고, 구원을 머리에 써서 투구를 삼으시며, 보수로 속옷을, 열심을 입어 겉옷을 삼으십니다.",
+          "gospel": "하나님은 대충 돕는 분이 아니라 공의와 구원의 열심으로 완전하게 무장하여 우리를 건지시는 용사이십니다."
         }
       },
       {
         "id": "interpret-1",
         "type": "interpretation",
         "badge": "해석 · 당시 맥락의 의미",
-        "prompt": "5절에서 머리를 숙이고 굵은 베를 펴는 것만으로는 왜 '여호와께 열납될 날'이 될 수 없다고 하셨을까요?",
+        "prompt": "5–6절에서 백성들의 행위를 '독사의 알'과 '거미줄로 짠 옷'에 비유한 이유는 무엇일까요?",
         "verseHint": "5–6절",
-        "leaderNudge": "5절의 외적인 모습과 6절의 내적인 결단이 어떻게 다른지 생각해 보세요.",
+        "leaderNudge": "거미줄로 만든 옷이 추위나 부끄러움을 가릴 수 있는지 생각하며, 당시 백성들이 의지하던 것이 무엇이었는지 떠올려 보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "외적인 금식 의식은 마음의 회개나 삶의 변화 없이도 흉내 낼 수 있기 때문입니다. 하나님은 이웃을 억압하는 멍에를 꺾는 실질적인 사랑과 정의를 원하십니다.",
-          "gospel": "주님은 우리의 겉치레가 아니라, 은혜를 받아 변화된 마음과 삶의 열매를 보십니다."
+          "summary": "거미줄로는 몸을 가리는 옷을 만들 수 없듯, 인간의 거짓된 행위와 노력으로는 죄의 부끄러움을 가리고 구원을 이룰 수 없음을 보여줍니다.",
+          "gospel": "우리의 선행이나 종교적 노력은 하나님 앞에서 죄를 가릴 수 없는 연약한 거미줄과 같습니다."
         }
       },
       {
         "id": "interpret-2",
         "type": "reflection",
         "badge": "성찰 · 말씀 앞의 내 모습",
-        "prompt": "오늘 나의 신앙생활 속에서도 주님께 무언가를 얻어내기 위해 형식만 챙기면서, 정작 가족이나 동료에게 날카롭게 대했던 모습은 없었나요?",
-        "verseHint": "3–4절, 9절",
-        "leaderNudge": "9절의 '손가락질과 허망한 말'이라는 표현을 떠올리며 나의 일상 말투와 태도를 돌아보세요.",
+        "prompt": "내 힘으로 문제를 해결하고 스스로를 의롭게 포장하려다, 오히려 더 공허하고 어두워졌던 경험은 무엇인가요?",
+        "verseHint": "6절, 9–10절",
+        "leaderNudge": "하나님께 정직하게 나아가기보다 내 방식대로 상황을 통제하려 했던 최근의 모습을 돌아보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "예배와 기도 자리를 지키면서도, 내 뜻대로 되지 않을 때 주변 사람에게 짜증을 내거나 쉽게 판단했던 연약한 모습을 돌아보게 됩니다.",
-          "gospel": "내 힘으로 거룩한 척하려 할수록 위선에 빠지지만, 주님 앞에 연약함을 고백할 때 은혜가 시작됩니다."
+          "summary": "내 능력과 이미지로 인정받으려 애쓸수록 마음의 평강은 사라지고, 오히려 더 깊은 불안과 영적 무기력에 빠지곤 합니다.",
+          "gospel": "내 힘의 한계를 정직하게 인정하는 자리가 바로 하나님의 구원이 시작되는 은혜의 자리입니다."
         }
       },
       {
         "id": "christ-1",
         "type": "christ",
         "badge": "그리스도의 발견",
-        "crossRef": "고린도후서 8:9",
-        "prompt": "이기적인 욕심을 버리고 이웃에게 아낌없이 나누라시는 말씀 앞에서, 우리의 부족함을 채우고 베풀 힘을 주시는 예수님의 은혜는 연결 말씀에서 어떻게 나타나나요?",
-        "verseHint": "고린도후서 8:9",
-        "leaderNudge": "부요하신 예수님이 우리를 위해 스스로 어떻게 낮아지셨는지 살펴보세요.",
+        "prompt": "스스로 죄의 담을 허물 수 없던 우리의 한계를, 연결 말씀 속 예수님은 십자가에서 어떻게 해결해 주셨나요?",
+        "verseHint": "2절, 16절",
+        "crossRef": "에베소서 2:14",
+        "leaderNudge": "죄로 인해 가로막혔던 하나님과의 사이를 예수님이 무엇으로 허무셨는지 연결 말씀을 통해 확인해 보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "예수님은 본래 부요하신 분이시나 우리를 부요하게 하시려고 스스로 가난하게 되셨습니다. 그분의 십자가 사랑이 우리 안에 긍휼과 나눔의 능력을 부어주십니다.",
-          "gospel": "내가 가진 것을 억지로 떼어주는 것이 아니라, 그리스도의 풍성한 은혜를 먼저 받았기에 기꺼이 흘려보낼 수 있습니다.",
-          "keyword": "은혜(카리스) — 자격 없는 우리를 위해 예수님이 자신의 모든 것을 내어주신 값없는 사랑"
+          "summary": "예수님은 우리의 화평이 되사 죄로 인해 하나님과 우리 사이에 막혀 있던 담을 자신의 육체로 허무시고 화목을 이루셨습니다.",
+          "gospel": "십자가에서 대신 죄의 값을 치르신 예수님 덕분에, 우리는 더 이상 두려움 없이 하나님 아버지께 나아갈 수 있습니다.",
+          "keyword": "의의 호심경과 구원의 투구: 에베소서 6장에서 성도가 입는 하나님의 전신갑주와 연결되는 구원자의 무장입니다."
         },
-        "crossRefEn": "2 Corinthians 8:9",
-        "crossRefText": "우리 주 예수 그리스도의 은혜를 너희가 알거니와 부요하신 자로서 너희를 위하여 가난하게 되심은 그의 가난함을 인하여 너희로 부요케 하려 하심이니라",
-        "crossRefTextEn": "For you know the grace of our Lord Jesus Christ, that though He was rich, yet for your sake He became poor, so that you through His poverty might become rich.",
-        "crossRefTextFbv": "For you know the grace of our Lord Jesus Christ. Even though he was rich, he became poor for you, so that through his poverty you could become rich."
+        "crossRefEn": "Ephesians 2:14",
+        "crossRefText": "그는 우리의 화평이신지라 둘로 하나를 만드사 중간에 막힌 담을 허시고",
+        "crossRefTextEn": "For He Himself is our peace, who has made the two one and has torn down the dividing wall of hostility",
+        "crossRefTextFbv": "Christ is our peace. Through his body he made the two into one, and broke down the separating wall of hostility that divided us,"
       }
     ],
     "advanced": [
@@ -268,124 +310,124 @@
         "id": "adv-0",
         "type": "outline",
         "badge": "구조 · 문단 나누기",
-        "prompt": "본문 전체의 흐름을 파악하기 위해 아래 세 문단으로 나누어 보고, 각 문단에 나만의 소제목을 붙여보세요.",
-        "verseHint": "1–14절",
-        "leaderNudge": "책망에서 참된 금식의 정의로, 그리고 안식일의 회복으로 이어지는 흐름을 살펴보세요.",
+        "prompt": "이사야 59장의 전체 흐름을 파악하며, 아래 세 문단에 나만의 소제목을 붙여보세요.",
+        "verseHint": "1–21절",
+        "leaderNudge": "각 문단에서 말하는 주체(하나님, 백성)와 분위기의 변화에 주목하며 핵심을 한 줄로 요약해 보세요.",
         "placeholder": "",
         "sections": [
           {
-            "range": "1–5절",
-            "guide": "형식적 금식에 대한 책망"
+            "range": "1–8절",
+            "guide": "죄악에 대한 책망"
           },
           {
-            "range": "6–12절",
-            "guide": "참된 금식과 회복의 약속"
+            "range": "9–15절",
+            "guide": "백성의 탄식과 회개"
           },
           {
-            "range": "13–14절",
-            "guide": "안식일의 기쁨과 축복"
+            "range": "16–21절",
+            "guide": "구속자의 개입과 언약"
           }
         ],
         "sampleAnswer": {
-          "summary": "1) 1–5절: 마음 없는 형식적 금식에 대한 책망, 2) 6–12절: 공의와 긍휼이 있는 참된 금식과 회복의 약속, 3) 13–14절: 주님 안에서 즐거워하는 안식일의 복",
-          "gospel": "하나님은 우리의 잘못을 드러내시는 데서 멈추지 않고, 참된 회복과 기쁨의 길로 인도하십니다."
+          "summary": "1–8절: 하나님과 사이를 막은 백성의 죄악 / 9–15절: 어둠 속에서 부르짖는 백성의 죄악 고백 / 16–21절: 친히 구속자로 오시는 하나님과 영원한 언약",
+          "gospel": "인간의 철저한 죄악과 무능함으로 시작된 본문이 하나님의 전적인 은혜와 영원한 언약으로 마무리됩니다."
         }
       },
       {
         "id": "adv-1",
         "type": "structure",
         "badge": "관찰 · 흐름과 구조",
-        "prompt": "1–2절에서 선지자가 지적하는 백성들의 외적인 모습과, 3–4절에서 드러나는 그들의 실제 삶의 괴리는 어떻게 대조되나요?",
-        "verseHint": "1–4절",
-        "leaderNudge": "2절의 '마치 ~ 나라 같아서'라는 표현이 3–4절과 어떻게 부딪히는지 살펴보세요.",
+        "prompt": "1–8절의 '너희'라는 호칭이 9–12절에서 '우리'로 바뀌는데, 이러한 시점의 변화는 본문에서 어떤 역할을 하나요?",
+        "verseHint": "1–12절",
+        "leaderNudge": "선지자가 백성을 책망하던 자리에서 백성의 아픔과 죄를 함께 짊어지는 자리로 어떻게 이동하는지 살펴보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "2절에서는 날마다 하나님을 찾고 의를 구하는 경건한 나라처럼 보이지만, 3–4절에서는 금식 중에도 오락을 찾고 일꾼을 압제하며 다투는 이중적인 모습이 드러납니다.",
-          "gospel": "하나님은 겉으로 보이는 종교적 열심에 속지 않으시고 우리의 삶 전체를 보십니다."
+          "summary": "선지자가 밖에서 죄를 지적하는 '너희'에서 백성과 함께 죄를 자복하는 '우리'로 동참함으로써, 공동체 전체의 진실한 회개로 이어지게 합니다.",
+          "gospel": "참된 회개는 남을 정죄하는 데서 멈추지 않고, 공동체의 아픔을 내 죄로 끌어안고 주님 앞에 엎드리는 것입니다."
         }
       },
       {
         "id": "adv-2",
         "type": "fact",
         "badge": "관찰 · 본문이 말하는 것",
-        "prompt": "12절에서 참된 금식을 실천하는 자들이 받게 될 새로운 이름(호칭) 두 가지는 무엇인가요?",
-        "verseHint": "12절",
-        "leaderNudge": "무너진 것과 길에 관련된 두 가지 표현을 찾아보세요.",
+        "prompt": "14–15절에서 공평과 의, 성실과 정직이 거리에서 어떤 대접을 받고 있으며, 하나님은 이를 보시고 어떻게 반응하시나요?",
+        "verseHint": "14–15절",
+        "leaderNudge": "공평, 의, 성실, 정직이 의인화되어 묘사된 동사들과 15절 후반부의 하나님의 감정을 연결해 보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "'무너진 데를 수보하는 자'와 '길을 수축하여 거할 곳이 되게 하는 자'라는 이름을 얻게 됩니다.",
-          "gospel": "하나님의 마음을 품은 자는 공동체의 깨어진 관계를 회복하고 생명의 길을 여는 통로가 됩니다."
+          "summary": "공평과 의는 뒤로 물러나 멀리 섰고 성실은 거리에 엎드러졌으며 악을 떠나는 자가 탈취를 당하자, 하나님은 이를 기뻐하지 않으셨습니다.",
+          "gospel": "하나님은 세상의 불의와 진실이 무너지는 현실을 외면하지 않으시고 깊이 아파하시며 개입하십니다."
         }
       },
       {
         "id": "adv-3",
         "type": "interpretation",
         "badge": "해석 · 당시 맥락의 의미",
-        "prompt": "9–11절에서 '멍에와 손가락질과 허망한 말'을 제하고 '주린 자에게 심정을 동하면' 어떤 반전이 일어난다고 말씀하시나요?",
-        "verseHint": "9–11절",
-        "leaderNudge": "흑암과 어두움, 그리고 마른 땅이 어떻게 변하는지 주목해 보세요.",
+        "prompt": "19절에서 서방과 해 돋는 편 모든 민족이 여호와의 이름과 영광을 두려워하게 되는 이유는 무엇인가요?",
+        "verseHint": "18–19절",
+        "leaderNudge": "하나님의 심판과 구원이 이스라엘을 넘어 온 땅에 어떤 파급력을 미치는지 19절 후반부를 통해 살펴보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "흑암 중에서도 빛이 발하여 어둠이 낮과 같이 되고, 메마른 땅에서도 영혼이 만족하며 물이 끊이지 않는 샘처럼 지속적인 생명력을 누리게 됩니다.",
-          "gospel": "이웃을 향한 긍휼은 결국 우리 자신의 영혼을 살리고 하나님과의 친밀한 임재를 경험하게 합니다."
+          "summary": "하나님이 그 기운에 몰려 급히 흐르는 하수같이 강력하게 임하셔서 대적에게 보응하시고 백성을 구원하시는 위엄을 온 세상이 보게 되기 때문입니다.",
+          "gospel": "하나님의 구원은 한 민족에 국한되지 않고 온 열방이 주님의 영광을 경외하게 만드는 우주적 사건입니다."
         }
       },
       {
         "id": "adv-4",
         "type": "interpretation",
         "badge": "심화 해석 · 본문의 핵심",
-        "prompt": "금식(1–12절)과 안식일(13–14절)이 한 장에 나란히 놓인 이유는 무엇일까요? 두 주제는 어떤 공통된 원리로 연결되어 있나요?",
-        "verseHint": "6–7절, 13–14절",
-        "leaderNudge": "두 가지 모두 '내 뜻과 욕심을 내려놓고 하나님과 이웃을 향하는 것'과 어떤 관련이 있는지 생각해 보세요.",
+        "prompt": "21절에서 하나님이 구속받은 백성과 세우시는 '영원한 언약'의 핵심 내용 두 가지는 무엇인가요?",
+        "verseHint": "21절",
+        "leaderNudge": "21절에서 하나님이 후손의 입에서 영영토록 떠나지 않게 하겠다고 약속하신 두 가지 선물을 찾아보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "금식과 안식일 모두 자기중심적인 욕망과 통제를 멈추고, 하나님을 경외하며 이웃에게 자비를 베푸는 참된 예배의 원리를 보여줍니다.",
-          "gospel": "참된 경건은 의무감으로 버티는 것이 아니라, 하나님 안에서 자유와 기쁨을 누리는 삶입니다."
+          "summary": "우리 위에 계신 '하나님의 신(성령)'과 우리 입에 두신 '하나님의 말씀'이 이제부터 영원토록 후손의 입에서 떠나지 않게 하시겠다는 것입니다.",
+          "gospel": "하나님은 죄인을 구원하실 뿐만 아니라, 성령과 말씀을 우리 안에 두셔서 영원히 주님과 동행하게 하십니다."
         }
       },
       {
         "id": "adv-5",
         "type": "reflection",
         "badge": "성찰 · 우리의 한계와 우상",
-        "prompt": "내가 하나님을 예배하고 봉사하면서도 내 안의 '인정받고 싶은 욕구'나 '내 방식대로 통제하려는 우상' 때문에 오히려 주변을 힘들게 했던 영역은 무엇인가요?",
-        "verseHint": "3절, 13절",
-        "leaderNudge": "내 의를 쌓으려는 마음이 어떻게 이웃을 향한 정죄나 조급함으로 나타나는지 돌아보세요.",
+        "prompt": "하나님의 말씀과 성령을 의지하기보다, 세상의 기준이나 내 안의 거짓된 안전장치를 붙들고 있는 영역은 어디인가요?",
+        "verseHint": "4절, 21절",
+        "leaderNudge": "4절의 '허망한 것을 의뢰하며'라는 표현과 21절의 영원한 언약을 대조하며 내 마음의 우상을 점검해 보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "내 열심과 기준을 내세우며 가족이나 지체들에게 은근히 압박을 주거나, 내 뜻대로 되지 않을 때 쉽게 실망하고 판단했던 마음의 우상을 발견합니다.",
-          "gospel": "우리의 의로움으로는 결코 하나님을 기쁘시게 할 수 없으며, 오직 주님의 긍휼이 우리를 변화시킵니다."
+          "summary": "하나님의 말씀보다 사람들의 인정이나 물질적 안정, 내 경험이라는 허망한 것을 더 신뢰하며 마음을 빼앗길 때가 많습니다.",
+          "gospel": "헛된 우상을 내려놓을 때 비로소 우리 안에 거하시는 성령과 말씀의 능력이 삶을 이끌기 시작합니다."
         }
       },
       {
         "id": "adv-6",
         "type": "christ",
         "badge": "그리스도의 발견",
-        "crossRef": "누가복음 4:18–19",
-        "prompt": "이사야가 예언한 '압제당하는 자를 자유케 하고 무너진 데를 회복하는' 하나님 나라의 사명은, 연결 말씀 속 예수님을 통해 어떻게 성취되었나요?",
-        "verseHint": "누가복음 4:18–19",
-        "leaderNudge": "예수님이 회당에서 이사야의 글을 읽으시며 선포하신 '은혜의 해'가 무엇을 의미하는지 살펴보세요.",
+        "prompt": "시온에 임하시는 구속자와 영원한 언약의 약속은, 연결 말씀 속 예수 그리스도의 구속사적 사역 안에서 어떻게 완성되나요?",
+        "verseHint": "20–21절",
+        "crossRef": "로마서 11:26–27",
+        "leaderNudge": "이사야 59:20-21의 구속자 약속을 바울이 예수 그리스도 안에서 어떻게 인용하고 선포하는지 연결 말씀을 통해 확인해 보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "예수님은 성령의 기름 부음을 받아 가난한 자에게 복음을 전하고, 포로 된 자에게 자유를, 눌린 자에게 해방을 주심으로 이사야 58장의 참된 금식과 안식을 친히 완성하셨습니다.",
-          "gospel": "그리스도 안에서 죄와 사망의 멍에가 꺾였기에, 이제 우리는 주님의 몸 된 교회로서 이 땅의 무너진 곳을 세우는 회복의 증인으로 살아갑니다.",
-          "keyword": "주의 은혜의 해(희년) — 예수 그리스도를 통해 모든 빚과 억압이 탕감되고 참된 자유가 선포되는 하나님 나라의 완성"
+          "summary": "구원자가 시온에서 오셔서 경건하지 않은 것을 돌이키시고 우리의 죄를 없이하시는 언약은, 예수 그리스도의 대속과 성령 강림으로 온전히 성취되었습니다.",
+          "gospel": "예수 그리스도 안에서 우리는 죄 사함을 얻었을 뿐만 아니라, 성령과 말씀이 영원히 머무는 새 언약의 백성이 되었습니다.",
+          "keyword": "새 언약의 완성: 이사야의 구속자 예언은 신약에서 예수 그리스도를 통한 죄 사함과 성령 내주로 완성됩니다."
         },
-        "crossRefEn": "Luke 4:18-19",
-        "crossRefText": "주의 성령이 내게 임하셨으니 이는 가난한 자에게 복음을 전하게 하시려고 내게 기름을 부으시고 나를 보내사 포로 된 자에게 자유를, 눈먼 자에게 다시 보게 함을 전파하며 눌린 자를 자유케 하고 주의 은혜의 해를 전파하게 하려 하심이라 하였더라",
-        "crossRefTextEn": "“The Spirit of the Lord is on Me, because He has anointed Me to preach good news to the poor. He has sent Me to proclaim liberty to the captives and recovery of sight to the blind, to release the oppressed, to proclaim the year of the Lord’s favor.”",
-        "crossRefTextFbv": "“The Spirit of the Lord is upon me, for he has anointed me to announce good news to the destitute. He has sent me to proclaim that prisoners will be released, the blind will see, the oppressed will be freed, and to proclaim the time of the Lord's favor.”"
+        "crossRefEn": "Romans 11:26-27",
+        "crossRefText": "그리하여 온 이스라엘이 구원을 얻으리라 기록된바 구원자가 시온에서 오사 야곱에게서 경건치 않은 것을 돌이키시겠고 내가 저희 죄를 없이 할 때에 저희에게 이루어질 내 언약이 이것이라 함과 같으니라",
+        "crossRefTextEn": "And so all Israel will be saved, as it is written: “The Deliverer will come from Zion; He will remove godlessness from Jacob. And this is My covenant with them when I take away their sins.”",
+        "crossRefTextFbv": "This is how all Israel will be saved. As Scripture says, “The Savior will come from Zion, and he will turn Jacob away from his opposition to God. My promise to them is that I'll take away their sins.”"
       }
     ]
   },
   "application": {
-    "heartQuestion": "오늘 나는 하나님을 찾는다고 하면서도, 내 마음속에 여전히 내려놓지 못한 이기심이나 누군가를 향한 날카로운 판단은 없는지 정직하게 돌아봅시다.",
-    "yieldPrompt": "내 열심으로 하나님께 인정받으려 애쓰던 마음을 내려놓고, 오늘 주님의 긍휼과 인도하심에 온전히 맡겨드릴 한 가지는 무엇인가요?",
-    "actionPrompt": "오늘 주님이 기뻐하시는 참된 금식과 안식의 마음을 담아, 내 삶의 자리에서 구체적으로 흘려보낼 사랑의 한 걸음은 무엇인가요?",
-    "gracePrompt": "오늘 말씀을 통해 만난 하나님·예수님은 나의 겉모습이 아닌 중심을 보시며, 나를 물 댄 동산처럼 채우고 자유케 하시는 어떤 분이신가요?",
-    "defaultVerseRef": "이사야 58:11",
-    "defaultVerseText": "나 여호와가 너를 항상 인도하여 마른 곳에서도 네 영혼을 만족케 하며 네 뼈를 견고케 하리니 너는 물 댄 동산 같겠고 물이 끊어지지 아니하는 샘 같을 것이라",
-    "defaultVerseTextEn": "The LORD will always guide you; He will satisfy you in a sun-scorched land and strengthen your frame. You will be like a well-watered garden, like a spring whose waters never fail.",
-    "defaultVerseTextFbv": "The Lord will always lead you; he will give you all you need in you in a desolate land; he will make you strong again. You will be like a well-watered garden, like a spring that never runs dry.",
+    "heartQuestion": "하나님과의 관계를 가로막고 있는데도 내가 애써 외면하고 있는 마음의 죄나 거짓된 태도는 무엇인가요?",
+    "yieldPrompt": "내 힘으로 의로워지려던 헛된 노력을 내려놓고, 오늘 구속자 예수님께 온전히 맡겨 드릴 삶의 영역은 무엇인가요?",
+    "actionPrompt": "오늘 성령과 말씀을 의지하여 내 말과 행동에서 진실과 공의를 회복할 아주 구체적인 한 걸음은 무엇인가요?",
+    "gracePrompt": "오늘 말씀을 통해 만난, 친히 갑옷을 입고 우리를 구원하러 오시는 하나님은 나에게 어떤 분이신가요?",
+    "defaultVerseRef": "이사야 59:1",
+    "defaultVerseText": "여호와의 손이 짧아 구원치 못하심도 아니요 귀가 둔하여 듣지 못하심도 아니라",
+    "defaultVerseTextEn": "Surely the arm of the LORD is not too short to save, nor His ear too dull to hear.",
+    "defaultVerseTextFbv": "Don't you see? The Lord's arm isn't too weak to save you, and his ear isn't too deaf to hear you!",
     "areas": [
       "내 마음",
       "가정",
@@ -395,26 +437,26 @@
     "suggestions": [
       {
         "area": "내 마음",
-        "when": "오늘 하루 중 불평이나 조급함이 올라올 때",
-        "action": "잠시 멈추고 '주님, 제 마음을 물 댄 동산처럼 채워주소서'라고 짧게 기도하기"
+        "when": "불안하고 답답한 마음이 올라올 때",
+        "action": "내 힘으로 해결하려 애쓰기 전에, 막힌 담을 허무신 예수님께 솔직한 마음을 1분간 고백하기"
       },
       {
         "area": "가정",
-        "when": "저녁 식사나 가족과 대화하는 시간에",
-        "action": "지적하거나 가르치려 하지 않고, 가족의 이야기를 끝까지 따뜻하게 경청해 주기"
+        "when": "가족과 대화할 때",
+        "action": "서운함을 탓하거나 거짓으로 포장하지 않고, 먼저 따뜻한 말로 화평의 손 내밀기"
       },
       {
         "area": "직장·일터",
-        "when": "업무 중 함께 일하는 동료나 후배를 대할 때",
-        "action": "부담을 주는 말 대신, 상대의 수고를 인정하고 작은 도움의 손길 먼저 건네기"
+        "when": "업무나 거래를 처리할 때",
+        "action": "작은 이익을 위해 타협하지 않고, 하나님 앞에서 정직하고 성실한 태도 지키기"
       },
       {
         "area": "교회·이웃",
-        "when": "오늘 만나는 이웃이나 소외된 지체가 생각날 때",
-        "action": "안부 메시지를 보내거나 따뜻한 차·식사 한 끼를 기꺼이 나누며 축복하기"
+        "when": "어려움을 겪는 지체를 볼 때",
+        "action": "말로만 위로하지 않고, 오늘 안부 메시지를 보내며 진심으로 중보 기도하기"
       }
     ],
-    "obstaclePrompt": "내가 사랑과 긍휼을 베풀려 할 때 가장 먼저 가로막는 내 안의 계산적인 생각이나 피곤함은 무엇인가요?",
-    "prayBackTemplate": "주님, \"{verse}\" 말씀처럼 메마른 곳에서도 저를 인도하시고 채우시는 주님을 신뢰합니다. 겉모습만 꾸미는 신앙을 버리고 오늘 주신 다짐({action}) 따라 겸손히 사랑을 나누며 살아가게 하소서. 예수님의 이름으로 기도합니다. 아멘!"
+    "obstaclePrompt": "오늘 진실하게 주님 앞에 나아가고 순종하는 것을 방해하는 내 안의 자존심이나 두려움은 무엇인가요?",
+    "prayBackTemplate": "주님, \"{verse}\" 말씀처럼 제 죄악을 정직하게 내려놓고, 친히 구속자로 오신 예수님을 의지해 오늘 주신 다짐({action})을 따라 걷게 하소서. 예수님의 이름으로 기도합니다. 아멘!"
   }
 }
