@@ -1,0 +1,480 @@
+{
+  "date": "2026-12-31",
+  "dayLabel": "2026년 12월 31일 목요일",
+  "shortLabel": "12/31 (목)",
+  "reference": "이사야 66:1–24",
+  "englishReference": "Isaiah 66:1-24",
+  "title": "마음이 가난한 자를 찾으시는 하나님",
+  "englishTitle": "The God Who Looks to the Humble",
+  "translation": "개역한글판 (저작권 만료 공개본)",
+  "englishTranslation": "BSB (Berean Standard Bible, Public Domain)",
+  "easyEnglishTranslation": "FBV (Free Bible Version, CC BY-SA 4.0)",
+  "officialDailyBibleUrl": "https://sum.su.or.kr:8888/bible/today",
+  "reminders": {
+    "morningTitle": "이사야 66:1–24 · 주님이 찾으시는 사람",
+    "morningBody": "하늘을 보좌 삼으신 하나님이 오늘도 마음이 가난하고 말씀 앞에 떠는 당신을 바라보십니다.",
+    "eveningTitle": "하루를 마치기 전 · 이사야 66:2",
+    "eveningBody": "분주한 하루를 잠시 멈추고, 어머니처럼 위로하시는 주님의 품으로 들어오세요."
+  },
+  "story": {
+    "narrative": "이사야서의 마지막 장은 하늘을 보좌로, 땅을 발등상으로 삼으신 크신 하나님의 말씀으로 시작합니다. 하나님은 사람이 지은 화려한 성전이나 겉치레뿐인 제사보다, 마음이 가난하고 말씀 앞에 겸손히 떠는 한 사람을 귀하게 보신다고 하십니다. 비록 세상과 형제들에게 미움을 받아도, 하나님은 어머니가 자식을 위로하듯 백성을 품으시고 마침내 모든 민족을 모아 영원한 새 하늘과 새 땅으로 인도하십니다.",
+    "takeaway": "하나님은 화려한 겉모습이 아니라 말씀 앞에 떠는 가난한 마음을 찾으십니다.",
+    "prayer": "주님, 겉치레 신앙을 내려놓고 주님의 말씀 앞에 겸손히 서게 하소서. 어머니처럼 위로하시는 주님의 품 안에서 참된 평안을 누리게 하소서. 예수님의 이름으로 기도합니다. 아멘!"
+  },
+  "openingPrayer": "하늘과 땅의 주인이신 하나님, 오늘 말씀을 읽을 때 우리의 교만과 겉치레를 벗겨 주시고, 말씀 앞에 떨며 은혜를 사모하는 가난한 마음을 허락하소서. 예수님의 이름으로 기도합니다. 아멘!",
+  "icebreaker": "최근에 누군가의 진심 어린 위로 한마디나 따뜻한 품 덕분에 마음이 녹았던 기억이 있나요?",
+  "context": {
+    "redemptiveStage": "심판과 회복의 예언",
+    "genreTip": "심판과 위로가 교차하는 예언시입니다. 하나님이 기뻐하시는 태도와 싫어하시는 태도를 대조하며 읽어보세요.",
+    "author": "선지자 이사야가 남유다 백성과 포로기 이후의 성도들을 향해 선포한 예언의 결론",
+    "summary": "이사야 66장은 66권의 대단원을 내리는 마지막 장입니다. 바벨론 포로 귀환과 성전 재건을 앞둔 백성들에게, 하나님은 건물이나 형식적 제사가 아닌 참된 회개와 순종을 요구하시며 열방을 향한 새 하늘과 새 땅의 비전을 선포하십니다.",
+    "glossary": [
+      {
+        "term": "발등상",
+        "meaning": "왕이 보좌에 앉아 발을 올려놓는 받침대로, 온 땅이 하나님의 통치 아래 있음을 뜻합니다."
+      },
+      {
+        "term": "구로",
+        "meaning": "아이를 낳을 때 겪는 해산의 고통을 뜻하는 옛말입니다."
+      },
+      {
+        "term": "월삭",
+        "meaning": "음력으로 매달 초하루(새 달이 시작되는 날)를 가리킵니다."
+      }
+    ]
+  },
+  "verses": [
+    {
+      "num": 1,
+      "text": "여호와께서 이같이 말씀하시되 하늘은 나의 보좌요 땅은 나의 발등상이니 너희가 나를 위하여 무슨 집을 지을꼬 나의 안식할 처소가 어디랴",
+      "en": "This is what the LORD says: “Heaven is My throne, and earth is My footstool. What kind of house will you build for Me? Or where will My place of repose be?",
+      "fbv": "This is what the Lord says: Heaven is my throne, and the earth is where I place my feet. So where will this house be that you're going to build for me? Where will I lie down to rest?"
+    },
+    {
+      "num": 2,
+      "text": "나 여호와가 말하노라 나의 손이 이 모든 것을 지어서 다 이루었느니라 무릇 마음이 가난하고 심령에 통회하며 나의 말을 인하여 떠는 자 그 사람은 내가 권고하려니와",
+      "en": "Has not My hand made all these things? And so they came into being,” declares the LORD. “This is the one I will esteem: he who is humble and contrite in spirit, who trembles at My word.",
+      "fbv": "I made everything; that's how it all came into existence, says the Lord. Those I look favorably on are humble and repentant, and they tremble when I speak."
+    },
+    {
+      "num": 3,
+      "text": "소를 잡아 드리는 것은 살인함과 다름이 없고 어린 양으로 제사드리는 것은 개의 목을 꺾음과 다름이 없으며 드리는 예물은 돼지의 피와 다름이 없고 분향하는 것은 우상을 찬송함과 다름이 없이 하는 그들은 자기의 길을 택하며 그들의 마음은 가증한 것을 기뻐한즉",
+      "en": "Whoever slaughters an ox is like one who slays a man; whoever sacrifices a lamb is like one who breaks a dog’s neck; whoever presents a grain offering is like one who offers pig’s blood; whoever offers frankincense is like one who blesses an idol. Indeed, they have chosen their own ways and delighted in their abominations.",
+      "fbv": "When someone sacrifices a bull it's like human sacrifice, and when someone sacrifices a lamb, it's like breaking the neck of a dog. When they present a grain offering it's like presenting pig's blood, and when they burn incense it's like worshiping an idol. Since they have chosen to act like this and to love such disgusting things,"
+    },
+    {
+      "num": 4,
+      "text": "나도 유혹을 그들에게 택하여 주며 그 무서워하는 것을 그들에게 임하게 하리니 이는 내가 불러도 대답하는 자 없으며 내가 말하여도 그들이 청종하지 않고 오직 나의 목전에 악을 행하며 나의 기뻐하지 아니하는 것을 택하였음이니라 하시니라",
+      "en": "So I will choose their punishment and I will bring terror upon them, because I called and no one answered, I spoke and no one listened. But they did evil in My sight and chose that in which I did not delight.”",
+      "fbv": "I will also choose to punish them severely and to terrify them, because I called out to them but no one answered; I spoke to them, but no one listened. Instead they did what's evil in my sight, choosing to do what I hate."
+    },
+    {
+      "num": 5,
+      "text": "여호와의 말씀을 인하여 떠는 자들아 그 말씀을 들을지어다 이르시되 너희 형제가 너희를 미워하며 내 이름을 인하여 너희를 쫓아내며 이르기를 여호와께서는 영광을 나타내사 너희 기쁨을 우리에게 보이시기를 원하노라 하였으나 그들은 수치를 당하리라 하셨느니라",
+      "en": "You who tremble at His word, hear the word of the LORD: “Your brothers who hate you and exclude you because of My name have said, ‘Let the LORD be glorified that we may see your joy!’ But they will be put to shame.”",
+      "fbv": "Listen to what the Lord has to say, those of you who tremble when he speaks. This is what some of your people who hate you and throw you out have said: “Let the Lord be glorified, so we can see how happy you are!” but it's them who are going to be humiliated."
+    },
+    {
+      "num": 6,
+      "text": "훤화하는 소리가 성읍에서부터 오며 목소리가 성전에서부터 들리니 이는 여호와께서 그 대적에게 보응하시는 목소리로다",
+      "en": "Hear the uproar from the city; listen to the voice from the temple! It is the voice of the LORD, repaying His enemies what they deserve!",
+      "fbv": "Hear all the shouting from the city! Hear all the noise from the Temple! It's the sound of the Lord giving his enemies back what they deserve."
+    },
+    {
+      "num": 7,
+      "text": "시온은 구로하기 전에 생산하며 고통을 당하기 전에 남자를 낳았으니",
+      "en": "“Before she was in labor, she gave birth; before she was in pain, she delivered a boy.",
+      "fbv": "She gave birth before she went into labor, she delivered a boy before the pains came."
+    },
+    {
+      "num": 8,
+      "text": "이러한 일을 들은 자가 누구이며 이러한 일을 본 자가 누구이뇨 나라가 어찌 하루에 생기겠으며 민족이 어찌 순식간에 나겠느냐 그러나 시온은 구로하는 즉시에 그 자민을 순산하였도다",
+      "en": "Who has heard of such as this? Who has seen such things? Can a country be born in a day or a nation be delivered in an instant? Yet as soon as Zion was in labor, she gave birth to her children.",
+      "fbv": "Who has ever heard of anything like this? Who has seen this kind of thing before? Can a country be delivered in a day, can a nation be born in a moment? Yet as soon as Zion went into labor, she gave birth to her children."
+    },
+    {
+      "num": 9,
+      "text": "여호와께서 가라사대 내가 임산케 하였은즉 해산케 아니하겠느냐 네 하나님이 가라사대 나는 해산케 하는 자인즉 어찌 태를 닫겠느냐 하시니라",
+      "en": "Shall I bring a baby to the point of birth and not deliver it?” says the LORD. “Or will I who deliver close the womb?” says your God.",
+      "fbv": "Would I bring a baby to the point of birth and then not deliver it? the Lord asks. Would I who deliver the baby stop it from being born? the Lord asks again."
+    },
+    {
+      "num": 10,
+      "text": "예루살렘을 사랑하는 자여 다 그와 함께 기뻐하라 다 그와 함께 즐거워하라 그를 위하여 슬퍼하는 자여 다 그의 기쁨을 인하여 그와 함께 기뻐하라",
+      "en": "Be glad for Jerusalem and rejoice over her, all who love her. Rejoice greatly with her, all who mourn over her,",
+      "fbv": "Celebrate with Jerusalem and be happy for her, everyone who loves her; celebrate with her and sing for joy, everyone who mourns over her."
+    },
+    {
+      "num": 11,
+      "text": "너희가 젖을 빠는 것 같이 그 위로하는 품에서 만족하겠고 젖을 넉넉히 빤 것 같이 그 영광의 풍성함을 인하여 즐거워하리라",
+      "en": "so that you may nurse and be satisfied at her comforting breasts; you may drink deeply and delight yourselves in her glorious abundance.",
+      "fbv": "Like a baby you can nurse at her breasts that bring comfort, drinking deeply and being satisfied by all she has to give."
+    },
+    {
+      "num": 12,
+      "text": "여호와께서 이같이 말씀하시되 보라 내가 그에게 평강을 강 같이, 그에게 열방의 영광을 넘치는 시내 같이 주리니 너희가 그 젖을 빨 것이며 너희가 옆에 안기며 그 무릎에서 놀 것이라",
+      "en": "For this is what the LORD says: “I will extend peace to her like a river, and the wealth of nations like a flowing stream; you will nurse and be carried on her arm, and bounced upon her knees.",
+      "fbv": "This is what the Lord says: Watch! I'm going to give her peace and prosperity like a flowing river, the wealth of nations like an overflowing stream. You will nurse and be carried on her hip and played with on her knees."
+    },
+    {
+      "num": 13,
+      "text": "어미가 자식을 위로함 같이 내가 너희를 위로할 것인즉 너희가 예루살렘에서 위로를 받으리니",
+      "en": "As a mother comforts her son, so will I comfort you, and you will be consoled over Jerusalem.”",
+      "fbv": "Like a mother comforting her child, I will comfort you. You will be comforted in Jerusalem."
+    },
+    {
+      "num": 14,
+      "text": "너희가 이를 보고 마음이 기뻐서 너희 뼈가 연한 풀의 무성함 같으리라 여호와의 손은 그 종들에게 나타나겠고 그의 진노는 그 원수에게 더하리라",
+      "en": "When you see, you will rejoice, and you will flourish like grass; then the hand of the LORD will be revealed to His servants, but His wrath will be shown to His enemies.",
+      "fbv": "When you see this happening, you'll be happy deep inside, and you'll prosper like growing grass. The Lord's power will be recognized as blessing his servants and cursing his enemies."
+    },
+    {
+      "num": 15,
+      "text": "보라 여호와께서 불에 옹위되어 강림하시리니 그 수레들은 회리바람 같으리로다 그가 혁혁한 위세로 노를 베푸시며 맹렬한 화염으로 견책하실 것이라",
+      "en": "For behold, the LORD will come with fire—His chariots are like a whirlwind—to execute His anger with fury and His rebuke with flames of fire.",
+      "fbv": "Look! The Lord is coming surrounded by fire, his chariots whirling like the wind, to express his anger with fury, to give his reprimand in flames of fire."
+    },
+    {
+      "num": 16,
+      "text": "여호와께서 불과 칼로 모든 혈육에게 심판을 베푸신즉 여호와께 살륙 당할 자가 많으리니",
+      "en": "For by fire and by His sword, the LORD will execute judgment on all flesh, and many will be slain by the LORD.",
+      "fbv": "The Lord will execute judgment on everyone by fire and by his sword. There will be many killed by the Lord."
+    },
+    {
+      "num": 17,
+      "text": "스스로 거룩히 구별하며 스스로 정결케 하고 동산에 들어가서 그 가운데 있는 자를 따라 돼지 고기와 가증한 물건과 쥐를 먹는 자가 다 함께 망하리라 여호와의 말씀이니라",
+      "en": "“Those who consecrate and purify themselves to enter the groves—to follow one in the center of those who eat the flesh of swine and vermin and rats—will perish together,” declares the LORD.",
+      "fbv": "Those who dedicate themselves and make themselves pure in order to enter the sacred gardens, to worship the idol placed in the center, and to eat pork and vermin and rats and other disgusting things—they will all die together, says the Lord."
+    },
+    {
+      "num": 18,
+      "text": "내가 그들의 소위와 사상을 아노라 때가 이르면 열방과 열족을 모으리니 그들이 와서 나의 영광을 볼 것이며",
+      "en": "“And I, knowing their deeds and thoughts, am coming to gather all nations and tongues, and they will come and see My glory.",
+      "fbv": "I know what they're doing and what they're thinking. I will soon come to gather all nations and peoples of different languages. They will come and see my glory."
+    },
+    {
+      "num": 19,
+      "text": "내가 그들 중에 징조를 세워서 그들 중 도피한 자를 열방 곧 다시스와 뿔과 활을 당기는 룻과 및 두발과 야완과 또 나의 명성을 듣지도 못하고 나의 영광을 보지도 못한 먼 섬들로 보내리니 그들이 나의 영광을 열방에 선파하리라",
+      "en": "I will establish a sign among them, and I will send survivors from among them to the nations—to Tarshish, Put, and the archers of Lud; to Tubal, Javan, and the islands far away who have not heard of My fame or seen My glory. So they will proclaim My glory among the nations.",
+      "fbv": "I will give them a sign, and I will send some who survive to the nations. They will go to Tarshish, to the Libyans and Lydians (who are famous as archers), to Tubal and Greece, and to the distant lands that haven't heard about me or seen my glory. They will announce my glory among the nations."
+    },
+    {
+      "num": 20,
+      "text": "나 여호와가 말하노라 이스라엘 자손이 예물을 깨끗한 그릇에 담아 여호와의 집에 드림 같이 그들이 너희 모든 형제를 열방에서 나의 성산 예루살렘으로 말과 수레와 교자와 노새와 약대에 태워다가 여호와께 예물로 드릴 것이요",
+      "en": "And they will bring all your brothers from all the nations as a gift to the LORD on horses and chariots and wagons, on mules and camels, to My holy mountain Jerusalem,” says the LORD, “just as the Israelites bring an offering in a clean vessel to the house of the LORD.”",
+      "fbv": "They will bring back all your people from every nation to my holy mountain in Jerusalem as an offering to the Lord. They will come on horses, in chariots and wagons, and on mules and camels, says the Lord. They will bring them in the same way the Israelites bring their grain offerings to the Lord's Temple using vessels that are ceremonially clean."
+    },
+    {
+      "num": 21,
+      "text": "나는 그 중에서 택하여 제사장과 레위인을 삼으리라 여호와의 말이니라",
+      "en": "“And I will select some of them as priests and Levites,” says the LORD.",
+      "fbv": "I will choose some of them as priests and Levites, says the Lord."
+    },
+    {
+      "num": 22,
+      "text": "나 여호와가 말하노라 나의 지을 새 하늘과 새 땅이 내 앞에 항상 있을 것 같이 너희 자손과 너희 이름이 항상 있으리라",
+      "en": "“For just as the new heavens and the new earth, which I will make, will endure before Me,” declares the LORD, “so your descendants and your name will endure.",
+      "fbv": "As the new heavens and the new earth, which I will make, will last forever, so your descendants and your reputation will also last forever, says the Lord."
+    },
+    {
+      "num": 23,
+      "text": "여호와가 말하노라 매 월삭과 매 안식일에 모든 혈육이 이르러 내 앞에 경배하리라",
+      "en": "From one New Moon to another and from one Sabbath to another, all mankind will come to worship before Me,” says the LORD.",
+      "fbv": "Everyone will come and worship me, from one New Moon to the next, and from one Sabbath to the next, says the Lord."
+    },
+    {
+      "num": 24,
+      "text": "그들이 나가서 내게 패역한 자들의 시체들을 볼 것이라 그 벌레가 죽지 아니하며 그 불이 꺼지지 아니하여 모든 혈육에게 가증함이 되리라",
+      "en": "“As they go forth, they will see the corpses of the men who have rebelled against Me; for their worm will never die, their fire will never be quenched, and they will be a horror to all mankind.”",
+      "fbv": "They will go out and see the dead bodies of those who rebelled against me. The worms that eat them won't die, the fire that burns them won't go out, and everyone who sees them will be horrified."
+    }
+  ],
+  "questionSets": {
+    "easy": [
+      {
+        "id": "easy-1",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "1–2절에서 하나님은 자신이 어떤 분이라고 말씀하시며, 어떤 사람을 돌아보신다고(권고하신다고) 하시나요?",
+        "verseHint": "1–2절",
+        "leaderNudge": "하늘과 땅을 무엇에 비유하셨는지 먼저 찾고, 2절 끝부분에 나오는 세 가지 마음의 태도를 살펴보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "하나님은 하늘을 보좌로, 땅을 발등상으로 삼으시고 만물을 지으신 분입니다. 하나님은 마음이 가난하고 심령에 통회하며 주의 말씀을 인하여 떠는 사람을 돌아보신다고 하십니다.",
+          "gospel": "온 우주의 주인이신 하나님께서도 낮고 겸손한 마음을 가진 한 사람을 결코 외면하지 않으십니다."
+        }
+      },
+      {
+        "id": "easy-2",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "13절에서 하나님은 예루살렘 백성을 누구의 모습에 비유하며 위로하겠다고 약속하시나요?",
+        "verseHint": "13절",
+        "leaderNudge": "13절 앞부분에 나오는 가족 관계의 비유를 그대로 찾아보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "하나님은 마치 어머니가 자식을 위로하는 것처럼 친히 백성들을 위로하시겠다고 약속하십니다.",
+          "gospel": "엄위하신 심판주이신 동시에, 우리를 품에 안아 다독이시는 다정한 어머니 같은 하나님의 사랑을 보여줍니다."
+        }
+      },
+      {
+        "id": "easy-3",
+        "type": "interpretation",
+        "badge": "해석 · 본문의 의미",
+        "prompt": "하나님이 겉으로 드리는 제사(3절)를 기뻐하지 않으시고, 2절의 가난한 마음을 찾으시는 이유는 무엇일까요?",
+        "verseHint": "2–4절",
+        "leaderNudge": "3절 끝과 4절에서 하나님이 지적하신 백성들의 실제 마음과 행동이 무엇인지 연결해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "그들이 입술과 손으로는 제사를 드리면서도 실제로는 하나님의 부르심에 대답하지 않고 자기 길과 악을 택했기 때문입니다. 하나님은 껍데기뿐인 종교 행위가 아니라 진실한 마음의 순종을 원하십니다.",
+          "gospel": "하나님은 우리의 완벽한 행위가 아니라, 주님 없이는 살 수 없다고 고백하는 정직한 심령을 기뻐하십니다."
+        }
+      },
+      {
+        "id": "easy-4",
+        "type": "christ",
+        "badge": "그리스도의 발견",
+        "crossRef": "마태복음 5:3–4",
+        "prompt": "연결 말씀(마태복음 5:3-4)에서 예수님은 마음이 가난하고 애통하는 자들에게 어떤 복을 약속하시나요? 오늘 본문의 하나님의 마음과 어떻게 이어지나요?",
+        "verseHint": "2절, 13절 / 마태복음 5:3-4",
+        "leaderNudge": "이사야 66:2의 '마음이 가난하고 통회하는 자'와 마태복음 5:3-4의 '심령이 가난한 자, 애통하는 자'에게 주어지는 약속을 나란히 놓고 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "예수님은 심령이 가난한 자에게 천국을 주시고, 애통하는 자에게 위로를 약속하셨습니다. 이는 구약에서 하나님이 가난하고 통회하는 자를 돌아보시며 어머니처럼 위로하시겠다는 약속이 예수님을 통해 그대로 이루어졌음을 보여줍니다.",
+          "gospel": "오늘도 자신의 연약함을 인정하고 예수님께 나아가는 사람은 천국과 참된 위로를 선물로 받습니다.",
+          "keyword": "가난한 자(아나빔): 세상에서 의지할 곳 없이 오직 하나님만 바라보는 겸손한 성도"
+        },
+        "crossRefEn": "Matthew 5:3-4",
+        "crossRefText": "심령이 가난한 자는 복이 있나니 천국이 저희 것임이요 애통하는 자는 복이 있나니 저희가 위로를 받을 것임이요",
+        "crossRefTextEn": "“Blessed are the poor in spirit, for theirs is the kingdom of heaven. Blessed are those who mourn, for they will be comforted.",
+        "crossRefTextFbv": "“Blessed are those who recognize they are spiritually poor, for the kingdom of heaven is theirs. Blessed are those who mourn, for they shall be comforted."
+      }
+    ],
+    "medium": [
+      {
+        "id": "fact-1",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "3–4절에서 하나님은 자기 길을 택하며 가증한 것을 기뻐하는 자들의 제사를 무엇과 다름없다고 표현하시나요?",
+        "verseHint": "3–4절",
+        "leaderNudge": "소, 어린 양, 예물, 분향이라는 정상적인 제사가 각각 어떤 끔찍한 행위와 나란히 놓였는지 살펴보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "소를 잡는 것은 살인과, 어린 양 제사는 개의 목을 꺾음과, 예물은 돼지의 피와, 분향은 우상 찬송과 다름없다고 하십니다. 마음 없는 형식적 예배를 하나님이 얼마나 혐오하시는지 강하게 드러납니다.",
+          "gospel": "하나님과의 인격적인 관계가 빠진 종교 생활은 오히려 주님 앞에서 무거운 죄가 될 수 있음을 일깨워 줍니다."
+        }
+      },
+      {
+        "id": "fact-2",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "5절에서 여호와의 말씀을 인하여 떠는 자들은 누구에게 어떤 대우를 받고 있으며, 하나님은 그 대적들에게 어떻게 하시겠다고 하시나요?",
+        "verseHint": "5–6절",
+        "leaderNudge": "5절 안에서 '너희 형제'가 한 말과 행동, 그리고 절 끝부분에 나오는 하나님의 판결을 찾아보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "말씀을 경외하는 자들은 오히려 같은 형제들에게 미움을 받고 쫓겨나며 조롱을 당하고 있습니다. 그러나 하나님은 그 조롱하는 대적들이 수치를 당하고 보응을 받을 것이라고 선언하십니다.",
+          "gospel": "신앙 때문에 겪는 억울함과 외로움을 하나님은 다 보고 계시며 친히 갚아 주십니다."
+        }
+      },
+      {
+        "id": "interpret-1",
+        "type": "interpretation",
+        "badge": "해석 · 당시 맥락의 의미",
+        "prompt": "7–9절에서 시온이 해산의 고통도 없이 순식간에 자녀를 낳는다는 비유는 당시 지치고 소망을 잃은 백성들에게 어떤 의미였을까요?",
+        "verseHint": "7–9절",
+        "leaderNudge": "포로 생활에서 막 돌아와 황폐한 땅을 보던 백성들의 입장에서 '나라가 하루에 생기는 일'이 어떻게 들렸을지 생각해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "인간의 계산으로는 불가능해 보이는 이스라엘의 회복을 하나님께서 직접 시작하셨으니 반드시 완성하시겠다는 약속입니다. 인간의 힘이 아니라 하나님의 열심이 구원을 이루심을 선포합니다.",
+          "gospel": "우리의 회복과 구원은 우리의 노력이 아니라 신실하신 하나님의 능력으로 단번에 이루어집니다."
+        }
+      },
+      {
+        "id": "interpret-2",
+        "type": "reflection",
+        "badge": "성찰 · 말씀 앞의 내 모습",
+        "prompt": "3–4절의 백성들처럼 나도 예배와 기도의 자리에 있으면서 실제로는 내가 원하는 길과 우상을 더 기뻐하고 있지는 않은지 돌아본다면 어떤 모습이 떠오르나요?",
+        "verseHint": "3–4절",
+        "leaderNudge": "겉으로 드러나는 신앙의 모양과, 아무도 보지 않을 때 내 마음이 진짜로 의지하고 기뻐하는 것을 솔직히 비교해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "주일에는 예배를 드리지만 평일에는 돈이나 인정, 내 계획의 성공을 하나님보다 더 의지하며 살아갈 때가 많습니다. 하나님의 음성에는 귀를 닫고 내 뜻대로 되기를 바라는 위선적인 모습이 내 안에도 있습니다.",
+          "gospel": "이 부끄러운 현실을 숨기지 않고 주님 앞에 정직하게 내어놓을 때 비로소 은혜가 시작됩니다."
+        }
+      },
+      {
+        "id": "christ-1",
+        "type": "christ",
+        "badge": "그리스도의 발견",
+        "crossRef": "히브리서 10:19–20",
+        "prompt": "우리의 불완전한 제사와 위선으로는 결코 하나님께 나아갈 수 없지만, 연결 말씀(히브리서 10:19-20)에서 예수님은 우리를 위해 어떤 새로운 길을 열어 주셨나요?",
+        "verseHint": "3절 / 히브리서 10:19-20",
+        "leaderNudge": "구약의 동물의 피나 형식적 제사와 달리, 예수님이 무엇을 통해 하나님께 나아가는 길을 여셨는지 집중해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "예수님은 자신의 육체와 피를 단번에 드리는 참된 제사가 되심으로, 우리가 담대히 하나님의 성소에 들어갈 새롭고 산 길을 열어 주셨습니다. 이제 우리는 겉치레 제사가 아니라 예수님의 은혜를 의지해 하나님께 나아갑니다.",
+          "gospel": "내 의로움은 턱없이 부족하지만, 십자가에서 찢기신 예수님의 몸이 우리를 하나님 품으로 인도하는 영원한 다리가 되었습니다.",
+          "keyword": "새롭고 산 길: 예수님의 십자가 대속으로 단번에 열린 영원한 구원의 길"
+        },
+        "crossRefEn": "Hebrews 10:19-20",
+        "crossRefText": "그러므로 형제들아 우리가 예수의 피를 힘입어 성소에 들어갈 담력을 얻었나니 그 길은 우리를 위하여 휘장 가운데로 열어 놓으신 새롭고 산 길이요 휘장은 곧 저의 육체니라",
+        "crossRefTextEn": "Therefore, brothers, since we have confidence to enter the Most Holy Place by the blood of Jesus, by the new and living way opened for us through the curtain of His body,",
+        "crossRefTextFbv": "Now we have the confidence, brothers and sisters, to enter the Most Holy Place by the blood of Jesus. Through his life and death, he opened up a brand-new, living way through the veil to God."
+      }
+    ],
+    "advanced": [
+      {
+        "id": "adv-0",
+        "type": "outline",
+        "badge": "구조 · 문단 나누기",
+        "prompt": "본문 전체의 큰 흐름을 한눈에 볼 수 있도록, 아래 나누어진 3개의 문단을 읽고 각 문단에 나만의 소제목을 붙여보세요.",
+        "verseHint": "1–24절",
+        "leaderNudge": "각 문단에서 하나님이 누구를 심판하시고 누구를 위로·구원하시는지 대조되는 대상에 주목해 제목을 지어보세요.",
+        "placeholder": "",
+        "sections": [
+          {
+            "range": "1–6절",
+            "guide": "참된 예배자와 거짓 예배자"
+          },
+          {
+            "range": "7–17절",
+            "guide": "시온의 위로와 대적의 심판"
+          },
+          {
+            "range": "18–24절",
+            "guide": "열방의 구원과 새 하늘 새 땅"
+          }
+        ],
+        "sampleAnswer": {
+          "summary": "1–6절: 하나님이 찾으시는 겸손한 예배자 / 7–17절: 어머니 같은 위로와 불같은 심판 / 18–24절: 열방을 모으시는 새 하늘과 새 땅의 완성.",
+          "gospel": "심판과 위로가 교차하는 가운데, 하나님의 구원 계획은 결국 온 열방과 새 창조로 확장됩니다."
+        }
+      },
+      {
+        "id": "adv-1",
+        "type": "structure",
+        "badge": "관찰 · 흐름과 구조",
+        "prompt": "14–16절을 보면 하나님의 손길과 임재가 두 부류의 사람에게 정반대로 나타납니다. '그 종들'과 '그 원수(모든 혈육)'에게 각각 어떻게 나타나나요?",
+        "verseHint": "14–16절",
+        "leaderNudge": "14절 하반절의 대조와 15–16절에 묘사된 하나님의 강림 장면을 나란히 비교해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "여호와의 종들에게는 마음이 기뻐 뼈가 연한 풀처럼 무성해지는 생명의 손길로 나타나지만, 원수들에게는 불에 옹위되어 회리바람처럼 임하시는 맹렬한 진노와 심판으로 나타납니다.",
+          "gospel": "동일한 하나님의 임재가 믿는 자에게는 생명이 되고, 끝까지 거부하는 자에게는 심판이 됩니다."
+        }
+      },
+      {
+        "id": "adv-2",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "18–21절에서 하나님은 '열방과 열족'을 모으신 후, 그들 중에서 도피한 자들을 어디로 보내시며 또 그들 중 일부를 무엇으로 삼으시겠다고 하시나요?",
+        "verseHint": "18–21절",
+        "leaderNudge": "19절에서 하나님의 영광을 전파하는 사명과, 21절에서 하나님이 친히 택해 세우시는 직분이 무엇인지 확인해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "하나님은 아직 주의 명성을 듣지 못한 먼 섬들과 열방으로 그들을 보내어 주의 영광을 전파하게 하십니다. 더욱 놀라운 것은, 이방 민족 중에서 택하여 제사장과 레위인을 삼으시겠다는 선언입니다.",
+          "gospel": "구약의 혈통적 장벽을 넘어, 모든 민족이 복음의 제사장으로 부름받는 놀라운 은혜를 미리 보여줍니다."
+        }
+      },
+      {
+        "id": "adv-3",
+        "type": "interpretation",
+        "badge": "해석 · 당시 맥락의 의미",
+        "prompt": "율법상 레위 지파만 맡을 수 있었던 '제사장과 레위인' 직분을 이방인들에게도 주시겠다는 21절의 말씀은 당시 유대인들에게 어떤 충격과 의미를 주었을까요?",
+        "verseHint": "20–21절",
+        "leaderNudge": "선택받은 민족이라는 자부심이 강했던 유대인들이 21절을 들었을 때 어떤 고정관념이 깨졌을지 생각해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "구원이 특정 혈통이나 예루살렘 성전이라는 공간에 갇혀 있지 않고, 하나님을 경외하는 온 열방으로 열려 있음을 선포하는 파격적인 말씀입니다. 민족적 특권 의식을 깨뜨리는 복음의 예고입니다.",
+          "gospel": "누구든지 예수 그리스도를 믿으면 왕 같은 제사장이 되는 신약 시대의 축복을 미리 비추어 줍니다."
+        }
+      },
+      {
+        "id": "adv-4",
+        "type": "interpretation",
+        "badge": "심화 해석 · 본문의 핵심",
+        "prompt": "22–24절은 영원한 '새 하늘과 새 땅'에서의 경배와 동시에 패역한 자들의 꺼지지 않는 불을 함께 보여줍니다. 이사야서 전체를 이 두 장면의 대조로 마무리하는 이유는 무엇일까요?",
+        "verseHint": "22–24절",
+        "leaderNudge": "모든 역사의 끝에서 인간 앞에 놓인 두 가지 영원한 운명이 오늘 우리의 선택과 어떻게 연결되는지 묵상해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "하나님의 공의와 은혜가 영원히 완성됨을 선포하며, 지금 이 땅에서 하나님 앞에 어떤 태도로 설 것인지 엄중한 결단을 촉구하기 위함입니다. 중간 지대는 없으며 오직 순종과 반역의 결과만 남습니다.",
+          "gospel": "영원한 심판을 피하고 새 하늘과 새 땅의 예배자가 되는 길은 오직 지금 주님께 돌이키는 것입니다."
+        }
+      },
+      {
+        "id": "adv-5",
+        "type": "reflection",
+        "badge": "성찰 · 우리의 한계와 우상",
+        "prompt": "17절처럼 스스로 거룩히 구별한다고 하면서도 은밀히 가증한 우상을 따르는 이중성, 혹은 내가 가진 신앙적 경력을 특권처럼 여기는 교만이 내 안에 어떻게 자리 잡고 있나요?",
+        "verseHint": "17절, 21절",
+        "leaderNudge": "남들 앞에서의 경건한 모습과 혼자 있을 때의 은밀한 탐욕 사이의 간극을 정직하게 직면해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "신앙생활의 연수나 직분을 의지하며 은근히 다른 사람을 판단하거나, 겉으로는 경건해 보이지만 내면에는 세상적인 욕망과 쾌락을 놓지 못하는 이중적인 모습이 내 안에도 있습니다.",
+          "gospel": "우리의 거룩함은 스스로 만들어낼 수 없으며, 오직 주님의 십자가 은혜로 매일 씻김 받아야 합니다."
+        }
+      },
+      {
+        "id": "adv-6",
+        "type": "christ",
+        "badge": "그리스도의 발견",
+        "crossRef": "요한계시록 21:1–3",
+        "prompt": "이사야가 바라본 '새 하늘과 새 땅'과 '열방의 경배'가 연결 말씀(요한계시록 21:1-3)에서 예수 그리스도 안에서 어떻게 최종 완성되나요?",
+        "verseHint": "1절, 22–23절 / 요한계시록 21:1-3",
+        "leaderNudge": "이사야 66:1의 '나의 안식할 처소가 어디랴'는 질문과 요한계시록 21:3의 '하나님의 장막이 사람들과 함께 있으매'를 연결해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "구약의 성전은 그림자에 불과했으나, 예수 그리스도를 통해 완성될 새 하늘과 새 땅에서는 하나님이 친히 백성들과 함께 거하시는 영원한 장막이 되십니다. 모든 눈물과 사망이 사라지고 열방이 주님을 경배하는 완전한 안식이 임합니다.",
+          "gospel": "오늘 우리가 드리는 예배는 장차 예수님과 함께 영원히 누릴 새 하늘과 새 땅의 영광스러운 예행연습입니다.",
+          "keyword": "새 하늘과 새 땅(샤마임 하다쉼): 죄와 죽음이 완전히 사라지고 하나님이 친히 거하시는 영원한 창조"
+        },
+        "crossRefEn": "Revelation 21:1-3",
+        "crossRefText": "또 내가 새 하늘과 새 땅을 보니 처음 하늘과 처음 땅이 없어졌고 바다도 다시 있지 않더라 또 내가 보매 거룩한 성 새 예루살렘이 하나님께로부터 하늘에서 내려오니 그 예비한 것이 신부가 남편을 위하여 단장한 것 같더라 내가 들으니 보좌에서 큰 음성이 나서 가로되 보라 하나님의 장막이 사람들과 함께 있으매 하나님이 저희와 함께 거하시리니 저희는 하나님의 백성이 되고 하나님은 친히 저희와 함께 계셔서",
+        "crossRefTextEn": "Then I saw a new heaven and a new earth, for the first heaven and earth had passed away, and the sea was no more. I saw the holy city, the new Jerusalem, coming down out of heaven from God, prepared as a bride adorned for her husband. And I heard a loud voice from the throne saying: “Behold, the dwelling place of God is with man, and He will dwell with them. They will be His people, and God Himself will be with them as their God.",
+        "crossRefTextFbv": "Then I saw a new heaven and a new earth. The first heaven and the first earth had disappeared, and the sea no longer existed. I saw the holy city, New Jerusalem, descending from God out of heaven, prepared like a bride made beautiful for her husband. I heard a loud voice from the throne say, “Now God's home is with human beings and he will live with them. They will be his people. God himself will be with them as their God."
+      }
+    ]
+  },
+  "application": {
+    "heartQuestion": "오늘 나는 하나님 앞에서 겉치레 신앙을 내세우고 있나요, 아니면 말씀 앞에 떠는 가난한 마음으로 서 있나요?",
+    "yieldPrompt": "내 힘으로 거룩해지려 하거나 내 방식대로 삶을 통제하려는 마음을 내려놓고, 오늘 주님께 맡겨 드릴 한 가지는 무엇인가요?",
+    "actionPrompt": "오늘 그 겉치레와 교만을 내려놓고, 가난한 마음으로 주님의 말씀 앞에 서기 위해 옮길 구체적인 한 걸음은?",
+    "gracePrompt": "오늘 말씀을 통해 만난 하나님·예수님은 어떤 분이신가요?",
+    "defaultVerseRef": "이사야 66:2",
+    "defaultVerseText": "나 여호와가 말하노라 나의 손이 이 모든 것을 지어서 다 이루었느니라 무릇 마음이 가난하고 심령에 통회하며 나의 말을 인하여 떠는 자 그 사람은 내가 권고하려니와",
+    "defaultVerseTextEn": "Has not My hand made all these things? And so they came into being,” declares the LORD. “This is the one I will esteem: he who is humble and contrite in spirit, who trembles at My word.",
+    "defaultVerseTextFbv": "I made everything; that's how it all came into existence, says the Lord. Those I look favorably on are humble and repentant, and they tremble when I speak.",
+    "areas": [
+      "내 마음",
+      "가정",
+      "직장·일터",
+      "교회·이웃"
+    ],
+    "suggestions": [
+      {
+        "area": "내 마음",
+        "when": "오늘 잠자리에 들기 전 5분",
+        "action": "하루 동안 내가 의지했던 겉치레와 교만을 솔직히 고백하며 회개 기도하기"
+      },
+      {
+        "area": "가정",
+        "when": "저녁 식사 후 가족과 대화할 때",
+        "action": "어머니처럼 위로하시는 주님을 닮아, 지친 가족의 이야기를 판단 없이 끝까지 들어주기"
+      },
+      {
+        "area": "직장·일터",
+        "when": "업무 중 스트레스가 밀려올 때",
+        "action": "내 힘으로 통제하려 하지 않고 잠시 멈춰 '주님, 저는 가난한 마음으로 주만 의지합니다' 고백하기"
+      },
+      {
+        "area": "교회·이웃",
+        "when": "오늘 하루 만나는 지인에게",
+        "action": "신앙이나 외모로 사람을 판단하지 않고, 주님의 따뜻한 위로와 격려의 말 한마디 건네기"
+      }
+    ],
+    "obstaclePrompt": "오늘 이 다짐을 실천하는 데 방해가 될 수 있는 내 안의 게으름이나 자존심은 무엇인가요?",
+    "prayBackTemplate": "주님, \"{verse}\" 말씀처럼 마음이 가난하고 말씀 앞에 떠는 자를 찾으시는 주님 앞에 오늘 주신 다짐({action}) 따라 겸손히 걸어가게 하소서. 예수님의 이름으로 기도합니다. 아멘!"
+  }
+}

@@ -1,0 +1,388 @@
+{
+  "date": "2027-01-02",
+  "dayLabel": "2027년 1월 2일 토요일",
+  "shortLabel": "1/2 (토)",
+  "reference": "마태복음 1:18–25",
+  "englishReference": "Matthew 1:18-25",
+  "title": "우리와 함께 계시는 구원자",
+  "englishTitle": "The Savior Who Is With Us",
+  "translation": "개역한글판 (저작권 만료 공개본)",
+  "englishTranslation": "BSB (Berean Standard Bible, Public Domain)",
+  "easyEnglishTranslation": "FBV (Free Bible Version, CC BY-SA 4.0)",
+  "officialDailyBibleUrl": "https://sum.su.or.kr:8888/bible/today",
+  "reminders": {
+    "morningTitle": "마태복음 1:18–25 · 임마누엘의 아침",
+    "morningBody": "예상치 못한 두려움 속에서도 우리와 함께 계시는 주님의 음성에 귀 기울여 보세요.",
+    "eveningTitle": "하루를 마치기 전 · 마태복음 1:21",
+    "eveningBody": "오늘 하루 수고한 당신을 죄에서 구원하시고 지금도 함께하시는 예수님께 나아오세요."
+  },
+  "story": {
+    "narrative": "요셉은 약혼녀 마리아가 임신했다는 소식을 듣고 큰 충격에 빠졌습니다. 의로운 사람이었던 그는 마리아를 보호하기 위해 조용히 파혼하려 했습니다. 그때 꿈에 천사가 나타나 아기가 성령으로 잉태되었으며, 자기 백성을 죄에서 구원할 '예수'라 부르라 알려주었습니다. 요셉은 두려움을 내려놓고 말씀대로 순종하여 마리아를 아내로 맞이했습니다.",
+    "takeaway": "내 계획이 흔들릴 때에도 하나님은 우리와 함께하시며 구원의 길을 열어 가십니다.",
+    "prayer": "주님, 이해할 수 없는 상황 앞에서도 요셉처럼 주님의 말씀을 신뢰하게 하소서. 오늘도 임마누엘로 나와 함께해 주셔서 감사합니다. 예수님의 이름으로 기도합니다. 아멘!"
+  },
+  "openingPrayer": "하나님 아버지, 오늘 말씀을 통해 우리를 죄에서 구원하시고 우리와 함께하시는 예수님을 깊이 만나게 하소서. 우리의 두려움을 내려놓고 말씀에 순종하는 마음을 주옵소서. 아멘.",
+  "icebreaker": "내 계획과 전혀 다른 일이 생겨 당황했던 적이 있나요? 그때 어떤 마음이 들었는지 나누어 보세요.",
+  "context": {
+    "redemptiveStage": "예수 그리스도의 복음",
+    "genreTip": "구약의 약속이 예수님의 탄생으로 어떻게 성취되는지 주목하며 읽어 보세요.",
+    "author": "세리 출신 사도 마태가 유대인들에게 예수님이 약속된 메시아임을 전하며 기록했습니다.",
+    "summary": "마태복음 1장 전반부에서 아브라함과 다윗의 자손으로 이어지는 예수님의 족보를 소개한 뒤, 이제 본문은 예수님이 구체적으로 어떻게 태어나셨는지 그 과정을 들려줍니다. 정혼한 마리아와 요셉 사이에 일어난 놀라운 사건을 다룹니다.",
+    "glossary": [
+      {
+        "term": "정혼",
+        "meaning": "결혼을 앞두고 법적으로 약혼한 상태로, 당시에는 부부와 같은 법적 구속력이 있었습니다."
+      },
+      {
+        "term": "현몽",
+        "meaning": "꿈속에 나타나 뜻을 보여 주시는 것을 말합니다."
+      },
+      {
+        "term": "임마누엘",
+        "meaning": "‘하나님이 우리와 함께 계시다’라는 뜻을 가진 이름입니다."
+      }
+    ]
+  },
+  "verses": [
+    {
+      "num": 18,
+      "text": "예수 그리스도의 나심은 이러하니라 그 모친 마리아가 요셉과 정혼하고 동거하기 전에 성령으로 잉태된 것이 나타났더니",
+      "en": "This is how the birth of Jesus Christ came about: His mother Mary was pledged in marriage to Joseph, but before they came together, she was found to be with child through the Holy Spirit.",
+      "fbv": "This is how the birth of Jesus the Messiah happened. His mother, Mary, was engaged to Joseph, but before they slept together she became pregnant by the Holy Spirit."
+    },
+    {
+      "num": 19,
+      "text": "그 남편 요셉은 의로운 사람이라 저를 드러내지 아니하고 가만히 끊고자하여",
+      "en": "Because Joseph her husband was a righteous man and was unwilling to disgrace her publicly, he resolved to divorce her quietly.",
+      "fbv": "Joseph, her fiancé, was a good man and didn't want to shame her publicly, so he decided to break the engagement discreetly."
+    },
+    {
+      "num": 20,
+      "text": "이 일을 생각할 때에 주의 사자가 현몽하여 가로되 다윗의 자손 요셉아 네 아내 마리아 데려오기를 무서워 말라 저에게 잉태된 자는 성령으로 된 것이라",
+      "en": "But after he had pondered these things, an angel of the Lord appeared to him in a dream and said, “Joseph, son of David, do not be afraid to embrace Mary as your wife, for the One conceived in her is from the Holy Spirit.",
+      "fbv": "While he was thinking about all of this, an angel of the Lord appeared to him in a dream and told him, “Joseph, son of David, don't be afraid to marry Mary because she is pregnant by the Holy Spirit."
+    },
+    {
+      "num": 21,
+      "text": "아들을 낳으리니 이름을 예수라 하라 이는 그가 자기 백성을 저희 죄에서 구원할 자이심이라 하니라",
+      "en": "She will give birth to a Son, and you are to give Him the name Jesus, because He will save His people from their sins.”",
+      "fbv": "She will give birth to a son and you shall call him Jesus, for he will save people from their sins.”"
+    },
+    {
+      "num": 22,
+      "text": "이 모든 일의 된 것은 주께서 선지자로 하신 말씀을 이루려 하심이니 가라사대",
+      "en": "All this took place to fulfill what the Lord had said through the prophet:",
+      "fbv": "(Now this all happened to fulfill what the Lord said through the prophet:"
+    },
+    {
+      "num": 23,
+      "text": "보라 처녀가 잉태하여 아들을 낳을 것이요 그 이름은 임마누엘이라 하리라 하셨으니 이를 번역한즉 하나님이 우리와 함께 계시다 함이라",
+      "en": "“Behold, the virgin will be with child and will give birth to a son, and they will call Him Immanuel” (which means, “God with us”).",
+      "fbv": "“A virgin will become pregnant, and will give birth to a son. They will call him Immanuel,” which means “God with us.”)"
+    },
+    {
+      "num": 24,
+      "text": "요셉이 잠을 깨어 일어나서 주의 사자의 분부대로 행하여 그 아내를 데려왔으나",
+      "en": "When Joseph woke up, he did as the angel of the Lord had commanded him and embraced Mary as his wife.",
+      "fbv": "Joseph woke up and did what the angel of the Lord told him to do."
+    },
+    {
+      "num": 25,
+      "text": "아들을 낳기까지 동침치 아니하더니 낳으매 이름을 예수라 하니라",
+      "en": "But he had no union with her until she gave birth to a Son. And he gave Him the name Jesus.",
+      "fbv": "Joseph married Mary, but did not sleep with her until after she had given birth to a son, whom he named Jesus."
+    }
+  ],
+  "questionSets": {
+    "easy": [
+      {
+        "id": "easy-1",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "마리아가 성령으로 잉태된 사실을 알게 된 요셉은 처음에 어떻게 하려고 했나요?",
+        "verseHint": "19절",
+        "leaderNudge": "19절에서 요셉의 성품을 설명하는 표현과 그가 내린 결정을 찾아보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "요셉은 의로운 사람이어서 마리아를 공개적으로 부끄럽게 하지 않고 조용히 관계를 끊으려고 했습니다.",
+          "gospel": "사람의 시선이나 분노보다 상대를 배려하려 했던 요셉의 모습 속에서 하나님의 긍휼을 엿볼 수 있습니다."
+        }
+      },
+      {
+        "id": "easy-2",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "꿈에 나타난 주의 사자는 태어날 아기의 이름을 무엇이라 하라고 했으며, 그 이유는 무엇인가요?",
+        "verseHint": "21절",
+        "leaderNudge": "21절에서 아기의 이름과 그 이름 뒤에 이어지는 설명을 살펴보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "아기의 이름을 '예수'라고 하라고 했습니다. 이는 그가 자기 백성을 그들의 죄에서 구원할 분이기 때문입니다.",
+          "gospel": "예수님은 단순히 좋은 선생님이 아니라, 우리를 죄에서 건져내시는 구원자로 오셨습니다."
+        }
+      },
+      {
+        "id": "easy-3",
+        "type": "interpretation",
+        "badge": "해석 · 본문의 의미",
+        "prompt": "하나님이 선지자를 통해 약속하신 '임마누엘'이라는 이름은 오늘 우리에게 어떤 의미로 다가오나요?",
+        "verseHint": "22-23절",
+        "leaderNudge": "23절 끝부분에 번역된 임마누엘의 뜻을 천천히 묵상해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "임마누엘은 '하나님이 우리와 함께 계시다'는 뜻으로, 하나님이 멀리 계신 분이 아니라 우리 삶 한가운데 찾아오시는 분임을 보여 줍니다.",
+          "gospel": "우리가 홀로 두려워할 때에도 하나님은 결코 우리를 떠나지 않고 함께하십니다."
+        }
+      },
+      {
+        "id": "easy-4",
+        "type": "christ",
+        "badge": "그리스도의 발견",
+        "crossRef": "마태복음 28:20",
+        "prompt": "임마누엘로 오신 예수님은 연결 말씀에서 제자들에게 어떤 따뜻한 약속을 주시나요?",
+        "verseHint": "23절, 마태복음 28:20",
+        "leaderNudge": "본문의 '임마누엘'과 연결 말씀의 마지막 약속이 어떻게 이어지는지 비교해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "예수님은 세상 끝날까지 우리와 항상 함께 있으리라고 약속하십니다.",
+          "gospel": "아기로 오신 임마누엘 예수님은 지금도 성령으로 우리 곁에 계시며 우리의 걸음을 동행하십니다.",
+          "keyword": "임마누엘(히브리어 '임마누 엘') — '우리와 함께 계시는 하나님'이라는 뜻으로 예수님의 존재 목적을 나타냅니다."
+        },
+        "crossRefEn": "Matthew 28:20",
+        "crossRefText": "내가 너희에게 분부한 모든 것을 가르쳐 지키게 하라 볼찌어다 내가 세상 끝날까지 너희와 항상 함께 있으리라 하시니라",
+        "crossRefTextEn": "and teaching them to obey all that I have commanded you. And surely I am with you always, even to the end of the age.”",
+        "crossRefTextFbv": "Teach them to follow all the commands I have given you. Remember, I am always with you, to the very end of the world.”"
+      }
+    ],
+    "medium": [
+      {
+        "id": "fact-1",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "주의 사자는 요셉을 어떻게 부르며, 무엇을 두려워하지 말라고 말씀했나요?",
+        "verseHint": "20절",
+        "leaderNudge": "20절에서 천사가 요셉에게 건넨 호칭과 명령을 찾아보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "천사는 요셉을 '다윗의 자손 요셉아'라고 부르며, 아내 마리아 데려오기를 무서워하지 말라고 했습니다.",
+          "gospel": "하나님은 우리의 두려움을 아시고, 우리가 감당할 수 있도록 친히 찾아와 말씀해 주십니다."
+        }
+      },
+      {
+        "id": "fact-2",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "잠에서 깬 요셉은 주의 사자의 말씀에 어떻게 반응했나요?",
+        "verseHint": "24-25절",
+        "leaderNudge": "24절과 25절에 기록된 요셉의 구체적인 행동을 차례로 살펴보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "요셉은 일어나 천사의 분부대로 마리아를 아내로 데려왔고, 아들을 낳기까지 동침하지 않다가 낳으매 이름을 예수라 불렀습니다.",
+          "gospel": "요셉의 즉각적이고 온전한 순종이 하나님의 구원 계획을 이루는 통로가 되었습니다."
+        }
+      },
+      {
+        "id": "interpret-1",
+        "type": "interpretation",
+        "badge": "해석 · 당시 맥락의 의미",
+        "prompt": "당시 사회에서 정혼한 여인의 임신을 받아들이는 것이 요셉에게 왜 큰 두려움과 결단이 필요한 일이었을까요?",
+        "verseHint": "18-20절",
+        "leaderNudge": "당시 정혼의 의미와 사람들이 요셉과 마리아를 바라볼 시선을 떠올려 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "정혼은 법적 혼인과 같았기에, 마리아의 임신은 부정한 일로 오해받아 사회적 비난과 수치를 감수해야 하는 일이었습니다.",
+          "gospel": "요셉은 자신의 명예와 안전을 내려놓고 하나님의 말씀 편에 서는 믿음의 결단을 내렸습니다."
+        }
+      },
+      {
+        "id": "interpret-2",
+        "type": "reflection",
+        "badge": "성찰 · 말씀 앞의 내 모습",
+        "prompt": "내 계획과 상식을 뛰어넘는 하나님의 인도하심 앞에서, 내가 두려워하며 주저하고 있는 영역은 무엇인가요?",
+        "verseHint": "19-20절, 24절",
+        "leaderNudge": "요셉이 겪었던 내적 갈등에 비추어 오늘 나의 마음을 정직하게 돌아보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "사람들의 시선이나 미래에 대한 불안 때문에 말씀에 온전히 순종하지 못하고 내 방식대로 타협하려 할 때가 많습니다.",
+          "gospel": "우리의 연약함과 두려움까지도 아시는 주님께 내 계산을 내려놓고 믿음의 한 걸음을 내딛기 원합니다."
+        }
+      },
+      {
+        "id": "christ-1",
+        "type": "christ",
+        "badge": "그리스도의 발견",
+        "crossRef": "로마서 5:8",
+        "prompt": "스스로의 힘으로 죄와 두려움을 해결할 수 없는 우리를 위해, 예수님은 연결 말씀에서 어떤 은혜를 베푸셨나요?",
+        "verseHint": "21절, 로마서 5:8",
+        "leaderNudge": "21절의 '죄에서 구원할 자'라는 말씀이 연결 말씀에서 어떻게 구체화되는지 살펴보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "우리가 아직 죄인 되었을 때에 그리스도께서 우리를 위하여 죽으심으로 하나님께서 우리에 대한 자기의 사랑을 확증하셨습니다.",
+          "gospel": "예수님은 우리의 자격이나 순종을 기다리지 않으시고, 먼저 십자가로 우리를 죄에서 구원하시는 완전한 은혜를 주셨습니다.",
+          "keyword": "예수(히브리어 '여호수아'의 헬라어 음역) — '여호와는 구원이시다'라는 뜻입니다."
+        },
+        "crossRefEn": "Romans 5:8",
+        "crossRefText": "우리가 아직 죄인 되었을 때에 그리스도께서 우리를 위하여 죽으심으로 하나님께서 우리에게 대한 자기의 사랑을 확증하셨느니라",
+        "crossRefTextEn": "But God proves His love for us in this: While we were still sinners, Christ died for us.",
+        "crossRefTextFbv": "But God demonstrates his love for us in that Christ died for us while we were still sinners."
+      }
+    ],
+    "advanced": [
+      {
+        "id": "adv-0",
+        "type": "outline",
+        "badge": "구조 · 문단 나누기",
+        "prompt": "본문 전체의 흐름을 한눈에 볼 수 있도록, 아래 나뉜 문단마다 나만의 소제목을 붙여 보세요.",
+        "verseHint": "18-25절",
+        "leaderNudge": "각 문단에서 중심이 되는 인물과 사건의 변화를 중심으로 짧은 제목을 지어 보세요.",
+        "placeholder": "",
+        "sections": [
+          {
+            "range": "18-19절",
+            "guide": "요셉의 갈등"
+          },
+          {
+            "range": "20-21절",
+            "guide": "천사의 현몽"
+          },
+          {
+            "range": "22-23절",
+            "guide": "말씀의 성취"
+          },
+          {
+            "range": "24-25절",
+            "guide": "요셉의 순종"
+          }
+        ],
+        "sampleAnswer": {
+          "summary": "1) 18-19절: 뜻밖의 임신과 요셉의 의로운 고민, 2) 20-21절: 천사의 현몽과 구원자 예수의 계시, 3) 22-23절: 구약 선지자 말씀의 성취(임마누엘), 4) 24-25절: 요셉의 즉각적인 순종",
+          "gospel": "인간의 위기와 갈등 속에서 시작된 이야기가 하나님의 약속 성취와 순종으로 아름답게 완성됩니다."
+        }
+      },
+      {
+        "id": "adv-1",
+        "type": "structure",
+        "badge": "관찰 · 흐름과 구조",
+        "prompt": "본문에서 '이 모든 일의 된 것은'(22절)이라는 표현을 기점으로 앞뒤 내용이 어떻게 연결되나요?",
+        "verseHint": "22-23절",
+        "leaderNudge": "요셉에게 일어난 개인적인 사건이 구약 성경의 어떤 큰 그림과 맞물리는지 살펴보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "마리아의 잉태와 요셉의 순종이라는 구체적인 사건이 우연이 아니라, 주께서 선지자로 하신 말씀을 이루시는 구속사의 성취임을 연결해 줍니다.",
+          "gospel": "우리의 작은 순종과 일상도 하나님의 크고 신실하신 약속 안에 놓여 있습니다."
+        }
+      },
+      {
+        "id": "adv-2",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "아기의 탄생과 관련하여 본문이 반복해서 강조하는 두 가지 핵심 진리는 무엇인가요?",
+        "verseHint": "18절, 20절, 23절, 25절",
+        "leaderNudge": "아기가 누구로 말미암아 잉태되었는지, 그리고 그의 이름이 무엇인지 반복되는 표현을 찾아보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "첫째는 아기가 '성령으로 잉태되었다'는 사실이고, 둘째는 그의 이름이 '예수(구원자)'이자 '임마누엘(함께 계시는 하나님)'이라는 사실입니다.",
+          "gospel": "예수님은 참 인간이시면서 동시에 성령으로 오신 참 하나님이심을 본문이 분명히 증언합니다."
+        }
+      },
+      {
+        "id": "adv-3",
+        "type": "interpretation",
+        "badge": "해석 · 당시 맥락의 의미",
+        "prompt": "천사가 요셉을 굳이 '다윗의 자손 요셉아'라고 부른 것은 마태복음의 흐름에서 어떤 신학적 의미가 있나요?",
+        "verseHint": "20절",
+        "leaderNudge": "마태복음 1장 전반부 족보에서 강조된 왕의 계보와 연결하여 생각해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "요셉이 마리아를 아내로 맞이하고 아기의 이름을 지어줌으로써, 예수님이 합법적인 다윗 왕가의 후손이자 약속된 메시아이심을 확증하는 의미가 있습니다.",
+          "gospel": "하나님은 다윗에게 주신 영원한 왕권의 약속을 요셉의 순종을 통해 신실하게 이어가십니다."
+        }
+      },
+      {
+        "id": "adv-4",
+        "type": "interpretation",
+        "badge": "심화 해석 · 본문의 핵심",
+        "prompt": "예수님이 우리를 '죄에서 구원할 자'(예수)이면서 동시에 '하나님이 우리와 함께 계시다'(임마누엘)는 것은 어떤 깊은 연관성이 있나요?",
+        "verseHint": "21절, 23절",
+        "leaderNudge": "죄가 하나님과 우리 사이를 어떻게 갈라놓았는지, 그리고 구원이 무엇을 회복하는지 묵상해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "죄는 하나님과 인간을 분리시키지만, 예수님이 우리 죄를 해결하심으로써 비로소 거룩하신 하나님이 우리와 영원히 함께 계시는 임마누엘이 가능해집니다.",
+          "gospel": "구원의 최종 목적은 단순한 면죄부가 아니라 하나님과의 친밀한 동행과 교제에 있습니다."
+        }
+      },
+      {
+        "id": "adv-5",
+        "type": "reflection",
+        "badge": "성찰 · 우리의 한계와 우상",
+        "prompt": "하나님의 임재(임마누엘)보다 내 체면, 안전, 혹은 내가 통제할 수 있는 계획을 더 의지하며 살아가는 내 마음의 우상은 무엇인가요?",
+        "verseHint": "19절, 24절",
+        "leaderNudge": "요셉처럼 내 계획을 내려놓아야 할 때 내 안에서 가장 먼저 저항하는 마음이 무엇인지 살펴보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "내 삶의 주도권을 내가 쥐고 있어야 안심이 되고, 이해되지 않는 상황에서는 하나님보다 내 경험과 계산을 먼저 의지하려는 마음이 있습니다.",
+          "gospel": "내가 통제할 수 없을 때에도 하나님이 다스리심을 믿는 것이 참된 안식의 시작입니다."
+        }
+      },
+      {
+        "id": "adv-6",
+        "type": "christ",
+        "badge": "그리스도의 발견",
+        "crossRef": "요한계시록 21:3",
+        "prompt": "마태복음에서 시작된 '임마누엘'의 약속은 연결 말씀 속 새 하늘과 새 땅에서 어떻게 최종 완성되나요?",
+        "verseHint": "23절, 요한계시록 21:3",
+        "leaderNudge": "예수님의 오심으로 시작된 하나님과의 동행이 구속사의 마지막에 어떤 모습으로 완성되는지 확인해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "하나님의 장막이 사람들과 함께 있어 하나님이 친히 그들과 함께 계시고, 그들은 하나님의 백성이 되는 영원한 임마누엘로 완성됩니다.",
+          "gospel": "오늘 우리가 예수님 안에서 누리는 임마누엘은 장차 새 창조에서 누릴 영원한 하나님 나라의 기쁨을 미리 맛보는 은혜입니다.",
+          "keyword": "구속사적 임마누엘 — 구약의 성막에서 시작해 예수님의 성육신을 거쳐 새 예루살렘에서 완성되는 하나님의 임재 약속입니다."
+        },
+        "crossRefEn": "Revelation 21:3",
+        "crossRefText": "내가 들으니 보좌에서 큰 음성이 나서 가로되 보라 하나님의 장막이 사람들과 함께 있으매 하나님이 저희와 함께 거하시리니 저희는 하나님의 백성이 되고 하나님은 친히 저희와 함께 계셔서",
+        "crossRefTextEn": "And I heard a loud voice from the throne saying: “Behold, the dwelling place of God is with man, and He will dwell with them. They will be His people, and God Himself will be with them as their God.",
+        "crossRefTextFbv": "I heard a loud voice from the throne say, “Now God's home is with human beings and he will live with them. They will be his people. God himself will be with them as their God."
+      }
+    ]
+  },
+  "application": {
+    "heartQuestion": "내 계획과 다른 상황 앞에서 두려움에 휩싸여 하나님의 임재를 잊고 있지는 않나요?",
+    "yieldPrompt": "내 힘으로 통제하고 계산하려던 마음을 내려놓고, 오늘 임마누엘 주님께 맡겨 드릴 한 가지는 무엇인가요?",
+    "actionPrompt": "두려움을 내려놓고 말씀에 순종하며 오늘 삶에서 옮길 아주 구체적인 한 걸음은 무엇인가요?",
+    "gracePrompt": "오늘 말씀을 통해 만난 예수님은 어떤 분이신가요?",
+    "defaultVerseRef": "마태복음 1:21",
+    "defaultVerseText": "아들을 낳으리니 이름을 예수라 하라 이는 그가 자기 백성을 저희 죄에서 구원할 자이심이라 하니라",
+    "defaultVerseTextEn": "She will give birth to a Son, and you are to give Him the name Jesus, because He will save His people from their sins.”",
+    "defaultVerseTextFbv": "She will give birth to a son and you shall call him Jesus, for he will save people from their sins.”",
+    "areas": [
+      "내 마음",
+      "가정",
+      "직장·일터",
+      "교회·이웃"
+    ],
+    "suggestions": [
+      {
+        "area": "내 마음",
+        "when": "불안하고 두려운 생각이 올라올 때",
+        "action": "‘임마누엘, 하나님이 지금 나와 함께 계신다’고 3번 고백하며 기도하기"
+      },
+      {
+        "area": "가정",
+        "when": "가족의 연약함이나 실수를 마주할 때",
+        "action": "요셉처럼 상대를 배려하며 먼저 따뜻한 말로 품어주기"
+      },
+      {
+        "area": "직장·일터",
+        "when": "내 뜻대로 일이 풀리지 않을 때",
+        "action": "불평을 멈추고 주님의 인도하심을 구하며 묵묵히 맡은 일 감당하기"
+      },
+      {
+        "area": "교회·이웃",
+        "when": "주변에 외롭거나 지친 지체가 보일 때",
+        "action": "먼저 안부 메시지를 보내며 주님의 사랑을 전하기"
+      }
+    ],
+    "obstaclePrompt": "오늘의 순종을 방해하는 내 안의 두려움이나 고집스러운 습관은 무엇인가요?",
+    "prayBackTemplate": "주님, \"{verse}\" 말씀처럼 우리를 죄에서 구원하시고 함께하시는 은혜를 기억하며 오늘 주신 다짐({action}) 따라 순종하게 하소서. 예수님의 이름으로 기도합니다. 아멘!"
+  }
+}

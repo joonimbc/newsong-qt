@@ -1,0 +1,438 @@
+{
+  "date": "2027-01-01",
+  "dayLabel": "2027년 1월 1일 금요일",
+  "shortLabel": "1/1 (금)",
+  "reference": "마태복음 1:1–17",
+  "englishReference": "Matthew 1:1-17",
+  "title": "깨진 역사 속에 오신 약속의 왕",
+  "englishTitle": "The Promised King in Broken History",
+  "translation": "개역한글판 (저작권 만료 공개본)",
+  "englishTranslation": "BSB (Berean Standard Bible, Public Domain)",
+  "easyEnglishTranslation": "FBV (Free Bible Version, CC BY-SA 4.0)",
+  "officialDailyBibleUrl": "https://sum.su.or.kr:8888/bible/today",
+  "reminders": {
+    "morningTitle": "마태복음 1:1–17 · 약속의 족보",
+    "morningBody": "연약한 이름들 사이로 신실하게 걸어오신 예수님의 이야기를 만나보세요.",
+    "eveningTitle": "하루를 마치기 전 · 마태복음 1:17",
+    "eveningBody": "오늘 하루의 무게를 내려놓고, 우리의 역사에 찾아오신 주님을 묵상해 보세요."
+  },
+  "story": {
+    "narrative": "성경의 첫 장을 열면 뜻밖에도 긴 이름들의 목록이 나옵니다. 아브라함과 다윗처럼 믿음의 조상도 있지만, 아픈 과거와 상처를 지닌 여인들의 이름도 당당히 기록되어 있습니다. 바벨론 포로라는 깊은 어둠을 지나면서도 하나님의 약속은 단 한 번도 끊어지지 않았습니다. 마침내 그 모든 기다림의 끝에 우리를 구원하실 예수 그리스도가 오셨습니다.",
+    "takeaway": "주님은 완벽한 사람이 아니라 연약한 우리의 역사 속으로 찾아오십니다.",
+    "prayer": "하나님, 부족하고 흔들리는 저의 삶에도 신실하게 찾아와 주셔서 감사합니다. 오늘도 약속을 이루시는 예수님을 신뢰하며 걸어가게 하소서. 예수님의 이름으로 기도합니다. 아멘!"
+  },
+  "openingPrayer": "신실하신 하나님, 오늘 말씀을 통해 우리 삶의 작은 부분까지도 선하게 인도하시는 주님의 손길을 발견하게 하소서. 예수님의 이름으로 기도합니다. 아멘.",
+  "icebreaker": "우리 집안이나 내 삶의 이야기 중에서 가장 기억에 남는 '반전'이나 '특별한 순간'이 있다면 무엇인가요?",
+  "context": {
+    "redemptiveStage": "예수 그리스도의 복음",
+    "genreTip": "단순한 이름 나열이 아니라, 하나님이 약속을 어떻게 이어가시는지 흐름을 따라 읽어보세요.",
+    "author": "세리 출신 마태가 유대인 독자들을 위해 기록한 복음서의 시작입니다.",
+    "summary": "구약과 신약을 잇는 다리로, 예수님이 아브라함과 다윗의 자손으로 오신 메시아임을 족보를 통해 선포합니다.",
+    "glossary": [
+      {
+        "term": "세계(족보)",
+        "meaning": "한 집안의 역사와 계보를 기록한 가계도입니다."
+      },
+      {
+        "term": "바벨론으로 이거할 때",
+        "meaning": "이스라엘이 죄로 인해 나라를 잃고 바벨론에 포로로 끌려가던 시기입니다."
+      },
+      {
+        "term": "그리스도",
+        "meaning": "기름 부음 받은 자, 곧 하나님이 보내신 구원자(메시아)를 뜻합니다."
+      }
+    ]
+  },
+  "verses": [
+    {
+      "num": 1,
+      "text": "아브라함과 다윗의 자손 예수 그리스도의 세계라",
+      "en": "This is the record of the genealogy of Jesus Christ, the son of David, the son of Abraham:",
+      "fbv": "This book is the record of Jesus the Messiah, the son of David, the son of Abraham, beginning with the family line:"
+    },
+    {
+      "num": 2,
+      "text": "아브라함이 이삭을 낳고 이삭은 야곱을 낳고 야곱은 유다와 그의 형제를 낳고",
+      "en": "Abraham was the father of Isaac, Isaac the father of Jacob, and Jacob the father of Judah and his brothers.",
+      "fbv": "Abraham was the father of Isaac; and Isaac the father of Jacob; and Jacob the father of Judah and his brothers;"
+    },
+    {
+      "num": 3,
+      "text": "유다는 다말에게서 베레스와 세라를 낳고 베레스는 헤스론을 낳고 헤스론은 람을 낳고",
+      "en": "Judah was the father of Perez and Zerah by Tamar, Perez the father of Hezron, and Hezron the father of Ram.",
+      "fbv": "and Judah the father of Perez and Zerah (their mother was Tamar); and Perez the father of Hezron; and Hezron the father of Ram;"
+    },
+    {
+      "num": 4,
+      "text": "람은 아미나답을 낳고 아미나답은 나손을 낳고 나손은 살몬을 낳고",
+      "en": "Ram was the father of Amminadab, Amminadab the father of Nahshon, and Nahshon the father of Salmon.",
+      "fbv": "and Ram the father of Amminadab; and Amminadab the father of Nahshon; and Nahshon the father of Salmon;"
+    },
+    {
+      "num": 5,
+      "text": "살몬은 라합에게서 보아스를 낳고 보아스는 룻에게서 오벳을 낳고 오벳은 이새를 낳고",
+      "en": "Salmon was the father of Boaz by Rahab, Boaz the father of Obed by Ruth, Obed the father of Jesse,",
+      "fbv": "and Salmon the father of Boaz (his mother was Rahab); and Boaz the father of Obed (his mother was Ruth); and Obed the father of Jesse;"
+    },
+    {
+      "num": 6,
+      "text": "이새는 다윗왕을 낳으니라 다윗은 우리야의 아내에게서 솔로몬을 낳고",
+      "en": "and Jesse the father of David the king. Next: David was the father of Solomon by Uriah’s wife,",
+      "fbv": "and Jesse the father of King David. David was the father of Solomon (his mother had been Uriah's wife);"
+    },
+    {
+      "num": 7,
+      "text": "솔로몬은 르호보암을 낳고 르호보암은 아비야를 낳고 아비야는 아사를 낳고",
+      "en": "Solomon the father of Rehoboam, Rehoboam the father of Abijah, and Abijah the father of Asa.",
+      "fbv": "and Solomon the father of Rehoboam; and Rehoboam the father of Abijah; and Abijah the father of Asa;"
+    },
+    {
+      "num": 8,
+      "text": "아사는 여호사밧을 낳고 여호사밧은 요람을 낳고 요람은 웃시야를 낳고",
+      "en": "Asa was the father of Jehoshaphat, Jehoshaphat the father of Joram, and Joram the father of Uzziah.",
+      "fbv": "and Asa the father of Jehoshaphat; and Jehoshaphat the father of Jehoram; and Jehoram the father of Uzziah;"
+    },
+    {
+      "num": 9,
+      "text": "웃시야는 요담을 낳고 요담은 아하스를 낳고 아하스는 히스기야를 낳고",
+      "en": "Uzziah was the father of Jotham, Jotham the father of Ahaz, and Ahaz the father of Hezekiah.",
+      "fbv": "and Uzziah the father of Jotham; and Jotham the father of Ahaz; and Ahaz the father of Hezekiah;"
+    },
+    {
+      "num": 10,
+      "text": "히스기야는 므낫세를 낳고 므낫세는 아몬을 낳고 아몬은 요시야를 낳고",
+      "en": "Hezekiah was the father of Manasseh, Manasseh the father of Amon, Amon the father of Josiah,",
+      "fbv": "and Hezekiah the father of Manasseh; and Manasseh the father of Amon; and Amon the father of Josiah;"
+    },
+    {
+      "num": 11,
+      "text": "바벨론으로 이거할 때에 요시야는 여고냐와 그의 형제를 낳으니라",
+      "en": "and Josiah the father of Jeconiah and his brothers at the time of the exile to Babylon.",
+      "fbv": "and Josiah the father of Jehoiachin and his brothers, at the time of the exile to Babylon."
+    },
+    {
+      "num": 12,
+      "text": "바벨론으로 이거한 후에 여고냐는 스알디엘을 낳고 스알디엘은 스룹바벨을 낳고",
+      "en": "After the exile to Babylon: Jeconiah was the father of Shealtiel, Shealtiel the father of Zerubbabel,",
+      "fbv": "After the exile to Babylon, Jehoiachin was the father of Shealtiel; and Shealtiel the father of Zerubbabel;"
+    },
+    {
+      "num": 13,
+      "text": "스룹바벨은 아비훗을 낳고 아비훗은 엘리아김을 낳고 엘리아김은 아소르를 낳고",
+      "en": "Zerubbabel the father of Abiud, Abiud the father of Eliakim, and Eliakim the father of Azor.",
+      "fbv": "and Zerubbabel the father of Abiud; and Abiud the father of Eliakim; and Eliakim the father of Azor;"
+    },
+    {
+      "num": 14,
+      "text": "아소르는 사독을 낳고 사독은 아킴을 낳고 아킴은 엘리웃을 낳고",
+      "en": "Azor was the father of Zadok, Zadok the father of Achim, and Achim the father of Eliud.",
+      "fbv": "and Azor the father of Zadok; and Zadok the father of Akim; and Akim the father of Eliud;"
+    },
+    {
+      "num": 15,
+      "text": "엘리웃은 엘르아살을 낳고 엘르아살은 맛단을 낳고 맛단은 야곱을 낳고",
+      "en": "Eliud was the father of Eleazar, Eleazar the father of Matthan, Matthan the father of Jacob,",
+      "fbv": "and Eliud the father of Eleazar; and Eleazar the father of Matthan; and Matthan the father of Jacob;"
+    },
+    {
+      "num": 16,
+      "text": "야곱은 마리아의 남편 요셉을 낳았으니 마리아에게서 그리스도라 칭하는 예수가 나시니라",
+      "en": "and Jacob the father of Joseph, the husband of Mary, of whom was born Jesus, who is called Christ.",
+      "fbv": "and Jacob was the father of Joseph, who was the husband of Mary, to whom Jesus was born, the one who is called the Messiah."
+    },
+    {
+      "num": 17,
+      "text": "그런즉 모든 대 수가 아브라함부터 다윗까지 열 네 대요 다윗부터 바벨론으로 이거할 때까지 열 네 대요 바벨론으로 이거한 후부터 그리스도까지 열 네 대러라",
+      "en": "In all, then, there were fourteen generations from Abraham to David, fourteen from David to the exile to Babylon, and fourteen from the exile to the Christ.",
+      "fbv": "So all the generations from Abraham to David add up to fourteen; from David to the Babylonian exile, fourteen; and from the Babylonian exile to the Messiah, fourteen."
+    }
+  ],
+  "questionSets": {
+    "easy": [
+      {
+        "id": "easy-1",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "1절에서 예수 그리스도를 누구의 자손이라고 소개하고 있나요?",
+        "verseHint": "1절",
+        "leaderNudge": "1절 맨 앞에 나오는 두 인물의 이름을 찾아보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "예수 그리스도를 아브라함과 다윗의 자손이라고 소개합니다. 이는 구약에서 하나님이 약속하신 바로 그 구원자라는 뜻입니다.",
+          "gospel": "예수님은 우연히 오신 분이 아니라, 오래전부터 하나님이 약속하시고 준비하신 우리의 구원자이십니다."
+        }
+      },
+      {
+        "id": "easy-2",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "3절과 5절, 6절에 등장하는 여인들의 이름은 누구누구인가요?",
+        "verseHint": "3, 5, 6절",
+        "leaderNudge": "남자들의 이름이 이어지는 가운데 특별히 언급된 여인들을 찾아보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "다말, 라합, 룻, 그리고 우리야의 아내(밧세바)가 등장합니다. 당시 족보에는 여인의 이름을 잘 넣지 않았기에 더욱 눈에 띕니다.",
+          "gospel": "이방인이거나 아픈 상처를 지닌 여인들까지 품으신 것처럼, 예수님은 누구도 차별하지 않고 우리를 가족으로 맞아주십니다."
+        }
+      },
+      {
+        "id": "easy-3",
+        "type": "interpretation",
+        "badge": "해석 · 본문의 의미",
+        "prompt": "완벽하지 않은 사람들의 이름까지 족보에 모두 기록하신 이유는 무엇일까요?",
+        "verseHint": "3–6절",
+        "leaderNudge": "하나님이 어떤 사람들을 통해 약속을 이어가셨는지 생각해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "하나님의 구원 역사는 인간의 완벽함이 아니라 하나님의 은혜로 이루어진다는 것을 보여줍니다. 부끄러운 과거가 있어도 하나님은 그들을 통해 일하십니다.",
+          "gospel": "우리의 부족함과 실수에도 불구하고, 주님은 우리를 포기하지 않으시고 당신의 선한 계획 안에 품어주십니다."
+        }
+      },
+      {
+        "id": "easy-4",
+        "type": "christ",
+        "badge": "그리스도의 발견",
+        "prompt": "연결 말씀을 볼 때, 죄와 상처가 많은 이 족보 끝에 오신 예수님은 우리에게 어떤 분으로 다가오시나요?",
+        "verseHint": "16절",
+        "crossRef": "마태복음 1:21",
+        "leaderNudge": "예수님이라는 이름에 담긴 뜻과 그분이 하실 일을 살펴보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "예수님은 자기 백성을 그들의 죄에서 구원하실 분으로 오셨습니다. 우리의 연약한 역사를 외면하지 않으시고 직접 찾아오셨습니다.",
+          "gospel": "오늘도 주님은 완벽한 사람이 아니라, 주님의 도우심이 필요한 우리를 있는 모습 그대로 부르시고 구원해 주십니다.",
+          "keyword": "예수(Yeshua): '여호와는 구원이시다'라는 뜻으로, 죄에서 건지시는 구원자를 의미합니다."
+        },
+        "crossRefEn": "Matthew 1:21",
+        "crossRefText": "아들을 낳으리니 이름을 예수라 하라 이는 그가 자기 백성을 저희 죄에서 구원할 자이심이라 하니라",
+        "crossRefTextEn": "She will give birth to a Son, and you are to give Him the name Jesus, because He will save His people from their sins.”",
+        "crossRefTextFbv": "She will give birth to a son and you shall call him Jesus, for he will save people from their sins.”"
+      }
+    ],
+    "medium": [
+      {
+        "id": "fact-1",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "17절에서는 전체 족보를 어떤 세 시기로 나누어 설명하고 있나요?",
+        "verseHint": "17절",
+        "leaderNudge": "열네 대씩 구분되는 기준이 되는 사건과 인물들을 살펴보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "아브라함부터 다윗까지, 다윗부터 바벨론으로 이거할 때까지, 바벨론으로 이거한 후부터 그리스도까지 각각 열네 대로 나눕니다.",
+          "gospel": "흥망성쇠가 반복되는 역사 속에서도 하나님은 정확한 시간표에 따라 구원자 예수님을 보내셨습니다."
+        }
+      },
+      {
+        "id": "fact-2",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "16절에서 요셉과 예수님의 관계는 앞선 다른 세대들과 어떻게 다르게 표현되어 있나요?",
+        "verseHint": "16절",
+        "leaderNudge": "2절부터 15절까지 반복되던 '누가 누구를 낳고'라는 표현이 16절에서 어떻게 바뀌는지 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "앞에서는 계속 '낳고'가 반복되지만, 16절에서는 '요셉을 낳았으니 마리아에게서 그리스도라 칭하는 예수가 나시니라'라고 표현합니다.",
+          "gospel": "예수님은 인간의 혈통을 이어받으셨지만 동시에 성령으로 잉태되신 참 하나님이시며 참 인간이십니다."
+        }
+      },
+      {
+        "id": "interpret-1",
+        "type": "interpretation",
+        "badge": "해석 · 당시 맥락의 의미",
+        "prompt": "바벨론 포로기라는 어두운 시기를 지나면서도 족보가 끊어지지 않았다는 것은 당시 독자들에게 어떤 의미였을까요?",
+        "verseHint": "11–12절",
+        "leaderNudge": "나라를 잃고 소망이 사라진 것 같던 시절에도 하나님이 무엇을 지키셨는지 생각해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "이스라엘이 죄로 인해 심판을 받고 나라를 잃었을 때도, 하나님은 다윗에게 하신 약속을 잊지 않고 신실하게 지키셨음을 보여줍니다.",
+          "gospel": "우리의 삶이 실패와 어둠 속에 멈춘 것 같을 때도, 주님의 구원 계획은 결코 멈추지 않습니다."
+        }
+      },
+      {
+        "id": "interpret-2",
+        "type": "reflection",
+        "badge": "성찰 · 말씀 앞의 내 모습",
+        "prompt": "하나님의 신실하심과 달리, 내가 내 배경이나 실수 때문에 스스로를 정죄하거나 낙심하는 부분은 무엇인가요?",
+        "verseHint": "3–6, 11절",
+        "leaderNudge": "족보 속 연약한 인물들을 보며 내 마음속에 숨기고 싶은 모습을 비추어 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "우리는 종종 과거의 실패나 가정환경, 혹은 현재의 부족함 때문에 하나님께 쓰임 받지 못할 것이라 생각하며 위축됩니다.",
+          "gospel": "그러나 하나님은 우리의 조건이 아니라 당신의 약속을 근거로 우리를 사랑하시고 새롭게 빚어가십니다."
+        }
+      },
+      {
+        "id": "christ-1",
+        "type": "christ",
+        "badge": "그리스도의 발견",
+        "prompt": "연결 말씀을 볼 때, 우리의 연약함과 죄의 한계를 넘어 예수님이 이루신 구원의 은혜는 무엇인가요?",
+        "verseHint": "16–17절",
+        "crossRef": "로마서 5:8",
+        "leaderNudge": "우리가 아직 연약하고 죄인 되었을 때 예수님이 보여주신 사랑을 연결해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "우리가 아직 죄인 되었을 때에 그리스도께서 우리를 위하여 죽으심으로 하나님이 우리에 대한 자기의 사랑을 확증하셨습니다.",
+          "gospel": "족보의 부끄러운 이름들까지 품으신 주님이 십자가에서 우리의 모든 죄를 대신 짊어지심으로 우리를 의롭다 하셨습니다.",
+          "keyword": "확증(Synistemi): 의심할 여지 없이 분명하게 드러내 보이셨다는 뜻입니다."
+        },
+        "crossRefEn": "Romans 5:8",
+        "crossRefText": "우리가 아직 죄인 되었을 때에 그리스도께서 우리를 위하여 죽으심으로 하나님께서 우리에게 대한 자기의 사랑을 확증하셨느니라",
+        "crossRefTextEn": "But God proves His love for us in this: While we were still sinners, Christ died for us.",
+        "crossRefTextFbv": "But God demonstrates his love for us in that Christ died for us while we were still sinners."
+      }
+    ],
+    "advanced": [
+      {
+        "id": "adv-0",
+        "type": "outline",
+        "badge": "구조 · 문단 나누기",
+        "prompt": "본문의 흐름을 따라 세 부분으로 나누어 각 문단에 나만의 소제목을 붙여보세요.",
+        "verseHint": "1–17절",
+        "leaderNudge": "17절에서 족보를 나누는 세 시기의 구분을 참고하여 문단을 살펴보세요.",
+        "placeholder": "",
+        "sections": [
+          {
+            "range": "1–6절",
+            "guide": "아브라함에서 다윗까지"
+          },
+          {
+            "range": "7–11절",
+            "guide": "왕국에서 포로기까지"
+          },
+          {
+            "range": "12–17절",
+            "guide": "포로기 후 그리스도까지"
+          }
+        ],
+        "sampleAnswer": {
+          "summary": "1–6절: 약속의 시작과 은혜의 족보 / 7–11절: 왕국의 흥망과 심판의 시기 / 12–17절: 기다림 끝에 오신 약속의 왕 그리스도.",
+          "gospel": "역사의 모든 시대가 결국 예수 그리스도를 향해 수렴되고 있음을 한눈에 볼 수 있습니다."
+        }
+      },
+      {
+        "id": "adv-1",
+        "type": "structure",
+        "badge": "관찰 · 흐름과 구조",
+        "prompt": "1절의 제목('아브라함과 다윗의 자손')이 2–17절 전체의 구조와 어떻게 연결되고 있나요?",
+        "verseHint": "1, 17절",
+        "leaderNudge": "1절에 언급된 두 인물과 17절의 시대 구분이 어떻게 맞물리는지 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "1절에서 선포한 아브라함과 다윗의 언약이 2–17절의 세 시기를 거쳐 마침내 예수 그리스도 안에서 하나로 이어집니다.",
+          "gospel": "성경은 처음부터 끝까지 예수 그리스도를 향한 하나의 일관된 구원 이야기입니다."
+        }
+      },
+      {
+        "id": "adv-2",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "6절에서 다윗을 부를 때 다른 왕들과 달리 특별히 어떤 칭호를 붙이고 있나요?",
+        "verseHint": "6절",
+        "leaderNudge": "6절 전반부에서 다윗의 이름 뒤에 붙은 단어를 확인해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "다윗에게만 특별히 '다윗왕'이라는 칭호를 붙이고 있습니다. 이는 다윗 왕조의 정통성과 메시아의 왕권을 강조합니다.",
+          "gospel": "예수님은 다윗의 계보를 잇는 참된 왕으로 오셔서 영원한 하나님 나라를 다스리십니다."
+        }
+      },
+      {
+        "id": "adv-3",
+        "type": "interpretation",
+        "badge": "해석 · 당시 맥락의 의미",
+        "prompt": "아브라함(모든 민족의 복)과 다윗(영원한 왕국)의 자손이라는 표현은 유대인 독자들에게 어떤 기대를 불러일으켰을까요?",
+        "verseHint": "1–2, 6절",
+        "leaderNudge": "구약에서 아브라함과 다윗에게 주신 하나님의 약속을 떠올려 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "아브라함을 통해 열방이 복을 받고, 다윗의 위가 영원하리라는 구약의 두 큰 언약이 예수님을 통해 성취될 것이라는 기대를 줍니다.",
+          "gospel": "예수님은 이스라엘뿐 아니라 모든 민족을 구원하시고 영원히 다스리실 참된 왕이십니다."
+        }
+      },
+      {
+        "id": "adv-4",
+        "type": "interpretation",
+        "badge": "심화 해석 · 본문의 핵심",
+        "prompt": "17절에서 '열네 대'라는 숫자를 세 번 반복하여 강조한 신학적 의도는 무엇일까요?",
+        "verseHint": "17절",
+        "leaderNudge": "7의 배수인 14와 다윗 이름의 히브리어 숫자 값(14)이 갖는 상징을 생각해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "완전수 7의 배수인 14를 세 번 반복함으로써, 역사가 우연이 아니라 하나님의 완벽한 섭리와 주권 아래 그리스도를 향해 나아갔음을 보여줍니다.",
+          "gospel": "혼돈스러워 보이는 세상 역사도 하나님의 손안에 있으며, 결국 주님의 뜻대로 완성됩니다."
+        }
+      },
+      {
+        "id": "adv-5",
+        "type": "reflection",
+        "badge": "성찰 · 우리의 한계와 우상",
+        "prompt": "하나님의 주권과 은혜로 이어지는 이 족보 앞에서, 내가 내 삶의 주인이 되어 역사를 통제하려 하거나 나의 공로를 의지하는 마음은 무엇인가요?",
+        "verseHint": "1–17절",
+        "leaderNudge": "내 힘으로 미래를 보장받으려 하거나 나의 스펙과 의로움을 자랑하려는 마음을 돌아보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "우리는 스스로의 노력과 배경으로 인생의 안전을 확보하려 하지만, 결국 인간의 왕국과 노력은 한계에 부딪힙니다.",
+          "gospel": "내가 통제하려던 삶의 운전대를 내려놓고, 신실하신 하나님께 인생을 맡길 때 참된 평안이 시작됩니다."
+        }
+      },
+      {
+        "id": "adv-6",
+        "type": "christ",
+        "badge": "그리스도의 발견",
+        "prompt": "연결 말씀을 볼 때, 아브라함과 다윗의 언약을 완성하신 예수 그리스도는 하나님 나라에서 어떤 영광스러운 왕으로 서 계신가요?",
+        "verseHint": "1, 16–17절",
+        "crossRef": "요한계시록 22:16",
+        "leaderNudge": "다윗의 뿌리요 자손이시며 광명한 새벽별이신 예수님의 모습을 묵상해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "예수님은 다윗의 뿌리요 자손으로서 구약의 모든 약속을 완성하셨으며, 어두운 밤을 끝내고 새 창조의 아침을 여시는 광명한 새벽별이십니다.",
+          "gospel": "우리의 깨진 역사를 회복하신 예수님이 장차 새 하늘과 새 땅에서 영원한 왕으로 우리와 함께하실 것입니다.",
+          "keyword": "다윗의 뿌리요 자손: 다윗의 근원이자 동시에 그 계보에서 나신 영원한 메시아를 뜻합니다."
+        },
+        "crossRefEn": "Revelation 22:16",
+        "crossRefText": "나 예수는 교회들을 위하여 내 사자를 보내어 이것들을 너희에게 증거하게 하였노라 나는 다윗의 뿌리요 자손이니 곧 광명한 새벽별이라 하시더라",
+        "crossRefTextEn": "“I, Jesus, have sent My angel to give you this testimony for the churches. I am the Root and the Offspring of David, the bright Morning Star.”",
+        "crossRefTextFbv": "I, Jesus, have sent my angel to give you this testimony to share with the churches. I am both the root and the descendant of David, the bright morning star.”"
+      }
+    ]
+  },
+  "application": {
+    "heartQuestion": "내 과거의 실수나 현재의 연약함 때문에 하나님 앞에서 위축되거나 숨기고 싶은 부분은 무엇인가요?",
+    "yieldPrompt": "내 힘으로 인생을 통제하려던 마음을 내려놓고, 오늘 약속을 이루시는 주님께 맡겨 드릴 한 가지는 무엇인가요?",
+    "actionPrompt": "은혜의 족보에 나를 포함시키신 주님을 기억하며, 오늘 내가 용납하고 품어야 할 사람은 누구인가요?",
+    "gracePrompt": "연약한 이름들 사이로 신실하게 찾아오신 하나님과 예수님은 오늘 나에게 어떤 분으로 다가오시나요?",
+    "defaultVerseRef": "마태복음 1:1",
+    "defaultVerseText": "아브라함과 다윗의 자손 예수 그리스도의 세계라",
+    "defaultVerseTextEn": "This is the record of the genealogy of Jesus Christ, the son of David, the son of Abraham:",
+    "defaultVerseTextFbv": "This book is the record of Jesus the Messiah, the son of David, the son of Abraham, beginning with the family line:",
+    "areas": [
+      "내 마음",
+      "가정",
+      "직장·일터",
+      "교회·이웃"
+    ],
+    "suggestions": [
+      {
+        "area": "내 마음",
+        "when": "아침에 하루를 시작할 때",
+        "action": "나의 부족함이 아니라 주님의 신실하심을 3번 고백하기"
+      },
+      {
+        "area": "가정",
+        "when": "가족과 대화할 때",
+        "action": "가족의 연약함이나 실수를 지적하기보다 따뜻하게 품어주기"
+      },
+      {
+        "area": "직장·일터",
+        "when": "예상치 못한 어려움이 생길 때",
+        "action": "당황하지 않고 주님의 선한 인도하심을 신뢰하며 기도하기"
+      },
+      {
+        "area": "교회·이웃",
+        "when": "소외되거나 힘든 이웃을 볼 때",
+        "action": "편견 없이 먼저 다가가 따뜻한 안부 인사를 건네기"
+      }
+    ],
+    "obstaclePrompt": "오늘 주님의 은혜를 누리고 나누는 데 방해가 되는 내 안의 교만이나 두려움은 무엇인가요?",
+    "prayBackTemplate": "주님, \"{verse}\" 말씀처럼 연약한 우리의 역사 속에 신실하게 오신 주님을 찬양합니다. 오늘 주신 다짐({action})을 따라 은혜를 흘려보내게 하소서. 예수님의 이름으로 기도합니다. 아멘!"
+  }
+}
