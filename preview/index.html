@@ -1,0 +1,1417 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light" data-font="md">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>New Song 오늘의 발견 — 이사야 41:21–29</title>
+  <meta name="description" content="설치 없이 매일 말씀 앞에서 스스로 질문하고 삶으로 적용하는 New Song Church 성도용 모바일 큐티">
+  <meta name="theme-color" content="#F8F5EE">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="New Song QT">
+
+  <!-- Open Graph (매일 자동 배포 시 scripts/publish_daily.rb가 오늘 본문으로 갱신) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="11/29 (일) New Song 오늘의 발견 — 이사야 41:21–29">
+  <meta property="og:description" content="역사의 주인, 기쁜 소식을 주시는 왕 · 본문 앞에서 스스로 발견하고 오늘의 한 걸음으로 적용하는 10분 큐티">
+  <meta property="og:url" content="https://joonimbc.github.io/newsong-qt/">
+  <meta property="og:image" content="https://joonimbc.github.io/newsong-qt/icons/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="manifest" href="../manifest.webmanifest">
+  <link rel="icon" href="../icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../icons/icon-192.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css?v=preview1">
+</head>
+<body>
+  <div class="desktop-stage">
+    <div class="app-shell">
+      <!-- 상단 내비게이션 -->
+      <header class="topbar">
+        <div id="readingProgressBar" class="reading-progress" aria-hidden="true"></div>
+        <div class="topbar-inner">
+          <div id="topbarBrandBtn" class="topbar-brand" role="button" tabindex="0" aria-label="오늘의 발견 홈 또는 앱 설치 안내">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 6.5C5 5 9 5.3 12 7.5C15 5.3 19 5 22 6.5V19C19 17.5 15 17.8 12 20C9 17.8 5 17.5 2 19V6.5Z"/>
+                <path d="M12 7.5V20"/>
+              </svg>
+            </span>
+            <div class="brand-texts">
+              <span class="brand-title">오늘의 발견</span>
+              <span id="churchName" class="brand-sub">New Song Church</span>
+            </div>
+          </div>
+
+          <div class="topbar-actions">
+            <label class="sr-only" for="dateSelect">날짜 선택</label>
+            <select id="dateSelect" class="pill-select" aria-label="날짜 선택"></select>
+            <button id="bgmToggleBtn" type="button" class="icon-pill icon-pill-svg bgm-pill" title="묵상 배경음악" aria-label="묵상 배경음악 열기" aria-expanded="false" aria-controls="bgmPopover">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9 18V5l12-2v13"/>
+                <circle cx="6" cy="18" r="3"/>
+                <circle cx="18" cy="16" r="3"/>
+              </svg>
+            </button>
+            <button id="displayToggleBtn" type="button" class="icon-pill display-pill" title="글자 크기 · 화면 테마" aria-label="글자 크기 및 화면 테마 설정 열기" aria-expanded="false" aria-controls="displayPopover">Aa</button>
+          </div>
+        </div>
+        <!-- 스크롤 시 나타나는 고정 단계 바 -->
+        <nav id="stickyStepNav" class="sticky-step-nav" aria-label="묵상 단계 빠른 이동" inert>
+          <a href="#step-1" class="step-pill step-pill-mini"><b>1</b>시작</a>
+          <a href="#step-2" class="step-pill step-pill-mini"><b>2</b>말씀</a>
+          <a href="#step-3" class="step-pill step-pill-mini"><b>3</b>발견</a>
+          <a href="#step-4" class="step-pill step-pill-mini"><b>4</b>적용</a>
+          <a href="#step-5" class="step-pill step-pill-mini"><b>5</b>나눔</a>
+        </nav>
+
+        <!-- 화면 설정 팝오버 (글자 크기 · 새벽 다크 모드 통합) -->
+        <aside id="displayPopover" class="bgm-popover display-popover" hidden aria-label="화면 보기 설정">
+          <div class="bgm-popover-head">
+            <div>
+              <strong class="bgm-popover-title">화면 보기 설정</strong>
+              <span class="bgm-popover-sub">눈이 편안한 글자 크기와 밝기를 골라 보세요</span>
+            </div>
+            <button id="displayCloseBtn" type="button" class="btn-text-muted btn-xs">닫기</button>
+          </div>
+          <div class="display-popover-row">
+            <span class="display-row-label">글자 크기</span>
+            <button id="fontSizeBtn" type="button" class="icon-pill display-action-pill" title="글자 크기 조절" aria-label="글자 크기 조절">가</button>
+          </div>
+          <div class="display-popover-row">
+            <span class="display-row-label">화면 테마</span>
+            <button id="themeToggleBtn" type="button" class="icon-pill display-action-pill" title="새벽 모드 전환" aria-label="새벽 모드 전환">
+              <svg class="icon-moon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+              </svg>
+              <svg class="icon-sun" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="4"/>
+                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+              </svg>
+              <span id="themeToggleLabel">새벽 다크 모드</span>
+            </button>
+          </div>
+        </aside>
+
+        <!-- 조용한 묵상 피아노 배경음악 팝오버 (기본 꺼짐 · 매주 순환 · 낭독 시 자동 볼륨 낮춤) -->
+        <aside id="bgmPopover" class="bgm-popover" hidden aria-label="묵상 배경음악 설정">
+          <div class="bgm-popover-head">
+            <div>
+              <strong class="bgm-popover-title">묵상 배경음악</strong>
+              <span class="bgm-popover-sub">매주 월요일 자동 변경 · 낭독 시 볼륨 자동 낮춤</span>
+            </div>
+            <button id="bgmCloseBtn" type="button" class="btn-text-muted btn-xs">닫기</button>
+          </div>
+
+          <div class="bgm-player-row">
+            <button id="bgmPlayToggleBtn" type="button" class="bgm-play-btn" aria-pressed="false">
+              <span id="bgmPlayIcon" aria-hidden="true">▶</span>
+              <span id="bgmPlayLabel">켜기</span>
+            </button>
+            <span id="bgmClassicLabel" class="bgm-classic-label">이번 주 · 고요한 피아노 · 새벽</span>
+            <button id="bgmClassicNextBtn" type="button" class="btn-text-sage btn-xs">다른 곡 ↻</button>
+          </div>
+
+          <div class="bgm-vol-row">
+            <label for="bgmVolumeInput" class="bgm-vol-label">음량</label>
+            <input id="bgmVolumeInput" type="range" class="bgm-vol-slider" min="10" max="100" step="5" value="35">
+            <span id="bgmVolumeValue" class="bgm-vol-val">35%</span>
+          </div>
+        </aside>
+      </header>
+
+      <!-- 카카오톡 인앱 브라우저 감지 배너 -->
+      <aside id="kakaoBanner" class="notice-banner" hidden>
+        <div class="notice-body">
+          <strong>카카오톡 브라우저로 열렸습니다</strong>
+          <p>이대로 바로 묵상하셔도 되지만, <em>기본 브라우저</em>로 열면 기록 보관과 홈 화면 추가가 더 안전합니다.</p>
+        </div>
+        <div class="notice-actions">
+          <button id="kakaoOpenExternalBtn" type="button" class="btn-soft-primary">기본 브라우저로 열기</button>
+          <button id="kakaoBannerCloseBtn" type="button" class="btn-text-muted" aria-label="배너 닫기">닫기</button>
+        </div>
+      </aside>
+
+      <!-- PWA 홈 화면 추가 슬림 배너 (미설치 브라우저에서만 표시, 홈 아이콘 실행 시 자동 숨김) -->
+      <aside id="pwaInstallBanner" class="install-slim-banner" hidden>
+        <button id="pwaInstallBtn" type="button" class="install-slim-main">
+          <span class="install-slim-icon" aria-hidden="true">📱</span>
+          <span class="install-slim-text">
+            <strong id="pwaInstallHeadline">홈 화면에 앱처럼 두고 1초 만에 열기</strong>
+          </span>
+          <span id="pwaInstallCta" class="install-slim-cta">설치 안내 →</span>
+        </button>
+        <button id="pwaInstallCloseBtn" type="button" class="install-slim-close" aria-label="설치 안내 닫기">×</button>
+      </aside>
+
+      <main class="main-content">
+        <!-- 어제의 적용 돌아보기 -->
+        <section id="yesterdayReviewCard" class="card card-review" hidden>
+          <div class="review-header">
+            <span class="step-badge step-badge-warm">어제의 작은 걸음 돌아보기</span>
+            <span id="yesterdayReviewRef" class="meta-chip"></span>
+          </div>
+          <p id="yesterdayReviewText" class="review-quote"></p>
+          <div class="review-actions">
+            <button id="yesterdayDoneBtn" type="button" class="chip-btn">함께 걸었어요</button>
+            <button id="yesterdayRetryBtn" type="button" class="chip-btn">오늘 다시 붙잡을게요</button>
+          </div>
+          <p id="yesterdayStatusMsg" class="review-status" hidden></p>
+        </section>
+
+        <!-- 지난 발견 리마인드 (SNS 추억 돌아보기 스타일) -->
+        <section id="pastMemoryCard" class="card card-memory" hidden>
+          <div class="memory-header">
+            <span id="pastMemoryBadge" class="step-badge step-badge-sage">지난 발견 리마인드</span>
+            <div class="memory-header-right">
+              <span id="pastMemoryRef" class="meta-chip"></span>
+              <button id="pastMemoryDismissBtn" type="button" class="memory-close-btn" aria-label="리마인드 닫기">×</button>
+            </div>
+          </div>
+          <p id="pastMemoryVerse" class="memory-verse"></p>
+          <p id="pastMemoryNote" class="memory-note" hidden></p>
+          <div class="memory-foot">
+            <button id="pastMemoryOpenBtn" type="button" class="btn-text-sage memory-open-btn">그날의 묵상 카드 열기 →</button>
+          </div>
+        </section>
+
+        <!-- 오늘의 에디토리얼 히어로 -->
+        <section class="hero-card">
+          <div class="hero-meta-row">
+            <span id="dayLabel" class="hero-date"></span>
+            <span id="saveStatus" class="save-status" aria-live="polite">이 기기에 자동 저장</span>
+          </div>
+          <h1 id="passageTitle" class="hero-title"></h1>
+          <p id="passageEnglishTitle" class="hero-en-title"></p>
+          <div class="hero-ref-row">
+            <span id="passageReference" class="hero-ref"></span>
+            <span class="hero-ref-sep" aria-hidden="true">·</span>
+            <span id="translationBadge" class="translation-badge"></span>
+          </div>
+
+          <!-- 3가지 묵상 모드 전환 (스토리 3분 · 발견 10분 · 직접 연구) -->
+          <div class="mode-switcher" role="tablist" aria-label="묵상 모드 선택">
+            <button id="modeStoryBtn" type="button" class="mode-tab" role="tab" aria-selected="false" data-mode="story">
+              <span class="mode-tab-main">🌱 스토리</span>
+              <span class="mode-tab-sub">3분</span>
+            </button>
+            <button id="modeDiscoveryBtn" type="button" class="mode-tab is-active" role="tab" aria-selected="true" data-mode="discovery">
+              <span class="mode-tab-main">📖 발견</span>
+              <span class="mode-tab-sub">10분</span>
+            </button>
+            <button id="modeStudyBtn" type="button" class="mode-tab" role="tab" aria-selected="false" data-mode="study">
+              <span class="mode-tab-main">🔍 직접 연구</span>
+              <span class="mode-tab-sub">날것 본문</span>
+            </button>
+          </div>
+
+          <nav id="heroStepNav" class="step-nav" aria-label="묵상 단계 바로가기">
+            <a href="#step-1" class="step-pill">1 시작</a>
+            <a href="#step-2" class="step-pill">2 말씀</a>
+            <a href="#step-3" class="step-pill">3 발견</a>
+            <a href="#step-4" class="step-pill">4 적용</a>
+            <a href="#step-5" class="step-pill">5 나눔</a>
+          </nav>
+        </section>
+
+        <!-- MODE 1: 🌱 스토리 큐티 (초신자·바쁜 하루용 3분 묵상) -->
+        <div id="storyModeView" class="mode-view" hidden>
+          <section class="card story-card">
+            <figure id="storyImageWrap" class="story-art-wrap" hidden>
+              <img id="storyImage" class="story-art-img" alt="오늘의 말씀 묵상 일러스트" decoding="async">
+            </figure>
+
+            <div class="story-card-head">
+              <div>
+                <span class="story-kicker">01 · 오늘의 이야기</span>
+                <h2 class="story-heading">편안하게 읽고 들어 보세요</h2>
+              </div>
+            </div>
+
+            <!-- AI 스토리 낭독 바 (남·여 목소리 선택 + 1x~3x 배속) -->
+            <div id="storyAudioPlayerBar" class="audio-player-bar story-audio-bar" aria-label="스토리 AI 오디오 낭독">
+              <button id="storyListenBtn" type="button" class="listen-btn" aria-pressed="false">
+                <span id="storyListenIcon" aria-hidden="true">▶</span>
+                <span id="storyListenLabel">이야기로 듣기</span>
+              </button>
+              <div class="audio-controls-right">
+                <div class="lang-segmented voice-segmented" role="group" aria-label="스토리 낭독 목소리 선택">
+                  <button id="storyVoiceMaleBtn" type="button" class="seg-btn is-active" data-voice="male" aria-pressed="true">남성</button>
+                  <button id="storyVoiceFemaleBtn" type="button" class="seg-btn" data-voice="female" aria-pressed="false">여성</button>
+                </div>
+                <button id="storyAudioSpeedBtn" type="button" class="speed-pill" title="스토리 낭독 속도 변경 (1배~3배)" aria-label="스토리 낭독 속도 변경">1×</button>
+              </div>
+            </div>
+
+            <p id="storyNarrativeText" class="story-narrative"></p>
+          </section>
+
+          <section class="card story-card story-verse-card">
+            <div class="picked-verse-head">
+              <span class="story-kicker">02 · 오늘 붙잡을 한 구절</span>
+              <span id="storyVerseRef" class="meta-chip"></span>
+            </div>
+            <blockquote id="storyVerseText" class="story-verse-quote"></blockquote>
+            <p id="storyVerseEnText" class="story-verse-en" hidden></p>
+            <p id="storyTakeawayText" class="story-takeaway"></p>
+          </section>
+
+          <section class="card story-card">
+            <span class="story-kicker">03 · 오늘 하루, 이렇게 살아봐요</span>
+            <h2 class="story-heading">마음에 닿는 한 가지를 가볍게 골라 보세요</h2>
+            <div id="storyMissionList" class="story-mission-list" role="radiogroup" aria-label="오늘의 한 걸음 선택"></div>
+          </section>
+
+          <section class="card story-card story-prayer-card">
+            <span class="story-kicker">04 · 따라 읽는 30초 기도</span>
+            <blockquote id="storyPrayerText" class="prayer-quote story-prayer-quote"></blockquote>
+            <div class="complete-qt-box story-complete-box">
+              <button id="storyCompleteBtn" type="button" class="btn-complete-qt" aria-pressed="false">
+                <span class="complete-qt-check" aria-hidden="true">✓</span>
+                <span class="complete-qt-texts">
+                  <strong id="storyCompleteLabel">오늘의 3분 큐티 완료하기</strong>
+                  <small id="storyCompleteSub">완료 도장을 찍고 나의 발견 달력에 남겨 보세요</small>
+                </span>
+              </button>
+              <div id="storyCompletedActionsRow" class="completed-actions-row" hidden>
+                <button id="storyOpenCalendarBtn" type="button" class="btn-text-sage">이번 달 발견 달력 보기 →</button>
+                <button id="storyUndoCompleteBtn" type="button" class="btn-text-muted">완료 취소</button>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <!-- MODE 2: 📖 발견 큐티 (기존 5단계 Coffee Break 10분 묵상) -->
+        <div id="discoveryModeView" class="mode-view">
+
+        <!-- STEP 1: 고요한 시작 -->
+        <section id="step-1" class="card step-card" aria-labelledby="step1Title">
+          <div class="step-head">
+            <span class="step-num">01</span>
+            <div class="step-head-text">
+              <div class="step-title-row">
+                <h2 id="step1Title" class="step-title">고요한 시작</h2>
+                <button id="breathToggleBtn" type="button" class="breath-btn" aria-expanded="false">잠시 숨 고르기</button>
+              </div>
+              <p class="step-sub">말씀 앞에 앉아 분주한 생각을 내려놓습니다</p>
+            </div>
+          </div>
+
+          <div id="breathGuide" class="breath-guide" hidden>
+            <div class="breath-orb" aria-hidden="true"></div>
+            <p id="breathPrompt" class="breath-prompt">천천히 숨을 들이쉬며 주님이 함께 계심을 기억합니다</p>
+          </div>
+
+          <blockquote id="openingPrayerText" class="prayer-quote"></blockquote>
+
+          <div class="icebreaker-box">
+            <span class="mini-label">마음 열기 · 가볍게 떠올려 보기</span>
+            <p id="icebreakerPrompt" class="question-text"></p>
+            <textarea
+              id="icebreakerInput"
+              class="qt-textarea qt-textarea-lined"
+              rows="2"
+              placeholder="거창하지 않아도 괜찮아요. 한 단어나 짧은 문장으로 적어 보세요."
+            ></textarea>
+          </div>
+        </section>
+
+        <!-- STEP 2: 오늘의 말씀 -->
+        <section id="step-2" class="card step-card step-card-scripture" aria-labelledby="step2Title">
+          <div class="step-head">
+            <span class="step-num">02</span>
+            <div class="step-head-text">
+              <div class="step-title-row">
+                <h2 id="step2Title" class="step-title">오늘의 말씀</h2>
+              </div>
+              <p class="step-sub">천천히 읽고 마음에 남는 구절을 가볍게 눌러 보세요</p>
+            </div>
+          </div>
+
+          <!-- 성경 번역 선택 바 (개역한글 · 쉬운 영어(FBV) · BSB · 한·영) -->
+          <div class="translation-bar">
+            <div class="lang-segmented translation-segmented" role="group" aria-label="성경 번역 언어 선택">
+              <button id="langKoBtn" type="button" class="seg-btn is-active" data-lang="ko">개역한글</button>
+              <button id="langEasyEnBtn" type="button" class="seg-btn" data-lang="fbv" title="쉬운 영어 · Free Bible Version (FBV)">쉬운 영어 <span class="seg-tag">FBV</span></button>
+              <button id="langEnBtn" type="button" class="seg-btn" data-lang="en" title="표준 영어 · Berean Standard Bible (BSB)">BSB</button>
+              <button id="langBothBtn" type="button" class="seg-btn" data-lang="both">한·영</button>
+            </div>
+            <div id="bothEnBar" class="both-en-bar" hidden>
+              <span class="both-en-label">함께 볼 영어</span>
+              <div class="lang-segmented both-en-segmented" role="group" aria-label="한영 대조 영어 번역 선택">
+                <button id="bothEasyEnBtn" type="button" class="seg-btn is-active" data-en-ver="fbv">쉬운 영어 (FBV)</button>
+                <button id="bothBsbBtn" type="button" class="seg-btn" data-en-ver="bsb">BSB</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 기본 접힘 상태: 15초 맥락 카드 (구속사 위치 · 장르 팁 · 배경 · 낱말) -->
+          <div class="context-wrap">
+            <button
+              id="contextToggleBtn"
+              type="button"
+              class="context-toggle"
+              aria-expanded="false"
+              aria-controls="contextDrawer"
+            >
+              <span>읽기 전 15초 맥락 보기 · 구속사 위치, 장르, 배경, 낱말</span>
+              <span class="toggle-chevron" aria-hidden="true">▾</span>
+            </button>
+            <div id="contextDrawer" class="context-drawer" hidden>
+              <div id="contextStageRow" class="context-row" hidden>
+                <span class="context-key">성경 큰 그림 (구속사 위치)</span>
+                <span id="contextRedemptiveStage" class="redemptive-badge"></span>
+              </div>
+              <div id="contextGenreRow" class="context-row" hidden>
+                <span class="context-key">장르 읽기 팁</span>
+                <p id="contextGenreTip" class="context-val"></p>
+              </div>
+              <div class="context-row">
+                <span class="context-key">기록자</span>
+                <p id="contextAuthor" class="context-val"></p>
+              </div>
+              <div class="context-row">
+                <span class="context-key">앞뒤 흐름</span>
+                <p id="contextSummary" class="context-val"></p>
+              </div>
+              <div class="context-row">
+                <span class="context-key">낯선 낱말</span>
+                <ul id="contextGlossary" class="glossary-list"></ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- AI 성경 낭독 바 (남·여 목소리 선택 + 1x~3x 배속) -->
+          <div id="audioPlayerBar" class="audio-player-bar" aria-label="성경 본문 오디오 낭독">
+            <button id="listenBtn" type="button" class="listen-btn" aria-pressed="false">
+              <span id="listenIcon" aria-hidden="true">▶</span>
+              <span id="listenLabel">말씀 듣기</span>
+            </button>
+            <div class="audio-controls-right">
+              <div id="voiceSelectGroup" class="lang-segmented voice-segmented" role="group" aria-label="낭독 목소리 선택">
+                <button id="voiceMaleBtn" type="button" class="seg-btn is-active" data-voice="male" aria-pressed="true">남성</button>
+                <button id="voiceFemaleBtn" type="button" class="seg-btn" data-voice="female" aria-pressed="false">여성</button>
+              </div>
+              <button id="audioSpeedBtn" type="button" class="speed-pill" title="낭독 속도 변경 (1배~3배)" aria-label="낭독 속도 변경">1×</button>
+            </div>
+          </div>
+
+          <div id="verseBarInfo" class="verse-bar-info">
+            <p id="verseHintBanner" class="verse-tip">구절을 터치하면 따뜻한 형광펜으로 표시됩니다.</p>
+            <div class="verse-bar-right">
+              <span id="pickedCountChip" class="picked-count-chip" hidden></span>
+              <button id="clearHighlightBtn" type="button" class="btn-text-muted btn-xs" hidden>지우기</button>
+            </div>
+          </div>
+
+          <div id="versesContainer" class="scripture-box" role="list"></div>
+
+          <p id="scriptureSourceNote" class="scripture-source-note"></p>
+
+          <div class="scripture-footer">
+            <span class="footer-links-label">다른 번역으로 함께 보기</span>
+            <div class="external-links-group">
+              <a
+                id="dailyBibleLink"
+                href="https://sum.su.or.kr:8888/bible/today"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="ext-pill-link"
+              >
+                매일성경 ↗
+              </a>
+              <a
+                id="officialLink"
+                href="https://bible.bskorea.or.kr/bible/NKRV/PSA.22"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="ext-pill-link"
+              >
+                개역개정 ↗
+              </a>
+              <a
+                id="rnksvLink"
+                href="https://bible.bskorea.or.kr/bible/RNKSV/PSA.22"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="ext-pill-link"
+              >
+                새번역 ↗
+              </a>
+              <a
+                id="nivLink"
+                href="https://www.biblegateway.com/passage/?search=Mark+4%3A35-41&version=NIV"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="ext-pill-link"
+              >
+                NIV ↗
+              </a>
+              <a
+                id="nltLink"
+                href="https://www.biblegateway.com/passage/?search=Mark+4%3A35-41&version=NLT"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="ext-pill-link"
+              >
+                NLT ↗
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <!-- STEP 3: 말씀 발견 질문 (Coffee Break) -->
+        <section id="step-3" class="card step-card" aria-labelledby="step3Title">
+          <div class="step-head">
+            <span class="step-num">03</span>
+            <div class="step-head-text">
+              <div class="step-title-row">
+                <h2 id="step3Title" class="step-title">말씀 발견 질문</h2>
+                <div class="lang-segmented" role="group" aria-label="질문 수준 선택">
+                  <button id="levelEasyBtn" type="button" class="seg-btn" data-level="easy">쉬운</button>
+                  <button id="levelMediumBtn" type="button" class="seg-btn is-active" data-level="medium">중간</button>
+                  <button id="levelAdvancedBtn" type="button" class="seg-btn" data-level="advanced">고급</button>
+                </div>
+              </div>
+              <p class="step-sub">정답 맞히기가 아니라, 본문 안에서 보물을 찾는 시간입니다</p>
+            </div>
+          </div>
+
+          <p id="levelDesc" class="level-desc"></p>
+
+          <div id="questionsContainer" class="questions-stack"></div>
+        </section>
+
+        <!-- STEP 4: 삶으로의 적용 & 본문 기도 -->
+        <section id="step-4" class="card step-card step-card-focus" aria-labelledby="step4Title">
+          <div class="step-head">
+            <span class="step-num step-num-sage">04</span>
+            <div class="step-head-text">
+              <h2 id="step4Title" class="step-title">삶으로의 적용 &amp; 본문 기도</h2>
+              <p class="step-sub">주신 은혜에 응답하는 오늘의 작은 한 걸음</p>
+            </div>
+          </div>
+
+          <!-- 오늘 붙잡은 말씀 -->
+          <div id="pickedVerseBox" class="picked-verse-box">
+            <div class="picked-verse-head">
+              <span class="mini-label">오늘 붙잡은 말씀</span>
+              <span id="pickedVerseRef" class="meta-chip"></span>
+            </div>
+            <p id="pickedVerseText" class="picked-verse-text"></p>
+            <p id="pickedVerseEnText" class="picked-verse-en" hidden></p>
+          </div>
+
+          <!-- 오늘 본문 맞춤 적용 질문 (마음의 거울 · 주님께 내어드림) -->
+          <div id="applyPassageFocus" class="apply-passage-focus" hidden>
+            <div id="applyHeartRow" class="apply-focus-item" hidden>
+              <span class="apply-focus-tag">🪞 오늘 본문의 마음 거울</span>
+              <p id="applyHeartQuestion" class="apply-focus-q"></p>
+            </div>
+            <div id="applyYieldRow" class="apply-focus-item" hidden>
+              <span class="apply-focus-tag apply-focus-tag-sage">🕊️ 주님께 내어드림</span>
+              <p id="applyYieldPrompt" class="apply-focus-q"></p>
+            </div>
+          </div>
+
+          <!-- 핵심 적용: 언제 + 무엇 -->
+          <div class="field-grid">
+            <div class="field-block">
+              <label for="applyWhenInput" class="field-label">오늘 언제</label>
+              <input
+                id="applyWhenInput"
+                type="text"
+                class="qt-input"
+                placeholder="예: 점심 식사 후, 퇴근길 지하철에서"
+              >
+            </div>
+            <div class="field-block">
+              <label for="applyActionInput" id="applyActionLabel" class="field-label">무엇을 작게 실천할까요?</label>
+              <textarea
+                id="applyActionInput"
+                class="qt-textarea qt-textarea-lined"
+                rows="2"
+                placeholder="오늘 실제로 옮길 수 있는 아주 구체적인 한 가지를 적어 보세요."
+              ></textarea>
+            </div>
+          </div>
+
+          <!-- 방해물 점검 -->
+          <div class="field-block">
+            <label for="obstacleInput" id="obstaclePromptLabel" class="field-label"></label>
+            <textarea
+              id="obstacleInput"
+              class="qt-textarea qt-textarea-lined"
+              rows="2"
+              placeholder="예: 바빠지면 금세 잊어버리는 습관, 내 기분대로 먼저 말하려는 조급함"
+            ></textarea>
+          </div>
+
+          <!-- 본문으로 드리는 한 줄 기도 -->
+          <div class="field-block prayback-block">
+            <div class="prayback-head">
+              <label for="prayBackInput" class="field-label">본문 말씀으로 드리는 한 줄 기도</label>
+              <button id="prayBackResetBtn" type="button" class="btn-text-sage">말씀으로 채우기</button>
+            </div>
+            <textarea
+              id="prayBackInput"
+              class="qt-textarea"
+              rows="3"
+              placeholder="오늘 붙잡은 말씀 구절을 넣어 주님께 그대로 기도해 보세요."
+            ></textarea>
+          </div>
+
+          <!-- 기본 접힘: 은혜 한 줄 · 적용 영역 · 추천 예시 -->
+          <div class="apply-more-wrap">
+            <button
+              id="applyMoreToggleBtn"
+              type="button"
+              class="context-toggle"
+              aria-expanded="false"
+              aria-controls="applyMoreDrawer"
+            >
+              <span>적용이 막연할 때 · 추천 예시 &amp; 은혜 한 줄 더 적기</span>
+              <span class="toggle-chevron" aria-hidden="true">▾</span>
+            </button>
+            <div id="applyMoreDrawer" class="context-drawer apply-more-drawer" hidden>
+              <div class="field-block">
+                <span class="field-label">오늘 어느 자리에서 살아볼까요?</span>
+                <div id="areaChips" class="chip-group" role="group" aria-label="적용 영역"></div>
+              </div>
+
+              <div class="field-block">
+                <span class="mini-label">아래 예시를 누르면 ‘언제 · 무엇’ 칸에 자동으로 채워집니다</span>
+                <div id="suggestionChips" class="suggestion-list"></div>
+              </div>
+
+              <div class="field-block">
+                <label for="graceInput" id="gracePromptLabel" class="field-label"></label>
+                <textarea
+                  id="graceInput"
+                  class="qt-textarea qt-textarea-lined"
+                  rows="2"
+                  placeholder="오늘 본문과 복음 안에서 내가 만난 하나님·예수님은 어떤 분이신가요?"
+                ></textarea>
+              </div>
+            </div>
+          </div>
+
+          <!-- 오늘의 묵상 완료 스탬프 박스 -->
+          <div id="completeQtBox" class="complete-qt-box complete-qt-in-step4">
+            <button id="completeQtBtn" type="button" class="btn-complete-qt" aria-pressed="false">
+              <span id="completeQtIcon" class="complete-qt-check" aria-hidden="true">✓</span>
+              <span class="complete-qt-texts">
+                <strong id="completeQtLabel">오늘의 묵상 완료하기</strong>
+                <small id="completeQtSub">완료 도장을 찍고 이번 달 나의 발견 달력을 확인해 보세요</small>
+              </span>
+            </button>
+            <div id="completedActionsRow" class="completed-actions-row" hidden>
+              <button id="openCalendarFromStepBtn" type="button" class="btn-text-sage">이번 달 발견 달력 보기 →</button>
+              <button id="undoCompleteQtBtn" type="button" class="btn-text-muted">완료 취소</button>
+            </div>
+          </div>
+
+          <!-- 오늘 함께 묵상한 성도 수 (익명 집계) -->
+          <p id="communityCountBanner" class="community-count-banner" hidden></p>
+        </section>
+
+        <!-- STEP 5: 소그룹 나누기 (기본 접힘 — 필요할 때만 펼쳐서 사용) -->
+        <section id="step-5" class="card step-card step-card-share" aria-labelledby="step5Title">
+          <button
+            id="shareToggleBtn"
+            type="button"
+            class="share-toggle-btn"
+            aria-expanded="false"
+            aria-controls="shareDrawer"
+          >
+            <span class="step-num">05</span>
+            <span class="share-toggle-texts">
+              <strong id="step5Title" class="share-toggle-title">묵상 카드 &amp; 소그룹 나누기</strong>
+              <small class="share-toggle-sub">필요할 때만 펼쳐서 카톡 복사 · 공유를 사용하세요</small>
+            </span>
+            <span class="toggle-chevron" aria-hidden="true">▾</span>
+          </button>
+
+          <div id="shareDrawer" class="share-drawer" hidden>
+            <article class="summary-card" aria-label="오늘의 묵상 요약 카드">
+              <div class="summary-frame">
+                <div class="summary-top">
+                  <span class="summary-kicker">NEW SONG · DAILY DISCOVERY</span>
+                  <span id="cardDateRef" class="summary-ref"></span>
+                </div>
+                <div class="summary-quote-wrap">
+                  <span class="quote-ornament" aria-hidden="true">“</span>
+                  <p id="cardVerseText" class="summary-verse"></p>
+                  <p id="cardVerseEnText" class="summary-verse-en" hidden></p>
+                </div>
+                <div class="summary-divider"></div>
+                <div class="summary-item">
+                  <span class="summary-key">오늘 만난 주님</span>
+                  <p id="cardGraceText" class="summary-val"></p>
+                </div>
+                <div class="summary-item">
+                  <span class="summary-key">오늘의 한 걸음</span>
+                  <p id="cardActionText" class="summary-val"></p>
+                </div>
+                <div class="summary-item">
+                  <span class="summary-key">한 줄 기도</span>
+                  <p id="cardPrayerText" class="summary-val"></p>
+                </div>
+                <div class="summary-watermark">qt.new-song.org</div>
+              </div>
+            </article>
+
+            <div class="share-actions">
+              <button id="copyShareBtn" type="button" class="btn-primary">카톡·소그룹 나눔 복사</button>
+              <button id="webShareBtn" type="button" class="btn-secondary">공유하기</button>
+            </div>
+
+            <div class="reminder-box">
+              <span class="mini-label">오늘 잊지 않도록 캘린더에 작은 알림 담기</span>
+              <div class="reminder-btns">
+                <button id="icsAfternoonBtn" type="button" class="btn-outline">오후 1시 리마인더 (.ics)</button>
+                <button id="icsEveningBtn" type="button" class="btn-outline">저녁 8시 리마인더 (.ics)</button>
+              </div>
+            </div>
+          </div>
+        </section>
+        </div><!-- /#discoveryModeView -->
+
+        <!-- MODE 3: 🔍 직접 연구 (날것 본문 · 귀납적 성경연구 작업대) -->
+        <div id="studyModeView" class="mode-view" hidden>
+          <section class="study-canvas">
+            <div class="study-head-bar">
+              <div class="study-head-copy">
+                <span class="story-kicker">INDUCTIVE BIBLE STUDY</span>
+                <p class="study-head-sub">해설 없이 본문만 마주합니다 · 색으로 표시하고 문단을 나눠 보세요</p>
+              </div>
+              <div class="lang-segmented study-lang-segmented" role="group" aria-label="연구 본문 번역 선택">
+                <button id="studyLangKoBtn" type="button" class="seg-btn is-active" data-lang="ko">개역</button>
+                <button id="studyLangFbvBtn" type="button" class="seg-btn" data-lang="fbv">FBV</button>
+                <button id="studyLangEnBtn" type="button" class="seg-btn" data-lang="en">BSB</button>
+                <button id="studyLangBothBtn" type="button" class="seg-btn" data-lang="both">한·영</button>
+              </div>
+            </div>
+
+            <!-- 귀납적 표시 도구 바 -->
+            <div class="study-toolbar" aria-label="귀납적 본문 표시 도구">
+              <div class="study-pens" role="group" aria-label="색상 펜 선택">
+                <button id="studyPenGod" type="button" class="study-pen is-active" data-mark="god" aria-pressed="true">
+                  <i class="pen-dot pen-dot-god" aria-hidden="true"></i>하나님
+                </button>
+                <button id="studyPenKey" type="button" class="study-pen" data-mark="key" aria-pressed="false">
+                  <i class="pen-dot pen-dot-key" aria-hidden="true"></i>반복
+                </button>
+                <button id="studyPenPromise" type="button" class="study-pen" data-mark="promise" aria-pressed="false">
+                  <i class="pen-dot pen-dot-promise" aria-hidden="true"></i>약속
+                </button>
+                <button id="studyPenContrast" type="button" class="study-pen" data-mark="contrast" aria-pressed="false">
+                  <i class="pen-dot pen-dot-contrast" aria-hidden="true"></i>대조
+                </button>
+              </div>
+              <div class="study-toolbar-sub">
+                <div class="lang-segmented study-scope-segmented" role="group" aria-label="형광펜 범위 선택">
+                  <button id="studyScopeVerseBtn" type="button" class="seg-btn is-active" data-scope="verse" aria-pressed="true">절 단위</button>
+                  <button id="studyScopeWordBtn" type="button" class="seg-btn" data-scope="word" aria-pressed="false">단어 단위</button>
+                </div>
+                <button id="studySplitToggleBtn" type="button" class="study-split-toggle" aria-pressed="false">
+                  ✂️ 문단 나누기
+                </button>
+              </div>
+            </div>
+
+            <div class="study-status-row">
+              <span id="studyHintText" class="study-hint-text">구절을 누르면 선택한 색으로 표시되고, 한 번 더 누르면 지워집니다.</span>
+              <button id="studyClearMarksBtn" type="button" class="btn-text-muted btn-xs" hidden>표시 초기화</button>
+            </div>
+
+            <!-- 반복 단어 자동 레이더 (Hendricks / Precept 귀납 관찰 도구) -->
+            <div id="studyKeywordBar" class="study-keyword-bar" hidden>
+              <span class="study-kw-label">🔎 반복 단어 레이더</span>
+              <div id="studyKeywordChips" class="study-kw-chips" role="group" aria-label="본문 반복 단어 강조"></div>
+            </div>
+
+            <!-- 날것 본문 & 문단 나누기 영역 -->
+            <div id="studyVersesContainer" class="study-verses-wrap" role="list"></div>
+          </section>
+
+          <!-- 복음 중심 귀납 연구 워크벤치 (COMA + Swedish + 구속사 렌즈) -->
+          <section class="card study-notes-card" aria-labelledby="studyNotesTitle">
+            <div class="step-head study-wb-head">
+              <span class="step-num step-num-sage">O·I·G·A</span>
+              <div class="step-head-text">
+                <div class="step-title-row">
+                  <h2 id="studyNotesTitle" class="step-title">복음 중심 귀납 연구 노트</h2>
+                  <button id="studyCopyNoteBtn" type="button" class="btn-text-sage btn-xs">노트 복사</button>
+                </div>
+                <p class="step-sub">관찰 → 해석 → 예수님(복음) → 삶으로 한 걸음씩 탐구해 보세요</p>
+              </div>
+            </div>
+
+            <!-- 내가 본문에 표시한 내용 자동 요약 -->
+            <div id="studyMarkedDigest" class="study-marked-digest" hidden></div>
+
+            <!-- 4단계 연구 탭 -->
+            <div class="study-phase-tabs" role="tablist" aria-label="귀납 연구 4단계">
+              <button id="studyTabObs" type="button" class="study-phase-tab is-active" role="tab" aria-selected="true" data-phase="obs">
+                <span>1 관찰</span><i id="studyDotObs" class="phase-dot" hidden></i>
+              </button>
+              <button id="studyTabInterp" type="button" class="study-phase-tab" role="tab" aria-selected="false" data-phase="interp">
+                <span>2 해석</span><i id="studyDotInterp" class="phase-dot" hidden></i>
+              </button>
+              <button id="studyTabGospel" type="button" class="study-phase-tab" role="tab" aria-selected="false" data-phase="gospel">
+                <span>3 예수님</span><i id="studyDotGospel" class="phase-dot" hidden></i>
+              </button>
+              <button id="studyTabApply" type="button" class="study-phase-tab" role="tab" aria-selected="false" data-phase="apply">
+                <span>4 삶·기도</span><i id="studyDotApply" class="phase-dot" hidden></i>
+              </button>
+            </div>
+
+            <!-- PHASE 1: 관찰 (Observation · 문단 나누기 흐름 + Hendricks & Swedish Method) -->
+            <div id="studyPhaseObs" class="study-phase-panel">
+              <!-- 문단 나누기 & 전체 맥락 연결 박스 -->
+              <div class="study-outline-bridge">
+                <div class="study-bridge-head">
+                  <span class="field-label study-bridge-title">✂️ 문단 나누기 · 전체 맥락과 흐름</span>
+                  <div class="study-bridge-actions">
+                    <button id="studyGoSplitBtn" type="button" class="btn-text-sage btn-xs">본문에서 나누기 ↑</button>
+                    <button id="studyOutlineGuideBtn" type="button" class="nudge-toggle guide-toggle btn-xs" aria-expanded="false">✨ 길라잡이</button>
+                  </div>
+                </div>
+                <p class="study-bridge-sub">정답은 없습니다. 1개부터 여러 개까지 자유롭게 문단을 나누고 소제목을 붙이며 전체 흐름을 잡아 보세요.</p>
+                <div id="studyOutlineGuideBox" class="guide-box study-inline-guide" hidden></div>
+                <div id="studyOutlineSummaryList" class="study-outline-summary-list"></div>
+              </div>
+
+              <div class="study-cue-bar">
+                <span class="mini-label">탐정처럼 살펴볼 관찰 포인트 (누르면 노트에 틀이 들어가요)</span>
+                <div class="study-cue-chips">
+                  <button type="button" class="study-cue-chip" data-cue="• 반복되는 단어/표현: ">반복 표현</button>
+                  <button type="button" class="study-cue-chip" data-cue="• 대조·접속사(그러나/과연/그러므로): ">대조·접속사</button>
+                  <button type="button" class="study-cue-chip" data-cue="• 인물과 핵심 동사: ">인물·동사</button>
+                  <button type="button" class="study-cue-chip" data-cue="• 본문의 분위기·전환점: ">분위기·전환</button>
+                </div>
+              </div>
+
+              <div class="field-block">
+                <label for="studyObsInput" class="field-label">💡 본문에서 직접 발견한 사실 (관찰)</label>
+                <textarea
+                  id="studyObsInput"
+                  class="qt-textarea qt-textarea-lined"
+                  rows="3"
+                  placeholder="위 본문에서 반복되는 단어, 대조, 문단 흐름 등 눈에 띈 사실을 그대로 적어 보세요."
+                ></textarea>
+              </div>
+
+              <div class="field-block">
+                <label for="studyQuestionsInput" class="field-label">❓ 본문을 읽으며 생긴 나의 질문 (Swedish ?)</label>
+                <textarea
+                  id="studyQuestionsInput"
+                  class="qt-textarea qt-textarea-lined"
+                  rows="2"
+                  placeholder="이해가 안 되는 표현, '왜 하나님은 이렇게 말씀하셨을까?' 궁금한 점을 자유롭게 적어 두세요."
+                ></textarea>
+              </div>
+            </div>
+
+            <!-- PHASE 2: 해석 (Interpretation · COMA Meaning & Jen Wilkin) -->
+            <div id="studyPhaseInterp" class="study-phase-panel" hidden>
+              <div id="studyInterpFlowBox" class="study-flow-recap" hidden></div>
+
+              <div class="field-block">
+                <label for="studyBigIdeaInput" class="field-label">🎯 한 문장 핵심 요약 (Big Idea)</label>
+                <input
+                  id="studyBigIdeaInput"
+                  type="text"
+                  class="qt-input"
+                  placeholder="오늘 본문이 당시 독자에게 전하는 핵심 메시지를 한 문장으로 정리해 보세요."
+                >
+              </div>
+
+              <div class="field-block">
+                <label for="studyInterpInput" class="field-label">👑 이 본문이 드러내는 하나님은 어떤 분인가요?</label>
+                <textarea
+                  id="studyInterpInput"
+                  class="qt-textarea qt-textarea-lined"
+                  rows="3"
+                  placeholder="하나님의 성품, 일하시는 방식, 그리고 1단계에서 던진 내 질문에 대한 본문의 답을 정리해 보세요."
+                ></textarea>
+              </div>
+            </div>
+
+            <!-- PHASE 3: 예수님 · 복음 (Gospel Lens · 창조·타락·구속·회복) -->
+            <div id="studyPhaseGospel" class="study-phase-panel" hidden>
+              <div id="studyGospelRecapBox" class="study-flow-recap" hidden></div>
+
+              <div class="field-block">
+                <span class="field-label">✝️ 성경 큰 그림(구속사)에서 오늘 본문의 자리</span>
+                <div id="studyGospelLenses" class="study-lens-group" role="group" aria-label="구속사 렌즈 선택">
+                  <button type="button" class="chip-btn study-lens-btn" data-lens="창조">🌱 창조 · 하나님의 뜻</button>
+                  <button type="button" class="chip-btn study-lens-btn" data-lens="타락">🌑 타락 · 인간의 한계</button>
+                  <button type="button" class="chip-btn study-lens-btn" data-lens="구속">✝️ 구속 · 십자가와 은혜</button>
+                  <button type="button" class="chip-btn study-lens-btn" data-lens="회복">🌅 회복 · 하나님 나라</button>
+                </div>
+              </div>
+
+              <div class="field-block">
+                <div class="study-bridge-head">
+                  <label for="studyGospelInput" class="field-label study-bridge-title">✝️ 이 본문은 예수 그리스도와 어떻게 연결되나요?</label>
+                  <button id="studyGospelGuideBtn" type="button" class="nudge-toggle guide-toggle btn-xs" aria-expanded="false">✨ 복음 길라잡이</button>
+                </div>
+                <div id="studyGospelGuideBox" class="guide-box study-inline-guide" hidden></div>
+                <textarea
+                  id="studyGospelInput"
+                  class="qt-textarea qt-textarea-lined"
+                  rows="3"
+                  placeholder="오늘 본문의 약속·인간의 한계·예표가 예수님의 십자가와 부활 안에서 어떻게 완성되나요?"
+                ></textarea>
+              </div>
+            </div>
+
+            <!-- PHASE 4: 삶과 기도 (Application · COMA 생각·태도·행동) -->
+            <div id="studyPhaseApply" class="study-phase-panel" hidden>
+              <div class="field-block">
+                <label for="studyApplyInput" class="field-label">➡️ 오늘 내 생각 · 태도 · 삶의 한 걸음과 기도</label>
+                <textarea
+                  id="studyApplyInput"
+                  class="qt-textarea qt-textarea-lined"
+                  rows="4"
+                  placeholder="• 바꿀 생각/태도(회개):&#10;• 오늘 옮길 구체적 한 걸음:&#10;• 주님께 드리는 짧은 기도:"
+                ></textarea>
+              </div>
+            </div>
+
+            <div class="study-phase-nav">
+              <button id="studyPrevPhaseBtn" type="button" class="btn-outline btn-compact" hidden>‹ 이전 단계</button>
+              <button id="studyNextPhaseBtn" type="button" class="btn-soft-primary">다음 단계: 2 해석 ›</button>
+            </div>
+
+            <div class="complete-qt-box study-complete-box">
+              <button id="studyCompleteBtn" type="button" class="btn-complete-qt" aria-pressed="false">
+                <span class="complete-qt-check" aria-hidden="true">✓</span>
+                <span class="complete-qt-texts">
+                  <strong id="studyCompleteLabel">오늘의 말씀 연구 완료하기</strong>
+                  <small id="studyCompleteSub">완료 도장을 찍고 이번 달 나의 발견 달력에 기록해 보세요</small>
+                </span>
+              </button>
+              <div id="studyCompletedActionsRow" class="completed-actions-row" hidden>
+                <button id="studyOpenCalendarBtn" type="button" class="btn-text-sage">이번 달 발견 달력 보기 →</button>
+                <button id="studyUndoCompleteBtn" type="button" class="btn-text-muted">완료 취소</button>
+              </div>
+            </div>
+          </section>
+        </div><!-- /#studyModeView -->
+      </main>
+
+      <footer class="app-footer">
+        <p class="footer-brand">
+          <a id="footerChurchLink" href="https://www.new-song.org/" target="_blank" rel="noopener noreferrer">New Song Church</a>
+          <span> · </span>
+          <span id="footerDomainTrigger">qt.new-song.org</span>
+        </p>
+
+        <div class="footer-credits" aria-label="성경 번역 및 자료 출처 안내">
+          <p class="credits-heading">출처 및 저작권 안내</p>
+          <ul class="credits-list">
+            <li><strong>한글 본문:</strong> 성경전서 개역한글판 (1961년 초판 · 2011년 저작재산권 만료 공개본)</li>
+            <li><strong>쉬운 영어 본문:</strong> Free Bible Version (FBV · © Dr. Jonathan Gallagher, CC BY-SA 4.0, <a href="https://freebibleversion.org" target="_blank" rel="noopener noreferrer">freebibleversion.org</a>)</li>
+            <li><strong>표준 영어 본문:</strong> The Holy Bible, Berean Standard Bible (BSB · Public Domain CC0 1.0, <a href="https://berean.bible" target="_blank" rel="noopener noreferrer">berean.bible</a>)</li>
+            <li><strong>질문 원리:</strong> <em>Coffee Break: Leading Bible Discovery</em> (Faith Alive Christian Resources, ©2014)</li>
+            <li><strong>외부 번역 링크:</strong> 성서유니온 매일성경, 대한성서공회(개역개정·새번역) 및 BibleGateway(NIV·NLT)는 각 공식 페이지로 연결됩니다.</li>
+            <li><strong>묵상 배경음악:</strong> 고요한 피아노 · 피아노와 첼로 · 기타와 플루트 · 잔잔한 오르간 4곡을 매주 순환 제공합니다.</li>
+          </ul>
+        </div>
+
+        <p>모든 묵상 기록은 서버가 아닌 이 기기(브라우저)에만 보관됩니다.</p>
+
+        <p id="coachBetaStatus" class="coach-beta-status" hidden>
+          <span>🧪 1:1 AI 묵상 코치 베타 활성화됨</span>
+          <button id="coachBetaDisableBtn" type="button" class="btn-text-muted btn-xs">끄기</button>
+        </p>
+      </footer>
+
+      <!-- TAB 2: 📚 새노래 서재 (담임목사님 읽기 자료 통합 허브) -->
+      <section id="libraryTabView" class="subtab-view" hidden aria-labelledby="libraryViewTitle">
+        <div class="subtab-hero card">
+          <span class="subtab-kicker">NEW SONG LIBRARY · 새노래 서재</span>
+          <h1 id="libraryViewTitle" class="subtab-title">말씀과 교회사를 함께 읽는 서재</h1>
+          <p class="subtab-desc">매일 큐티와 함께 담임목사님의 깊이 있는 읽기 자료를 한곳에서 편안하게 열어 보세요.</p>
+        </div>
+
+        <!-- 자료 1: 리딩히스토리 (교회의 2,000년) -->
+        <article class="card lib-book-card lib-book-history">
+          <div class="lib-book-top">
+            <span class="lib-book-badge lib-badge-navy">READING HISTORY · 36편 연재</span>
+            <span class="lib-book-meta">시대별 교회사</span>
+          </div>
+          <h2 class="lib-book-title">리딩히스토리 모아 읽기</h2>
+          <p class="lib-book-desc">교회의 2,000년 · 1세기 초대교회부터 19세기까지, 지도·연표·역사 현장과 함께 이야기로 읽는 교회사 아카이브입니다.</p>
+          <div class="lib-book-actions">
+            <a href="https://reading-history.newsongpastor1979.chatgpt.site/" target="_blank" rel="noopener noreferrer" class="btn-primary lib-btn-main">전체 36편 서재 열기 →</a>
+            <a href="https://reading-history.newsongpastor1979.chatgpt.site/read/01/" target="_blank" rel="noopener noreferrer" class="btn-outline lib-btn-sub">1편부터 읽기</a>
+          </div>
+        </article>
+
+        <!-- 자료 2: 리딩지저스 (Reading Jesus) -->
+        <article class="card lib-book-card lib-book-jesus">
+          <div class="lib-book-top">
+            <span class="lib-book-badge lib-badge-sage">READING JESUS · 통독 가이드</span>
+            <span class="lib-book-meta">연결 준비 중</span>
+          </div>
+          <h2 class="lib-book-title">리딩지저스 함께 읽기</h2>
+          <p class="lib-book-desc">창세기부터 요한계시록까지 성경 전체의 큰 그림 안에서 예수 그리스도를 만나는 담임목사님 통독 읽기 자료입니다.</p>
+          <div class="lib-book-actions">
+            <button id="libReadingJesusBtn" type="button" class="btn-soft-primary lib-btn-main">자료 링크 연결 예정</button>
+          </div>
+        </article>
+
+        <!-- 자료 3: 확장 슬롯 안내 -->
+        <div class="lib-more-note">
+          <span>✨ 앞으로 추가되는 담임목사님 읽기 자료·절기 묵상집·추천 도서도 이곳 <strong>새노래 서재</strong>에 깔끔하게 모입니다.</span>
+        </div>
+      </section>
+
+      <!-- TAB 3: 🗓️ 나의 기록 (달력 · 알림 · 친구 추천 · 피드백 통합) -->
+      <section id="myTabView" class="subtab-view" hidden aria-labelledby="myViewTitle">
+        <div class="subtab-hero card">
+          <span class="subtab-kicker">MY JOURNAL · 나의 기록과 설정</span>
+          <h1 id="myViewTitle" class="subtab-title">나의 말씀 발자취</h1>
+          <p class="subtab-desc">모든 묵상 기록은 서버가 아닌 이 기기에만 안전하게 보관됩니다.</p>
+        </div>
+
+        <div class="my-action-grid">
+          <button id="historyOpenBtn" type="button" class="my-menu-card my-menu-card-primary">
+            <span class="my-menu-icon" aria-hidden="true">📅</span>
+            <span class="my-menu-texts">
+              <strong>나의 발견 달력 · 기록장</strong>
+              <small>이번 달 말씀과 만난 날을 한눈에 돌아보고 백업해요</small>
+            </span>
+            <span id="monthlyCountBadge" class="history-count-badge my-count-pill" hidden>0</span>
+          </button>
+
+          <button id="notifyOpenBtn" type="button" class="my-menu-card">
+            <span class="my-menu-icon" aria-hidden="true">🔔</span>
+            <span class="my-menu-texts">
+              <strong>매일 말씀 알림 설정</strong>
+              <small>아침 말씀 초대 · 저녁 미완료 리마인드 시간 설정</small>
+            </span>
+            <span id="notifyActiveDot" class="notify-active-dot my-notify-dot" hidden></span>
+          </button>
+        </div>
+
+        <div class="card my-share-card">
+          <span class="mini-label">함께 나누기 · 의견 전하기</span>
+          <div class="footer-feedback-wrap">
+            <button id="inviteOpenBtn" type="button" class="btn-invite-open">
+              <span>💌 친구에게 이 앱 추천하기</span>
+              <small>초대 링크 · 현장 QR 코드 · 오늘의 말씀 엽서</small>
+            </button>
+            <button id="feedbackOpenBtn" type="button" class="btn-feedback-open">
+              <span>💬 익명으로 작은 피드백 남기기</span>
+              <small>제안 · 불편한 점 · 감사 나눔 무엇이든 바로 개선에 반영됩니다</small>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 하단 고정 3탭 바 (📖 큐티 · 📚 서재 · 🗓️ 나의 기록) -->
+      <nav class="bottom-tabbar" role="tablist" aria-label="앱 주요 메뉴">
+        <button id="navTabQt" type="button" class="bottom-tab is-active" role="tab" aria-selected="true" data-nav="qt">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M2 6.5C5 5 9 5.3 12 7.5C15 5.3 19 5 22 6.5V19C19 17.5 15 17.8 12 20C9 17.8 5 17.5 2 19V6.5Z"/>
+            <path d="M12 7.5V20"/>
+          </svg>
+          <span>큐티</span>
+        </button>
+        <button id="navTabLibrary" type="button" class="bottom-tab" role="tab" aria-selected="false" data-nav="library">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+          </svg>
+          <span>새노래 서재</span>
+        </button>
+        <button id="navTabMy" type="button" class="bottom-tab" role="tab" aria-selected="false" data-nav="my">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+            <line x1="16" y1="2" x2="16" y2="6"/>
+            <line x1="8" y1="2" x2="8" y2="6"/>
+            <line x1="3" y1="10" x2="21" y2="10"/>
+          </svg>
+          <span>나의 기록</span>
+        </button>
+      </nav>
+    </div>
+  </div>
+
+  <!-- 나의 발견 달력 & 묵상 기록 모달 -->
+  <div id="historyModal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="historyTitle">
+    <div class="modal-sheet modal-sheet-calendar">
+      <div class="modal-head">
+        <h2 id="historyTitle" class="modal-title">나의 발견 기록장</h2>
+        <button id="historyCloseBtn" type="button" class="btn-text-muted">닫기</button>
+      </div>
+
+      <!-- 방금 완료했을 때 뜨는 축하 배너 -->
+      <div id="calendarCelebrationBanner" class="celebration-banner" hidden>
+        <div class="celebration-badge">오늘의 발견 완료</div>
+        <strong id="celebrationTitle" class="celebration-title">이번 달 말씀과 깊이 만났어요!</strong>
+        <p class="celebration-desc">완벽한 연속 기록보다, 오늘 주님 앞에 잠시 멈추어 앉은 그 한 번이 귀한 은혜입니다.</p>
+      </div>
+
+      <!-- 월 이동 + 이달의 통계 요약 -->
+      <div class="calendar-summary-bar">
+        <div class="calendar-month-nav">
+          <button id="prevMonthBtn" type="button" class="month-nav-btn" aria-label="이전 달">‹</button>
+          <strong id="calendarMonthLabel" class="calendar-month-label">2026년 11월</strong>
+          <button id="nextMonthBtn" type="button" class="month-nav-btn" aria-label="다음 달">›</button>
+        </div>
+        <div class="calendar-stats-pills">
+          <span id="monthCompletedStat" class="stat-pill stat-pill-sage">이번 달 0일 완료</span>
+          <span id="totalSavedStat" class="stat-pill">누적 0일</span>
+        </div>
+      </div>
+
+      <!-- 스탬프 월간 캘린더 -->
+      <div class="stamp-calendar" aria-label="월간 묵상 스탬프 달력">
+        <div class="calendar-weekdays" aria-hidden="true">
+          <span>일</span><span>월</span><span>화</span><span>수</span><span>목</span><span>금</span><span>토</span>
+        </div>
+        <div id="calendarGrid" class="calendar-grid"></div>
+        <div class="calendar-legend">
+          <span><i class="legend-dot legend-dot-done"></i>묵상 완료</span>
+          <span><i class="legend-dot legend-dot-memo"></i>작성 메모</span>
+        </div>
+      </div>
+
+      <!-- 선택한 날짜의 스토리 요약 카드 -->
+      <div id="selectedDayCard" class="selected-day-card" hidden></div>
+
+      <!-- 이번 달 남긴 묵상 모아보기 피드 -->
+      <div class="monthly-feed-section">
+        <div class="monthly-feed-head">
+          <h3 id="monthlyFeedTitle" class="monthly-feed-title">이달에 남긴 묵상 모아보기</h3>
+        </div>
+        <div id="historyList" class="history-list"></div>
+      </div>
+
+      <div class="modal-foot modal-foot-split">
+        <span class="backup-hint">기기 브라우저에 자동 보관됩니다</span>
+        <div class="backup-btns">
+          <button id="importAllBtn" type="button" class="btn-outline btn-compact">백업 불러오기</button>
+          <button id="exportAllBtn" type="button" class="btn-outline btn-compact">백업 저장</button>
+          <input id="importFileInput" type="file" accept="application/json,.json" hidden>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 매일 말씀 알림 설정 모달 -->
+  <div id="notifyModal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="notifyTitle">
+    <div class="modal-sheet modal-sheet-notify">
+      <div class="modal-head">
+        <div>
+          <h2 id="notifyTitle" class="modal-title">매일 말씀 알림</h2>
+          <p class="notify-subtitle">회원가입 없이 · 오늘 아직 묵상 전일 때만 조용히 초대해요</p>
+        </div>
+        <button id="notifyCloseBtn" type="button" class="btn-text-muted">닫기</button>
+      </div>
+
+      <!-- 오늘 알림 미리보기 카드 -->
+      <div class="notify-preview-wrap">
+        <div class="notify-preview-head">
+          <span class="mini-label">오늘 도착할 알림 미리보기</span>
+          <div class="lang-segmented notify-preview-tabs" role="group" aria-label="알림 미리보기 전환">
+            <button id="previewMorningBtn" type="button" class="seg-btn is-active" data-preview="morning">아침 초대</button>
+            <button id="previewEveningBtn" type="button" class="seg-btn" data-preview="evening">저녁 리마인드</button>
+          </div>
+        </div>
+        <div class="notify-preview-card" aria-live="polite">
+          <div class="notify-preview-icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M2 6.5C5 5 9 5.3 12 7.5C15 5.3 19 5 22 6.5V19C19 17.5 15 17.8 12 20C9 17.8 5 17.5 2 19V6.5Z"/>
+              <path d="M12 7.5V20"/>
+            </svg>
+          </div>
+          <div class="notify-preview-body">
+            <div class="notify-preview-meta">
+              <span class="notify-preview-app">New Song 오늘의 발견</span>
+              <span id="notifyPreviewTime" class="notify-preview-time">오전 7:00</span>
+            </div>
+            <strong id="notifyPreviewTitle" class="notify-preview-title"></strong>
+            <p id="notifyPreviewText" class="notify-preview-text"></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 아이폰 사파리 안내 (홈 화면 추가 전일 때만 표시) -->
+      <div id="notifyIosGuide" class="notify-ios-guide" hidden>
+        <strong>아이폰에서 알림 받기 (1회 설정)</strong>
+        <p>사파리 하단의 <em>공유(□↑) → 홈 화면에 추가</em>를 누른 뒤, 홈 화면 아이콘으로 열어 알림을 켜 주세요.</p>
+      </div>
+
+      <!-- 알림 시간 설정 -->
+      <div class="notify-options">
+        <div class="notify-row">
+          <label class="notify-toggle-label" for="notifyMorningToggle">
+            <input id="notifyMorningToggle" type="checkbox" class="notify-checkbox" checked>
+            <span class="notify-row-texts">
+              <strong>아침 말씀 초대</strong>
+              <small>하루를 여는 짧은 말씀 초대</small>
+            </span>
+          </label>
+          <select id="notifyMorningTime" class="pill-select notify-time-select" aria-label="아침 알림 시간">
+            <option value="06:00">오전 6시</option>
+            <option value="07:00" selected>오전 7시</option>
+            <option value="08:00">오전 8시</option>
+            <option value="09:00">오전 9시</option>
+          </select>
+        </div>
+
+        <div class="notify-row">
+          <label class="notify-toggle-label" for="notifyEveningToggle">
+            <input id="notifyEveningToggle" type="checkbox" class="notify-checkbox" checked>
+            <span class="notify-row-texts">
+              <strong>저녁 미완료 리마인드</strong>
+              <small>오늘 묵상 완료를 누르신 날엔 울리지 않아요</small>
+            </span>
+          </label>
+          <select id="notifyEveningTime" class="pill-select notify-time-select" aria-label="저녁 알림 시간">
+            <option value="19:00">저녁 7시</option>
+            <option value="20:00" selected>저녁 8시</option>
+            <option value="21:00">밤 9시</option>
+            <option value="22:00">밤 10시</option>
+          </select>
+        </div>
+      </div>
+
+      <p id="notifyStatusNote" class="notify-status-note" hidden></p>
+
+      <div class="notify-actions">
+        <button id="notifySaveBtn" type="button" class="btn-primary notify-primary-btn">알림 켜기</button>
+        <div class="notify-sub-actions">
+          <button id="notifyTestBtn" type="button" class="btn-outline btn-compact">미리 받아보기</button>
+          <button id="notifyDisableBtn" type="button" class="btn-text-muted" hidden>알림 끄기</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 익명 피드백 모달 -->
+  <div id="feedbackModal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="feedbackTitle">
+    <div class="modal-sheet modal-sheet-feedback">
+      <div class="modal-head">
+        <div>
+          <h2 id="feedbackTitle" class="modal-title">익명으로 피드백 남기기</h2>
+          <p class="notify-subtitle">이름이나 연락처 없이, 담당자에게 안전하게 전달됩니다</p>
+        </div>
+        <button id="feedbackCloseBtn" type="button" class="btn-text-muted">닫기</button>
+      </div>
+
+      <div class="feedback-cats" role="group" aria-label="피드백 종류 선택">
+        <button id="fbCatSuggestion" type="button" class="chip-btn is-active" data-fb-cat="suggestion">💡 제안 · 아이디어</button>
+        <button id="fbCatIssue" type="button" class="chip-btn" data-fb-cat="issue">🔧 불편한 점</button>
+        <button id="fbCatThanks" type="button" class="chip-btn" data-fb-cat="thanks">🙏 감사 · 은혜 나눔</button>
+      </div>
+
+      <div class="field-block feedback-field">
+        <label for="feedbackMessage" class="sr-only">피드백 내용</label>
+        <textarea
+          id="feedbackMessage"
+          class="qt-textarea"
+          rows="4"
+          maxlength="1000"
+          placeholder="글자 크기, 헷갈리는 버튼, 원하시는 기능, 감사한 점 등 무엇이든 편하게 한 줄 남겨 주세요."
+        ></textarea>
+      </div>
+
+      <button id="feedbackSubmitBtn" type="button" class="btn-primary notify-primary-btn">익명으로 보내기</button>
+    </div>
+  </div>
+
+  <!-- 아이폰 · 안드로이드 홈 화면 추가 시각 가이드 모달 -->
+  <div id="installGuideModal" class="modal-backdrop install-guide-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="installGuideTitle">
+    <div class="modal-sheet modal-sheet-install">
+      <div class="modal-head">
+        <div>
+          <h2 id="installGuideTitle" class="modal-title">홈 화면에 앱처럼 두기</h2>
+          <p id="installGuideSub" class="notify-subtitle">앱스토어 없이 10초 만에 아이콘을 추가해요</p>
+        </div>
+        <button id="installGuideCloseBtn" type="button" class="btn-text-muted">닫기</button>
+      </div>
+
+      <!-- 아이폰 Safari 2단계 시각 가이드 -->
+      <div id="installIosSafariSteps" class="install-steps-list" hidden>
+        <div class="install-step-row">
+          <span class="install-step-num">1</span>
+          <div class="install-step-icon-box" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/>
+              <polyline points="16 6 12 2 8 6"/>
+              <line x1="12" y1="2" x2="12" y2="15"/>
+            </svg>
+          </div>
+          <div class="install-step-copy">
+            <strong>화면 맨 아래 <em>공유 버튼(□↑)</em> 누르기</strong>
+            <small>사파리 하단 가운데 네모 위 화살표 아이콘이에요</small>
+          </div>
+        </div>
+        <div class="install-step-row">
+          <span class="install-step-num">2</span>
+          <div class="install-step-icon-box" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="18" height="18" rx="4"/>
+              <line x1="12" y1="8" x2="12" y2="16"/>
+              <line x1="8" y1="12" x2="16" y2="12"/>
+            </svg>
+          </div>
+          <div class="install-step-copy">
+            <strong><em>더보기</em> → <em>홈 화면에 추가</em> → <em>추가</em></strong>
+            <small>공유 메뉴에서 ‘더보기’를 누르거나 아래로 내리면 ‘홈 화면에 추가’가 보입니다</small>
+          </div>
+        </div>
+        <p class="install-guide-tip">홈 화면 아이콘으로 열면 매일 말씀 알림(🔔)도 바로 켜실 수 있어요.</p>
+        <div class="install-safari-arrow" aria-hidden="true">
+          <span>아래 공유 버튼(□↑)을 눌러 보세요</span>
+          <strong>↓</strong>
+        </div>
+      </div>
+
+      <!-- 아이폰 카톡/외부앱 인앱 브라우저 안내 -->
+      <div id="installIosInAppSteps" class="install-steps-list" hidden>
+        <div class="install-step-row">
+          <span class="install-step-num">1</span>
+          <div class="install-step-icon-box" aria-hidden="true">⋯</div>
+          <div class="install-step-copy">
+            <strong>먼저 <em>Safari로 열기</em>를 눌러 주세요</strong>
+            <small>카톡/다른 앱 화면에서는 홈 화면 추가 버튼이 숨겨져 있어요</small>
+          </div>
+        </div>
+        <div class="install-step-row">
+          <span class="install-step-num">2</span>
+          <div class="install-step-icon-box" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/>
+              <polyline points="16 6 12 2 8 6"/>
+              <line x1="12" y1="2" x2="12" y2="15"/>
+            </svg>
+          </div>
+          <div class="install-step-copy">
+            <strong>Safari 하단 <em>공유(□↑) → 더보기 → 홈 화면에 추가</em></strong>
+            <small>홈 화면에 New Song QT 아이콘이 생깁니다</small>
+          </div>
+        </div>
+      </div>
+
+      <!-- 안드로이드 · 기타 브라우저 안내 -->
+      <div id="installAndroidSteps" class="install-steps-list" hidden>
+        <div class="install-step-row">
+          <span class="install-step-num">1</span>
+          <div class="install-step-icon-box" aria-hidden="true">⋮</div>
+          <div class="install-step-copy">
+            <strong>브라우저 메뉴(<em>⋮</em> 또는 <em>≡</em>) 누르기</strong>
+            <small>화면 오른쪽 위 또는 아래 메뉴 버튼이에요</small>
+          </div>
+        </div>
+        <div class="install-step-row">
+          <span class="install-step-num">2</span>
+          <div class="install-step-icon-box" aria-hidden="true">＋</div>
+          <div class="install-step-copy">
+            <strong><em>홈 화면에 추가</em> 또는 <em>앱 설치</em> 선택</strong>
+            <small>설치 후 홈 화면 아이콘으로 1초 만에 열 수 있어요</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 친구에게 추천·공유하기 모달 (링크 + 현장 QR 코드 + 오늘의 말씀 엽서) -->
+  <div id="inviteModal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="inviteTitle">
+    <div class="modal-sheet modal-sheet-invite">
+      <div class="modal-head">
+        <div>
+          <h2 id="inviteTitle" class="modal-title">친구에게 추천하기</h2>
+          <p class="modal-sub">내 묵상 기록은 비공개로 두고, 앱과 말씀만 가볍게 나눕니다</p>
+        </div>
+        <button id="inviteCloseBtn" type="button" class="btn-text-muted">닫기</button>
+      </div>
+
+      <div class="lang-segmented invite-tabs" role="tablist" aria-label="추천 방식 선택">
+        <button id="inviteTabLinkBtn" type="button" class="seg-btn is-active" role="tab" aria-selected="true" data-tab="link">💌 링크 · QR 초대</button>
+        <button id="inviteTabCardBtn" type="button" class="seg-btn" role="tab" aria-selected="false" data-tab="card">🖼️ 오늘의 말씀 엽서</button>
+      </div>
+
+      <!-- TAB 1: 링크 + 현장 QR 코드 -->
+      <div id="invitePanelLink" class="invite-panel">
+        <div class="invite-msg-preview">
+          <span class="mini-label">전달될 초대 문구 (내 묵상 내용 제외)</span>
+          <p id="invitePreviewText" class="invite-preview-body"></p>
+        </div>
+
+        <div class="invite-btn-row">
+          <button id="inviteShareBtn" type="button" class="btn-primary">📤 카톡·문자로 바로 보내기</button>
+          <button id="inviteCopyLinkBtn" type="button" class="btn-outline">🔗 주소만 복사</button>
+        </div>
+
+        <div class="invite-qr-box">
+          <div class="invite-qr-frame">
+            <canvas id="inviteQrCanvas" width="196" height="196" aria-label="오늘의 발견 앱 접속 QR 코드"></canvas>
+          </div>
+          <div class="invite-qr-copy">
+            <strong>옆에 있는 친구에게 바로 스캔</strong>
+            <small id="inviteQrUrlText">카메라로 비추면 1초 만에 바로 열립니다</small>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 2: 오늘의 말씀 엽서 이미지 -->
+      <div id="invitePanelCard" class="invite-panel" hidden>
+        <div class="postcard-verse-row">
+          <label for="postcardVerseSelect" class="postcard-select-label">담을 말씀</label>
+          <select id="postcardVerseSelect" class="pill-select postcard-select" aria-label="엽서에 담을 구절 선택"></select>
+        </div>
+
+        <div class="postcard-stage">
+          <canvas id="verseCardCanvas" width="1080" height="1080" class="postcard-canvas" aria-label="오늘의 말씀 엽서 미리보기"></canvas>
+        </div>
+
+        <div class="invite-btn-row">
+          <button id="postcardShareBtn" type="button" class="btn-primary">📤 말씀 엽서 바로 공유</button>
+          <button id="postcardDownloadBtn" type="button" class="btn-outline">⬇️ 이미지 저장</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 본문 함께 보기: 휴대폰은 화면 아래 절반, 태블릿은 오른쪽 패널 -->
+  <button id="scriptureFab" type="button" class="scripture-fab" hidden>
+    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M2 6.5C5 5 9 5.3 12 7.5C15 5.3 19 5 22 6.5V19C19 17.5 15 17.8 12 20C9 17.8 5 17.5 2 19V6.5Z"/>
+      <path d="M12 7.5V20"/>
+    </svg>
+    <span>본문 함께 보기</span>
+  </button>
+
+  <section id="scriptureSheet" class="scripture-sheet" aria-labelledby="sheetRef" hidden>
+    <div class="sheet-grip" aria-hidden="true"></div>
+    <div class="sheet-head">
+      <div class="sheet-head-text">
+        <strong id="sheetRef" class="sheet-ref"></strong>
+        <span class="sheet-sub">위에서 답을 적으며 말씀을 함께 보세요 · 구절을 누르면 형광펜</span>
+      </div>
+      <button id="sheetCloseBtn" type="button" class="btn-text-muted">닫기</button>
+    </div>
+    <div id="sheetVerses" class="sheet-verses" role="list"></div>
+  </section>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="../data/fallback-data.js?v=45"></script>
+  <script src="./app.js?v=preview1"></script>
+</body>
+</html>
