@@ -1,132 +1,150 @@
 {
-  "date": "2026-12-27",
-  "dayLabel": "2026년 12월 27일 일요일",
-  "shortLabel": "12/27 (일)",
-  "reference": "이사야 63:1–14",
-  "englishReference": "Isaiah 63:1-14",
-  "title": "홀로 구원하시고 친히 안으시는 주님",
-  "englishTitle": "The Lord Who Saves Alone and Carries Us",
+  "date": "2026-12-28",
+  "dayLabel": "2026년 12월 28일 월요일",
+  "shortLabel": "12/28 (월)",
+  "reference": "이사야 63:15–64:12",
+  "englishReference": "Isaiah 63:15-64:12",
+  "title": "하늘을 가르고 오시는 우리 아버지",
+  "englishTitle": "Our Father Who Rends the Heavens",
   "translation": "개역한글판 (저작권 만료 공개본)",
   "englishTranslation": "BSB (Berean Standard Bible, Public Domain)",
   "easyEnglishTranslation": "FBV (Free Bible Version, CC BY-SA 4.0)",
   "officialDailyBibleUrl": "https://sum.su.or.kr:8888/bible/today",
   "reminders": {
-    "morningTitle": "이사야 63:1–14 · 홀로 싸우신 주님",
-    "morningBody": "오늘도 홀로 포도즙 틀을 밟으시며 우리를 구원하신 주님의 큰 사랑을 묵상해 보세요.",
-    "eveningTitle": "하루를 마치기 전 · 이사야 63:9",
-    "eveningBody": "지친 하루 끝에 우리의 모든 환난에 동참하시며 친히 안아주시는 주님 품으로 나아오세요."
+    "morningTitle": "이사야 63:15–64:12 · 하늘을 가르고",
+    "morningBody": "캄캄한 현실 속에서도 '주는 우리 아버지시라' 부르며 주님의 얼굴을 구하는 아침입니다.",
+    "eveningTitle": "하루를 마치기 전 · 이사야 63:15–64:12",
+    "eveningBody": "지치고 무너진 마음 그대로, 토기장이 되신 주님의 손길 앞에 잠시 머물러 보세요."
   },
   "story": {
-    "narrative": "오늘 본문은 붉은 옷을 입고 에돔에서 오시는 위엄 있는 전사의 모습으로 시작합니다. 그분은 아무의 도움도 없이 홀로 포도즙 틀을 밟듯 대적을 심판하시고 자기 백성을 구원하시는 하나님이십니다. 사실 이스라엘은 하나님의 큰 사랑을 받고도 반역하여 성령을 근심하게 했지만, 하나님은 그들의 모든 환난에 친히 동참하시고 옛적 모세의 날처럼 그들을 안아 인도해 주셨습니다.",
-    "takeaway": "우리의 모든 환난에 동참하시고 홀로 구원을 이루시는 주님 품에 참된 쉼이 있습니다.",
-    "prayer": "사랑의 주님, 내 힘으로 살려다 지친 마음을 주님께 내려놓습니다. 홀로 나를 구원하시고 지금도 내 아픔에 동참하시는 주님의 은혜를 신뢰하며 살아가게 하소서. 예수님의 이름으로 기도합니다. 아멘!"
+    "narrative": "예루살렘 성전이 불타고 백성이 포로로 끌려간 절망적인 상황 속에서, 선지자는 하늘을 향해 간절히 부르짖습니다. 백성의 죄로 인해 하나님의 얼굴이 가려진 것 같지만, 선지자는 '주는 우리 아버지시라'고 고백하며 하늘을 가르고 내려오시기를 구합니다. 우리는 흙이고 주님은 토기장이시기에, 모든 것이 무너진 자리에서도 주님의 손길만이 유일한 소망입니다.",
+    "takeaway": "내 의가 다 무너진 자리에서도, 주님은 여전히 나를 빚으시는 아버지이십니다.",
+    "prayer": "아버지 하나님, 제 힘으로 아무것도 할 수 없을 때에도 주님만이 저의 소망이심을 고백합니다. 토기장이 되신 주님의 손에 저를 맡기오니, 오늘도 저를 새롭게 빚어 주소서. 예수님의 이름으로 기도합니다. 아멘!"
   },
-  "openingPrayer": "주님, 오늘 말씀을 통해 우리를 홀로 구원하시고 모든 환난 중에 친히 안아주시는 하나님의 크신 사랑과 능력을 깊이 발견하게 하소서. 예수님의 이름으로 기도합니다. 아멘!",
-  "icebreaker": "살면서 도저히 내 힘으로는 감당할 수 없었던 힘든 순간에, 누군가 말없이 내 곁을 지켜주어 큰 위로를 받았던 경험이 있나요?",
+  "openingPrayer": "거룩하신 아버지 하나님, 우리의 연약함과 죄악을 아시면서도 우리를 포기하지 않으심에 감사합니다. 오늘 말씀을 통해 하늘을 가르고 찾아오시는 주님의 은혜를 깊이 만나게 하소서. 예수님의 이름으로 기도합니다. 아멘.",
+  "icebreaker": "살면서 내 힘으로는 도저히 어찌할 수 없어 누군가의 도움을 간절히 기다렸던 때가 있나요?",
   "context": {
     "redemptiveStage": "심판과 회복의 예언",
-    "genreTip": "승리한 전사의 대화와 이스라엘의 회고적 기도가 교차하는 시적 예언서로 읽어보세요.",
-    "author": "선지자 이사야 (포로기 이후의 회복을 바라보며 기록)",
-    "summary": "메시아의 도래와 시온의 회복을 선포한 60-62장에 이어, 대적을 홀로 심판하시는 구원자의 모습(1-6절)과 옛적 출애굽의 은혜를 기억하며 하나님의 개입을 구하는 백성의 회상(7-14절)이 이어집니다.",
+    "genreTip": "죄를 고백하며 하나님의 개입을 간구하는 공동체 애가(탄식 기도)입니다.",
+    "author": "선지자 이사야가 남유다의 바벨론 포로기 백성을 바라보며 기록한 기도",
+    "summary": "이스라엘의 구원을 회상하던 기도가 이제 암담한 현실을 직시하는 탄식으로 이어집니다. 성전이 파괴되고 하나님이 침묵하시는 듯한 상황 속에서, 백성은 하나님의 자비와 강림을 간절히 호소합니다.",
     "glossary": [
       {
-        "term": "보스라",
-        "meaning": "이스라엘의 오랜 대적이었던 에돔의 주요 성읍으로, 하나님을 대적하는 세력을 상징합니다."
+        "term": "구속자",
+        "meaning": "값을 치르고 종이나 포로 된 사람을 자유롭게 해주는 분을 뜻합니다."
       },
       {
-        "term": "포도즙 틀을 밟는 자",
-        "meaning": "포도를 발로 밟아 즙을 짜내듯, 하나님이 대적들을 철저히 심판하시는 모습을 비유한 표현입니다."
+        "term": "토기장이",
+        "meaning": "진흙을 반죽하여 그릇을 빚는 장인을 말합니다."
       },
       {
-        "term": "구속(救贖)",
-        "meaning": "값을 치르고 종이나 포로 된 상태에서 건져내어 자유롭게 해준다는 뜻입니다."
+        "term": "시온",
+        "meaning": "하나님의 성전이 있던 예루살렘을 가리키는 또 다른 이름입니다."
       }
     ]
   },
   "verses": [
     {
-      "num": 1,
-      "text": "에돔에서 오며 홍의를 입고 보스라에서 오는 자가 누구뇨 그 화려한 의복 큰 능력으로 걷는 자가 누구뇨 그는 내니 의를 말하는 자요 구원하기에 능한 자니라",
-      "en": "Who is this coming from Edom, from Bozrah with crimson-stained garments? Who is this robed in splendor, marching in the greatness of His strength? “It is I, proclaiming vindication, mighty to save.”",
-      "fbv": "Who is this coming from Edom, from the town of Bozrah with clothes stained crimson? Who is this wearing robes of splendor, leaning forward in his great strength as he marches? It is me, the one who always speaks goodness and truth, the one who has the power to save."
+      "num": "63:15",
+      "text": "주여 하늘에서 굽어 살피시며 주의 거룩하고 영화로운 처소에서 보옵소서 주의 열성과 주의 능하신 행동이 이제 어디 있나이까 주의 베푸시던 간곡한 자비와 긍휼이 내게 그쳤나이다",
+      "en": "Look down from heaven and see, from Your holy and glorious habitation. Where are Your zeal and might? Your yearning and compassion for me are restrained.",
+      "fbv": "Lord, look down on us from heaven! Watch from your high home, in your holiness and glory! Where is your enthusiasm and power? You're not showing me your feelings of sympathy and kindness!"
     },
     {
-      "num": 2,
-      "text": "어찌하여 네 의복이 붉으며 네 옷이 포도즙 틀을 밟는 자 같으뇨",
-      "en": "Why are Your clothes red, and Your garments like one who treads the winepress?",
-      "fbv": "Why are your clothes red, like you've been treading grapes in a winepress?"
+      "num": "63:16",
+      "text": "주는 우리 아버지시라 아브라함은 우리를 모르고 이스라엘은 우리를 인정치 아니할찌라도 여호와여 주는 우리의 아버지시라 상고부터 주의 이름을 우리의 구속자라 하셨거늘",
+      "en": "Yet You are our Father, though Abraham does not know us and Israel does not acknowledge us. You, O LORD, are our Father; our Redeemer from Everlasting is Your name.",
+      "fbv": "But you are still our Father, even though Abraham wouldn't know us and Israel wouldn't acknowledge us. You, Lord, are our Father; you have always been called our Redeemer from long ago."
     },
     {
-      "num": 3,
-      "text": "만민 중에 나와 함께한 자가 없이 내가 홀로 포도즙틀을 밟았는데 내가 노함을 인하여 무리를 밟았고 분함을 인하여 짓밟았으므로 그들의 선혈이 내 옷에 뛰어 내 의복을 다 더럽혔음이니",
-      "en": "“I have trodden the winepress alone, and no one from the nations was with Me. I trampled them in My anger and trod them down in My fury; their blood spattered My garments, and all My clothes were stained.",
-      "fbv": "I've been treading the winepress by myself; from the nations around no one came to help me. So in my anger I trod them down as if they were grapes, in my fury I trampled them. It's their blood that has stained my clothes."
+      "num": "63:17",
+      "text": "여호와여 어찌하여 우리로 주의 길에서 떠나게 하시며 우리의 마음을 강퍅케 하사 주를 경외하지 않게 하시나이까 원컨대 주의 종들 곧 주의 산업인 지파들을 위하사 돌아오시옵소서",
+      "en": "Why, O LORD, do You make us stray from Your ways and harden our hearts from fearing You? Return, for the sake of Your servants, the tribes of Your heritage.",
+      "fbv": "Lord, why do you make us wander from your ways, and make us stubborn so we don't respect you? Come back to us for the sake of your servants, the tribes that belong to you."
     },
     {
-      "num": 4,
-      "text": "이는 내 원수 갚는 날이 내 마음에 있고 내 구속할 해가 왔으나",
-      "en": "For the day of vengeance was in My heart, and the year of My redemption had come.",
-      "fbv": "For I decided this was the day of my vengeance; the year of my redemption has come."
+      "num": "63:18",
+      "text": "주의 거룩한 백성이 땅을 차지한지 오래지 아니하여서 우리의 대적이 주의 성소를 유린하였사오니",
+      "en": "For a short while Your people possessed Your holy place, but our enemies have trampled Your sanctuary.",
+      "fbv": "Your Temple belonged to us for a little while, but then our enemies invaded and destroyed it."
     },
     {
-      "num": 5,
-      "text": "내가 본즉 도와주는 자도 없고 붙들어 주는 자도 없으므로 이상히 여겨 내 팔이 나를 구원하며 내 분이 나를 붙들었음이라",
-      "en": "I looked, but there was no one to help; I was appalled that no one assisted. So My arm brought Me salvation, and My own wrath upheld Me.",
-      "fbv": "I looked around, but no one came to help; I was shocked that there was no one to assist me. So I saved them through my own strength alone, and my own anger kept me going."
+      "num": "63:19",
+      "text": "우리는 주의 다스림을 받지 못하는 자 같으며 주의 이름으로 칭함을 받지 못하는 자 같이 되었나이다",
+      "en": "We have become like those You never ruled, like those not called by Your name.",
+      "fbv": "We were yours from ancient times, but we've ended up like people you've never ruled, never identified as yours."
     },
     {
-      "num": 6,
-      "text": "내가 노함을 인하여 만민을 밟았으며 내가 분함을 인하여 그들을 취케 하고 그들의 선혈로 땅에 쏟아지게 하였느니라",
-      "en": "I trampled the nations in My anger; in My wrath I made them drunk and poured out their blood on the ground.”",
-      "fbv": "I trampled down the nations in my anger; in my fury I made them drunk, and spilled their blood upon the ground."
+      "num": "64:1",
+      "text": "원컨대 주는 하늘을 가르고 강림하시고 주의 앞에서 산들로 진동하기를",
+      "en": "If only You would rend the heavens and come down, so that mountains would quake at Your presence,",
+      "fbv": "If only you would rip the heavens apart and come down! The mountains would tremble in your presence!"
     },
     {
-      "num": 7,
-      "text": "내가 여호와께서 우리에게 베푸신 모든 자비와 그 찬송을 말하며 그 긍휼을 따라, 그 많은 자비를 따라 이스라엘 집에 베푸신 큰 은총을 말하리라",
-      "en": "I will make known the LORD’s loving devotion and His praiseworthy acts, because of all that the LORD has done for us—the many good things for the house of Israel according to His great compassion and loving devotion.",
-      "fbv": "I want to tell everyone about the Lord's trustworthy love. I will praise the Lord for everything he's done for us—all the good things he has done for the descendants of Israel because of his kindness and his infinite trustworthy love."
+      "num": "64:2",
+      "text": "불이 섶을 사르며 불이 물을 끓임 같게 하사 주의 대적으로 주의 이름을 알게 하시며 열방으로 주의 앞에서 떨게 하옵소서",
+      "en": "as fire kindles the brushwood and causes the water to boil, to make Your name known to Your enemies, so that the nations will tremble at Your presence!",
+      "fbv": "In the same way that fire burns wood and makes water boil, make your reputation known to your enemies, so that nations will tremble in your presence!"
     },
     {
-      "num": 8,
-      "text": "여호와께서 말씀하시되 그들은 실로 나의 백성이요 거짓을 행치 아니하는 자녀라 하시고 그들의 구원자가 되사",
-      "en": "For He said, “They are surely My people, sons who will not be disloyal.” So He became their Savior.",
-      "fbv": "He said, “Aren't they my people, children who wouldn't lie to me?” So he became their Savior."
+      "num": "64:3",
+      "text": "주께서 강림하사 우리의 생각 밖에 두려운 일을 행하시던 그 때에 산들이 주의 앞에서 진동하였사오니",
+      "en": "When You did awesome works that we did not expect, You came down, and the mountains trembled at Your presence.",
+      "fbv": "In the past you did things we weren't anticipating. You came down and the mountains trembled in your presence!"
     },
     {
-      "num": 9,
-      "text": "그들의 모든 환난에 동참하사 자기 앞의 사자로 그들을 구원하시며 그 사랑과 그 긍휼로 그들을 구속하시고 옛적 모든 날에 그들을 드시며 안으셨으나",
-      "en": "In all their distress, He too was afflicted, and the Angel of His Presence saved them. In His love and compassion He redeemed them; He lifted them up and carried them all the days of old.",
-      "fbv": "He suffered with them in all their suffering, and the angel of his presence saved them. In his love and kindness he redeemed them. He picked them up and carried them all throughout those years long ago."
+      "num": "64:4",
+      "text": "주 외에는 자기를 앙망하는 자를 위하여 이런 일을 행한 신을 예로부터 들은 자도 없고 귀로 깨달은 자도 없고 눈으로 본 자도 없었나이다",
+      "en": "From ancient times no one has heard, no ear has perceived, no eye has seen any God besides You, who acts on behalf of those who wait for Him.",
+      "fbv": "Since the beginning, no one has heard about, no one has paid attention to, and no one has seen any God except you, the one who helps those who place their confidence in you."
     },
     {
-      "num": 10,
-      "text": "그들이 반역하여 주의 성신을 근심케 하였으므로 그가 돌이켜 그들의 대적이 되사 친히 그들을 치셨더니",
-      "en": "But they rebelled and grieved His Holy Spirit. So He turned and became their enemy, and He Himself fought against them.",
-      "fbv": "But they rebelled against him, and caused his Holy Spirit grief, so to them he became like an enemy and he fought against them."
+      "num": "64:5",
+      "text": "주께서 기쁘게 의를 행하는 자와 주의 길에서 주를 기억하는 자를 선대하시거늘 우리가 범죄하므로 주께서 진노하셨사오며 이 현상이 이미 오랬사오니 우리가 어찌 구원을 얻을 수 있으리이까",
+      "en": "You welcome those who gladly do right, who remember Your ways. Surely You were angry, for we sinned. How can we be saved if we remain in our sins?",
+      "fbv": "You join with those who are glad, and with those who do what's right and remember to follow your ways. But when we went on sinning, you became angry. How can we be saved if we go on like this?"
     },
     {
-      "num": 11,
-      "text": "백성이 옛적 모세의 날을 추억하여 가로되 백성과 양 무리의 목자를 바다에서 올라오게 하신 자가 이제 어디 계시뇨 그들 중에 성신을 두신 자가 이제 어디 계시뇨",
-      "en": "Then His people remembered the days of old, the days of Moses. Where is He who brought them through the sea with the shepherds of His flock? Where is the One who set His Holy Spirit among them,",
-      "fbv": "Then they thought back to the days of old when Moses led his people out of Egypt. They shouted out, “Where is the one who took Israel through the sea, along with the shepherds of his flock? Where is the one who placed his Holy Spirit among his people?"
+      "num": "64:6",
+      "text": "대저 우리는 다 부정한 자 같아서 우리의 의는 다 더러운 옷 같으며 우리는 다 쇠패함이 잎사귀 같으므로 우리의 죄악이 바람 같이 우리를 몰아 가나이다",
+      "en": "Each of us has become like something unclean, and all our righteous acts are like filthy rags; we all wither like a leaf, and our iniquities carry us away like the wind.",
+      "fbv": "We've all become unclean, and all the good things we do are like dirty rags. We wither and die like autumn leaves, and our sins, like the wind, blow us away."
     },
     {
-      "num": 12,
-      "text": "그 영광의 팔을 모세의 오른손과 함께하시며 그 이름을 영영케 하려 하사 그들 앞에서 물로 갈라지게 하시고",
-      "en": "who sent His glorious arm to lead them by the right hand of Moses, who divided the waters before them to gain for Himself everlasting renown,",
-      "fbv": "Where is the one who lifted Moses' right hand, and who used his amazing power to divide the sea in front of them, giving him such a wonderful, enduring reputation?"
+      "num": "64:7",
+      "text": "주의 이름을 부르는 자가 없으며 스스로 분발하여 주를 붙잡는 자가 없사오니 이는 주께서 우리에게 얼굴을 숨기시며 우리의 죄악을 인하여 우리로 소멸되게 하셨음이니이다",
+      "en": "No one calls on Your name or strives to take hold of You. For You have hidden Your face from us and delivered us into the hand of our iniquity.",
+      "fbv": "There's no one who calls for you or really wants to hold on to you, because you have hidden your face from us and let us drown in our own sins."
     },
     {
-      "num": 13,
-      "text": "그들을 깊음으로 인도하시되 말이 광야에 행함과 같이 넘어지지 않게 하신 자가 이제 어디 계시뇨",
-      "en": "who led them through the depths like a horse in the wilderness, so that they did not stumble?",
-      "fbv": "Where is the one who led them through the depths of the sea?” They were like a horse running through the desert, they didn't stumble."
+      "num": "64:8",
+      "text": "그러나 여호와여 주는 우리 아버지시니이다 우리는 진흙이요 주는 토기장이시니 우리는 다 주의 손으로 지으신 것이라",
+      "en": "But now, O LORD, You are our Father; we are the clay, and You are the potter; we are all the work of Your hand.",
+      "fbv": "But you, Lord, are our Father. We're the clay, you're the potter. You made us all with your own hands."
     },
     {
-      "num": 14,
-      "text": "여호와의 신이 그들로 골짜기로 내려가는 가축 같이 편히 쉬게 하셨도다 주께서 이같이 주의 백성을 인도하사 이름을 영화롭게 하셨나이다 하였느니라",
-      "en": "Like cattle going down to the valley, the Spirit of the LORD gave them rest. You led Your people this way to make for Yourself a glorious name.",
-      "fbv": "Like cattle descending into a valley, the Lord's Spirit gave them rest. This is how you led your people, earning a glorious reputation for yourself."
+      "num": "64:9",
+      "text": "여호와여 과히 분노하지 마옵시며 죄악을 영영히 기억하지 마옵소서 구하오니 보시옵소서 보시옵소서 우리는 다 주의 백성이니이다",
+      "en": "Do not be angry, O LORD, beyond measure; do not remember our iniquity forever. Oh, look upon us, we pray; we are all Your people!",
+      "fbv": "Please limit your anger, Lord, and don't remember our sins forever. Look at us, and see that we are all your people."
+    },
+    {
+      "num": "64:10",
+      "text": "주의 거룩한 성읍들이 광야가 되었으며 시온이 광야가 되었으며 예루살렘이 황폐하였나이다",
+      "en": "Your holy cities have become a wilderness. Zion has become a wasteland and Jerusalem a desolation.",
+      "fbv": "Your holy cities have been turned into a wilderness; Zion has become a desert; yes, even Jerusalem is an abandoned ruin."
+    },
+    {
+      "num": "64:11",
+      "text": "우리 열조가 주를 찬송하던 우리의 거룩하고 아름다운 전이 불에 탔으며 우리의 즐거워하던 곳이 다 황무하였나이다",
+      "en": "Our holy and beautiful temple, where our fathers praised You, has been burned with fire, and all that was dear to us lies in ruins.",
+      "fbv": "Our beautiful, holy Temple where our forefathers praised you has been burned down, and all that we treasured has been destroyed."
+    },
+    {
+      "num": "64:12",
+      "text": "여호와여 일이 이러하거늘 주께서 오히려 스스로 억제하시리이까 주께서 오히려 잠잠하시고 우리로 심한 괴로움을 받게 하시리이까",
+      "en": "After all this, O LORD, will You restrain Yourself? Will You keep silent and afflict us beyond measure?",
+      "fbv": "In view of all this, are you still going to refuse to help us? Are you going to stay quiet and punish us so severely?"
     }
   ],
   "questionSets": {
@@ -135,59 +153,59 @@
         "id": "easy-1",
         "type": "fact",
         "badge": "관찰 · 본문이 말하는 것",
-        "prompt": "1–5절에서 에돔에서 붉은 옷을 입고 오시는 분은 누구이며, 그분은 누구와 함께 포도즙 틀을 밟으셨나요?",
-        "verseHint": "1절, 3절, 5절",
-        "leaderNudge": "1절 끝부분에서 그분이 자신을 어떻게 소개하는지, 그리고 3절과 5절에서 도와준 사람이 있었는지 살펴보세요.",
+        "prompt": "63장 16절과 64장 8절에서 기도하는 사람은 하나님을 반복해서 누구라고 부르고 있나요?",
+        "verseHint": "63:16, 64:8",
+        "leaderNudge": "두 구절에서 '주는 우리 ~이시라'고 고백하는 호칭을 찾아보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "그분은 의를 말하며 구원하기에 능한 하나님이십니다. 만민 중에 함께하거나 도와주는 자가 아무도 없이 홀로 포도즙 틀을 밟으셨습니다.",
-          "gospel": "구원은 인간의 도움이 보태진 결과가 아니라, 오직 하나님이 홀로 이루시는 전적인 은혜입니다."
+          "summary": "하나님을 '우리 아버지'라고 부르고 있습니다. 아브라함이나 이스라엘이 우리를 몰라주더라도, 하나님은 상고부터 우리의 구속자이자 아버지이심을 고백합니다.",
+          "gospel": "우리의 조건이나 상태와 상관없이 하나님은 먼저 우리를 자녀 삼아 주신 아버지이십니다."
         }
       },
       {
         "id": "easy-2",
         "type": "fact",
         "badge": "관찰 · 본문이 말하는 것",
-        "prompt": "9절을 보면 하나님은 자기 백성이 환난을 당할 때 어떻게 반응하시고 무엇을 해 주셨나요?",
-        "verseHint": "9절",
-        "leaderNudge": "9절에 나오는 '동참하사', '구속하시고', '드시며 안으셨으나'라는 표현에 주목해 보세요.",
+        "prompt": "64장 6절에서 기도하는 사람은 우리의 의와 모습을 무엇에 비유하고 있나요?",
+        "verseHint": "64:6",
+        "leaderNudge": "본문에 나오는 세 가지 비유(옷, 잎사귀, 바람)를 차례로 살펴보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "하나님은 백성의 모든 환난에 친히 동참하셔서 함께 아파하시고, 사랑과 긍휼로 그들을 구원하시며 옛적 모든 날에 그들을 들어 안아주셨습니다.",
-          "gospel": "하나님은 멀리서 지켜만 보시는 분이 아니라, 우리의 고통 속으로 직접 들어와 우리를 안으시는 사랑의 아버지이십니다."
+          "summary": "우리는 다 부정한 자 같아서 우리의 의는 다 '더러운 옷' 같고, 우리의 쇠패함은 '잎사귀' 같으며, 죄악이 '바람' 같이 우리를 몰아간다고 고백합니다.",
+          "gospel": "사람의 노력으로 쌓은 의로는 하나님 앞에 설 수 없음을 정직하게 인정하는 자리에서 은혜가 시작됩니다."
         }
       },
       {
         "id": "easy-3",
         "type": "interpretation",
         "badge": "해석 · 본문의 의미",
-        "prompt": "10–14절에서 백성들은 반역하여 성신을 근심하게 했음에도, 왜 다시 모세의 날을 기억하며 하나님을 찾고 있나요?",
-        "verseHint": "10–14절",
-        "leaderNudge": "11절과 14절에서 백성들이 기억하는 하나님의 모습과, 그분이 백성에게 주셨던 '쉼'을 연결해 보세요.",
+        "prompt": "64장 8절에서 우리를 '진흙'으로, 하나님을 '토기장이'로 표현한 것은 지금 이들이 하나님께 무엇을 바라고 있다는 뜻일까요?",
+        "verseHint": "64:8-9",
+        "leaderNudge": "진흙이 스스로 모양을 만들 수 있는지, 토기장이의 손길에 무엇을 맡기는지 생각해 보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "비록 자신들이 반역해 징계를 받았지만, 과거 홍해를 가르시고 광야에서 넘어지지 않게 인도하시며 골짜기의 가축처럼 편히 쉬게 하셨던 하나님의 변함없는 은혜를 기억했기 때문입니다.",
-          "gospel": "우리가 넘어지고 실패할 때에도 우리를 다시 일으키고 참된 안식을 주실 수 있는 분은 오직 하나님뿐입니다."
+          "summary": "스스로를 고칠 수 없는 무력한 존재임을 인정하며, 우리를 지으신 하나님께서 다시 손대어 빚어 주시고 회복해 주시기를 바라는 것입니다.",
+          "gospel": "하나님은 망가진 진흙을 버리지 않으시고, 당신의 손으로 다시 빚으시는 자비로운 아버지이십니다."
         }
       },
       {
         "id": "easy-4",
         "type": "christ",
         "badge": "그리스도의 발견",
-        "crossRef": "마태복음 11:28",
-        "prompt": "연결 말씀(마태복음 11:28)에서 예수님은 오늘 본문 14절처럼 지치고 넘어지는 우리를 어떻게 부르시며 무엇을 약속하시나요?",
-        "verseHint": "이사야 63:14, 마태복음 11:28",
-        "leaderNudge": "본문 14절의 '편히 쉬게 하셨도다'라는 말씀과 마태복음 11:28의 예수님의 초대를 나란히 놓고 묵상해 보세요.",
+        "crossRef": "누가복음 15:20",
+        "prompt": "멀리 떠난 것 같은 백성이 아버지께 돌아오기를 구하는 이 기도가, 연결 말씀 속 예수님이 들려주신 아버지의 모습과 어떻게 이어지나요?",
+        "verseHint": "63:15-16, 64:8",
+        "leaderNudge": "탕자가 아직 멀리 있을 때 아버지가 먼저 어떻게 반응하셨는지 본문의 간절함과 비교해 보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "예수님은 수고하고 무거운 짐 진 자들을 모두 자신에게로 부르시며, 내가 너희를 쉬게 하리라고 약속하십니다.",
-          "gospel": "광야 같은 세상에서 지친 우리를 친히 안으시고 영원한 쉼을 주시는 참된 목자는 바로 예수 그리스도이십니다.",
-          "keyword": "안식(히브리어 '누아흐' / 헬라어 '아나파우오') — 단순한 휴식을 넘어, 하나님이 친히 인도하셔서 누리는 완전한 평안과 쉼을 뜻합니다."
+          "summary": "백성은 하나님이 멀리 계신 것 같아 울부짖었지만, 예수님이 보여주신 아버지는 죄인 된 자녀가 돌아오기를 기다리다 먼저 달려와 안아 주시는 분입니다.",
+          "gospel": "예수 그리스도 안에서 우리는 더 이상 버려진 자가 아니라, 아버지의 품에 안긴 사랑받는 자녀가 되었습니다.",
+          "keyword": "아바(Abba) 아버지: 예수님께서 하나님을 부르신 친밀한 호칭으로, 우리도 그 은혜로 하나님을 아버지라 부르게 되었습니다."
         },
-        "crossRefEn": "Matthew 11:28",
-        "crossRefText": "수고하고 무거운 짐진 자들아 다 내게로 오라 내가 너희를 쉬게 하리라",
-        "crossRefTextEn": "Come to Me, all you who are weary and burdened, and I will give you rest.",
-        "crossRefTextFbv": "Come to me, all of you who struggle and who are burdened down. I will give you rest."
+        "crossRefEn": "Luke 15:20",
+        "crossRefText": "이에 일어나서 아버지께로 돌아가니라 아직도 상거가 먼데 아버지가 저를 보고 측은히 여겨 달려가 목을 안고 입을 맞추니",
+        "crossRefTextEn": "So he got up and went to his father. But while he was still in the distance, his father saw him and was filled with compassion. He ran to his son, embraced him, and kissed him.",
+        "crossRefTextFbv": "So he left and went home to his father. Even though he was still far away in the distance, his father saw him coming, and his heart went out to his son. The father ran to his son, hugging and kissing him."
       }
     ],
     "medium": [
@@ -195,72 +213,72 @@
         "id": "fact-1",
         "type": "fact",
         "badge": "관찰 · 본문이 말하는 것",
-        "prompt": "1–6절에서 하나님이 홀로 포도즙 틀을 밟으신 이유(4절)와 그 결과로 그분의 옷이 어떻게 되었는지(3절, 6절) 찾아보세요.",
-        "verseHint": "3–6절",
-        "leaderNudge": "4절에 나오는 두 가지 시간 표현('원수 갚는 날', '구속할 해')과 3절의 의복 상태를 살펴보세요.",
+        "prompt": "63장 15절과 64장 12절에서 기도하는 사람이 하나님을 향해 느끼는 답답함은 무엇인가요?",
+        "verseHint": "63:15, 64:12",
+        "leaderNudge": "하나님의 '자비와 긍휼', 그리고 '스스로 억제하심과 잠잠하심'을 묻는 표현에 주목해 보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "원수를 갚는 날과 백성을 구속할 해가 왔기 때문이며, 홀로 대적을 밟으신 결과 대적의 선혈이 튀어 그분의 화려한 의복이 다 더럽혀졌습니다.",
-          "gospel": "하나님의 구원은 악에 대한 철저한 심판과 함께 이루어지며, 하나님은 그 수고를 친히 홀로 감당하셨습니다."
+          "summary": "하나님의 열성과 능하신 행동, 간곡한 자비와 긍휼이 그친 것처럼 느껴지며, 이 큰 괴로움 앞에서도 하나님이 스스로 억제하시고 잠잠하시는 것에 대한 답답함입니다.",
+          "gospel": "믿음의 기도는 하나님의 침묵 앞에서도 아픔을 숨기지 않고 정직하게 쏟아내는 것입니다."
         }
       },
       {
         "id": "fact-2",
         "type": "fact",
         "badge": "관찰 · 본문이 말하는 것",
-        "prompt": "8–10절에서 하나님이 이스라엘을 향해 품으셨던 기대와, 그에 대한 이스라엘의 실제 반응은 어떻게 대조되나요?",
-        "verseHint": "8–10절",
-        "leaderNudge": "8절에서 하나님이 그들을 어떻게 부르셨는지, 그리고 10절에서 그들이 무엇을 했는지 비교해 보세요.",
+        "prompt": "64장 1–4절에서 선지자는 하나님이 어떤 모습으로 오시기를 간구하며, 그때 어떤 일이 일어난다고 말하나요?",
+        "verseHint": "64:1-4",
+        "leaderNudge": "하늘, 산, 불, 물, 그리고 열방과 하나님을 앙망하는 자에게 일어나는 일을 찾아보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "하나님은 그들을 '거짓을 행치 아니하는 나의 백성, 자녀'로 여기시고 구원자가 되셨으나, 백성은 도리어 반역하여 주의 성신을 근심하게 했습니다.",
-          "gospel": "하나님의 신실한 사랑과 대조되는 인간의 완악함이 선명하게 드러납니다."
+          "summary": "하늘을 가르고 강림하셔서 산들이 진동하고 불이 물을 끓임 같게 하시어, 열방이 주의 이름 앞에 떨고 주를 앙망하는 자를 위해 생각 밖의 두려운 일을 행하시기를 간구합니다.",
+          "gospel": "인간의 역사가 막다른 골목에 다다를 때, 오직 하나님의 친히 내려오심만이 진정한 돌파구가 됩니다."
         }
       },
       {
         "id": "interpret-1",
         "type": "interpretation",
         "badge": "해석 · 당시 맥락의 의미",
-        "prompt": "11–14절에서 백성들이 '이제 어디 계시뇨'라고 반복해 물으며 출애굽 당시를 회상하는 이유는 무엇일까요?",
-        "verseHint": "11–14절",
-        "leaderNudge": "10절에서 하나님이 그들의 대적이 되신 상황과, 12절 및 14절 끝에 반복되는 '이름을 영화롭게 하셨나이다'라는 고백을 연결해 보세요.",
+        "prompt": "64장 10–11절의 참담한 현실(성읍과 성전의 황폐함) 앞에서, 선지자는 그 원인을 누구에게서 찾고 있나요?",
+        "verseHint": "64:5-7, 10-11",
+        "leaderNudge": "5절과 7절에서 백성이 스스로를 어떻게 진단하고 있는지 살펴보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "자신들의 반역으로 인해 하나님의 임재를 잃어버린 절망 속에서, 과거 모세 때처럼 주님의 영광스러운 이름을 위해서라도 다시 구원의 팔을 펴주시기를 간절히 호소하는 것입니다.",
-          "gospel": "우리에게 내세울 의가 없을 때조차, 우리는 하나님의 영광스러운 이름과 과거에 베푸신 은혜를 붙들고 다시 나아갈 수 있습니다."
+          "summary": "대적의 강함이나 우연이 아니라, 우리가 오랫동안 범죄하였고 주의 이름을 부르거나 주를 붙잡는 자가 없었기 때문이라고 고백합니다.",
+          "gospel": "고난의 한복판에서 남을 탓하기보다 자신의 죄를 직면하는 것이 회복의 첫걸음입니다."
         }
       },
       {
         "id": "interpret-2",
         "type": "reflection",
         "badge": "성찰 · 말씀 앞의 내 모습",
-        "prompt": "하나님이 내 모든 환난에 동참하시며 안아주셨음에도(9절), 내 뜻대로 되지 않을 때 주님을 원망하거나 성령을 근심하게 했던(10절) 나의 모습은 무엇인가요?",
-        "verseHint": "9–10절",
-        "leaderNudge": "은혜를 입고도 금세 잊어버리고 내 힘과 방법대로 행하려 했던 최근의 선택이나 태도를 돌아보세요.",
+        "prompt": "64장 6–7절의 고백처럼, 내 힘으로 의롭게 살아보려 했지만 결국 무너지고 주님을 붙잡지 못했던 나의 연약한 모습은 무엇인가요?",
+        "verseHint": "64:6-7",
+        "leaderNudge": "내 의를 자랑하려다 지치거나, 죄책감 때문에 오히려 주님께 나아가지 못했던 경험을 떠올려 보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "어려운 상황이 닥칠 때마다 주님이 함께 아파하심을 잊고, 왜 빨리 해결해 주지 않으시냐며 불평하거나 내 힘으로 상황을 통제하려 했던 모습을 돌아보게 됩니다.",
-          "gospel": "우리의 연약함과 불신앙을 정직하게 인정할 때, 비로소 주님의 대속 은혜가 얼마나 큰지 깨닫게 됩니다."
+          "summary": "내 노력과 성실함으로 하나님 앞에 인정을 받으려 했지만, 작은 유혹과 실패 앞에서도 쉽게 무너지고 주님의 이름을 부르기조차 힘겨워하는 연약함이 있습니다.",
+          "gospel": "우리의 의가 더러운 옷 같음을 인정할 때, 비로소 그리스도의 의를 입을 자리가 생깁니다."
         }
       },
       {
         "id": "christ-1",
         "type": "christ",
         "badge": "그리스도의 발견",
-        "crossRef": "베드로전서 2:24",
-        "prompt": "연결 말씀(베드로전서 2:24)을 볼 때, 반역하여 심판받아야 마땅한 우리를 위해 예수님은 어떻게 홀로 심판의 틀을 밟고 구원을 이루셨나요?",
-        "verseHint": "이사야 63:3, 베드로전서 2:24",
-        "leaderNudge": "이사야 63장에서 홀로 붉은 옷을 입으신 구원자의 모습과, 십자가에서 친히 우리 죄를 담당하신 예수님을 연결해 보세요.",
+        "crossRef": "히브리서 10:19–20",
+        "prompt": "하늘을 가르고 내려오시기를 구했던 기도와 우리의 무너진 성전 현실이, 연결 말씀 속 예수님의 십자가를 통해 어떻게 응답되고 완성되었나요?",
+        "verseHint": "64:1, 11",
+        "leaderNudge": "본문에서 불타버린 성전과 막힌 하늘이, 예수님의 육체와 휘장을 통해 어떻게 열렸는지 연결해 보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "예수님은 친히 나무에 달려 그 몸으로 우리 죄를 담당하심으로써, 우리가 죄에 대하여 죽고 의에 대하여 살게 하셨습니다.",
-          "gospel": "우리가 받아야 할 진노의 포도즙 틀을 예수님이 십자가에서 홀로 밟으시고 피 흘리심으로, 우리에게 완전한 치유와 구원을 선물하셨습니다.",
-          "keyword": "대속(히브리어 '가알' / 헬라어 '안티') — 다른 이의 죄값을 대신 치르고 그를 해방시켜 주는 구원의 원리입니다."
+          "summary": "하나님은 예수 그리스도를 통해 친히 하늘을 가르고 이 땅에 내려오셨습니다. 십자가에서 예수님의 육체가 찢기심으로, 죄인인 우리가 담대히 하나님 아버지께 나아갈 새롭고 산 길이 열렸습니다.",
+          "gospel": "이제 우리는 무너진 성전이 아니라 예수님의 보혈을 힘입어 언제든 아버지 품으로 나아갈 수 있습니다.",
+          "keyword": "휘장(Veil): 하나님과 죄인 사이를 가로막던 장벽으로, 예수님의 십자가 죽음과 함께 위에서 아래로 찢어졌습니다."
         },
-        "crossRefEn": "1 Peter 2:24",
-        "crossRefText": "친히 나무에 달려 그 몸으로 우리 죄를 담당하셨으니 이는 우리로 죄에 대하여 죽고 의에 대하여 살게 하려 하심이라 저가 채찍에 맞음으로 너희는 나음을 얻었나니",
-        "crossRefTextEn": "He Himself bore our sins in His body on the tree, so that we might die to sin and live to righteousness. “By His stripes you are healed.”",
-        "crossRefTextFbv": "He took the consequences of our sins on himself in his body on the cross, so that we could die to sin and live rightly. “By his wounds you are healed.”"
+        "crossRefEn": "Hebrews 10:19-20",
+        "crossRefText": "그러므로 형제들아 우리가 예수의 피를 힘입어 성소에 들어갈 담력을 얻었나니 그 길은 우리를 위하여 휘장 가운데로 열어 놓으신 새롭고 산 길이요 휘장은 곧 저의 육체니라",
+        "crossRefTextEn": "Therefore, brothers, since we have confidence to enter the Most Holy Place by the blood of Jesus, by the new and living way opened for us through the curtain of His body,",
+        "crossRefTextFbv": "Now we have the confidence, brothers and sisters, to enter the Most Holy Place by the blood of Jesus. Through his life and death, he opened up a brand-new, living way through the veil to God."
       }
     ],
     "advanced": [
@@ -268,124 +286,124 @@
         "id": "adv-0",
         "type": "outline",
         "badge": "구조 · 문단 나누기",
-        "prompt": "본문을 아래 3개의 문단으로 나누어 각 문단의 핵심 내용을 한 줄 소제목으로 정리해 보세요.",
-        "verseHint": "1–14절",
-        "leaderNudge": "화자가 누구인지(질문자/하나님/선지자와 백성)와 시제의 변화(현재의 환상/과거의 회상)를 따라 문단을 살펴보세요.",
+        "prompt": "본문을 흐름에 따라 세 문단으로 나누어 보았습니다. 각 문단의 핵심 내용을 담아 나만의 소제목을 붙여 보세요.",
+        "verseHint": "63:15–64:12",
+        "leaderNudge": "기도자의 시선이 '하나님의 침묵 → 강림의 간구 → 죄 고백과 호소'로 어떻게 이동하는지 살펴보세요.",
         "placeholder": "",
         "sections": [
           {
-            "range": "1–6절",
-            "guide": "에돔에서 오시는 구원자"
+            "range": "63:15–19",
+            "guide": "아버지께 드리는 탄식"
           },
           {
-            "range": "7–10절",
-            "guide": "하나님의 자비와 백성의 반역"
+            "range": "64:1–7",
+            "guide": "강림의 간구와 죄 고백"
           },
           {
-            "range": "11–14절",
-            "guide": "옛적 모세의 날을 기억함"
+            "range": "64:8–12",
+            "guide": "토기장이께 드리는 호소"
           }
         ],
         "sampleAnswer": {
-          "summary": "1–6절: 홀로 대적을 심판하고 구원하시는 전사 하나님 / 7–10절: 환난에 동참하신 사랑과 백성의 반역 / 11–14절: 출애굽의 인도하심을 기억하며 부르짖는 백성",
-          "gospel": "심판과 구원, 인간의 반역과 하나님의 신실하심이 교차하며 결국 예수 그리스도의 완전한 구원을 가리킵니다."
+          "summary": "1) 63:15–19: 멀리 계신 듯한 아버지를 향한 탄식과 부르짖음, 2) 64:1–7: 하늘을 가르고 강림하시기를 구하며 우리의 부정한 죄를 고백함, 3) 64:8–12: 토기장이 되신 주님께 황폐한 성전과 백성의 회복을 호소함.",
+          "gospel": "탄식에서 시작된 기도가 하나님의 성품(아버지, 토기장이)을 붙드는 소망의 호소로 깊어집니다."
         }
       },
       {
         "id": "adv-1",
         "type": "structure",
         "badge": "관찰 · 흐름과 구조",
-        "prompt": "1–6절의 두려운 심판자 이미지와 7–9절의 따뜻한 사랑과 긍휼의 이미지는 어떻게 연결되며 어떤 긴장을 만들어내나요?",
-        "verseHint": "1–9절",
-        "leaderNudge": "4절의 '원수 갚는 날'과 '구속할 해'가 동시에 언급된 점과, 7절에서 선지자가 무엇을 찬송하기 시작하는지 살펴보세요.",
+        "prompt": "63장 15–19절의 탄식과 64장 8–12절의 호소 사이에서, 64장 1–7절이 하는 역할은 무엇인가요?",
+        "verseHint": "64:1-7",
+        "leaderNudge": "현실의 괴로움을 토로하던 기도가 어떤 고백을 거치면서 다시 하나님을 붙잡게 되는지 보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "대적을 향한 맹렬한 진노와 심판(1-6절)은 곧 자기 백성을 향한 구속과 큰 은총(7-9절)의 동전의 양면입니다. 하나님이 대적을 치시는 이유는 자기 백성을 사랑하시기 때문입니다.",
-          "gospel": "하나님의 공의와 사랑은 충돌하지 않고, 자기 백성을 구원하시는 한 목적 안에서 완벽하게 조화를 이룹니다."
+          "summary": "하나님의 놀라운 강림을 사모하는 동시에, 이 모든 비극의 원인이 하나님의 무능함이 아니라 우리의 죄악과 무관심에 있음을 정직하게 고백하는 전환점 역할을 합니다.",
+          "gospel": "자기 의를 내려놓는 정직한 회개가 하나님을 향한 담대한 호소의 기초가 됩니다."
         }
       },
       {
         "id": "adv-2",
         "type": "fact",
         "badge": "관찰 · 본문이 말하는 것",
-        "prompt": "11–14절에서 '성신(여호와의 신)'은 구약의 백성들 가운데 구체적으로 어떤 역할을 하신 것으로 묘사되나요?",
-        "verseHint": "11절, 14절",
-        "leaderNudge": "10절에서 근심하셨던 성신이 11절과 14절에서는 백성들과 어떤 관계를 맺고 계신지 찾아보세요.",
+        "prompt": "64장 4절에서 하나님은 어떤 분으로 묘사되며, 그분은 누구를 위하여 일하신다고 말하나요?",
+        "verseHint": "64:4",
+        "leaderNudge": "예로부터 들은 자도, 본 자도 없는 유일한 하나님이 누구를 위해 행하시는지 찾아보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "성신은 백성들 중에 거하시며(11절), 그들을 골짜기로 내려가는 가축처럼 안전하고 평안하게 인도하여 쉬게 하시는 분(14절)으로 묘사됩니다.",
-          "gospel": "성령 하나님은 구약에서부터 백성 가운데 거하시며 그들을 안식으로 이끄시는 인격적인 인도자이십니다."
+          "summary": "예로부터 들은 자도, 깨달은 자도, 본 자도 없는 유일하신 하나님으로서, '자기를 앙망하는 자'를 위하여 일하시는 분으로 묘사됩니다.",
+          "gospel": "하나님은 스스로의 힘으로 구원을 이루려는 자가 아니라, 잠잠히 주를 기다리고 앙망하는 자를 위해 일하십니다."
         }
       },
       {
         "id": "adv-3",
         "type": "interpretation",
         "badge": "해석 · 당시 맥락의 의미",
-        "prompt": "9절의 '그들의 모든 환난에 동참하사'라는 표현이 10절의 '그들의 대적이 되사 친히 그들을 치셨더니'와 나란히 놓인 신학적 의미는 무엇인가요?",
-        "verseHint": "9–10절",
-        "leaderNudge": "하나님이 백성을 치신 것이 그들을 버리셨기 때문인지, 아니면 여전히 사랑하시는 관계 안에서의 징계인지 생각해 보세요.",
+        "prompt": "63장 16절에서 '아브라함은 우리를 모르고 이스라엘은 우리를 인정치 아니할찌라도'라는 고백은 포로기 백성에게 어떤 의미였을까요?",
+        "verseHint": "63:16",
+        "leaderNudge": "혈통이나 민족적 자랑, 조상들의 언약조차 무색해진 포로기 상황에서 유일하게 남는 근거가 무엇인지 생각해 보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "하나님은 백성의 고통을 외면하지 않으시는 분이지만, 그들이 거룩하신 성령을 거스르고 반역할 때는 공의로 징계하심으로써 그들을 다시 돌이키게 하십니다.",
-          "gospel": "하나님의 징계조차 우리를 파멸시키려는 것이 아니라, 거짓된 길에서 돌이켜 참된 생명으로 부르시는 사랑의 표현입니다."
+          "summary": "성전도 잃고 나라를 잃어 조상들의 자랑이 다 무너진 절망 속에서도, 오직 하나님이 우리의 '구속자'이자 '아버지'라는 언약적 관계만이 변하지 않는 유일한 근거임을 뜻합니다.",
+          "gospel": "세상의 모든 신분과 배경이 무너져도, 하나님이 우리 아버지라는 사실은 결코 흔들리지 않습니다."
         }
       },
       {
         "id": "adv-4",
         "type": "interpretation",
         "badge": "심화 해석 · 본문의 핵심",
-        "prompt": "12절과 14절에서 하나님이 백성을 인도하신 궁극적인 목적이 '그 이름을 영영케 하려 하사', '이름을 영화롭게 하셨나이다'라고 기록된 이유는 무엇인가요?",
-        "verseHint": "12절, 14절",
-        "leaderNudge": "이스라엘의 자격이나 공로가 아니라, 하나님의 '이름'이 구원의 근거가 될 때 어떤 소망이 생기는지 묵상해 보세요.",
+        "prompt": "64장 5절의 '우리가 어찌 구원을 얻을 수 있으리이까'라는 절망적인 질문에 대해, 8–9절은 어떤 근거로 다시 구원을 호소하고 있나요?",
+        "verseHint": "64:5, 8-9",
+        "leaderNudge": "5절의 '우리의 행위'와 8–9절의 '주의 손으로 지으신 것 / 주의 백성'을 대조해 보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "백성의 순종 여부가 아니라 하나님의 영광스러운 이름과 신실하심이 구원의 최종 근거이기 때문에, 백성이 실패했을 때도 다시 구원을 구할 수 있는 소망이 있습니다.",
-          "gospel": "우리의 구원이 우리의 행위가 아닌 하나님의 영광과 신실하심에 달려 있기에, 그 구원은 결코 흔들리지 않습니다."
+          "summary": "우리의 의로는 도저히 구원을 얻을 수 없지만, 우리가 '주의 손으로 지으신 진흙'이며 '주의 백성'이라는 사실, 곧 창조주이자 아버지 되신 하나님의 사랑에 근거하여 구원을 호소합니다.",
+          "gospel": "구원의 근거는 우리의 완벽함이 아니라, 우리를 지으시고 소유하신 하나님의 신실하심에 있습니다."
         }
       },
       {
         "id": "adv-5",
         "type": "reflection",
         "badge": "성찰 · 우리의 한계와 우상",
-        "prompt": "내 삶의 안전과 안식을 하나님의 인도하심이 아닌 내가 쌓은 성취나 통제력에서 찾으려 함으로써, 내 안의 성령을 근심하게 만드는 마음의 우상은 무엇인가요?",
-        "verseHint": "10절, 14절",
-        "leaderNudge": "내가 가장 두려워하는 상실이 무엇인지 떠올려 보면, 내가 하나님 대신 의지하고 있는 우상이 보입니다.",
+        "prompt": "내가 하나님을 '토기장이'로 인정하지 않고 내 삶의 주인이 되어 스스로 나를 빚으려 하거나, 반대로 실패했을 때 아예 주님을 부르지도 않고 숨어버리는 모습은 없나요?",
+        "verseHint": "64:7-8",
+        "leaderNudge": "교만하여 내 힘으로 살려는 태도와, 낙심하여 주님을 붙잡지 않는 태도 모두를 비추어 보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "내 계획대로 모든 것이 통제되어야만 안심하고, 조금만 흔들려도 하나님을 신뢰하기보다 내 힘으로 해결하려 애쓰는 교만이 곧 성령을 근심하게 하는 우상입니다.",
-          "gospel": "내 힘의 한계를 인정하고 통제권을 주님께 내어드릴 때, 비로소 성령이 주시는 참된 안식이 시작됩니다."
+          "summary": "일이 잘 풀릴 때는 내가 내 삶의 토기장이인 양 살아가고, 죄에 넘어지거나 고난이 오면 주님 앞에 나아가기보다 스스로를 정죄하며 숨어버리는 연약함이 있습니다.",
+          "gospel": "진흙은 토기장이의 손에 있을 때 가장 안전하며, 실패한 순간이야말로 주님의 손길이 가장 필요한 때입니다."
         }
       },
       {
         "id": "adv-6",
         "type": "christ",
         "badge": "그리스도의 발견",
-        "crossRef": "요한계시록 19:13",
-        "prompt": "연결 말씀(요한계시록 19:13)을 통해 볼 때, 이사야 63장의 붉은 옷 입은 전사의 예언은 재림하실 예수 그리스도와 새 창조 안에서 어떻게 최종 완성되나요?",
-        "verseHint": "이사야 63:1–3, 요한계시록 19:13",
-        "leaderNudge": "초림 때 십자가에서 홀로 피 흘리신 예수님이, 마지막 날 어떤 모습으로 오셔서 악을 심판하고 하나님 나라를 완성하시는지 연결해 보세요.",
+        "crossRef": "요한계시록 21:3–4",
+        "prompt": "불에 탄 성전과 황폐한 예루살렘을 보며 '주께서 오히려 잠잠하시리이까' 울부짖던 이 기도가, 연결 말씀 속 새 창조의 완성 안에서 어떻게 최종적으로 응답되나요?",
+        "verseHint": "64:10-12",
+        "leaderNudge": "무너진 시온과 성전의 슬픔이, 하나님이 친히 거하시는 새 예루살렘에서 어떻게 뒤집히는지 살펴보세요.",
         "placeholder": "",
         "sampleAnswer": {
-          "summary": "요한계시록 19:13에서 예수님은 '피 뿌린 옷'을 입고 '하나님의 말씀'이라는 이름으로 오셔서, 모든 악과 대적을 최종 심판하시고 영원한 하나님 나라를 완성하십니다.",
-          "gospel": "십자가에서 홀로 대속의 피를 흘리신 어린 양 예수님이, 마지막 날에는 만왕의 왕으로 오셔서 우리의 모든 눈물을 닦아 주시고 영원한 안식을 완성하실 것입니다.",
-          "keyword": "하나님의 말씀(헬라어 '호 로고스 투 테우') — 역사의 시작이자 마지막 심판과 새 창조의 완성자이신 예수 그리스도의 영광스러운 이름입니다."
+          "summary": "하나님은 잠잠히 계시지 않으시고, 예수 그리스도를 통해 친히 우리의 성전이 되어 주셨습니다. 장차 새 하늘과 새 땅에서는 하나님의 장막이 우리와 함께 있어, 모든 눈물과 애통이 사라지는 완전한 회복이 이루어집니다.",
+          "gospel": "오늘 우리가 겪는 황폐함과 아픔은 영원하지 않으며, 그리스도 안에서 반드시 영광스러운 새 창조로 완성됩니다.",
+          "keyword": "임마누엘(Immanuel): '하나님이 우리와 함께 계신다'는 뜻으로, 성전의 파괴를 넘어 새 창조에서 영원히 성취됩니다."
         },
-        "crossRefEn": "Revelation 19:13",
-        "crossRefText": "또 그가 피 뿌린 옷을 입었는데 그 이름은 하나님의 말씀이라 칭하더라",
-        "crossRefTextEn": "He is dressed in a robe dipped in blood, and His name is The Word of God.",
-        "crossRefTextFbv": "He wore a robe covered in blood, and his name is The Word of God."
+        "crossRefEn": "Revelation 21:3-4",
+        "crossRefText": "내가 들으니 보좌에서 큰 음성이 나서 가로되 보라 하나님의 장막이 사람들과 함께 있으매 하나님이 저희와 함께 거하시리니 저희는 하나님의 백성이 되고 하나님은 친히 저희와 함께 계셔서 모든 눈물을 그 눈에서 씻기시매 다시 사망이 없고 애통하는 것이나 곡하는 것이나 아픈 것이 다시 있지 아니하리니 처음 것들이 다 지나갔음이러라",
+        "crossRefTextEn": "And I heard a loud voice from the throne saying: “Behold, the dwelling place of God is with man, and He will dwell with them. They will be His people, and God Himself will be with them as their God. ‘He will wipe away every tear from their eyes,’ and there will be no more death or mourning or crying or pain, for the former things have passed away.”",
+        "crossRefTextFbv": "I heard a loud voice from the throne say, “Now God's home is with human beings and he will live with them. They will be his people. God himself will be with them as their God. He will wipe away every tear from their eyes, and death will never happen again. There will be no mourning or crying or pain ever again for the former world no longer exists.”"
       }
     ]
   },
   "application": {
-    "heartQuestion": "오늘 나는 내 삶의 문제 앞에서 주님이 친히 일하심을 기다리기보다, 내 힘으로 통제하려다 지쳐 있지는 않나요?",
-    "yieldPrompt": "내 힘으로 해결하려 꽉 쥐고 있던 염려와 통제권 중, 오늘 홀로 구원하시는 주님께 온전히 맡겨 드릴 한 가지는 무엇인가요?",
-    "actionPrompt": "성령을 근심하게 하는 불평과 조급함을 내려놓고, 주님의 안식을 신뢰하며 오늘 옮길 아주 구체적인 한 걸음은 무엇인가요?",
-    "gracePrompt": "오늘 말씀과 그리스도의 발견을 통해 만난 하나님, 예수님은 나에게 어떤 분이신가요?",
-    "defaultVerseRef": "이사야 63:9",
-    "defaultVerseText": "그들의 모든 환난에 동참하사 자기 앞의 사자로 그들을 구원하시며 그 사랑과 그 긍휼로 그들을 구속하시고 옛적 모든 날에 그들을 드시며 안으셨으나",
-    "defaultVerseTextEn": "In all their distress, He too was afflicted, and the Angel of His Presence saved them. In His love and compassion He redeemed them; He lifted them up and carried them all the days of old.",
-    "defaultVerseTextFbv": "He suffered with them in all their suffering, and the angel of his presence saved them. In his love and kindness he redeemed them. He picked them up and carried them all throughout those years long ago.",
+    "heartQuestion": "내 삶이 내 뜻대로 되지 않아 황폐하게 느껴질 때, 하나님이 나를 잊으셨다고 원망하며 스스로를 닫고 있지는 않나요?",
+    "yieldPrompt": "내가 내 삶의 토기장이가 되어 억지로 빚으려 했던 계획이나 염려 중, 오늘 주님의 손에 내려놓고 맡겨 드릴 한 가지는 무엇인가요?",
+    "actionPrompt": "오늘 나의 연약함을 솔직히 인정하고, 토기장이 되신 주님을 앙망하며 옮길 구체적인 한 걸음은 무엇인가요?",
+    "gracePrompt": "오늘 말씀을 통해 만난 하나님은 나의 죄와 한계에도 불구하고 어떤 분이신가요?",
+    "defaultVerseRef": "이사야 64:8",
+    "defaultVerseText": "그러나 여호와여 주는 우리 아버지시니이다 우리는 진흙이요 주는 토기장이시니 우리는 다 주의 손으로 지으신 것이라",
+    "defaultVerseTextEn": "But now, O LORD, You are our Father; we are the clay, and You are the potter; we are all the work of Your hand.",
+    "defaultVerseTextFbv": "But you, Lord, are our Father. We're the clay, you're the potter. You made us all with your own hands.",
     "areas": [
       "내 마음",
       "가정",
@@ -395,26 +413,26 @@
     "suggestions": [
       {
         "area": "내 마음",
-        "when": "불안하고 조급한 마음이 올라올 때",
-        "action": "잠시 멈춰 서서 '주님이 내 환난에 동참하신다'고 3번 고백하기"
+        "when": "불안과 자책이 밀려올 때",
+        "action": "내 의를 증명하려 애쓰지 않고 '주는 우리 아버지시라'고 3번 고백하며 주님 품에 안기기"
       },
       {
         "area": "가정",
-        "when": "가족과의 대화 중 내 뜻대로 되지 않아 짜증이 날 때",
-        "action": "먼저 한 마디를 참으며 성령의 평안을 구하는 짧은 기도 드리기"
+        "when": "가족과의 대화 중 내 뜻대로 안 돼 답답할 때",
+        "action": "내가 가족을 바꾸려 하기보다, 토기장이 되신 주님께 가족을 맡기며 부드러운 말로 축복하기"
       },
       {
         "area": "직장·일터",
-        "when": "감당하기 버거운 업무나 인간관계의 압박을 느낄 때",
-        "action": "내 힘으로만 해결하려 하지 말고, 지혜와 쉼을 주시는 주님께 맡기며 일하기"
+        "when": "업무의 한계나 실패 앞에서 막막할 때",
+        "action": "잠시 일을 멈추고 주를 앙망하는 자를 위해 일하시는 하나님께 지혜를 구하는 1분 기도 드리기"
       },
       {
         "area": "교회·이웃",
-        "when": "주변에 힘든 시간을 보내는 지체가 생각날 때",
-        "action": "그의 아픔에 동참하시는 주님의 마음을 담아 따뜻한 위로의 메시지 보내기"
+        "when": "지치고 낙심한 지체가 보일 때",
+        "action": "섣부른 충고 대신 함께 아파하며, 하나님이 여전히 우리를 붙들고 계심을 따뜻한 말로 전해 주기"
       }
     ],
-    "obstaclePrompt": "오늘 주님의 인도하심을 따르는 데 방해가 되는 내 안의 조급함이나 불신앙의 습관은 무엇인가요?",
-    "prayBackTemplate": "주님, \"{verse}\" 말씀처럼 제 모든 환난에 동참하시고 홀로 구원을 이루시는 주님을 신뢰하며, 오늘 주신 다짐({action}) 따라 성령의 인도하심 속에 편히 쉬게 하소서. 예수님의 이름으로 기도합니다. 아멘!"
+    "obstaclePrompt": "오늘 주님의 손길에 나를 맡기는 것을 방해하는 내 안의 교만이나 두려움은 무엇인가요?",
+    "prayBackTemplate": "주님, \"{verse}\" 말씀처럼 저는 진흙이고 주님은 저의 토기장이십니다. 내 힘으로 살려던 마음을 내려놓고 오늘 주신 다짐({action}) 따라 주님의 손길에 저를 맡기며 걸어가게 하소서. 예수님의 이름으로 기도합니다. 아멘!"
   }
 }
