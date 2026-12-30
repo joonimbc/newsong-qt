@@ -8,7 +8,7 @@ window.QT_FALLBACK_DATA = {
     "releaseTime": "05:30",
     "pushApiUrl": "https://newsong-qt-push.joonimbc.workers.dev",
     "vapidPublicKey": "BO4LnUMPnbJOQTTp001nGLpC10n2XODvCPAPOMJox9JzDg9s_5NkcmaCj3Q4opDnLUJqseZEgpARV1uVD09TU6k",
-    "latestDate": "2026-12-29",
+    "latestDate": "2026-12-30",
     "availableDates": [
       "2027-01-02",
       "2027-01-01",
