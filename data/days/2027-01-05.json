@@ -1,0 +1,408 @@
+{
+  "date": "2027-01-05",
+  "dayLabel": "2027년 1월 5일 화요일",
+  "shortLabel": "1/5 (화)",
+  "reference": "마태복음 3:1–12",
+  "englishReference": "Matthew 3:1-12",
+  "title": "길을 예비하는 회개의 열매",
+  "englishTitle": "Fruit in Keeping with Repentance",
+  "translation": "개역한글판 (저작권 만료 공개본)",
+  "englishTranslation": "BSB (Berean Standard Bible, Public Domain)",
+  "easyEnglishTranslation": "FBV (Free Bible Version, CC BY-SA 4.0)",
+  "officialDailyBibleUrl": "https://sum.su.or.kr:8888/bible/today",
+  "reminders": {
+    "morningTitle": "마태복음 3:1–12 · 길 예비하기",
+    "morningBody": "주님 오심을 기다리며, 오늘 내 마음의 거친 길을 말씀으로 부드럽게 닦아보아요.",
+    "eveningTitle": "하루를 마치기 전 · 마태복음 3:11",
+    "eveningBody": "분주했던 하루를 잠시 멈추고, 성령과 불로 우리를 새롭게 하시는 주님께 나아오세요."
+  },
+  "story": {
+    "narrative": "유대 광야에 약대 털옷을 입고 메뚜기와 석청을 먹으며 외치는 한 사람이 나타났어요. 바로 예수님의 길을 미리 준비하러 온 세례 요한이었죠. 많은 사람이 요단강으로 나와 죄를 고백하며 세례를 받았지만, 요한은 겉모습이나 혈통만 믿고 안주하던 종교 지도자들에게는 진정한 삶의 변화인 '회개의 열매'를 맺으라고 일깨워 주었어요. 그리고 자신보다 훨씬 능력이 많으신 예수님이 오셔서 성령과 불로 우리를 새롭게 하실 것이라 선포했답니다.",
+    "takeaway": "주님은 겉치레가 아닌, 진실한 마음으로 돌이키는 우리를 성령으로 새롭게 하십니다.",
+    "prayer": "주님, 겉모습이나 내 힘만 의지하던 마음을 내려놓고 정직하게 주님 앞에 나아갑니다. 성령의 불로 내 마음을 새롭게 하시고 회개에 합당한 열매를 맺게 하소서. 예수님의 이름으로 기도합니다. 아멘!"
+  },
+  "openingPrayer": "하나님 아버지, 오늘 말씀을 통해 우리 마음의 완악한 부분을 정직하게 돌아보게 하소서. 성령님께서 우리의 눈을 열어 주님의 길을 기쁨으로 예비하게 하옵소서. 예수님의 이름으로 기도합니다. 아멘.",
+  "icebreaker": "최근에 누군가를 집에 초대하기 위해 부지런히 방을 치우거나 미리 준비했던 경험이 있다면 나누어 볼까요?",
+  "context": {
+    "redemptiveStage": "예수 그리스도의 복음",
+    "genreTip": "예수님의 공생애 시작 직전, 선포와 비유가 담긴 복음서 내러티브입니다.",
+    "author": "세리 출신 사도 마태가 유대인 독자들을 위해 기록했습니다.",
+    "summary": "예수님께서 공생애를 시작하시기 직전, 구약 이사야 선지자의 예언대로 세례 요한이 유대 광야에 나타나 천국이 가까웠음을 선포하며 백성들에게 회개의 세례를 베푸는 장면입니다.",
+    "glossary": [
+      {
+        "term": "회개",
+        "meaning": "단순히 후회하는 것을 넘어, 죄에서 돌이켜 하나님께로 삶의 방향을 완전히 바꾸는 것입니다."
+      },
+      {
+        "term": "첩경",
+        "meaning": "구불구불한 길을 곧게 펴서 빠르게 갈 수 있도록 만든 지름길이나 평탄한 길을 뜻합니다."
+      },
+      {
+        "term": "키",
+        "meaning": "곡식을 까불러서 알곡과 쓸모없는 쭉정이를 바람에 날려 가려내는 농기구입니다."
+      }
+    ]
+  },
+  "verses": [
+    {
+      "num": 1,
+      "text": "그 때에 세례 요한이 이르러 유대 광야에서 전파하여 가로되",
+      "en": "In those days John the Baptist came, preaching in the wilderness of Judea",
+      "fbv": "Some time later John the Baptist appeared on the scene, proclaiming in the Judean desert,"
+    },
+    {
+      "num": 2,
+      "text": "회개하라 천국이 가까왔느니라 하였으니",
+      "en": "and saying, “Repent, for the kingdom of heaven is near.”",
+      "fbv": "“Repent, for the kingdom of heaven has arrived!”"
+    },
+    {
+      "num": 3,
+      "text": "저는 선지자 이사야로 말씀하신 자라 일렀으되 광야에 외치는 자의 소리가 있어 가로되 너희는 주의 길을 예비하라 그의 첩경을 평탄케 하라 하였느니라",
+      "en": "This is he who was spoken of through the prophet Isaiah: “A voice of one calling in the wilderness, ‘Prepare the way for the Lord, make straight paths for Him.’”",
+      "fbv": "He was the one Isaiah spoke about when he said, “A voice is heard crying out in the desert, ‘Prepare the way of the Lord. Make the paths straight for him.’”"
+    },
+    {
+      "num": 4,
+      "text": "이 요한은 약대 털옷을 입고 허리에 가죽띠를 띠고 음식은 메뚜기와 석청이었더라",
+      "en": "John wore a garment of camel’s hair, with a leather belt around his waist. His food was locusts and wild honey.",
+      "fbv": "John had clothes made of camel hair, with a leather belt around his waist. His food was locusts and wild honey."
+    },
+    {
+      "num": 5,
+      "text": "이때에 예루살렘과 온 유대와 요단강 사방에서 다 그에게 나아와",
+      "en": "People went out to him from Jerusalem and all Judea and the whole region around the Jordan.",
+      "fbv": "People came to him from Jerusalem, all of Judea, and the entire Jordan region,"
+    },
+    {
+      "num": 6,
+      "text": "자기들의 죄를 자복하고 요단강에서 그에게 세례를 받더니",
+      "en": "Confessing their sins, they were baptized by him in the Jordan River.",
+      "fbv": "and were baptized in the Jordan River, publicly admitting their sins."
+    },
+    {
+      "num": 7,
+      "text": "요한이 많은 바리새인과 사두개인이 세례 베푸는데 오는 것을 보고 이르되 독사의 자식들아 누가 너희를 가르쳐 임박한 진노를 피하라 하더냐",
+      "en": "But when John saw many of the Pharisees and Sadducees coming to his place of baptism, he said to them, “You brood of vipers, who warned you to flee from the coming wrath?",
+      "fbv": "But when John saw many of the Pharisees and Sadducees coming to be baptized, he said to them, “You vipers' brood! Who warned you to run away from the coming judgment?"
+    },
+    {
+      "num": 8,
+      "text": "그러므로 회개에 합당한 열매를 맺고",
+      "en": "Produce fruit, then, in keeping with repentance.",
+      "fbv": "Show by what you do that you have truly repented,"
+    },
+    {
+      "num": 9,
+      "text": "속으로 아브라함이 우리 조상이라고 생각지 말라 내가 너희에게 이르노니 하나님이 능히 이 돌들로도 아브라함의 자손이 되게 하시리라",
+      "en": "And do not presume to say to yourselves, ‘We have Abraham as our father.’ For I tell you that out of these stones God can raise up children for Abraham.",
+      "fbv": "and don't presume to say proudly to yourselves, ‘Abraham is our father.’ I tell you that God could make children of Abraham from these stones."
+    },
+    {
+      "num": 10,
+      "text": "이미 도끼가 나무 뿌리에 놓였으니 좋은 열매 맺지 아니하는 나무마다 찍어 불에 던지우리라",
+      "en": "The axe lies ready at the root of the trees, and every tree that does not produce good fruit will be cut down and thrown into the fire.",
+      "fbv": "In fact the ax is ready to chop down the trees. Every tree that doesn't produce good fruit will be chopped down and thrown into the fire."
+    },
+    {
+      "num": 11,
+      "text": "나는 너희로 회개케 하기 위하여 물로 세례를 주거니와 내 뒤에 오시는 이는 나보다 능력이 많으시니 나는 그의 신을 들기도 감당치 못하겠노라 그는 성령과 불로 너희에게 세례를 주실 것이요",
+      "en": "I baptize you with water for repentance, but after me will come One more powerful than I, whose sandals I am not worthy to carry. He will baptize you with the Holy Spirit and with fire.",
+      "fbv": "Yes, I baptize you in water to show repentance, but after me is coming one who is greater than I am. I'm not worthy even to remove his sandals. He will baptize you with the Holy Spirit and with fire."
+    },
+    {
+      "num": 12,
+      "text": "손에 키를 들고 자기의 타작 마당을 정하게 하사 알곡은 모아 곡간에 들이고 쭉정이는 꺼지지 않는 불에 태우시리라",
+      "en": "His winnowing fork is in His hand to clear His threshing floor and to gather His wheat into the barn; but He will burn up the chaff with unquenchable fire.”",
+      "fbv": "He has his winnowing tool ready in his hand. He will clean up the threshing floor and gather the wheat into the storehouse, but he will burn the chaff with fire that can't be put out.”"
+    }
+  ],
+  "questionSets": {
+    "easy": [
+      {
+        "id": "easy-1",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "세례 요한이 유대 광야에 나타나 백성들에게 외친 첫 마디는 무엇이었나요?",
+        "verseHint": "1-2절",
+        "leaderNudge": "2절에서 요한이 전파한 핵심 메시지가 무엇인지 그대로 찾아보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "요한은 '회개하라 천국이 가까왔느니라'고 외쳤습니다. 하나님 나라가 가까이 왔으니 죄에서 돌이켜야 한다는 선포였습니다.",
+          "gospel": "천국이 가까이 왔다는 소식은 우리를 심판하려는 위협이 아니라, 하나님 나라로 들어오라는 복된 초대입니다."
+        }
+      },
+      {
+        "id": "easy-2",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "요한은 자신이 주는 '물 세례'와 자기 뒤에 오시는 분이 주실 '세례'를 어떻게 비교하나요?",
+        "verseHint": "11절",
+        "leaderNudge": "11절 앞부분과 뒷부분에서 '무엇으로' 세례를 주는지 나란히 비교해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "요한은 회개케 하기 위해 물로 세례를 주지만, 뒤에 오시는 분은 능력 많으셔서 성령과 불로 세례를 주실 것이라고 말합니다.",
+          "gospel": "우리의 겉을 씻는 물 세례를 넘어, 예수님은 성령과 불로 우리의 속마음까지 근본적으로 새롭게 하시는 분입니다."
+        }
+      },
+      {
+        "id": "easy-3",
+        "type": "interpretation",
+        "badge": "해석 · 본문의 의미",
+        "prompt": "요한이 백성들에게 죄를 자복하게 하고, 바리새인과 사두개인들에게 '회개에 합당한 열매'를 맺으라고 한 이유는 무엇일까요?",
+        "verseHint": "6-8절",
+        "leaderNudge": "말로만 죄를 뉘우치거나 세례 의식만 받는 것과, 삶의 변화가 따르는 것의 차이를 생각해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "진정한 회개는 단순한 종교적 의식이나 감정적 후회가 아니라, 실제 삶의 태도와 행동의 변화로 나타나야 하기 때문입니다.",
+          "gospel": "하나님은 우리의 겉모습이나 종교적 경력이 아니라, 주님을 향해 진실하게 돌이킨 마음을 기뻐하십니다."
+        }
+      },
+      {
+        "id": "easy-4",
+        "type": "christ",
+        "badge": "그리스도의 발견",
+        "crossRef": "누가복음 5:32",
+        "prompt": "연결 말씀 속 예수님은 어떤 사람들을 부르러 오셨다고 하시며, 이 말씀이 오늘 요한의 외침과 어떻게 이어지나요?",
+        "verseHint": "2절, 11절",
+        "leaderNudge": "요한이 외친 '회개'의 부르심이 예수님의 사역에서 누구를 향한 따뜻한 초대로 나타나는지 살펴보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "예수님은 의인이 아니라 죄인을 불러 회개시키러 오셨습니다. 요한이 예비한 길 끝에서 예수님은 연약한 죄인들을 친히 품고 회복시키십니다.",
+          "gospel": "우리가 완벽해서가 아니라 부족하고 죄인임을 인정할 때, 예수님의 따뜻한 부르심과 은혜가 우리 삶에 임합니다.",
+          "keyword": "회개(메타노이아, μετανόια): 생각과 삶의 방향을 하나님께로 완전히 돌이킨다는 뜻입니다."
+        },
+        "crossRefEn": "Luke 5:32",
+        "crossRefText": "내가 의인을 부르러 온 것이 아니요 죄인을 불러 회개시키러 왔노라",
+        "crossRefTextEn": "I have not come to call the righteous, but sinners, to repentance.”",
+        "crossRefTextFbv": "“I didn't come to call those who are living right to repentance—I came to call sinners.”"
+      }
+    ],
+    "medium": [
+      {
+        "id": "fact-1",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "이사야 선지자의 예언을 인용해 요한을 소개할 때, 사람들이 해야 할 일은 무엇이라고 기록되어 있나요?",
+        "verseHint": "3절",
+        "leaderNudge": "3절 하반절에서 '외치는 자의 소리'가 전하는 두 가지 명령을 찾아보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "주의 길을 예비하고 그의 첩경(지름길)을 평탄하게 하라는 것입니다. 왕이 오실 때 장애물을 치우고 길을 닦는 모습을 뜻합니다.",
+          "gospel": "우리 마음의 교만과 불신이라는 장애물을 치울 때, 예수 그리스도께서 우리 삶의 왕으로 온전히 오십니다."
+        }
+      },
+      {
+        "id": "fact-2",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "요한은 세례 받으러 온 바리새인과 사두개인들에게 무엇을 믿고 안주하지 말라고 경고하나요?",
+        "verseHint": "9절",
+        "leaderNudge": "9절에서 그들이 속으로 생각하며 의지하고 있던 '조상'이 누구인지 확인해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "그들은 속으로 '아브라함이 우리 조상'이라고 생각하며 혈통과 특권을 의지했습니다. 요한은 하나님이 돌들로도 아브라함의 자손을 만드실 수 있다고 경고합니다.",
+          "gospel": "구원은 혈통이나 집안 배경, 혹은 내가 쌓은 종교적 이력이 아니라 오직 하나님의 은혜로 주어집니다."
+        }
+      },
+      {
+        "id": "interpret-1",
+        "type": "interpretation",
+        "badge": "해석 · 당시 맥락의 의미",
+        "prompt": "당시 유대 사회에서 아브라함의 자손이라는 자부심을 가졌던 종교 지도자들에게 '도끼가 나무 뿌리에 놓였다'는 말씀은 어떤 의미였을까요?",
+        "verseHint": "9-10절",
+        "leaderNudge": "아브라함의 자손이면 당연히 안전할 것이라 믿던 그들에게, '지금 당장' 열매가 없으면 어떻게 된다는 뜻인지 연결해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "혈통적 특권이 하나님의 심판을 막아주지 못하며, 심판이 이미 임박했음을 뜻합니다. 지금 당장 진정한 회개의 열매를 맺지 않으면 심판을 피할 수 없다는 긴박한 경고입니다.",
+          "gospel": "하나님의 나라는 겉으로 보이는 직분이나 경력이 아니라, 생명이 있는 진짜 열매를 요구하십니다."
+        }
+      },
+      {
+        "id": "interpret-2",
+        "type": "reflection",
+        "badge": "성찰 · 말씀 앞의 내 모습",
+        "prompt": "오늘 나 역시 바리새인들처럼 진정한 회개 대신 내가 가진 신앙 연수나 봉사, 혹은 익숙한 종교 습관에 안주하며 의지하고 있는 부분은 무엇인가요?",
+        "verseHint": "8-9절",
+        "leaderNudge": "내 마음속에서 '이 정도면 괜찮지'라며 스스로를 안심시키는 근거가 무엇인지 정직하게 돌아보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "예배에 참석하고 봉사를 한다는 사실에 안주하며, 정작 내 마음의 죄와 교만을 주님 앞에 정직하게 내려놓지 못할 때가 많습니다.",
+          "gospel": "내 의로움을 내려놓고 빈손으로 주님 앞에 설 때, 비로소 주님이 주시는 참된 생명의 열매가 시작됩니다."
+        }
+      },
+      {
+        "id": "christ-1",
+        "type": "christ",
+        "badge": "그리스도의 발견",
+        "crossRef": "디도서 3:5",
+        "prompt": "내 힘과 의로움으로는 결코 회개의 열매를 맺을 수 없는 우리를, 연결 말씀 속 예수님은 어떻게 구원하고 새롭게 하시나요?",
+        "verseHint": "11절",
+        "leaderNudge": "우리가 행한 의로운 행위가 아니라 주님의 긍휼과 성령의 역사로 어떻게 거듭나게 하시는지 살펴보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "우리가 행한 의로운 행위가 아니라 오직 주님의 긍휼하심을 따라, 성령의 새롭게 하심과 중생의 씻음으로 우리를 구원하십니다.",
+          "gospel": "예수님은 우리가 맺지 못한 열매 때문에 우리를 심판하시는 대신, 십자가에서 그 심판을 담당하시고 성령을 보내어 우리 안에 새 생명을 심어주셨습니다.",
+          "keyword": "성령의 씻음과 새롭게 하심: 물 세례가 상징하던 죄 씻음을 예수님의 십자가와 성령이 실제로 완성하십니다."
+        },
+        "crossRefEn": "Titus 3:5",
+        "crossRefText": "우리를 구원하시되 우리의 행한바 의로운 행위로 말미암지 아니하고 오직 그의 긍휼하심을 좇아 중생의 씻음과 성령의 새롭게 하심으로 하셨나니",
+        "crossRefTextEn": "He saved us, not by the righteous deeds we had done, but according to His mercy, through the washing of new birth and renewal by the Holy Spirit.",
+        "crossRefTextFbv": "not because of anything good that we've done, but because of his mercy. He did this through the cleansing of rebirth and renewal of the Holy Spirit,"
+      }
+    ],
+    "advanced": [
+      {
+        "id": "adv-0",
+        "type": "outline",
+        "badge": "구조 · 문단 나누기",
+        "prompt": "본문을 크게 세 부분으로 나누어 보았습니다. 각 문단의 핵심 내용을 담아 나만의 소제목을 붙여보세요.",
+        "verseHint": "1-12절",
+        "leaderNudge": "각 문단에서 중심이 되는 인물과 메시지가 어떻게 전환되는지 살펴보세요.",
+        "placeholder": "",
+        "sections": [
+          {
+            "range": "1-6절",
+            "guide": "광야의 외침과 백성들의 세례"
+          },
+          {
+            "range": "7-10절",
+            "guide": "종교 지도자들을 향한 경고"
+          },
+          {
+            "range": "11-12절",
+            "guide": "오실 이의 능력과 심판"
+          }
+        ],
+        "sampleAnswer": {
+          "summary": "1-6절: 주의 길을 예비하는 요한의 세례 / 7-10절: 거짓된 안주를 깨뜨리는 회개의 촉구 / 11-12절: 성령과 불로 심판하고 구원하실 예수님",
+          "gospel": "모든 문단은 결국 우리를 죄에서 건지고 성령으로 새롭게 하실 예수 그리스도를 향하고 있습니다."
+        }
+      },
+      {
+        "id": "adv-1",
+        "type": "structure",
+        "badge": "관찰 · 흐름과 구조",
+        "prompt": "본문 전체에서 '물', '불', '도끼', '키'와 같은 비유들이 어떻게 연결되며 긴장감을 높여가나요?",
+        "verseHint": "10-12절",
+        "leaderNudge": "부드러운 회개의 초대(물)에서 시작해 결단과 심판의 이미지(도끼, 키, 불)로 어떻게 강도가 높아지는지 따라가 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "회개의 물 세례에서 시작하여, 열매 없는 나무를 찍는 도끼, 알곡과 쭉정이를 가르는 키, 그리고 꺼지지 않는 불로 이어지며 하나님 나라의 임박한 심판과 결단을 강조합니다.",
+          "gospel": "이 긴장감은 우리 스스로의 힘으로는 심판을 피할 수 없기에, 오직 구원자 예수님이 절실히 필요함을 드러냅니다."
+        }
+      },
+      {
+        "id": "adv-2",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "세례 요한의 옷차림과 음식(약대 털옷, 가죽띠, 메뚜기와 석청)이 본문에 굳이 자세히 기록된 이유는 무엇일까요?",
+        "verseHint": "4절",
+        "leaderNudge": "구약 시대에 광야에서 활동하며 백성들에게 회개를 외쳤던 선지자(특히 엘리야)의 모습을 떠올려 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "구약의 선지자 엘리야의 모습을 연상시켜, 요한이 오랫동안 기다려온 메시아의 길을 예비하는 마지막 선지자임을 분명히 보여줍니다.",
+          "gospel": "하나님은 수백 년의 침묵을 깨고 약속하신 선지자를 보내셔서 마침내 구원의 역사를 시작하셨습니다."
+        }
+      },
+      {
+        "id": "adv-3",
+        "type": "interpretation",
+        "badge": "해석 · 당시 맥락의 의미",
+        "prompt": "예루살렘과 온 유대 백성들은 죄를 자복하고 세례를 받은 반면, 바리새인과 사두개인들은 왜 '독사의 자식들'이라는 책망을 들었을까요?",
+        "verseHint": "5-7절",
+        "leaderNudge": "5-6절 백성들의 태도('죄를 자복하고')와 7-9절 지도자들의 속마음('아브라함이 우리 조상')을 대조해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "일반 백성들은 자신의 죄를 솔직히 고백하며 나왔지만, 종교 지도자들은 회개 없이 겉모습만 흉내 내며 혈통과 자기 의를 의지했기 때문입니다.",
+          "gospel": "하나님 나라에서는 세상의 지위나 종교적 명성이 아니라, 자신의 죄인 됨을 인정하는 겸손함이 유일한 입장권입니다."
+        }
+      },
+      {
+        "id": "adv-4",
+        "type": "interpretation",
+        "badge": "심화 해석 · 본문의 핵심",
+        "prompt": "오실 분이 주실 '성령과 불'의 세례는, 이어지는 12절의 '알곡은 곡간에, 쭉정이는 불에'라는 말씀과 어떻게 연결되나요?",
+        "verseHint": "11-12절",
+        "leaderNudge": "불이 믿는 자에게는 정결케 하는 능력으로, 믿지 않는 자에게는 심판으로 작용하는 양면성을 살펴보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "성령과 불은 회개하고 믿는 알곡 같은 성도들을 정결케 하고 거룩하게 세우지만, 끝내 회개하지 않는 쭉정이에게는 피할 수 없는 심판이 됩니다.",
+          "gospel": "예수님은 단순한 도덕 선생님이 아니라, 온 세상을 공의로 심판하시고 자기 백성을 구원하시는 만왕의 왕이십니다."
+        }
+      },
+      {
+        "id": "adv-5",
+        "type": "reflection",
+        "badge": "성찰 · 우리의 한계와 우상",
+        "prompt": "내 삶에서 하나님보다 더 의지하며 '나는 안전하다'고 스스로를 속이는 현대판 '아브라함의 자손' 같은 우상은 무엇인가요?",
+        "verseHint": "9절",
+        "leaderNudge": "직분, 신앙 경력, 사회적 성취, 혹은 내가 남들보다 도덕적이라는 우월감 등을 정직하게 비추어 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "나의 성실함, 직분, 혹은 남들보다 죄를 덜 짓는다는 도덕적 우월감이 하나님을 향한 절박한 회개를 가로막는 우상이 될 수 있습니다.",
+          "gospel": "우리의 모든 거짓된 안전지대가 무너질 때, 비로소 오직 예수님만 의지하는 참된 믿음이 자라납니다."
+        }
+      },
+      {
+        "id": "adv-6",
+        "type": "christ",
+        "badge": "그리스도의 발견",
+        "crossRef": "골로새서 1:13–14",
+        "prompt": "요한이 선포한 임박한 진노와 심판 앞에서, 예수 그리스도는 우리를 어떻게 흑암의 권세에서 건져내어 하나님 나라의 알곡으로 삼으셨나요?",
+        "verseHint": "11-12절",
+        "leaderNudge": "우리가 받아야 할 진노와 불의 심판을 예수님이 어떻게 대신 해결하시고 우리를 그의 나라로 옮기셨는지 묵상해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "예수님은 십자가에서 죄의 진노를 대신 받으심으로 우리를 흑암의 권세에서 건져내시고, 사랑의 아들의 나라로 옮기셔서 죄 사함을 주셨습니다.",
+          "gospel": "장차 임할 하나님의 나라와 새 창조 속에서 우리는 더 이상 심판의 두려움이 아닌, 알곡처럼 주님의 곳간에 안전히 거하는 영광을 누립니다.",
+          "keyword": "구속(아폴뤼트로시스, ἀπολύτρωσις): 죄의 노예 상태에서 예수님의 피 값으로 값을 치르고 완전히 해방시키셨다는 뜻입니다."
+        },
+        "crossRefEn": "Colossians 1:13-14",
+        "crossRefText": "그가 우리를 흑암의 권세에서 건져내사 그의 사랑의 아들의 나라로 옮기셨으니 그 아들 안에서 우리가 구속 곧 죄 사함을 얻었도다",
+        "crossRefTextEn": "He has rescued us from the dominion of darkness and brought us into the kingdom of His beloved Son, in whom we have redemption, the forgiveness of sins.",
+        "crossRefTextFbv": "He rescued us from the tyranny of darkness and brought us into the kingdom of the Son he loves, through whom we have been set free and our sins forgiven."
+      }
+    ]
+  },
+  "application": {
+    "heartQuestion": "오늘 나는 겉으로 보이는 신앙의 습관 뒤에 숨어, 정작 주님 앞에 내어놓지 못하고 있는 마음의 죄는 무엇인가요?",
+    "yieldPrompt": "내 힘으로 나를 증명하려던 마음을 내려놓고, 오늘 성령의 불로 태워주시길 바라며 주님께 맡겨드릴 한 가지는 무엇인가요?",
+    "actionPrompt": "오늘 거짓된 안주를 내려놓고, 삶의 자리에서 맺을 구체적인 '회개의 열매' 한 가지는 무엇인가요?",
+    "gracePrompt": "오늘 말씀을 통해 만난 예수님은 어떤 분이시며, 그분이 내게 주신 은혜는 무엇인가요?",
+    "defaultVerseRef": "마태복음 3:8",
+    "defaultVerseText": "그러므로 회개에 합당한 열매를 맺고",
+    "defaultVerseTextEn": "Produce fruit, then, in keeping with repentance.",
+    "defaultVerseTextFbv": "Show by what you do that you have truly repented,",
+    "areas": [
+      "내 마음",
+      "가정",
+      "직장·일터",
+      "교회·이웃"
+    ],
+    "suggestions": [
+      {
+        "area": "내 마음",
+        "when": "아침에 눈을 뜨자마자",
+        "action": "내 공로나 경력을 의지하지 않고, 죄인 된 나를 구원하신 예수님만 바라보며 1분간 정직하게 회개 기도하기"
+      },
+      {
+        "area": "가정",
+        "when": "저녁 식사 후 가족과 대화할 때",
+        "action": "가족에게 무심코 던졌던 날카로운 말이나 태도를 먼저 인정하고 진심으로 사과하기"
+      },
+      {
+        "area": "직장·일터",
+        "when": "업무 중 실수나 갈등이 생겼을 때",
+        "action": "남 탓하거나 변명하지 않고, 정직하게 내 책임을 인정하며 겸손히 해결책 찾기"
+      },
+      {
+        "area": "교회·이웃",
+        "when": "오늘 만나는 지체나 이웃에게",
+        "action": "겉으로만 인사하는 것을 넘어, 상대방의 필요를 살피고 진심 어린 격려의 말 한마디 건네기"
+      }
+    ],
+    "obstaclePrompt": "오늘 주신 회개의 결단을 방해하는 내 안의 교만이나 귀찮음은 무엇이며, 어떻게 주님께 도움을 구할 수 있을까요?",
+    "prayBackTemplate": "주님, \"{verse}\" 말씀처럼 겉치레가 아닌 진실한 회개의 열매를 맺기 원합니다. 오늘 주신 다짐({action}) 따라 성령의 능력으로 걸어가게 하소서. 예수님의 이름으로 기도합니다. 아멘!"
+  }
+}

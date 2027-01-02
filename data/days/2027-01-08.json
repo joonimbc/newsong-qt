@@ -1,0 +1,408 @@
+{
+  "date": "2027-01-08",
+  "dayLabel": "2027년 1월 8일 금요일",
+  "shortLabel": "1/8 (금)",
+  "reference": "마태복음 5:1–12",
+  "englishReference": "Matthew 5:1-12",
+  "title": "세상과 다른 하늘의 복",
+  "englishTitle": "The Blessings of Heaven's Kingdom",
+  "translation": "개역한글판 (저작권 만료 공개본)",
+  "englishTranslation": "BSB (Berean Standard Bible, Public Domain)",
+  "easyEnglishTranslation": "FBV (Free Bible Version, CC BY-SA 4.0)",
+  "officialDailyBibleUrl": "https://sum.su.or.kr:8888/bible/today",
+  "reminders": {
+    "morningTitle": "마태복음 5:1–12 · 하늘의 복",
+    "morningBody": "세상이 말하는 성공이 아닌, 예수님이 선언하시는 진짜 복 안으로 오늘 아침 함께 걸어가요.",
+    "eveningTitle": "하루를 마치기 전 · 마태복음 5:3",
+    "eveningBody": "오늘 마음이 가난하고 지쳤다면, 바로 그 자리가 천국이 임하는 복된 자리임을 기억하세요."
+  },
+  "story": {
+    "narrative": "수많은 무리가 예수님을 따라오자, 예수님은 산에 올라가 앉으시고 제자들을 불러 가르치기 시작하셨습니다. 세상에서는 부유하고 강하고 웃는 사람이 복되다고 말하지만, 예수님은 정반대의 말씀을 하십니다. 마음이 가난하고, 애통하고, 온유하며, 의를 위해 핍박받는 사람이 오히려 복이 있다고 선언하십니다. 그들에게는 천국과 하나님의 위로, 그리고 하늘의 큰 상이 약속되어 있기 때문입니다.",
+    "takeaway": "내 힘으로 채울 수 없는 가난한 마음이 오히려 천국을 만나는 통로입니다.",
+    "prayer": "주님, 세상의 기준에 흔들리지 않고 주님이 말씀하시는 참된 복을 사모하게 하소서. 가난한 마음으로 주님만 의지합니다. 예수님의 이름으로 기도합니다. 아멘!"
+  },
+  "openingPrayer": "하나님 아버지, 오늘 말씀을 통해 세상의 가치관이 아닌 하나님 나라의 복을 배우게 하소서. 예수님의 가르침 앞에 겸손히 귀 기울이게 하옵소서. 아멘.",
+  "icebreaker": "살면서 '아, 이럴 때가 정말 복되다' 혹은 '참 행복하다'고 느꼈던 순간은 언제였나요?",
+  "context": {
+    "redemptiveStage": "예수 그리스도의 복음",
+    "genreTip": "예수님의 산상수훈 첫 부분으로, 8가지 복의 선언이 지닌 대조와 약속에 주목하며 읽어보세요.",
+    "author": "세리 출신 제자 마태가 유대인들에게 예수님이 약속된 메시아이심을 전하기 위해 기록했습니다.",
+    "summary": "예수님께서 갈릴리 사역을 시작하시며 병자를 고치시고 천국 복음을 전하시자 많은 무리가 따랐습니다. 본문은 예수님이 산에 올라 제자들에게 하나님 나라 백성의 삶의 태도와 복을 가르치시는 산상수훈의 서두입니다.",
+    "glossary": [
+      {
+        "term": "심령이 가난한 자",
+        "meaning": "하나님 앞에서 자신의 영적 빈곤함과 무능함을 인정하고 오직 주님만 의지하는 사람"
+      },
+      {
+        "term": "온유한 자",
+        "meaning": "무조건 착하기만 한 것이 아니라, 하나님께 길들여져 자기 권리를 내려놓고 겸손히 순종하는 사람"
+      },
+      {
+        "term": "긍휼히 여기는 자",
+        "meaning": "다른 사람의 아픔과 연약함을 보고 불쌍히 여기며 사랑으로 품어주는 사람"
+      }
+    ]
+  },
+  "verses": [
+    {
+      "num": 1,
+      "text": "예수께서 무리를 보시고 산에 올라가 앉으시니 제자들이 나아온지라",
+      "en": "When Jesus saw the crowds, He went up on the mountain and sat down. His disciples came to Him,",
+      "fbv": "When Jesus saw the crowds following him he went up a mountain. There he sat down together with his disciples."
+    },
+    {
+      "num": 2,
+      "text": "입을 열어 가르쳐 가라사대",
+      "en": "and He began to teach them, saying:",
+      "fbv": "He began teaching them, saying:"
+    },
+    {
+      "num": 3,
+      "text": "심령이 가난한 자는 복이 있나니 천국이 저희 것임이요",
+      "en": "“Blessed are the poor in spirit, for theirs is the kingdom of heaven.",
+      "fbv": "“Blessed are those who recognize they are spiritually poor, for the kingdom of heaven is theirs."
+    },
+    {
+      "num": 4,
+      "text": "애통하는 자는 복이 있나니 저희가 위로를 받을 것임이요",
+      "en": "Blessed are those who mourn, for they will be comforted.",
+      "fbv": "Blessed are those who mourn, for they shall be comforted."
+    },
+    {
+      "num": 5,
+      "text": "온유한 자는 복이 있나니 저희가 땅을 기업으로 받을 것임이요",
+      "en": "Blessed are the meek, for they will inherit the earth.",
+      "fbv": "Blessed are those who are kind for they will own the whole world."
+    },
+    {
+      "num": 6,
+      "text": "의에 주리고 목마른 자는 복이 있나니 저희가 배부를 것임이요",
+      "en": "Blessed are those who hunger and thirst for righteousness, for they will be filled.",
+      "fbv": "Blessed are those whose greatest desire is to do what is right, for they will be satisfied."
+    },
+    {
+      "num": 7,
+      "text": "긍휼히 여기는 자는 복이 있나니 저희가 긍휼히 여김을 받을 것임이요",
+      "en": "Blessed are the merciful, for they will be shown mercy.",
+      "fbv": "Blessed are those who are merciful, for they will be shown mercy."
+    },
+    {
+      "num": 8,
+      "text": "마음이 청결한 자는 복이 있나니 저희가 하나님을 볼 것임이요",
+      "en": "Blessed are the pure in heart, for they will see God.",
+      "fbv": "Blessed are those who have pure minds, for they will see God."
+    },
+    {
+      "num": 9,
+      "text": "화평케 하는 자는 복이 있나니 저희가 하나님의 아들이라 일컬음을 받을 것임이요",
+      "en": "Blessed are the peacemakers, for they will be called sons of God.",
+      "fbv": "Blessed are those who work to bring peace, for they will be called children of God."
+    },
+    {
+      "num": 10,
+      "text": "의를 위하여 핍박을 받은 자는 복이 있나니 천국이 저희 것임이라",
+      "en": "Blessed are those who are persecuted because of righteousness, for theirs is the kingdom of heaven.",
+      "fbv": "Blessed are those persecuted for what is right, for the kingdom of heaven is theirs."
+    },
+    {
+      "num": 11,
+      "text": "나를 인하여 너희를 욕하고 핍박하고 거짓으로 너희를 거스려 모든 악한 말을 할 때에는 너희에게 복이 있나니",
+      "en": "Blessed are you when people insult you, persecute you, and falsely say all kinds of evil against you because of Me.",
+      "fbv": "Blessed are you when people insult you and persecute you, and accuse you of all kinds of evil things because of me."
+    },
+    {
+      "num": 12,
+      "text": "기뻐하고 즐거워하라 하늘에서 너희의 상이 큼이라 너희 전에 있던 선지자들을 이같이 핍박하였느니라",
+      "en": "Rejoice and be glad, because great is your reward in heaven, for in the same way they persecuted the prophets before you.",
+      "fbv": "Be glad, be really glad, for you will receive a great reward in heaven—for they persecuted the prophets who came before you in just the same way."
+    }
+  ],
+  "questionSets": {
+    "easy": [
+      {
+        "id": "easy-1",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "1–2절에서 예수님은 무리를 보시고 어디로 가셔서 누구에게 가르치기 시작하셨나요?",
+        "verseHint": "1–2절",
+        "leaderNudge": "예수님이 이동하신 장소와 그분께 나아온 사람들의 대상을 본문에서 그대로 찾아보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "예수님은 무리를 보시고 산에 올라가 앉으셨고, 제자들이 나아오자 입을 열어 가르치기 시작하셨습니다.",
+          "gospel": "예수님은 우리를 멀리서 바라만 보지 않으시고, 친히 가까이 부르셔서 생명의 말씀을 들려주시는 좋은 선생님이십니다."
+        }
+      },
+      {
+        "id": "easy-2",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "3–10절에서 '복이 있나니'라고 선언된 사람들의 모습 중 가장 의외로 느껴지는 표현 두 가지는 무엇인가요?",
+        "verseHint": "3–10절",
+        "leaderNudge": "세상에서 보통 '불행하다'거나 '약하다'고 여기는 상태가 본문에서 어떻게 불리는지 살펴보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "심령이 가난한 자, 애통하는 자, 의를 위하여 핍박을 받는 자 등이 복이 있다고 말씀하십니다. 세상 기준으로는 부족하고 힘든 모습이지만 예수님은 이들을 복되다고 부르십니다.",
+          "gospel": "하나님 나라는 세상처럼 힘과 소유로 평가하지 않고, 주님을 향해 열린 마음과 순종을 귀하게 여기십니다."
+        }
+      },
+      {
+        "id": "easy-3",
+        "type": "interpretation",
+        "badge": "해석 · 본문의 의미",
+        "prompt": "예수님은 왜 이렇게 연약해 보이는 사람들에게 '복이 있다'고 말씀하셨을까요?",
+        "verseHint": "3–12절",
+        "leaderNudge": "각 구절 뒷부분에 나오는 '저희 것임이요', '위로를 받을 것임이요' 같은 하나님의 약속을 연결해 생각해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "그들의 상태 자체가 좋아서가 아니라, 그들에게 천국과 하나님의 위로, 배부름, 하늘의 큰 상이 주어지기 때문입니다. 하나님이 친히 채워주신다는 약속이 복의 근거입니다.",
+          "gospel": "우리의 복은 내 조건이 아니라, 연약한 우리를 품고 채우시는 하나님의 신실한 약속에서 나옵니다."
+        }
+      },
+      {
+        "id": "easy-4",
+        "type": "christ",
+        "badge": "그리스도의 발견",
+        "crossRef": "마태복음 11:28–29",
+        "prompt": "마태복음 11:28-29에서 수고하고 무거운 짐 진 자들을 부르시는 예수님은, 오늘 본문의 가난하고 애통하는 우리에게 어떤 분으로 다가오시나요?",
+        "verseHint": "3–4절, 마태복음 11:28-29",
+        "leaderNudge": "마태복음 11장에서 예수님이 자신을 어떤 분으로 소개하시며 무엇을 주겠다고 약속하시는지 비교해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "예수님은 마음이 온유하고 겸손하셔서, 지치고 애통하는 우리를 쫓아내지 않으시고 품어주시며 참된 쉼과 위로를 주시는 분으로 다가오십니다.",
+          "gospel": "우리가 완벽해서가 아니라 가난하고 지쳤기 때문에, 오히려 예수님의 따뜻한 초대에 가장 먼저 응답할 수 있습니다.",
+          "keyword": "마카리오스(μακάριος): 세상의 조건과 상관없이 하나님과의 관계 안에서 누리는 참된 복과 기쁨"
+        },
+        "crossRefEn": "Matthew 11:28-29",
+        "crossRefText": "수고하고 무거운 짐진 자들아 다 내게로 오라 내가 너희를 쉬게 하리라 나는 마음이 온유하고 겸손하니 나의 멍에를 메고 내게 배우라 그러면 너희 마음이 쉼을 얻으리니",
+        "crossRefTextEn": "Come to Me, all you who are weary and burdened, and I will give you rest. Take My yoke upon you and learn from Me, for I am gentle and humble in heart, and you will find rest for your souls.",
+        "crossRefTextFbv": "Come to me, all of you who struggle and who are burdened down. I will give you rest. Accept my yoke, and learn from me. For I am kind and have a humble heart, and in me you will find the rest you need."
+      }
+    ],
+    "medium": [
+      {
+        "id": "fact-1",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "3–10절에서 '천국이 저희 것임이라'는 약속이 처음과 끝에 반복되는 대상은 각각 누구인가요?",
+        "verseHint": "3절, 10절",
+        "leaderNudge": "3절의 첫 번째 복과 10절의 여덟 번째 복이 어떤 약속으로 묶여 있는지 확인해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "3절의 '심령이 가난한 자'와 10절의 '의를 위하여 핍박을 받은 자'에게 똑같이 '천국이 저희 것임이라'는 약속이 주어집니다.",
+          "gospel": "하나님 나라의 시작은 내 영적 가난을 인정하는 것이며, 그 나라를 끝까지 지키는 길에는 핍박을 감수하는 믿음이 따릅니다."
+        }
+      },
+      {
+        "id": "fact-2",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "11–12절에서 예수님은 제자들에게 어떤 일을 당할 때 '기뻐하고 즐거워하라'고 명령하시나요?",
+        "verseHint": "11–12절",
+        "leaderNudge": "11절에 나오는 세 가지 고난의 모습과 그 고난의 이유('나를 인하여')를 살펴보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "예수님 때문에 욕을 먹고 핍박을 받으며 거짓으로 모든 악한 말을 들을 때 기뻐하고 즐거워하라고 하십니다.",
+          "gospel": "예수님 때문에 겪는 고난은 부끄러운 일이 아니라, 우리가 주님께 속해 있으며 하늘의 큰 상을 받을 증거입니다."
+        }
+      },
+      {
+        "id": "interpret-1",
+        "type": "interpretation",
+        "badge": "해석 · 당시 맥락의 의미",
+        "prompt": "당시 로마의 압제와 종교적 율법주의 아래 있던 제자들에게, '온유한 자가 땅을 기업으로 받고 의에 주린 자가 배부를 것'이라는 말씀은 어떤 의미였을까요?",
+        "verseHint": "5–6절",
+        "leaderNudge": "칼과 권력으로 땅을 차지하던 세상 방식과 예수님이 말씀하시는 하나님 나라의 방식을 대조해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "힘과 폭력으로 승리하는 것이 아니라, 하나님을 신뢰하며 겸손히 순종하는 자가 결국 하나님의 약속된 기업을 얻고 의로움으로 만족하게 된다는 소망의 메시지였습니다.",
+          "gospel": "세상의 불의 앞에서도 우리가 낙심하지 않을 이유는, 하나님이 친히 의를 이루시고 우리를 채우실 것이기 때문입니다."
+        }
+      },
+      {
+        "id": "interpret-2",
+        "type": "reflection",
+        "badge": "성찰 · 말씀 앞의 내 모습",
+        "prompt": "나는 요즘 마음이 가난하고 의에 목마른 상태로 주님을 찾고 있나요, 아니면 내 힘과 세상의 기준으로 스스로를 채우려 애쓰고 있나요?",
+        "verseHint": "3–6절",
+        "leaderNudge": "내 마음을 가장 불안하게 만들거나, 반대로 내가 자꾸 의지하려는 세상의 조건이 무엇인지 정직하게 돌아보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "겉으로는 괜찮은 척하지만 내 힘으로 인정과 안정을 얻으려 할수록 마음은 더 공허하고 목마름을 느낍니다.",
+          "gospel": "내 힘으로 채울 수 없음을 인정하는 그 정직한 가난함이 바로 주님의 은혜가 임하는 자리입니다."
+        }
+      },
+      {
+        "id": "christ-1",
+        "type": "christ",
+        "badge": "그리스도의 발견",
+        "crossRef": "고린도후서 8:9",
+        "prompt": "고린도후서 8:9에서 부요하신 이로서 우리를 위하여 가난하게 되신 예수님은, 영적으로 가난하고 핍박받는 우리를 어떻게 부요하게 하셨나요?",
+        "verseHint": "3절, 고린도후서 8:9",
+        "leaderNudge": "예수님이 스스로 가난하게 되신 목적과 그 결과로 우리가 얻게 된 것이 무엇인지 연결해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "하늘의 영광을 버리고 낮아지신 예수님이 십자가에서 우리의 죄와 가난을 대신 지심으로, 우리가 천국과 하나님의 자녀 되는 부요함을 누리게 하셨습니다.",
+          "gospel": "예수님이 먼저 가장 가난하고 핍박받는 자가 되셨기에, 우리는 그분의 은혜로 영원한 하늘의 복을 선물로 받습니다.",
+          "keyword": "대속적 가난: 그리스도께서 스스로 낮아지시고 비우심으로 우리에게 하나님 나라의 부요를 주신 십자가 은혜"
+        },
+        "crossRefEn": "2 Corinthians 8:9",
+        "crossRefText": "우리 주 예수 그리스도의 은혜를 너희가 알거니와 부요하신 자로서 너희를 위하여 가난하게 되심은 그의 가난함을 인하여 너희로 부요케 하려 하심이니라",
+        "crossRefTextEn": "For you know the grace of our Lord Jesus Christ, that though He was rich, yet for your sake He became poor, so that you through His poverty might become rich.",
+        "crossRefTextFbv": "For you know the grace of our Lord Jesus Christ. Even though he was rich, he became poor for you, so that through his poverty you could become rich."
+      }
+    ],
+    "advanced": [
+      {
+        "id": "adv-0",
+        "type": "outline",
+        "badge": "구조 · 문단 나누기",
+        "prompt": "오늘 본문을 아래 세 부분으로 나누어 읽고, 각 문단의 핵심을 담은 나만의 소제목을 붙여보세요.",
+        "verseHint": "1–12절",
+        "leaderNudge": "장면의 시작, 반복되는 선언의 내용, 그리고 마지막 전환점을 중심으로 흐름을 정리해 보세요.",
+        "placeholder": "",
+        "sections": [
+          {
+            "range": "1–2절",
+            "guide": "가르침의 배경"
+          },
+          {
+            "range": "3–10절",
+            "guide": "여덟 가지 복"
+          },
+          {
+            "range": "11–12절",
+            "guide": "핍박 중의 기쁨"
+          }
+        ],
+        "sampleAnswer": {
+          "summary": "1–2절: 산 위에서 제자들을 가르치시는 예수님 / 3–10절: 하나님 나라 백성의 성품과 약속된 복 / 11–12절: 예수님 때문에 받는 핍박과 하늘의 큰 상.",
+          "gospel": "산상수훈의 서두는 단순한 도덕 규칙이 아니라, 예수님 안에서 시작된 하나님 나라 백성의 새로운 정체성을 선포합니다."
+        }
+      },
+      {
+        "id": "adv-1",
+        "type": "structure",
+        "badge": "관찰 · 흐름과 구조",
+        "prompt": "3–10절까지는 '저희'라는 3인칭으로 말씀하시다가, 11–12절에서 갑자기 '너희'라는 2인칭으로 바꾸신 이유는 무엇일까요?",
+        "verseHint": "3–12절",
+        "leaderNudge": "일반적인 원리에서 실제 제자들의 삶으로 시선이 어떻게 좁혀지는지 주목해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "팔복이 막연한 이상이 아니라, 바로 지금 예수님을 따르는 제자들('너희')의 실제 삶과 고난 속에서 이루어질 현실임을 직접적으로 일깨우시기 위함입니다.",
+          "gospel": "예수님은 오늘도 우리 한 사람 한 사람을 '너희'라고 부르시며, 이 복의 약속이 바로 우리의 것임을 확증하십니다."
+        }
+      },
+      {
+        "id": "adv-2",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "7–9절에 나오는 '긍휼히 여기는 자', '마음이 청결한 자', '화평케 하는 자'에게 각각 어떤 약속이 주어지나요?",
+        "verseHint": "7–9절",
+        "leaderNudge": "각 절의 태도와 그에 상응하는 하나님의 응답이 어떻게 짝을 이루는지 살펴보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "긍휼히 여기는 자는 긍휼히 여김을 받고, 마음이 청결한 자는 하나님을 보며, 화평케 하는 자는 하나님의 아들이라 일컬음을 받습니다.",
+          "gospel": "하나님의 성품을 닮아 이웃을 품고 화평을 이루는 삶은 결국 하나님을 더 깊이 만나고 그분의 자녀다움을 드러내는 복으로 이어집니다."
+        }
+      },
+      {
+        "id": "adv-3",
+        "type": "interpretation",
+        "badge": "해석 · 당시 맥락의 의미",
+        "prompt": "8절의 '마음이 청결한 자'는 단순히 죄가 없는 상태를 넘어 어떤 마음을 뜻하며, 왜 그들이 '하나님을 볼 것'이라고 하셨을까요?",
+        "verseHint": "8절",
+        "leaderNudge": "외적인 정결 예식을 중시하던 당시 바리새인들의 태도와 예수님이 강조하시는 '마음'을 비교해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "겉치레나 두 마음을 품지 않고 오직 하나님 한 분만 진실하게 바라보는 순전한 마음을 뜻합니다. 우상과 욕심을 비운 마음에 거룩하신 하나님이 비로소 선명하게 보이십니다.",
+          "gospel": "우리의 마음을 깨끗하게 씻어 하나님을 보게 하시는 분은 오직 예수 그리스도의 보혈과 성령님뿐입니다."
+        }
+      },
+      {
+        "id": "adv-4",
+        "type": "interpretation",
+        "badge": "심화 해석 · 본문의 핵심",
+        "prompt": "12절에서 예수님이 제자들의 핍박을 '너희 전에 있던 선지자들'과 연결하신 것은 제자들에게 어떤 정체성을 부여하나요?",
+        "verseHint": "12절",
+        "leaderNudge": "구약의 선지자들이 어떤 사명을 감당하다가 고난을 받았는지 떠올려 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "제자들 역시 구약의 선지자들처럼 하나님의 뜻을 세상에 전하는 거룩한 계보에 서 있으며, 그 고난은 실패가 아니라 참된 하나님의 사람이라는 영광스러운 표식임을 보여줍니다.",
+          "gospel": "예수님을 따르며 겪는 오해와 손해는 우리가 하나님 나라의 정통 계보에 속해 있음을 보여주는 영광의 흔적입니다."
+        }
+      },
+      {
+        "id": "adv-5",
+        "type": "reflection",
+        "badge": "성찰 · 우리의 한계와 우상",
+        "prompt": "나는 '하나님 나라의 복'보다 세상이 주는 인정, 물질, 편안함이라는 우상에 마음을 빼앗겨, 의를 위한 손해나 화평케 하는 수고를 피하고 있지는 않나요?",
+        "verseHint": "5–10절",
+        "leaderNudge": "내가 가장 잃기 두려워하는 세상의 가치가 무엇인지 솔직하게 점검해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "말로는 천국을 사모한다고 하면서도, 실제로는 사람들에게 좋은 평판을 듣고 손해 보지 않으려 타협할 때가 많습니다.",
+          "gospel": "세상의 인정을 구하는 헛된 우상을 내려놓을 때, 비로소 하늘의 큰 상을 바라보는 자유함을 얻습니다."
+        }
+      },
+      {
+        "id": "adv-6",
+        "type": "christ",
+        "badge": "그리스도의 발견",
+        "crossRef": "요한계시록 21:3–4",
+        "prompt": "요한계시록 21:3-4의 새 하늘과 새 땅에서 하나님이 모든 눈물을 닦아주시는 장면은, 오늘 본문의 팔복 약속이 그리스도 안에서 어떻게 최종 완성됨을 보여주나요?",
+        "verseHint": "3–12절, 요한계시록 21:3-4",
+        "leaderNudge": "본문의 애통, 핍박, 위로, 하나님을 봄이라는 주제가 요한계시록의 완성된 하나님 나라에서 어떻게 이루어지는지 연결해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "오늘 우리가 믿음으로 맛보는 팔복의 약속들은 장차 예수 그리스도께서 다시 오실 때 완성될 새 창조에서 영원한 위로와 기쁨, 그리고 하나님과 함께 거하는 영광으로 온전히 성취됩니다.",
+          "gospel": "이미 시작되었으나 아직 완성되지 않은 하나님 나라의 복을 붙들고, 우리는 오늘도 다시 오실 왕 예수님을 소망하며 살아갑니다.",
+          "keyword": "이미와 아직(Already & Not Yet): 그리스도 안에서 이미 시작된 천국의 복이 그분의 재림 때 새 창조로 완성됨"
+        },
+        "crossRefEn": "Revelation 21:3-4",
+        "crossRefText": "내가 들으니 보좌에서 큰 음성이 나서 가로되 보라 하나님의 장막이 사람들과 함께 있으매 하나님이 저희와 함께 거하시리니 저희는 하나님의 백성이 되고 하나님은 친히 저희와 함께 계셔서 모든 눈물을 그 눈에서 씻기시매 다시 사망이 없고 애통하는 것이나 곡하는 것이나 아픈 것이 다시 있지 아니하리니 처음 것들이 다 지나갔음이러라",
+        "crossRefTextEn": "And I heard a loud voice from the throne saying: “Behold, the dwelling place of God is with man, and He will dwell with them. They will be His people, and God Himself will be with them as their God. ‘He will wipe away every tear from their eyes,’ and there will be no more death or mourning or crying or pain, for the former things have passed away.”",
+        "crossRefTextFbv": "I heard a loud voice from the throne say, “Now God's home is with human beings and he will live with them. They will be his people. God himself will be with them as their God. He will wipe away every tear from their eyes, and death will never happen again. There will be no mourning or crying or pain ever again for the former world no longer exists.”"
+      }
+    ]
+  },
+  "application": {
+    "heartQuestion": "세상의 기준 앞에서 내 마음이 가장 위축되거나, 반대로 내 힘으로 채우려 집착하고 있는 영역은 무엇인가요?",
+    "yieldPrompt": "내 힘으로 인정받고 통제하려는 마음을 내려놓고, 오늘 가난한 심령으로 주님께 맡겨 드릴 한 가지는 무엇인가요?",
+    "actionPrompt": "세상의 방식이 아닌 하나님 나라의 복(온유, 긍휼, 화평)을 따라 오늘 옮길 구체적인 한 걸음은 무엇인가요?",
+    "gracePrompt": "오늘 말씀을 통해 만난 예수님은 가난하고 애통하는 나에게 어떤 위로와 약속을 주시는 분이신가요?",
+    "defaultVerseRef": "마태복음 5:3",
+    "defaultVerseText": "심령이 가난한 자는 복이 있나니 천국이 저희 것임이요",
+    "defaultVerseTextEn": "“Blessed are the poor in spirit, for theirs is the kingdom of heaven.",
+    "defaultVerseTextFbv": "“Blessed are those who recognize they are spiritually poor, for the kingdom of heaven is theirs.",
+    "areas": [
+      "내 마음",
+      "가정",
+      "직장·일터",
+      "교회·이웃"
+    ],
+    "suggestions": [
+      {
+        "area": "내 마음",
+        "when": "불안하거나 남과 비교될 때",
+        "action": "내 부족함을 숨기지 않고 '주님, 제 마음이 가난합니다'라고 고백하며 기도하기"
+      },
+      {
+        "area": "가정",
+        "when": "가족과 의견이 부딪힐 때",
+        "action": "내 주장을 앞세우기보다 온유한 태도로 먼저 경청하고 화평을 이루기"
+      },
+      {
+        "area": "직장·일터",
+        "when": "억울하거나 손해 보는 상황이 올 때",
+        "action": "세상의 방식대로 맞대응하지 않고 정직과 성실함으로 반응하기"
+      },
+      {
+        "area": "교회·이웃",
+        "when": "지치고 아파하는 지체를 볼 때",
+        "action": "판단하기보다 긍휼한 마음으로 따뜻한 위로의 말이나 연락 건네기"
+      }
+    ],
+    "obstaclePrompt": "주님이 주시는 복보다 세상의 빠른 보상과 인정을 더 바라며 순종을 미루게 만드는 내 마음의 습관은 무엇인가요?",
+    "prayBackTemplate": "주님, \"{verse}\" 말씀처럼 세상의 기준이 아닌 주님이 주시는 참된 복을 사모합니다. 오늘 주신 다짐({action}) 따라 가난하고 온유한 마음으로 걸어가게 하소서. 예수님의 이름으로 기도합니다. 아멘!"
+  }
+}

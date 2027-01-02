@@ -10,6 +10,13 @@ window.QT_FALLBACK_DATA = {
     "vapidPublicKey": "BO4LnUMPnbJOQTTp001nGLpC10n2XODvCPAPOMJox9JzDg9s_5NkcmaCj3Q4opDnLUJqseZEgpARV1uVD09TU6k",
     "latestDate": "2027-01-02",
     "availableDates": [
+      "2027-01-09",
+      "2027-01-08",
+      "2027-01-07",
+      "2027-01-06",
+      "2027-01-05",
+      "2027-01-04",
+      "2027-01-03",
       "2027-01-02",
       "2027-01-01",
       "2026-12-31",
@@ -17551,6 +17558,2860 @@ window.QT_FALLBACK_DATA = {
         ],
         "obstaclePrompt": "오늘의 순종을 방해하는 내 안의 두려움이나 고집스러운 습관은 무엇인가요?",
         "prayBackTemplate": "주님, \"{verse}\" 말씀처럼 우리를 죄에서 구원하시고 함께하시는 은혜를 기억하며 오늘 주신 다짐({action}) 따라 순종하게 하소서. 예수님의 이름으로 기도합니다. 아멘!"
+      }
+    },
+    "2027-01-03": {
+      "date": "2027-01-03",
+      "dayLabel": "2027년 1월 3일 일요일",
+      "shortLabel": "1/3 (일)",
+      "reference": "마태복음 2:1–12",
+      "englishReference": "Matthew 2:1-12",
+      "title": "참된 왕을 찾아 경배한 사람들",
+      "englishTitle": "Worshiping the True King",
+      "translation": "개역한글판 (저작권 만료 공개본)",
+      "englishTranslation": "BSB (Berean Standard Bible, Public Domain)",
+      "easyEnglishTranslation": "FBV (Free Bible Version, CC BY-SA 4.0)",
+      "officialDailyBibleUrl": "https://sum.su.or.kr:8888/bible/today",
+      "reminders": {
+        "morningTitle": "마태복음 2:1–12 · 참된 왕",
+        "morningBody": "별을 따라 아기 예수님을 찾은 박사들처럼, 오늘도 주님께 시선을 고정하며 하루를 열어요.",
+        "eveningTitle": "하루를 마치기 전 · 마태복음 2:11",
+        "eveningBody": "분주한 하루 끝에 잠시 멈춰, 우리 삶의 참된 왕이신 예수님 앞에 마음을 내려놓아 보세요."
+      },
+      "story": {
+        "narrative": "아기 예수님이 베들레헴에 태어나셨을 때, 멀리 동방에서 별을 연구하던 박사들이 왕을 경배하러 먼 길을 찾아왔습니다. 정작 예루살렘에 있던 헤롯왕은 자신의 자리를 빼앗길까 봐 두려워하며 속으로 다른 꿍꿍이를 품었지요. 하지만 박사들은 별의 인도를 따라 마침내 아기 예수님을 만나 큰 기쁨으로 엎드려 경배하고 귀한 예물을 드렸습니다. 세상 권력은 아기 왕을 두려워했지만, 진심으로 찾던 이들은 그분 앞에서 참된 기쁨을 누렸습니다.",
+        "takeaway": "내 삶의 왕좌를 내려놓고 예수님께 경배할 때 참된 기쁨이 시작됩니다.",
+        "prayer": "주님, 오늘도 내 힘으로 인생의 왕이 되려던 마음을 내려놓습니다. 동방 박사들처럼 기쁨으로 주님을 찾고 경배하는 하루가 되게 해 주세요. 예수님의 이름으로 기도합니다. 아멘!"
+      },
+      "openingPrayer": "참된 왕으로 이 땅에 오신 예수님, 오늘 말씀을 통해 주님을 더 깊이 알게 하소서. 우리의 마음을 열어 주님만 기쁨으로 경배하게 하옵소서. 아멘.",
+      "icebreaker": "살면서 누군가를 만나기 위해 가장 먼 길을 가거나 오래 기다려 본 경험이 있나요?",
+      "context": {
+        "redemptiveStage": "예수 그리스도의 복음",
+        "genreTip": "인물들의 상반된 반응(박사들 vs 헤롯)을 비교하며 읽으면 본문이 선명해집니다.",
+        "author": "세리 출신 사도 마태가 유대인 독자들을 위해 기록한 복음서입니다.",
+        "summary": "마태는 1장에서 예수님의 족보와 탄생을 전한 뒤, 2장에서 아기 예수님을 향한 두 가지 반응을 대조합니다. 동방 박사들의 경배와 헤롯왕의 소동은 구약 미가서 예언이 예수님 안에서 성취됨을 보여줍니다.",
+        "glossary": [
+          {
+            "term": "동방 박사",
+            "meaning": "하늘의 별과 자연을 연구하던 이방인 학자들로, 유대인이 아니면서도 메시아를 찾아온 사람들입니다."
+          },
+          {
+            "term": "유향과 몰약",
+            "meaning": "당시 왕이나 제사에 바치던 아주 귀한 향료로, 예수님의 신분과 사역을 상징하는 예물입니다."
+          }
+        ]
+      },
+      "verses": [
+        {
+          "num": 1,
+          "text": "헤롯왕 때에 예수께서 유대 베들레헴에서 나시매 동방으로부터 박사들이 예루살렘에 이르러 말하되",
+          "en": "After Jesus was born in Bethlehem in Judea, during the time of King Herod, Magi from the east arrived in Jerusalem,",
+          "fbv": "After Jesus was born in Bethlehem in Judea during the reign of King Herod, wise men came from the east to Jerusalem."
+        },
+        {
+          "num": 2,
+          "text": "유대인의 왕으로 나신 이가 어디 계시뇨 우리가 동방에서 그의 별을 보고 그에게 경배하러 왔노라 하니",
+          "en": "asking, “Where is the One who has been born King of the Jews? We saw His star in the east and have come to worship Him.”",
+          "fbv": "“Where is the King of the Jews who has been born?” they asked. “We saw his star in the east and we've come to worship him.”"
+        },
+        {
+          "num": 3,
+          "text": "헤롯왕과 온 예루살렘이 듣고 소동한지라",
+          "en": "When King Herod heard this, he was disturbed, and all Jerusalem with him.",
+          "fbv": "When King Herod heard about it, he was very disturbed, and the whole of Jerusalem with him."
+        },
+        {
+          "num": 4,
+          "text": "왕이 모든 대제사장과 백성의 서기관들을 모아 그리스도가 어디서 나겠느뇨 물으니",
+          "en": "And when he had assembled all the chief priests and scribes of the people, he asked them where the Christ was to be born.",
+          "fbv": "Herod summoned all the chief priests and religious teachers of the people, and asked them where the Messiah was supposed to be born."
+        },
+        {
+          "num": 5,
+          "text": "가로되 유대 베들레헴이오니 이는 선지자로 이렇게 기록된바",
+          "en": "“In Bethlehem in Judea,” they replied, “for this is what the prophet has written:",
+          "fbv": "“Bethlehem in Judea,” they told him, “for that's what the prophet wrote:"
+        },
+        {
+          "num": 6,
+          "text": "또 유대 땅 베들레헴아 너는 유대 고을 중에 가장 작지 아니하도다 네게서 한 다스리는 자가 나와서 내 백성 이스라엘의 목자가 되리라 하였음이니이다",
+          "en": "‘But you, Bethlehem, in the land of Judah, are by no means least among the rulers of Judah, for out of you will come a ruler who will be the shepherd of My people Israel.’”",
+          "fbv": "‘Bethlehem in the land of Judea, you are certainly not the least important of Judah's leading cities, for a leader will come from you who will be the shepherd for my people Israel.’”"
+        },
+        {
+          "num": 7,
+          "text": "이에 헤롯이 가만히 박사들을 불러 별이 나타난 때를 자세히 묻고",
+          "en": "Then Herod called the Magi secretly and learned from them the exact time the star had appeared.",
+          "fbv": "Then Herod called the wise men and met with them in private and found out from them exactly when the star appeared."
+        },
+        {
+          "num": 8,
+          "text": "베들레헴으로 보내며 이르되 가서 아기에 대하여 자세히 알아 보고 찾거든 내게 고하여 나도 가서 그에게 경배하게 하라",
+          "en": "And sending them to Bethlehem, he said: “Go and search carefully for the Child, and when you find Him, report to me, so that I too may go and worship Him.”",
+          "fbv": "He sent them to Bethlehem, telling them, “When you get there, search for the child. Once you find him let me know so that I can come and worship him too.”"
+        },
+        {
+          "num": 9,
+          "text": "박사들이 왕의 말을 듣고 갈쌔 동방에서 보던 그 별이 문득 앞서 인도하여 가다가 아기 있는 곳 위에 머물러 섰는지라",
+          "en": "After they had heard the king, they went on their way, and the star they had seen in the east went ahead of them until it stood over the place where the Child was.",
+          "fbv": "After they had heard what the king had to say they went on their way, and the star which they had seen in the east led them until it stopped right above the place where the child was."
+        },
+        {
+          "num": 10,
+          "text": "저희가 별을 보고 가장 크게 기뻐하고 기뻐하더라",
+          "en": "When they saw the star, they rejoiced with great delight.",
+          "fbv": "When they saw the star they couldn't contain their happiness!"
+        },
+        {
+          "num": 11,
+          "text": "집에 들어가 아기와 그 모친 마리아의 함께 있는 것을 보고 엎드려 아기께 경배하고 보배합을 열어 황금과 유향과 몰약을 예물로 드리니라",
+          "en": "On coming to the house, they saw the Child with His mother Mary, and they fell down and worshiped Him. Then they opened their treasures and presented Him with gifts of gold and frankincense and myrrh.",
+          "fbv": "They went into the house and saw the child with Mary his mother. They bowed and worshiped him. Then they opened their bags of treasure and presented him with gifts of gold, frankincense, and myrrh."
+        },
+        {
+          "num": 12,
+          "text": "꿈에 헤롯에게로 돌아가지 말라 지시하심을 받아 다른 길로 고국에 돌아가니라",
+          "en": "And having been warned in a dream not to return to Herod, they withdrew to their country by another route.",
+          "fbv": "Warned by a dream not to return to Herod, they left for their own country by a different route."
+        }
+      ],
+      "questionSets": {
+        "easy": [
+          {
+            "id": "easy-1",
+            "type": "fact",
+            "badge": "관찰 · 본문이 말하는 것",
+            "prompt": "동방에서 온 박사들은 왜 먼 길을 떠나 예루살렘까지 왔다고 말하나요?",
+            "verseHint": "1–2절",
+            "leaderNudge": "2절에서 박사들이 스스로 밝힌 방문 목적을 찾아보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "유대인의 왕으로 나신 분의 별을 보고 그분께 경배하러 왔다고 말합니다.",
+              "gospel": "예수님은 유대인뿐만 아니라 멀리 있던 이방인들까지도 부르시는 온 세상의 왕이십니다."
+            }
+          },
+          {
+            "id": "easy-2",
+            "type": "fact",
+            "badge": "관찰 · 본문이 말하는 것",
+            "prompt": "박사들이 마침내 아기 예수님을 만났을 때 보인 반응과 행동은 무엇인가요?",
+            "verseHint": "10–11절",
+            "leaderNudge": "10절의 마음 상태와 11절의 구체적인 행동을 차례로 살펴보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "그들은 별을 보고 가장 크게 기뻐했고, 집에 들어가 아기께 엎드려 경배하며 황금과 유향과 몰약을 예물로 드렸습니다.",
+              "gospel": "예수님을 진정으로 만나는 자리에는 두려움이 아니라 가장 큰 기쁨과 자발적인 경배가 넘칩니다."
+            }
+          },
+          {
+            "id": "easy-3",
+            "type": "interpretation",
+            "badge": "해석 · 본문의 의미",
+            "prompt": "6절 말씀은 베들레헴에서 태어나실 분이 어떤 왕이 될 것이라고 약속하나요?",
+            "verseHint": "6절",
+            "leaderNudge": "6절 마지막 부분에서 그분을 무엇에 비유하는지 주목해 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "작은 고을 베들레헴에서 나와 백성 이스라엘을 돌보는 '목자' 같은 다스리는 자가 될 것이라고 약속합니다.",
+              "gospel": "하나님이 보내신 왕은 힘으로 군림하는 분이 아니라, 양 떼를 사랑으로 돌보는 목자 같은 왕입니다."
+            }
+          },
+          {
+            "id": "easy-4",
+            "type": "christ",
+            "badge": "그리스도의 발견",
+            "prompt": "연결 말씀을 볼 때, 우리의 '목자'로 오신 예수님은 우리를 위해 무엇까지 내어주시는 분인가요?",
+            "verseHint": "6절, 요한복음 10:11",
+            "leaderNudge": "선한 목자가 양들을 위해 어떤 희생을 치르시는지 연결 구절에서 확인해 보세요.",
+            "placeholder": "",
+            "crossRef": "요한복음 10:11",
+            "sampleAnswer": {
+              "summary": "예수님은 선한 목자로서 양들을 위해 자신의 목숨까지 버리시는 분입니다.",
+              "gospel": "우리는 부족하고 길 잃기 쉬운 양이지만, 목자이신 예수님이 우리를 끝까지 사랑하고 지켜 주십니다.",
+              "keyword": "목자(ποιμήν, 포이멘) — 성경에서 왕이 백성을 억압하지 않고 친히 먹이고 보호함을 뜻하는 표현입니다."
+            },
+            "crossRefEn": "John 10:11",
+            "crossRefText": "나는 선한 목자라 선한 목자는 양들을 위하여 목숨을 버리거니와",
+            "crossRefTextEn": "I am the good shepherd. The good shepherd lays down His life for the sheep.",
+            "crossRefTextFbv": "I am the good shepherd. The good shepherd lays down his life for the sheep."
+          }
+        ],
+        "medium": [
+          {
+            "id": "fact-1",
+            "type": "fact",
+            "badge": "관찰 · 본문이 말하는 것",
+            "prompt": "유대인의 왕이 태어났다는 소식을 들었을 때, 헤롯왕과 온 예루살렘은 어떤 반응을 보였나요?",
+            "verseHint": "3절",
+            "leaderNudge": "3절에 나타난 사람들의 감정 상태를 한 단어로 찾아보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "헤롯왕과 온 예루살렘이 그 소식을 듣고 크게 소동(불안해하며 동요)했습니다.",
+              "gospel": "자기 자리를 지키려는 세상 권력에게는 예수님의 오심이 기쁨이 아니라 위협으로 다가옵니다."
+            }
+          },
+          {
+            "id": "fact-2",
+            "type": "fact",
+            "badge": "관찰 · 본문이 말하는 것",
+            "prompt": "헤롯은 박사들에게 겉으로 무엇이라고 말하며 아기를 찾으라고 시켰나요?",
+            "verseHint": "7–8절",
+            "leaderNudge": "7절의 은밀한 태도와 8절의 겉으로 드러난 말을 비교해 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "가만히 박사들을 불러 별이 나타난 때를 묻고, 아기를 찾거든 자신에게도 알려 경배하게 하라고 말했습니다.",
+              "gospel": "겉으로는 경배를 말하지만 속으로는 내 뜻을 관철하려는 이중적인 마음이 우리 안에도 있을 수 있습니다."
+            }
+          },
+          {
+            "id": "interpret-1",
+            "type": "interpretation",
+            "badge": "해석 · 당시 맥락의 의미",
+            "prompt": "대제사장과 서기관들은 성경 지식으로 메시아가 베들레헴에서 날 것을 알았으면서도, 왜 정작 아기 예수님을 찾아가지 않았을까요?",
+            "verseHint": "4–6절",
+            "leaderNudge": "그들이 5–6절에서 정확히 답을 말한 뒤의 행동을 본문에서 찾아보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "성경 지식은 있었지만, 헤롯의 눈치를 보거나 지금의 안정된 현실에 안주하여 실제로 왕을 찾으려는 갈망이 없었기 때문입니다.",
+              "gospel": "말씀을 머리로 아는 것만으로는 부족하며, 그 말씀이 가리키는 예수님께 직접 나아가는 믿음이 필요합니다."
+            }
+          },
+          {
+            "id": "interpret-2",
+            "type": "reflection",
+            "badge": "성찰 · 말씀 앞의 내 모습",
+            "prompt": "내 삶의 계획이나 편안함이 흔들릴 때, 나도 헤롯처럼 예수님의 다스리심을 불편해하며 내 자리를 지키려 한 적은 없나요?",
+            "verseHint": "3, 8절",
+            "leaderNudge": "최근 내 뜻대로 되지 않아 불안하거나 주님께 주도권을 내어드리기 싫었던 순간을 떠올려 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "겉으로는 주님을 경배한다고 말하면서도, 실제로는 내 일정과 재정, 자존심의 왕좌를 내려놓지 못할 때가 많습니다.",
+              "gospel": "스스로 왕이 되려는 우리의 고집을 정직하게 인정할 때, 비로소 참된 왕의 은혜가 들어올 자리가 생깁니다."
+            }
+          },
+          {
+            "id": "christ-1",
+            "type": "christ",
+            "badge": "그리스도의 발견",
+            "prompt": "자신의 권력을 지키려던 헤롯과 달리, 연결 말씀 속 예수님은 우리를 위해 어떤 모습으로 오신 왕이신가요?",
+            "verseHint": "6절, 마가복음 10:45",
+            "leaderNudge": "예수님이 이 땅에 오신 목적을 '섬김'과 '대속물'이라는 단어를 통해 살펴보세요.",
+            "placeholder": "",
+            "crossRef": "마가복음 10:45",
+            "sampleAnswer": {
+              "summary": "예수님은 섬김을 받으려 오신 것이 아니라 도리어 우리를 섬기고, 자기 목숨을 많은 사람의 대속물로 주려 오신 왕입니다.",
+              "gospel": "내가 왕 노릇 하며 지쳐갈 때, 예수님은 십자가에서 나를 대신해 죽으심으로 참된 자유와 안식을 주십니다.",
+              "keyword": "대속물(λύτρον, 뤼트론) — 노예나 포로를 자유롭게 하기 위해 대신 지불하는 몸값을 뜻합니다."
+            },
+            "crossRefEn": "Mark 10:45",
+            "crossRefText": "인자의 온 것은 섬김을 받으려 함이 아니라 도리어 섬기려 하고 자기 목숨을 많은 사람의 대속물로 주려 함이니라",
+            "crossRefTextEn": "For even the Son of Man did not come to be served, but to serve, and to give His life as a ransom for many.”",
+            "crossRefTextFbv": "For even the Son of man did not come to be served but to serve, and to give his life as a ransom for many.”"
+          }
+        ],
+        "advanced": [
+          {
+            "id": "adv-0",
+            "type": "outline",
+            "badge": "구조 · 문단 나누기",
+            "prompt": "오늘 본문을 3개의 자연스러운 문단으로 나누어 보았습니다. 각 문단의 핵심을 담아 나만의 소제목을 붙여 보세요.",
+            "verseHint": "1–12절",
+            "leaderNudge": "사건의 장소와 등장인물의 움직임이 바뀌는 지점을 중심으로 제목을 정해 보세요.",
+            "placeholder": "",
+            "sections": [
+              {
+                "range": "1–6절",
+                "guide": "왕을 찾는 방문객"
+              },
+              {
+                "range": "7–8절",
+                "guide": "헤롯의 은밀한 계획"
+              },
+              {
+                "range": "9–12절",
+                "guide": "참된 경배와 귀환"
+              }
+            ],
+            "sampleAnswer": {
+              "summary": "1–6절: 동방 박사들의 방문과 메시아 예언 / 7–8절: 헤롯의 은밀한 계략 / 9–12절: 아기 예수님을 만난 박사들의 경배와 다른 길로의 귀환.",
+              "gospel": "세상의 거짓된 권력이 방해해도, 하나님은 친히 별과 꿈으로 인도하셔서 참된 예배자들을 아기 예수님께 이끄십니다."
+            }
+          },
+          {
+            "id": "adv-1",
+            "type": "structure",
+            "badge": "관찰 · 흐름과 구조",
+            "prompt": "본문 전체에서 '경배'라는 단어가 누구의 입에서, 어떤 의도로 반복되어 나타나는지 비교해 보세요.",
+            "verseHint": "2, 8, 11절",
+            "leaderNudge": "2절과 11절의 경배와, 8절 헤롯이 말한 경배의 진정성이 어떻게 다른지 살펴보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "박사들은 2절에서 경배를 목적으로 출발해 11절에서 실제로 엎드려 경배하지만, 헤롯은 8절에서 아기를 해치려는 속내를 감추고 거짓 경배를 말합니다.",
+              "gospel": "하나님은 입술의 고백이 아니라, 예수님 앞에 진심으로 엎드리는 중심을 보십니다."
+            }
+          },
+          {
+            "id": "adv-2",
+            "type": "fact",
+            "badge": "관찰 · 본문이 말하는 것",
+            "prompt": "예루살렘을 떠난 박사들이 다시 별을 보았을 때의 감정과, 아기 예수님을 만났을 때 드린 세 가지 예물은 무엇인가요?",
+            "verseHint": "9–11절",
+            "leaderNudge": "10절에 기쁨을 강조하는 표현과 11절의 예물 목록을 정확히 짚어 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "그들은 별을 보고 '가장 크게 기뻐하고 기뻐'했으며, 아기께 황금과 유향과 몰약을 예물로 드렸습니다.",
+              "gospel": "세상에서 가장 귀한 것들을 아낌없이 드려도 전혀 아깝지 않은 분이 바로 우리 주 예수 그리스도이십니다."
+            }
+          },
+          {
+            "id": "adv-3",
+            "type": "interpretation",
+            "badge": "해석 · 당시 맥락의 의미",
+            "prompt": "12절에서 박사들이 꿈에 지시하심을 받아 '다른 길로' 고국에 돌아간 사건은 어떤 의미를 담고 있나요?",
+            "verseHint": "12절",
+            "leaderNudge": "헤롯의 명령(8절)과 하나님의 인도(12절) 중 박사들이 누구의 권위를 따랐는지 생각해 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "세상 왕인 헤롯의 명령보다 하나님의 지시를 따름으로써, 참된 왕이신 예수님을 보호하고 새로운 순종의 길을 걸었음을 보여줍니다.",
+              "gospel": "예수님을 만난 사람은 이전과 똑같은 길로 돌아가지 않고, 주님이 인도하시는 새로운 삶의 길로 걸어갑니다."
+            }
+          },
+          {
+            "id": "adv-4",
+            "type": "interpretation",
+            "badge": "심화 해석 · 본문의 핵심",
+            "prompt": "마태는 왜 복음서 초반부터 유대인 지도자들이 아닌 이방인 박사들이 먼저 와서 경배하는 장면을 강조했을까요?",
+            "verseHint": "1–2, 11절",
+            "leaderNudge": "구약에서 약속된 메시아의 통치가 누구에게까지 열려 있는지 연결해 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "예수님은 혈통적 이스라엘만의 왕이 아니라, 모든 민족과 열방이 나아와 경배할 온 세상의 구원자이심을 선포하기 위함입니다.",
+              "gospel": "복음은 어떤 배경이나 조건도 차별하지 않고, 누구든지 믿음으로 나오는 자를 왕의 자녀로 받아줍니다."
+            }
+          },
+          {
+            "id": "adv-5",
+            "type": "reflection",
+            "badge": "성찰 · 우리의 한계와 우상",
+            "prompt": "대제사장들의 '무관심'과 헤롯의 '자기보존' 중, 오늘 내 신앙생활에서 주님의 왕권을 가리고 있는 마음의 우상은 무엇인가요?",
+            "verseHint": "3–5절",
+            "leaderNudge": "말씀을 알면서도 움직이지 않는 안일함이나, 내 뜻을 꺾기 싫어하는 고집 중 더 가까운 모습을 돌아보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "말씀에 익숙해져 더 이상 주님을 간절히 찾지 않는 무관심과, 내 삶의 통제권을 놓지 않으려는 자기보존이 내 안의 우상입니다.",
+              "gospel": "우리의 무관심과 교만마저도 주님의 은혜 앞에 내려놓을 때, 다시 주님을 향한 첫사랑의 기쁨이 회복됩니다."
+            }
+          },
+          {
+            "id": "adv-6",
+            "type": "christ",
+            "badge": "그리스도의 발견",
+            "prompt": "동방 박사들의 경배는 연결 말씀 속 하나님 나라에서 어떻게 최종 완성되나요?",
+            "verseHint": "11절, 요한계시록 7:9-10",
+            "leaderNudge": "어린 양 앞에 서 있는 사람들의 구성원과 그들이 외치는 고백을 살펴보세요.",
+            "placeholder": "",
+            "crossRef": "요한계시록 7:9–10",
+            "sampleAnswer": {
+              "summary": "장차 각 나라와 족속과 백성과 방언에서 나온 셀 수 없는 큰 무리가 보좌와 어린 양 앞에 서서 구원을 찬양함으로 완성됩니다.",
+              "gospel": "오늘 우리가 드리는 작은 예배는, 장차 온 열방이 함께 올려드릴 영원한 하나님 나라 잔치의 시작입니다.",
+              "keyword": "구원하심이(σωτηρία, 소테리아) — 완전한 해방과 승리를 뜻하며, 오직 왕이신 하나님과 어린 양께만 속한 능력입니다."
+            },
+            "crossRefEn": "Revelation 7:9-10",
+            "crossRefText": "이 일 후에 내가 보니 각 나라와 족속과 백성과 방언에서 아무라도 능히 셀 수 없는 큰 무리가 흰 옷을 입고 손에 종려 가지를 들고 보좌 앞과 어린 양 앞에 서서 큰 소리로 외쳐 가로되 구원하심이 보좌에 앉으신 우리 하나님과 어린 양에게 있도다 하니",
+            "crossRefTextEn": "After this I looked and saw a multitude too large to count, from every nation and tribe and people and tongue, standing before the throne and before the Lamb. They were wearing white robes and holding palm branches in their hands. And they cried out in a loud voice: “Salvation to our God, who sits on the throne, and to the Lamb!”",
+            "crossRefTextFbv": "After this I looked and saw a great crowd that nobody could count, made up of every nation, tribe, people and language. They were standing in front of the throne and the Lamb, dressed in white robes, with palm branches in their hands. They gave a loud shout, “Salvation is from our God who sits on the throne, and from the Lamb.”"
+          }
+        ]
+      },
+      "application": {
+        "heartQuestion": "오늘 내 삶의 왕좌에 주님 대신 내가 앉아 불안해하고 있는 영역은 무엇인가요?",
+        "yieldPrompt": "내 힘으로 통제하려던 그 문제를 오늘 참된 왕이신 예수님께 맡겨 드린다면 무엇을 내려놓아야 할까요?",
+        "actionPrompt": "오늘 내가 왕 노릇 하던 마음을 내려놓고, 주님을 경배하며 옮길 아주 구체적인 한 걸음은 무엇인가요?",
+        "gracePrompt": "오늘 말씀을 통해 만난 예수님은 어떤 왕이신가요?",
+        "defaultVerseRef": "마태복음 2:11",
+        "defaultVerseText": "집에 들어가 아기와 그 모친 마리아의 함께 있는 것을 보고 엎드려 아기께 경배하고 보배합을 열어 황금과 유향과 몰약을 예물로 드리니라",
+        "defaultVerseTextEn": "On coming to the house, they saw the Child with His mother Mary, and they fell down and worshiped Him. Then they opened their treasures and presented Him with gifts of gold and frankincense and myrrh.",
+        "defaultVerseTextFbv": "They went into the house and saw the child with Mary his mother. They bowed and worshiped him. Then they opened their bags of treasure and presented him with gifts of gold, frankincense, and myrrh.",
+        "areas": [
+          "내 마음",
+          "가정",
+          "직장·일터",
+          "교회·이웃"
+        ],
+        "suggestions": [
+          {
+            "area": "내 마음",
+            "when": "불안감이 올라올 때",
+            "action": "내 뜻대로 하려는 마음을 멈추고 '주님이 내 왕이십니다'라고 3번 고백하기"
+          },
+          {
+            "area": "가정",
+            "when": "저녁 식사 후",
+            "action": "가족의 작은 필요를 먼저 살피며 겸손히 섬기는 말 한마디 건네기"
+          },
+          {
+            "area": "직장·일터",
+            "when": "업무 중",
+            "action": "내 유익이나 체면보다 주님이 기뻐하시는 정직하고 성실한 태도 선택하기"
+          },
+          {
+            "area": "교회·이웃",
+            "when": "오늘 하루 중",
+            "action": "주변의 소외되거나 지친 지체에게 따뜻한 안부 연락 한 통 보내기"
+          }
+        ],
+        "obstaclePrompt": "주님께 순종하며 '다른 길'로 가려 할 때 나를 가장 망설이게 하는 두려움이나 습관은 무엇인가요?",
+        "prayBackTemplate": "주님, \"{verse}\" 말씀처럼 참된 왕이신 예수님 앞에 엎드려 경배합니다. 내 삶의 주인 되려던 마음을 내려놓고 오늘 주신 다짐({action}) 따라 걸어가게 하소서. 예수님의 이름으로 기도합니다. 아멘!"
+      }
+    },
+    "2027-01-04": {
+      "date": "2027-01-04",
+      "dayLabel": "2027년 1월 4일 월요일",
+      "shortLabel": "1/4 (월)",
+      "reference": "마태복음 2:13–23",
+      "englishReference": "Matthew 2:13-23",
+      "title": "어둠 속에서도 지켜지는 구원의 길",
+      "englishTitle": "The Path of Salvation Protected in Darkness",
+      "translation": "개역한글판 (저작권 만료 공개본)",
+      "englishTranslation": "BSB (Berean Standard Bible, Public Domain)",
+      "easyEnglishTranslation": "FBV (Free Bible Version, CC BY-SA 4.0)",
+      "officialDailyBibleUrl": "https://sum.su.or.kr:8888/bible/today",
+      "reminders": {
+        "morningTitle": "마태복음 2:13–23 · 피난길의 보호",
+        "morningBody": "위협과 불안 속에서도 우리를 안전하게 인도하시는 하나님의 손길을 오늘 말씀에서 만나보세요.",
+        "eveningTitle": "하루를 마치기 전 · 마태복음 2:13–23",
+        "eveningBody": "분주한 하루를 잠시 멈추고, 어둠을 뚫고 찾아오신 예수님의 은혜 안에 쉬어가세요."
+      },
+      "story": {
+        "narrative": "동방박사들이 떠난 후, 헤롯 왕은 아기 예수를 죽이려 군사를 보냅니다. 하지만 하나님은 요셉의 꿈에 나타나셔서 아기와 마리아를 데리고 애굽으로 피하게 하십니다. 헤롯의 잔인한 명령으로 베들레헴에 큰 슬픔이 가득했지만, 하나님의 구원 계획은 멈추지 않았습니다. 헤롯이 죽은 뒤 하나님은 다시 요셉을 인도하여 갈릴리 나사렛에 정착하게 하셨습니다.",
+        "takeaway": "세상의 위협이 커 보여도, 하나님의 선하신 인도하심은 결코 멈추지 않습니다.",
+        "prayer": "하나님, 불안하고 두려운 순간에도 우리를 지키시고 인도하심을 믿습니다. 오늘도 주님의 손길을 의지하며 평안히 걷게 해주세요. 예수님의 이름으로 기도합니다. 아멘!"
+      },
+      "openingPrayer": "하나님 아버지, 오늘 말씀을 통해 세상의 어둠 속에서도 일하시는 주님의 신실하심을 보게 하소서. 우리의 눈을 열어 예수 그리스도 안의 참된 소망을 발견하게 하옵소서. 아멘.",
+      "icebreaker": "살면서 예상치 못한 위기나 갑작스러운 계획 변경 때문에 당황했던 적이 있다면, 그때 어떻게 대처했나요?",
+      "context": {
+        "redemptiveStage": "예수 그리스도의 복음",
+        "genreTip": "구약의 예언이 예수님의 생애 속에서 어떻게 성취되는지 주목하며 읽어보세요.",
+        "author": "세리 출신 제자 마태가 유대인 독자들에게 예수님이 약속된 메시아임을 전하기 위해 기록했습니다.",
+        "summary": "동방박사들이 헤롯에게 돌아가지 않고 다른 길로 떠난 직후입니다. 자신의 권력이 위협받는다고 느낀 헤롯이 아기 예수를 제거하려 하자, 하나님은 요셉을 통해 아기를 보호하시고 구약의 예언들을 차례로 이루십니다.",
+        "glossary": [
+          {
+            "term": "현몽하여",
+            "meaning": "꿈속에서 나타나셔서 말씀하시는 것을 뜻합니다."
+          },
+          {
+            "term": "라마",
+            "meaning": "예루살렘 북쪽에 있던 마을 이름으로, 과거 이스라엘 백성이 포로로 끌려갈 때 모여 울던 슬픔의 장소입니다."
+          },
+          {
+            "term": "나사렛 사람",
+            "meaning": "당시 사람들이 보잘것없다고 여기던 갈릴리 시골 마을 나사렛 출신이라는 뜻입니다."
+          }
+        ]
+      },
+      "verses": [
+        {
+          "num": 13,
+          "text": "저희가 떠난 후에 주의 사자가 요셉에게 현몽하여 가로되 헤롯이 아기를 찾아 죽이려하니 일어나 아기와 그의 모친을 데리고 애굽으로 피하여 내가 네게 이르기까지 거기 있으라 하시니",
+          "en": "When the Magi had gone, an angel of the Lord appeared to Joseph in a dream. “Get up!” he said. “Take the Child and His mother and flee to Egypt. Stay there until I tell you, for Herod is going to search for the Child to kill Him.”",
+          "fbv": "After they'd left, an angel of the Lord appeared to Joseph in a dream, and told him, “Get up, and take the child and his mother, and flee to Egypt. Remain there until I tell you, because Herod is going to search for the child to kill him.”"
+        },
+        {
+          "num": 14,
+          "text": "요셉이 일어나서 밤에 아기와 그의 모친을 데리고 애굽으로 떠나가",
+          "en": "So he got up, took the Child and His mother by night, and withdrew to Egypt,",
+          "fbv": "So Joseph got up and took the boy and his mother, and left during the night for Egypt."
+        },
+        {
+          "num": 15,
+          "text": "헤롯이 죽기까지 거기 있었으니 이는 주께서 선지자로 말씀하신바 애굽에서 내 아들을 불렀다 함을 이루려 하심이니라",
+          "en": "where he stayed until the death of Herod. This fulfilled what the Lord had spoken through the prophet: “Out of Egypt I called My Son.”",
+          "fbv": "They stayed there until Herod's death. This fulfilled what the Lord said through the prophet, “I called my son out of Egypt.”"
+        },
+        {
+          "num": 16,
+          "text": "이에 헤롯이 박사들에게 속은 줄을 알고 심히 노하여 사람을 보내어 베들레헴과 그 모든 지경 안에 있는 사내 아이를 박사들에게 자세히 알아본 그 때를 표준하여 두 살부터 그 아래로 다 죽이니",
+          "en": "When Herod saw that he had been outwitted by the Magi, he was filled with rage. Sending orders, he put to death all the boys in Bethlehem and its vicinity who were two years old and under, according to the time he had learned from the Magi.",
+          "fbv": "When Herod realized he'd been fooled by the wise men, he got very angry. He sent men to kill all the young boys in Bethlehem and the regions nearby who were two years old and under. This was based on the time frame he'd discovered from the wise men."
+        },
+        {
+          "num": 17,
+          "text": "이에 선지자 예레미야로 말씀하신바",
+          "en": "Then what was spoken through the prophet Jeremiah was fulfilled:",
+          "fbv": "In this way Jeremiah's prophecy was fulfilled:"
+        },
+        {
+          "num": 18,
+          "text": "라마에서 슬퍼하며 크게 통곡하는 소리가 들리니 라헬이 그 자식을 위하여 애곡하는 것이라 그가 자식이 없으므로 위로 받기를 거절하였도다 함이 이루어졌느니라",
+          "en": "“A voice is heard in Ramah, weeping and great mourning, Rachel weeping for her children and refusing to be comforted, because they are no more.”",
+          "fbv": "“The sound of terrible weeping and mourning was heard in Rama, Rachel crying for her children. They are dead, and she can't be comforted.”"
+        },
+        {
+          "num": 19,
+          "text": "헤롯이 죽은 후에 주의 사자가 애굽에서 요셉에게 현몽하여 가로되",
+          "en": "After Herod died, an angel of the Lord appeared in a dream to Joseph in Egypt.",
+          "fbv": "After Herod died the angel of the Lord appeared in a dream to Joseph in Egypt, and told him,"
+        },
+        {
+          "num": 20,
+          "text": "일어나 아기와 그 모친을 데리고 이스라엘 땅으로 가라 아기의 목숨을 찾던 자들이 죽었느니라 하시니",
+          "en": "“Get up!” he said. “Take the Child and His mother and go to the land of Israel, for those seeking the Child’s life are now dead.”",
+          "fbv": "“Get up! Take the child and his mother, and return to the land of Israel, because those who were trying to kill the child are dead.”"
+        },
+        {
+          "num": 21,
+          "text": "요셉이 일어나 아기와 그 모친을 데리고 이스라엘 땅으로 들어오니라",
+          "en": "So Joseph got up, took the Child and His mother, and went to the land of Israel.",
+          "fbv": "So Joseph got up and took the boy and his mother, and returned to the land of Israel."
+        },
+        {
+          "num": 22,
+          "text": "그러나 아켈라오가 그 부친 헤롯을 이어 유대의 임금 됨을 듣고 거기로 가기를 무서워하더니 꿈에 지시하심을 받아 갈릴리 지방으로 떠나가",
+          "en": "But when he learned that Archelaus was reigning in Judea in place of his father Herod, he was afraid to go there. And having been warned in a dream, he withdrew to the district of Galilee,",
+          "fbv": "But Joseph was afraid to go there after he learned that Archelaus had succeeded his father Herod as king of Judea. Warned in a dream, Joseph went to the Galilee area"
+        },
+        {
+          "num": 23,
+          "text": "나사렛이란 동네에 와서 사니 이는 선지자로 하신 말씀에 나사렛 사람이라 칭하리라 하심을 이루려 함이러라",
+          "en": "and he went and lived in a town called Nazareth. So was fulfilled what was spoken through the prophets: “He will be called a Nazarene.”",
+          "fbv": "and settled down in Nazareth. This fulfilled what the prophets had said, “He will be called a Nazarene.”"
+        }
+      ],
+      "questionSets": {
+        "easy": [
+          {
+            "id": "easy-1",
+            "type": "fact",
+            "badge": "관찰 · 본문이 말하는 것",
+            "prompt": "주의 사자가 요셉의 꿈에 나타나 아기와 어머니를 데리고 어디로 피하라고 말씀하셨나요?",
+            "verseHint": "13절",
+            "leaderNudge": "13절에서 주의 사자가 요셉에게 내린 구체적인 지시와 장소 이름을 찾아보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "주의 사자는 헤롯이 아기를 찾아 죽이려 하니 일어나 아기와 그의 모친을 데리고 애굽으로 피하여 내가 네게 이르기까지 거기 있으라고 말씀하셨습니다.",
+              "gospel": "하나님은 연약한 아기 예수님을 보호하시기 위해 친히 피난길을 예비하시고 인도하셨습니다."
+            }
+          },
+          {
+            "id": "easy-2",
+            "type": "fact",
+            "badge": "관찰 · 본문이 말하는 것",
+            "prompt": "요셉은 주의 사자의 말씀을 들은 후 언제, 어떻게 행동했나요?",
+            "verseHint": "14절, 21절",
+            "leaderNudge": "14절과 21절에서 요셉이 말씀을 듣고 움직인 시간과 태도를 살펴보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "요셉은 지체하지 않고 그날 밤에 즉시 일어나 아기와 그의 모친을 데리고 애굽으로 떠났으며, 돌아오라는 말씀에도 곧바로 순종했습니다.",
+              "gospel": "요셉의 즉각적인 순종을 통해 하나님은 구원의 통로인 아기 예수님을 안전하게 지키셨습니다."
+            }
+          },
+          {
+            "id": "easy-3",
+            "type": "interpretation",
+            "badge": "해석 · 본문의 의미",
+            "prompt": "하나님이 헤롯의 위협 속에서도 요셉에게 계속 꿈으로 지시하시며 아기 예수님을 지키신 이유는 무엇일까요?",
+            "verseHint": "15절, 23절",
+            "leaderNudge": "15절과 23절 끝에 반복해서 등장하는 '이루려 하심이니라'는 표현에 주목해 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "하나님은 아기 예수님을 통해 선지자들로 말씀하신 구원의 약속을 반드시 이루기 위해 세상의 어떤 위협 속에서도 친히 보호하고 인도하셨습니다.",
+              "gospel": "우리의 구원을 향한 하나님의 계획은 인간의 악함이나 방해로 결코 무너지지 않습니다."
+            }
+          },
+          {
+            "id": "easy-4",
+            "type": "christ",
+            "badge": "그리스도의 발견",
+            "prompt": "생명을 빼앗으려 했던 헤롯과 달리, 우리에게 생명을 주시기 위해 오신 예수님은 어떤 분이신가요?",
+            "verseHint": "13절, 16절",
+            "leaderNudge": "연결 구절에서 도둑과 선한 목자이신 예수님의 목적이 어떻게 다른지 비교해 보세요.",
+            "placeholder": "",
+            "crossRef": "요한복음 10:10",
+            "sampleAnswer": {
+              "summary": "헤롯은 자신의 자리를 지키기 위해 어린 생명들을 빼앗았지만, 예수님은 양들에게 생명을 얻게 하고 더 풍성히 얻게 하려고 오신 선한 목자이십니다.",
+              "gospel": "세상의 권력은 우리를 두렵게 하지만, 예수님은 우리를 살리시고 풍성한 생명으로 초대하십니다.",
+              "keyword": "조에(ζωή) — 단순한 육체적 생존을 넘어 하나님 안에서 누리는 참되고 영원한 생명"
+            },
+            "crossRefEn": "John 10:10",
+            "crossRefText": "도적이 오는 것은 도적질하고 죽이고 멸망시키려는 것뿐이요 내가 온 것은 양으로 생명을 얻게 하고 더 풍성히 얻게 하려는 것이라",
+            "crossRefTextEn": "The thief comes only to steal and kill and destroy. I have come that they may have life, and have it in all its fullness.",
+            "crossRefTextFbv": "The thief comes only to steal, kill, and destroy. I've come to bring you life, life full to overflowing."
+          }
+        ],
+        "medium": [
+          {
+            "id": "fact-1",
+            "type": "fact",
+            "badge": "관찰 · 본문이 말하는 것",
+            "prompt": "헤롯이 박사들에게 속은 줄 알고 심히 노하여 내린 잔인한 명령은 무엇인가요?",
+            "verseHint": "16절",
+            "leaderNudge": "16절에서 헤롯이 보낸 사람들이 누구를, 어느 범위까지 죽였는지 구체적으로 살펴보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "헤롯은 베들레헴과 그 모든 지경 안에 있는 두 살부터 그 아래의 사내아이를 다 죽이라고 명령했습니다.",
+              "gospel": "타락한 인간의 권력욕이 얼마나 끔찍한 죄악과 슬픔을 낳는지 본문은 가감 없이 보여줍니다."
+            }
+          },
+          {
+            "id": "fact-2",
+            "type": "fact",
+            "badge": "관찰 · 본문이 말하는 것",
+            "prompt": "헤롯이 죽은 후 이스라엘 땅으로 돌아온 요셉이 유대 대신 갈릴리 나사렛으로 가게 된 과정은 어떠한가요?",
+            "verseHint": "22–23절",
+            "leaderNudge": "22절에서 요셉이 들은 소식과 그로 인해 느낀 감정, 그리고 이어진 하나님의 인도하심을 확인해 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "요셉은 헤롯의 아들 아켈라오가 유대의 임금이 됨을 듣고 무서워하다가, 꿈에 지시하심을 받아 갈릴리 지방의 나사렛이란 동네로 떠나 살게 되었습니다.",
+              "gospel": "하나님은 요셉의 현실적인 두려움까지도 아시고 가장 안전한 곳으로 세밀하게 인도하셨습니다."
+            }
+          },
+          {
+            "id": "interpret-1",
+            "type": "interpretation",
+            "badge": "해석 · 당시 맥락의 의미",
+            "prompt": "마태는 베들레헴의 비극을 기록하며 왜 예레미야 선지자의 '라마의 통곡' 말씀을 인용했을까요?",
+            "verseHint": "17–18절",
+            "leaderNudge": "이스라엘 백성이 포로로 끌려가던 과거의 슬픔과 지금 베들레헴에서 일어난 비극이 어떻게 연결되는지 생각해 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "과거 이스라엘이 바벨론에 패망하며 겪었던 깊은 슬픔이 죄악된 세상 속에서 반복되고 있음을 보여주며, 이 어둠을 끝낼 메시아가 반드시 필요함을 드러냅니다.",
+              "gospel": "하나님은 세상의 비극을 외면하지 않으시고, 그 깊은 슬픔 한가운데서 구원의 역사를 써 내려가십니다."
+            }
+          },
+          {
+            "id": "interpret-2",
+            "type": "reflection",
+            "badge": "성찰 · 말씀 앞의 내 모습",
+            "prompt": "내 뜻대로 되지 않을 때 분노하거나, 앞날이 보이지 않아 요셉처럼 두려움에 휩싸일 때 나는 주로 누구를 의지하나요?",
+            "verseHint": "16절, 22절",
+            "leaderNudge": "위기 앞에서 내가 가장 먼저 의지하는 나만의 안전장치나 통제 방식이 무엇인지 솔직하게 돌아보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "예상치 못한 위협이나 두려움이 찾아오면 하나님의 인도하심을 구하기보다 내 힘으로 상황을 통제하려 하거나 염려에 빠지기 쉽습니다.",
+              "gospel": "우리의 연약함과 두려움을 아시는 주님께 솔직히 나아갈 때 참된 평안이 시작됩니다."
+            }
+          },
+          {
+            "id": "christ-1",
+            "type": "christ",
+            "badge": "그리스도의 발견",
+            "prompt": "죽음의 위협과 두려움 속에 놓인 우리를 자유롭게 하시기 위해 예수님은 어떤 길을 걸으셨나요?",
+            "verseHint": "13–15절",
+            "leaderNudge": "연결 구절에서 예수님이 우리와 같은 혈과 육을 입으시고 죽음을 통해 무엇을 이루셨는지 살펴보세요.",
+            "placeholder": "",
+            "crossRef": "히브리서 2:14–15",
+            "sampleAnswer": {
+              "summary": "예수님은 우리와 똑같은 연약한 육신을 입으시고 고난과 죽음을 친히 겪으심으로, 죽음의 세력을 잡은 자를 멸하시고 죽기를 무서워하는 우리를 해방하셨습니다.",
+              "gospel": "아기 시절부터 고난의 피난길을 걸으신 예수님께서 십자가로 우리의 모든 두려움을 대신 짊어지셨습니다.",
+              "keyword": "대속(Redemption) — 죄와 죽음의 종노릇하던 우리를 예수님의 생명으로 값을 치르고 자유하게 하심"
+            },
+            "crossRefEn": "Hebrews 2:14-15",
+            "crossRefText": "자녀들은 혈육에 함께 속하였으매 그도 또한 한 모양으로 혈육에 함께 속하심은 사망으로 말미암아 사망의 세력을 잡은 자 곧 마귀를 없이 하시며 또 죽기를 무서워하므로 일생에 매여 종노릇하는 모든 자들을 놓아 주려 하심이니",
+            "crossRefTextEn": "Now since the children have flesh and blood, He too shared in their humanity, so that by His death He might destroy him who holds the power of death, that is, the devil, and free those who all their lives were held in slavery by their fear of death.",
+            "crossRefTextFbv": "Because the children share flesh and blood in common, he shared in this in the same way so that through death he could destroy the one that had the power of death—the devil— and free everyone who through fear of death were enslaved all their lives."
+          }
+        ],
+        "advanced": [
+          {
+            "id": "adv-0",
+            "type": "outline",
+            "badge": "구조 · 문단 나누기",
+            "prompt": "오늘 본문을 세 개의 흐름으로 나누어 보았습니다. 각 문단의 핵심 사건을 담아 나만의 소제목을 붙여보세요.",
+            "verseHint": "13–23절 전체",
+            "leaderNudge": "장소의 이동(애굽으로 → 베들레헴의 비극 → 다시 이스라엘 나사렛으로)을 따라가며 소제목을 정해보세요.",
+            "placeholder": "",
+            "sections": [
+              {
+                "range": "13–15절",
+                "guide": "애굽으로의 피난"
+              },
+              {
+                "range": "16–18절",
+                "guide": "베들레헴의 비극"
+              },
+              {
+                "range": "19–23절",
+                "guide": "나사렛으로의 정착"
+              }
+            ],
+            "sampleAnswer": {
+              "summary": "13-15절: 하나님의 보호 아래 애굽으로 피난함 / 16-18절: 헤롯의 분노와 라마의 통곡 / 19-23절: 이스라엘로 돌아와 나사렛에 정착함",
+              "gospel": "어둠과 위협이 가득한 이동 경로 속에서도 하나님의 구속사적 시계는 정확하게 움직이고 있습니다."
+            }
+          },
+          {
+            "id": "adv-1",
+            "type": "structure",
+            "badge": "관찰 · 흐름과 구조",
+            "prompt": "본문 전체에서 '꿈(현몽)'이라는 단어가 몇 번, 어떤 결정적인 순간마다 등장하는지 찾아보세요.",
+            "verseHint": "13절, 19절, 22절",
+            "leaderNudge": "요셉이 움직여야 할 때마다 하나님이 어떤 방식으로 개입하시는지 반복되는 패턴을 확인해 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "13절(애굽 피난), 19절(이스라엘 귀환), 22절(갈릴리 나사렛 정착) 등 요셉의 생사가 걸린 모든 이동의 순간마다 하나님은 꿈을 통해 직접 지시하십니다.",
+              "gospel": "우리의 인생 여정 역시 우연이 아니라 하나님의 세밀한 주권과 인도하심 아래 놓여 있습니다."
+            }
+          },
+          {
+            "id": "adv-2",
+            "type": "fact",
+            "badge": "관찰 · 본문이 말하는 것",
+            "prompt": "본문에서 '선지자로 말씀하신바' 또는 '하심을 이루려 함이러라'는 표현과 함께 인용된 구약의 세 가지 말씀은 무엇인가요?",
+            "verseHint": "15절, 17–18절, 23절",
+            "leaderNudge": "애굽, 라마, 나사렛이라는 지명과 연결된 세 가지 예언의 내용을 차례로 정리해 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "첫째 '애굽에서 내 아들을 불렀다'(15절), 둘째 '라마에서 라헬이 그 자식을 위하여 애곡하는 것'(18절), 셋째 '나사렛 사람이라 칭하리라'(23절)입니다.",
+              "gospel": "예수님의 어린 시절 행적 하나하나가 우연이 아니라 구약 성경 전체가 가리키던 메시아의 발자취입니다."
+            }
+          },
+          {
+            "id": "adv-3",
+            "type": "interpretation",
+            "badge": "해석 · 당시 맥락의 의미",
+            "prompt": "15절에서 '애굽에서 내 아들을 불렀다'는 호세아의 말씀이 본래 이스라엘 백성을 가리켰다면, 마태가 이를 예수님께 적용한 신학적 의미는 무엇일까요?",
+            "verseHint": "15절",
+            "leaderNudge": "출애굽했던 이스라엘 백성의 역사와 아기 예수님의 애굽 피난 및 귀환이 어떻게 겹쳐 보이는지 묵상해 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "과거 이스라엘은 애굽에서 구원받은 후 실패했지만, 예수님은 참된 하나님의 아들이자 새 이스라엘로서 애굽에서 나와 온전한 순종으로 구원을 이루실 분임을 보여줍니다.",
+              "gospel": "우리가 실패한 자리에서 예수님은 참된 순종으로 서셔서 우리를 구원하시는 새 이스라엘이 되셨습니다."
+            }
+          },
+          {
+            "id": "adv-4",
+            "type": "interpretation",
+            "badge": "심화 해석 · 본문의 핵심",
+            "prompt": "왕으로 오신 예수님이 왜 화려한 예루살렘이 아니라 멸시받던 시골 마을 '나사렛'에서 자라게 되셨을까요?",
+            "verseHint": "22–23절",
+            "leaderNudge": "세상이 기대하는 왕의 모습과 하나님이 보내신 메시아의 낮아지심이 어떻게 대조되는지 생각해 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "세상의 권력자들은 예루살렘의 왕궁을 차지하려 했으나, 예수님은 가장 낮고 보잘것없는 나사렛 사람으로 불리심으로 연약한 자들의 친구이자 고난받는 종으로 오셨음을 드러내십니다.",
+              "gospel": "가장 높은 하늘 영광을 버리고 가장 낮은 나사렛으로 오신 예수님의 겸손이 우리를 높여주셨습니다."
+            }
+          },
+          {
+            "id": "adv-5",
+            "type": "reflection",
+            "badge": "성찰 · 우리의 한계와 우상",
+            "prompt": "헤롯처럼 내 삶의 주도권을 잃을까 봐 불안해하거나, 나사렛 같은 보잘것없는 자리를 피하고 싶어 하는 내 마음의 우상은 무엇인가요?",
+            "verseHint": "16절, 23절",
+            "leaderNudge": "내가 남들에게 인정받고 안전함을 느끼기 위해 꼭 붙들고 있는 세상의 기준이 무엇인지 깊이 들여다보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "내 안에는 여전히 세상의 인정과 안정을 우상으로 삼아, 주님이 인도하시는 낮고 좁은 길보다 화려하고 안전한 길만을 고집하려는 교만이 자리 잡고 있습니다.",
+              "gospel": "내 힘으로 쌓은 성을 내려놓고 나사렛으로 오신 예수님과 함께 걷는 것이 참된 안전입니다."
+            }
+          },
+          {
+            "id": "adv-6",
+            "type": "christ",
+            "badge": "그리스도의 발견",
+            "prompt": "라마의 통곡처럼 죄악된 세상 속에서 끊이지 않는 우리의 눈물과 아픔은 예수 그리스도의 나라에서 어떻게 최종 완성될까요?",
+            "verseHint": "18절",
+            "leaderNudge": "연결 구절에서 하나님이 친히 우리 눈에서 닦아주실 것과 다시는 없을 것들이 무엇인지 확인해 보세요.",
+            "placeholder": "",
+            "crossRef": "요한계시록 21:4",
+            "sampleAnswer": {
+              "summary": "예수님이 다시 오시는 새 하늘과 새 땅에서는 하나님이 친히 모든 눈물을 닦아주시며, 다시는 사망이나 애통이나 곡하는 것이 없는 온전한 위로가 이루어집니다.",
+              "gospel": "오늘 우리가 겪는 슬픔은 끝이 아닙니다. 그리스도 안에서 우리는 영원한 위로와 기쁨의 나라를 약속받았습니다.",
+              "keyword": "새 창조(New Creation) — 그리스도의 재림으로 모든 눈물과 죽음이 사라지고 하나님의 온전한 통치가 완성되는 나라"
+            },
+            "crossRefEn": "Revelation 21:4",
+            "crossRefText": "모든 눈물을 그 눈에서 씻기시매 다시 사망이 없고 애통하는 것이나 곡하는 것이나 아픈 것이 다시 있지 아니하리니 처음 것들이 다 지나갔음이러라",
+            "crossRefTextEn": "‘He will wipe away every tear from their eyes,’ and there will be no more death or mourning or crying or pain, for the former things have passed away.”",
+            "crossRefTextFbv": "He will wipe away every tear from their eyes, and death will never happen again. There will be no mourning or crying or pain ever again for the former world no longer exists.”"
+          }
+        ]
+      },
+      "application": {
+        "heartQuestion": "내 삶의 주도권을 빼앗길까 봐 두려워하며 내가 헤롯처럼 움켜쥐고 있는 것은 무엇인가요?",
+        "yieldPrompt": "앞날이 보이지 않아 불안한 상황 속에서, 내 계획과 염려를 내려놓고 주님의 인도하심에 맡겨 드릴 한 가지는 무엇인가요?",
+        "actionPrompt": "오늘 나의 일상에서 주님의 세밀한 인도하심을 신뢰하며 순종으로 옮길 구체적인 한 걸음은 무엇인가요?",
+        "gracePrompt": "오늘 말씀과 그리스도의 발견을 통해 만난 예수님은 내게 어떤 분이신가요?",
+        "defaultVerseRef": "마태복음 2:15",
+        "defaultVerseText": "헤롯이 죽기까지 거기 있었으니 이는 주께서 선지자로 말씀하신바 애굽에서 내 아들을 불렀다 함을 이루려 하심이니라",
+        "defaultVerseTextEn": "where he stayed until the death of Herod. This fulfilled what the Lord had spoken through the prophet: “Out of Egypt I called My Son.”",
+        "defaultVerseTextFbv": "They stayed there until Herod's death. This fulfilled what the Lord said through the prophet, “I called my son out of Egypt.”",
+        "areas": [
+          "내 마음",
+          "가정",
+          "직장·일터",
+          "교회·이웃"
+        ],
+        "suggestions": [
+          {
+            "area": "내 마음",
+            "when": "불안하고 두려운 생각이 밀려올 때",
+            "action": "내 힘으로 해결하려 애쓰기 전, 3분간 멈추어 주님의 인도하심을 구하는 기도하기"
+          },
+          {
+            "area": "가정",
+            "when": "저녁 식사 후 가족과 대화할 때",
+            "action": "가족의 걱정거리를 함께 나누고 서로를 위해 축복 기도해 주기"
+          },
+          {
+            "area": "직장·일터",
+            "when": "예상치 못한 문제로 계획이 틀어졌을 때",
+            "action": "짜증이나 분노 대신 '주님이 더 선한 길로 인도하신다'고 고백하며 차분히 대처하기"
+          },
+          {
+            "area": "교회·이웃",
+            "when": "주변에 슬픔이나 어려움을 겪는 지체가 보일 때",
+            "action": "따뜻한 안부 문자나 작은 위로의 말로 주님의 사랑을 전하기"
+          }
+        ],
+        "obstaclePrompt": "오늘 결단한 순종을 방해할 수 있는 내 안의 조급함이나 두려움은 무엇인가요?",
+        "prayBackTemplate": "주님, \"{verse}\" 말씀처럼 어떤 어둠 속에서도 신실하게 인도하시는 주님을 믿습니다. 오늘 주신 다짐({action}) 따라 순종하며 걸어가게 하소서. 예수님의 이름으로 기도합니다. 아멘!"
+      }
+    },
+    "2027-01-05": {
+      "date": "2027-01-05",
+      "dayLabel": "2027년 1월 5일 화요일",
+      "shortLabel": "1/5 (화)",
+      "reference": "마태복음 3:1–12",
+      "englishReference": "Matthew 3:1-12",
+      "title": "길을 예비하는 회개의 열매",
+      "englishTitle": "Fruit in Keeping with Repentance",
+      "translation": "개역한글판 (저작권 만료 공개본)",
+      "englishTranslation": "BSB (Berean Standard Bible, Public Domain)",
+      "easyEnglishTranslation": "FBV (Free Bible Version, CC BY-SA 4.0)",
+      "officialDailyBibleUrl": "https://sum.su.or.kr:8888/bible/today",
+      "reminders": {
+        "morningTitle": "마태복음 3:1–12 · 길 예비하기",
+        "morningBody": "주님 오심을 기다리며, 오늘 내 마음의 거친 길을 말씀으로 부드럽게 닦아보아요.",
+        "eveningTitle": "하루를 마치기 전 · 마태복음 3:11",
+        "eveningBody": "분주했던 하루를 잠시 멈추고, 성령과 불로 우리를 새롭게 하시는 주님께 나아오세요."
+      },
+      "story": {
+        "narrative": "유대 광야에 약대 털옷을 입고 메뚜기와 석청을 먹으며 외치는 한 사람이 나타났어요. 바로 예수님의 길을 미리 준비하러 온 세례 요한이었죠. 많은 사람이 요단강으로 나와 죄를 고백하며 세례를 받았지만, 요한은 겉모습이나 혈통만 믿고 안주하던 종교 지도자들에게는 진정한 삶의 변화인 '회개의 열매'를 맺으라고 일깨워 주었어요. 그리고 자신보다 훨씬 능력이 많으신 예수님이 오셔서 성령과 불로 우리를 새롭게 하실 것이라 선포했답니다.",
+        "takeaway": "주님은 겉치레가 아닌, 진실한 마음으로 돌이키는 우리를 성령으로 새롭게 하십니다.",
+        "prayer": "주님, 겉모습이나 내 힘만 의지하던 마음을 내려놓고 정직하게 주님 앞에 나아갑니다. 성령의 불로 내 마음을 새롭게 하시고 회개에 합당한 열매를 맺게 하소서. 예수님의 이름으로 기도합니다. 아멘!"
+      },
+      "openingPrayer": "하나님 아버지, 오늘 말씀을 통해 우리 마음의 완악한 부분을 정직하게 돌아보게 하소서. 성령님께서 우리의 눈을 열어 주님의 길을 기쁨으로 예비하게 하옵소서. 예수님의 이름으로 기도합니다. 아멘.",
+      "icebreaker": "최근에 누군가를 집에 초대하기 위해 부지런히 방을 치우거나 미리 준비했던 경험이 있다면 나누어 볼까요?",
+      "context": {
+        "redemptiveStage": "예수 그리스도의 복음",
+        "genreTip": "예수님의 공생애 시작 직전, 선포와 비유가 담긴 복음서 내러티브입니다.",
+        "author": "세리 출신 사도 마태가 유대인 독자들을 위해 기록했습니다.",
+        "summary": "예수님께서 공생애를 시작하시기 직전, 구약 이사야 선지자의 예언대로 세례 요한이 유대 광야에 나타나 천국이 가까웠음을 선포하며 백성들에게 회개의 세례를 베푸는 장면입니다.",
+        "glossary": [
+          {
+            "term": "회개",
+            "meaning": "단순히 후회하는 것을 넘어, 죄에서 돌이켜 하나님께로 삶의 방향을 완전히 바꾸는 것입니다."
+          },
+          {
+            "term": "첩경",
+            "meaning": "구불구불한 길을 곧게 펴서 빠르게 갈 수 있도록 만든 지름길이나 평탄한 길을 뜻합니다."
+          },
+          {
+            "term": "키",
+            "meaning": "곡식을 까불러서 알곡과 쓸모없는 쭉정이를 바람에 날려 가려내는 농기구입니다."
+          }
+        ]
+      },
+      "verses": [
+        {
+          "num": 1,
+          "text": "그 때에 세례 요한이 이르러 유대 광야에서 전파하여 가로되",
+          "en": "In those days John the Baptist came, preaching in the wilderness of Judea",
+          "fbv": "Some time later John the Baptist appeared on the scene, proclaiming in the Judean desert,"
+        },
+        {
+          "num": 2,
+          "text": "회개하라 천국이 가까왔느니라 하였으니",
+          "en": "and saying, “Repent, for the kingdom of heaven is near.”",
+          "fbv": "“Repent, for the kingdom of heaven has arrived!”"
+        },
+        {
+          "num": 3,
+          "text": "저는 선지자 이사야로 말씀하신 자라 일렀으되 광야에 외치는 자의 소리가 있어 가로되 너희는 주의 길을 예비하라 그의 첩경을 평탄케 하라 하였느니라",
+          "en": "This is he who was spoken of through the prophet Isaiah: “A voice of one calling in the wilderness, ‘Prepare the way for the Lord, make straight paths for Him.’”",
+          "fbv": "He was the one Isaiah spoke about when he said, “A voice is heard crying out in the desert, ‘Prepare the way of the Lord. Make the paths straight for him.’”"
+        },
+        {
+          "num": 4,
+          "text": "이 요한은 약대 털옷을 입고 허리에 가죽띠를 띠고 음식은 메뚜기와 석청이었더라",
+          "en": "John wore a garment of camel’s hair, with a leather belt around his waist. His food was locusts and wild honey.",
+          "fbv": "John had clothes made of camel hair, with a leather belt around his waist. His food was locusts and wild honey."
+        },
+        {
+          "num": 5,
+          "text": "이때에 예루살렘과 온 유대와 요단강 사방에서 다 그에게 나아와",
+          "en": "People went out to him from Jerusalem and all Judea and the whole region around the Jordan.",
+          "fbv": "People came to him from Jerusalem, all of Judea, and the entire Jordan region,"
+        },
+        {
+          "num": 6,
+          "text": "자기들의 죄를 자복하고 요단강에서 그에게 세례를 받더니",
+          "en": "Confessing their sins, they were baptized by him in the Jordan River.",
+          "fbv": "and were baptized in the Jordan River, publicly admitting their sins."
+        },
+        {
+          "num": 7,
+          "text": "요한이 많은 바리새인과 사두개인이 세례 베푸는데 오는 것을 보고 이르되 독사의 자식들아 누가 너희를 가르쳐 임박한 진노를 피하라 하더냐",
+          "en": "But when John saw many of the Pharisees and Sadducees coming to his place of baptism, he said to them, “You brood of vipers, who warned you to flee from the coming wrath?",
+          "fbv": "But when John saw many of the Pharisees and Sadducees coming to be baptized, he said to them, “You vipers' brood! Who warned you to run away from the coming judgment?"
+        },
+        {
+          "num": 8,
+          "text": "그러므로 회개에 합당한 열매를 맺고",
+          "en": "Produce fruit, then, in keeping with repentance.",
+          "fbv": "Show by what you do that you have truly repented,"
+        },
+        {
+          "num": 9,
+          "text": "속으로 아브라함이 우리 조상이라고 생각지 말라 내가 너희에게 이르노니 하나님이 능히 이 돌들로도 아브라함의 자손이 되게 하시리라",
+          "en": "And do not presume to say to yourselves, ‘We have Abraham as our father.’ For I tell you that out of these stones God can raise up children for Abraham.",
+          "fbv": "and don't presume to say proudly to yourselves, ‘Abraham is our father.’ I tell you that God could make children of Abraham from these stones."
+        },
+        {
+          "num": 10,
+          "text": "이미 도끼가 나무 뿌리에 놓였으니 좋은 열매 맺지 아니하는 나무마다 찍어 불에 던지우리라",
+          "en": "The axe lies ready at the root of the trees, and every tree that does not produce good fruit will be cut down and thrown into the fire.",
+          "fbv": "In fact the ax is ready to chop down the trees. Every tree that doesn't produce good fruit will be chopped down and thrown into the fire."
+        },
+        {
+          "num": 11,
+          "text": "나는 너희로 회개케 하기 위하여 물로 세례를 주거니와 내 뒤에 오시는 이는 나보다 능력이 많으시니 나는 그의 신을 들기도 감당치 못하겠노라 그는 성령과 불로 너희에게 세례를 주실 것이요",
+          "en": "I baptize you with water for repentance, but after me will come One more powerful than I, whose sandals I am not worthy to carry. He will baptize you with the Holy Spirit and with fire.",
+          "fbv": "Yes, I baptize you in water to show repentance, but after me is coming one who is greater than I am. I'm not worthy even to remove his sandals. He will baptize you with the Holy Spirit and with fire."
+        },
+        {
+          "num": 12,
+          "text": "손에 키를 들고 자기의 타작 마당을 정하게 하사 알곡은 모아 곡간에 들이고 쭉정이는 꺼지지 않는 불에 태우시리라",
+          "en": "His winnowing fork is in His hand to clear His threshing floor and to gather His wheat into the barn; but He will burn up the chaff with unquenchable fire.”",
+          "fbv": "He has his winnowing tool ready in his hand. He will clean up the threshing floor and gather the wheat into the storehouse, but he will burn the chaff with fire that can't be put out.”"
+        }
+      ],
+      "questionSets": {
+        "easy": [
+          {
+            "id": "easy-1",
+            "type": "fact",
+            "badge": "관찰 · 본문이 말하는 것",
+            "prompt": "세례 요한이 유대 광야에 나타나 백성들에게 외친 첫 마디는 무엇이었나요?",
+            "verseHint": "1-2절",
+            "leaderNudge": "2절에서 요한이 전파한 핵심 메시지가 무엇인지 그대로 찾아보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "요한은 '회개하라 천국이 가까왔느니라'고 외쳤습니다. 하나님 나라가 가까이 왔으니 죄에서 돌이켜야 한다는 선포였습니다.",
+              "gospel": "천국이 가까이 왔다는 소식은 우리를 심판하려는 위협이 아니라, 하나님 나라로 들어오라는 복된 초대입니다."
+            }
+          },
+          {
+            "id": "easy-2",
+            "type": "fact",
+            "badge": "관찰 · 본문이 말하는 것",
+            "prompt": "요한은 자신이 주는 '물 세례'와 자기 뒤에 오시는 분이 주실 '세례'를 어떻게 비교하나요?",
+            "verseHint": "11절",
+            "leaderNudge": "11절 앞부분과 뒷부분에서 '무엇으로' 세례를 주는지 나란히 비교해 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "요한은 회개케 하기 위해 물로 세례를 주지만, 뒤에 오시는 분은 능력 많으셔서 성령과 불로 세례를 주실 것이라고 말합니다.",
+              "gospel": "우리의 겉을 씻는 물 세례를 넘어, 예수님은 성령과 불로 우리의 속마음까지 근본적으로 새롭게 하시는 분입니다."
+            }
+          },
+          {
+            "id": "easy-3",
+            "type": "interpretation",
+            "badge": "해석 · 본문의 의미",
+            "prompt": "요한이 백성들에게 죄를 자복하게 하고, 바리새인과 사두개인들에게 '회개에 합당한 열매'를 맺으라고 한 이유는 무엇일까요?",
+            "verseHint": "6-8절",
+            "leaderNudge": "말로만 죄를 뉘우치거나 세례 의식만 받는 것과, 삶의 변화가 따르는 것의 차이를 생각해 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "진정한 회개는 단순한 종교적 의식이나 감정적 후회가 아니라, 실제 삶의 태도와 행동의 변화로 나타나야 하기 때문입니다.",
+              "gospel": "하나님은 우리의 겉모습이나 종교적 경력이 아니라, 주님을 향해 진실하게 돌이킨 마음을 기뻐하십니다."
+            }
+          },
+          {
+            "id": "easy-4",
+            "type": "christ",
+            "badge": "그리스도의 발견",
+            "crossRef": "누가복음 5:32",
+            "prompt": "연결 말씀 속 예수님은 어떤 사람들을 부르러 오셨다고 하시며, 이 말씀이 오늘 요한의 외침과 어떻게 이어지나요?",
+            "verseHint": "2절, 11절",
+            "leaderNudge": "요한이 외친 '회개'의 부르심이 예수님의 사역에서 누구를 향한 따뜻한 초대로 나타나는지 살펴보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "예수님은 의인이 아니라 죄인을 불러 회개시키러 오셨습니다. 요한이 예비한 길 끝에서 예수님은 연약한 죄인들을 친히 품고 회복시키십니다.",
+              "gospel": "우리가 완벽해서가 아니라 부족하고 죄인임을 인정할 때, 예수님의 따뜻한 부르심과 은혜가 우리 삶에 임합니다.",
+              "keyword": "회개(메타노이아, μετανόια): 생각과 삶의 방향을 하나님께로 완전히 돌이킨다는 뜻입니다."
+            },
+            "crossRefEn": "Luke 5:32",
+            "crossRefText": "내가 의인을 부르러 온 것이 아니요 죄인을 불러 회개시키러 왔노라",
+            "crossRefTextEn": "I have not come to call the righteous, but sinners, to repentance.”",
+            "crossRefTextFbv": "“I didn't come to call those who are living right to repentance—I came to call sinners.”"
+          }
+        ],
+        "medium": [
+          {
+            "id": "fact-1",
+            "type": "fact",
+            "badge": "관찰 · 본문이 말하는 것",
+            "prompt": "이사야 선지자의 예언을 인용해 요한을 소개할 때, 사람들이 해야 할 일은 무엇이라고 기록되어 있나요?",
+            "verseHint": "3절",
+            "leaderNudge": "3절 하반절에서 '외치는 자의 소리'가 전하는 두 가지 명령을 찾아보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "주의 길을 예비하고 그의 첩경(지름길)을 평탄하게 하라는 것입니다. 왕이 오실 때 장애물을 치우고 길을 닦는 모습을 뜻합니다.",
+              "gospel": "우리 마음의 교만과 불신이라는 장애물을 치울 때, 예수 그리스도께서 우리 삶의 왕으로 온전히 오십니다."
+            }
+          },
+          {
+            "id": "fact-2",
+            "type": "fact",
+            "badge": "관찰 · 본문이 말하는 것",
+            "prompt": "요한은 세례 받으러 온 바리새인과 사두개인들에게 무엇을 믿고 안주하지 말라고 경고하나요?",
+            "verseHint": "9절",
+            "leaderNudge": "9절에서 그들이 속으로 생각하며 의지하고 있던 '조상'이 누구인지 확인해 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "그들은 속으로 '아브라함이 우리 조상'이라고 생각하며 혈통과 특권을 의지했습니다. 요한은 하나님이 돌들로도 아브라함의 자손을 만드실 수 있다고 경고합니다.",
+              "gospel": "구원은 혈통이나 집안 배경, 혹은 내가 쌓은 종교적 이력이 아니라 오직 하나님의 은혜로 주어집니다."
+            }
+          },
+          {
+            "id": "interpret-1",
+            "type": "interpretation",
+            "badge": "해석 · 당시 맥락의 의미",
+            "prompt": "당시 유대 사회에서 아브라함의 자손이라는 자부심을 가졌던 종교 지도자들에게 '도끼가 나무 뿌리에 놓였다'는 말씀은 어떤 의미였을까요?",
+            "verseHint": "9-10절",
+            "leaderNudge": "아브라함의 자손이면 당연히 안전할 것이라 믿던 그들에게, '지금 당장' 열매가 없으면 어떻게 된다는 뜻인지 연결해 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "혈통적 특권이 하나님의 심판을 막아주지 못하며, 심판이 이미 임박했음을 뜻합니다. 지금 당장 진정한 회개의 열매를 맺지 않으면 심판을 피할 수 없다는 긴박한 경고입니다.",
+              "gospel": "하나님의 나라는 겉으로 보이는 직분이나 경력이 아니라, 생명이 있는 진짜 열매를 요구하십니다."
+            }
+          },
+          {
+            "id": "interpret-2",
+            "type": "reflection",
+            "badge": "성찰 · 말씀 앞의 내 모습",
+            "prompt": "오늘 나 역시 바리새인들처럼 진정한 회개 대신 내가 가진 신앙 연수나 봉사, 혹은 익숙한 종교 습관에 안주하며 의지하고 있는 부분은 무엇인가요?",
+            "verseHint": "8-9절",
+            "leaderNudge": "내 마음속에서 '이 정도면 괜찮지'라며 스스로를 안심시키는 근거가 무엇인지 정직하게 돌아보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "예배에 참석하고 봉사를 한다는 사실에 안주하며, 정작 내 마음의 죄와 교만을 주님 앞에 정직하게 내려놓지 못할 때가 많습니다.",
+              "gospel": "내 의로움을 내려놓고 빈손으로 주님 앞에 설 때, 비로소 주님이 주시는 참된 생명의 열매가 시작됩니다."
+            }
+          },
+          {
+            "id": "christ-1",
+            "type": "christ",
+            "badge": "그리스도의 발견",
+            "crossRef": "디도서 3:5",
+            "prompt": "내 힘과 의로움으로는 결코 회개의 열매를 맺을 수 없는 우리를, 연결 말씀 속 예수님은 어떻게 구원하고 새롭게 하시나요?",
+            "verseHint": "11절",
+            "leaderNudge": "우리가 행한 의로운 행위가 아니라 주님의 긍휼과 성령의 역사로 어떻게 거듭나게 하시는지 살펴보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "우리가 행한 의로운 행위가 아니라 오직 주님의 긍휼하심을 따라, 성령의 새롭게 하심과 중생의 씻음으로 우리를 구원하십니다.",
+              "gospel": "예수님은 우리가 맺지 못한 열매 때문에 우리를 심판하시는 대신, 십자가에서 그 심판을 담당하시고 성령을 보내어 우리 안에 새 생명을 심어주셨습니다.",
+              "keyword": "성령의 씻음과 새롭게 하심: 물 세례가 상징하던 죄 씻음을 예수님의 십자가와 성령이 실제로 완성하십니다."
+            },
+            "crossRefEn": "Titus 3:5",
+            "crossRefText": "우리를 구원하시되 우리의 행한바 의로운 행위로 말미암지 아니하고 오직 그의 긍휼하심을 좇아 중생의 씻음과 성령의 새롭게 하심으로 하셨나니",
+            "crossRefTextEn": "He saved us, not by the righteous deeds we had done, but according to His mercy, through the washing of new birth and renewal by the Holy Spirit.",
+            "crossRefTextFbv": "not because of anything good that we've done, but because of his mercy. He did this through the cleansing of rebirth and renewal of the Holy Spirit,"
+          }
+        ],
+        "advanced": [
+          {
+            "id": "adv-0",
+            "type": "outline",
+            "badge": "구조 · 문단 나누기",
+            "prompt": "본문을 크게 세 부분으로 나누어 보았습니다. 각 문단의 핵심 내용을 담아 나만의 소제목을 붙여보세요.",
+            "verseHint": "1-12절",
+            "leaderNudge": "각 문단에서 중심이 되는 인물과 메시지가 어떻게 전환되는지 살펴보세요.",
+            "placeholder": "",
+            "sections": [
+              {
+                "range": "1-6절",
+                "guide": "광야의 외침과 백성들의 세례"
+              },
+              {
+                "range": "7-10절",
+                "guide": "종교 지도자들을 향한 경고"
+              },
+              {
+                "range": "11-12절",
+                "guide": "오실 이의 능력과 심판"
+              }
+            ],
+            "sampleAnswer": {
+              "summary": "1-6절: 주의 길을 예비하는 요한의 세례 / 7-10절: 거짓된 안주를 깨뜨리는 회개의 촉구 / 11-12절: 성령과 불로 심판하고 구원하실 예수님",
+              "gospel": "모든 문단은 결국 우리를 죄에서 건지고 성령으로 새롭게 하실 예수 그리스도를 향하고 있습니다."
+            }
+          },
+          {
+            "id": "adv-1",
+            "type": "structure",
+            "badge": "관찰 · 흐름과 구조",
+            "prompt": "본문 전체에서 '물', '불', '도끼', '키'와 같은 비유들이 어떻게 연결되며 긴장감을 높여가나요?",
+            "verseHint": "10-12절",
+            "leaderNudge": "부드러운 회개의 초대(물)에서 시작해 결단과 심판의 이미지(도끼, 키, 불)로 어떻게 강도가 높아지는지 따라가 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "회개의 물 세례에서 시작하여, 열매 없는 나무를 찍는 도끼, 알곡과 쭉정이를 가르는 키, 그리고 꺼지지 않는 불로 이어지며 하나님 나라의 임박한 심판과 결단을 강조합니다.",
+              "gospel": "이 긴장감은 우리 스스로의 힘으로는 심판을 피할 수 없기에, 오직 구원자 예수님이 절실히 필요함을 드러냅니다."
+            }
+          },
+          {
+            "id": "adv-2",
+            "type": "fact",
+            "badge": "관찰 · 본문이 말하는 것",
+            "prompt": "세례 요한의 옷차림과 음식(약대 털옷, 가죽띠, 메뚜기와 석청)이 본문에 굳이 자세히 기록된 이유는 무엇일까요?",
+            "verseHint": "4절",
+            "leaderNudge": "구약 시대에 광야에서 활동하며 백성들에게 회개를 외쳤던 선지자(특히 엘리야)의 모습을 떠올려 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "구약의 선지자 엘리야의 모습을 연상시켜, 요한이 오랫동안 기다려온 메시아의 길을 예비하는 마지막 선지자임을 분명히 보여줍니다.",
+              "gospel": "하나님은 수백 년의 침묵을 깨고 약속하신 선지자를 보내셔서 마침내 구원의 역사를 시작하셨습니다."
+            }
+          },
+          {
+            "id": "adv-3",
+            "type": "interpretation",
+            "badge": "해석 · 당시 맥락의 의미",
+            "prompt": "예루살렘과 온 유대 백성들은 죄를 자복하고 세례를 받은 반면, 바리새인과 사두개인들은 왜 '독사의 자식들'이라는 책망을 들었을까요?",
+            "verseHint": "5-7절",
+            "leaderNudge": "5-6절 백성들의 태도('죄를 자복하고')와 7-9절 지도자들의 속마음('아브라함이 우리 조상')을 대조해 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "일반 백성들은 자신의 죄를 솔직히 고백하며 나왔지만, 종교 지도자들은 회개 없이 겉모습만 흉내 내며 혈통과 자기 의를 의지했기 때문입니다.",
+              "gospel": "하나님 나라에서는 세상의 지위나 종교적 명성이 아니라, 자신의 죄인 됨을 인정하는 겸손함이 유일한 입장권입니다."
+            }
+          },
+          {
+            "id": "adv-4",
+            "type": "interpretation",
+            "badge": "심화 해석 · 본문의 핵심",
+            "prompt": "오실 분이 주실 '성령과 불'의 세례는, 이어지는 12절의 '알곡은 곡간에, 쭉정이는 불에'라는 말씀과 어떻게 연결되나요?",
+            "verseHint": "11-12절",
+            "leaderNudge": "불이 믿는 자에게는 정결케 하는 능력으로, 믿지 않는 자에게는 심판으로 작용하는 양면성을 살펴보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "성령과 불은 회개하고 믿는 알곡 같은 성도들을 정결케 하고 거룩하게 세우지만, 끝내 회개하지 않는 쭉정이에게는 피할 수 없는 심판이 됩니다.",
+              "gospel": "예수님은 단순한 도덕 선생님이 아니라, 온 세상을 공의로 심판하시고 자기 백성을 구원하시는 만왕의 왕이십니다."
+            }
+          },
+          {
+            "id": "adv-5",
+            "type": "reflection",
+            "badge": "성찰 · 우리의 한계와 우상",
+            "prompt": "내 삶에서 하나님보다 더 의지하며 '나는 안전하다'고 스스로를 속이는 현대판 '아브라함의 자손' 같은 우상은 무엇인가요?",
+            "verseHint": "9절",
+            "leaderNudge": "직분, 신앙 경력, 사회적 성취, 혹은 내가 남들보다 도덕적이라는 우월감 등을 정직하게 비추어 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "나의 성실함, 직분, 혹은 남들보다 죄를 덜 짓는다는 도덕적 우월감이 하나님을 향한 절박한 회개를 가로막는 우상이 될 수 있습니다.",
+              "gospel": "우리의 모든 거짓된 안전지대가 무너질 때, 비로소 오직 예수님만 의지하는 참된 믿음이 자라납니다."
+            }
+          },
+          {
+            "id": "adv-6",
+            "type": "christ",
+            "badge": "그리스도의 발견",
+            "crossRef": "골로새서 1:13–14",
+            "prompt": "요한이 선포한 임박한 진노와 심판 앞에서, 예수 그리스도는 우리를 어떻게 흑암의 권세에서 건져내어 하나님 나라의 알곡으로 삼으셨나요?",
+            "verseHint": "11-12절",
+            "leaderNudge": "우리가 받아야 할 진노와 불의 심판을 예수님이 어떻게 대신 해결하시고 우리를 그의 나라로 옮기셨는지 묵상해 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "예수님은 십자가에서 죄의 진노를 대신 받으심으로 우리를 흑암의 권세에서 건져내시고, 사랑의 아들의 나라로 옮기셔서 죄 사함을 주셨습니다.",
+              "gospel": "장차 임할 하나님의 나라와 새 창조 속에서 우리는 더 이상 심판의 두려움이 아닌, 알곡처럼 주님의 곳간에 안전히 거하는 영광을 누립니다.",
+              "keyword": "구속(아폴뤼트로시스, ἀπολύτρωσις): 죄의 노예 상태에서 예수님의 피 값으로 값을 치르고 완전히 해방시키셨다는 뜻입니다."
+            },
+            "crossRefEn": "Colossians 1:13-14",
+            "crossRefText": "그가 우리를 흑암의 권세에서 건져내사 그의 사랑의 아들의 나라로 옮기셨으니 그 아들 안에서 우리가 구속 곧 죄 사함을 얻었도다",
+            "crossRefTextEn": "He has rescued us from the dominion of darkness and brought us into the kingdom of His beloved Son, in whom we have redemption, the forgiveness of sins.",
+            "crossRefTextFbv": "He rescued us from the tyranny of darkness and brought us into the kingdom of the Son he loves, through whom we have been set free and our sins forgiven."
+          }
+        ]
+      },
+      "application": {
+        "heartQuestion": "오늘 나는 겉으로 보이는 신앙의 습관 뒤에 숨어, 정작 주님 앞에 내어놓지 못하고 있는 마음의 죄는 무엇인가요?",
+        "yieldPrompt": "내 힘으로 나를 증명하려던 마음을 내려놓고, 오늘 성령의 불로 태워주시길 바라며 주님께 맡겨드릴 한 가지는 무엇인가요?",
+        "actionPrompt": "오늘 거짓된 안주를 내려놓고, 삶의 자리에서 맺을 구체적인 '회개의 열매' 한 가지는 무엇인가요?",
+        "gracePrompt": "오늘 말씀을 통해 만난 예수님은 어떤 분이시며, 그분이 내게 주신 은혜는 무엇인가요?",
+        "defaultVerseRef": "마태복음 3:8",
+        "defaultVerseText": "그러므로 회개에 합당한 열매를 맺고",
+        "defaultVerseTextEn": "Produce fruit, then, in keeping with repentance.",
+        "defaultVerseTextFbv": "Show by what you do that you have truly repented,",
+        "areas": [
+          "내 마음",
+          "가정",
+          "직장·일터",
+          "교회·이웃"
+        ],
+        "suggestions": [
+          {
+            "area": "내 마음",
+            "when": "아침에 눈을 뜨자마자",
+            "action": "내 공로나 경력을 의지하지 않고, 죄인 된 나를 구원하신 예수님만 바라보며 1분간 정직하게 회개 기도하기"
+          },
+          {
+            "area": "가정",
+            "when": "저녁 식사 후 가족과 대화할 때",
+            "action": "가족에게 무심코 던졌던 날카로운 말이나 태도를 먼저 인정하고 진심으로 사과하기"
+          },
+          {
+            "area": "직장·일터",
+            "when": "업무 중 실수나 갈등이 생겼을 때",
+            "action": "남 탓하거나 변명하지 않고, 정직하게 내 책임을 인정하며 겸손히 해결책 찾기"
+          },
+          {
+            "area": "교회·이웃",
+            "when": "오늘 만나는 지체나 이웃에게",
+            "action": "겉으로만 인사하는 것을 넘어, 상대방의 필요를 살피고 진심 어린 격려의 말 한마디 건네기"
+          }
+        ],
+        "obstaclePrompt": "오늘 주신 회개의 결단을 방해하는 내 안의 교만이나 귀찮음은 무엇이며, 어떻게 주님께 도움을 구할 수 있을까요?",
+        "prayBackTemplate": "주님, \"{verse}\" 말씀처럼 겉치레가 아닌 진실한 회개의 열매를 맺기 원합니다. 오늘 주신 다짐({action}) 따라 성령의 능력으로 걸어가게 하소서. 예수님의 이름으로 기도합니다. 아멘!"
+      }
+    },
+    "2027-01-06": {
+      "date": "2027-01-06",
+      "dayLabel": "2027년 1월 6일 수요일",
+      "shortLabel": "1/6 (수)",
+      "reference": "마태복음 3:13–4:11",
+      "englishReference": "Matthew 3:13-4:11",
+      "title": "말씀으로 이기신 하나님의 아들",
+      "englishTitle": "The Son Who Triumphed by the Word",
+      "translation": "개역한글판 (저작권 만료 공개본)",
+      "englishTranslation": "BSB (Berean Standard Bible, Public Domain)",
+      "easyEnglishTranslation": "FBV (Free Bible Version, CC BY-SA 4.0)",
+      "officialDailyBibleUrl": "https://sum.su.or.kr:8888/bible/today",
+      "reminders": {
+        "morningTitle": "마태복음 3:13–4:11 · 사랑받는 아들",
+        "morningBody": "세상의 조건이 아닌 하나님의 말씀으로 살아가는 복된 하루로 당신을 초대합니다.",
+        "eveningTitle": "하루를 마치기 전 · 마태복음 4:4",
+        "eveningBody": "오늘 지친 마음에도 '내 사랑하는 아들'이라 부르시는 주님의 음성이 닿길 바랍니다."
+      },
+      "story": {
+        "narrative": "죄가 없으신 예수님이 죄인들이 받는 세례의 자리에 서셨습니다. 그때 하늘이 열리고 하나님은 예수님을 '내 사랑하는 아들'이라 부르셨지요. 하지만 곧이어 성령께 이끌려 광야로 가신 예수님은 사십 일을 굶주리신 채 마귀의 세 가지 유혹을 받으십니다. 떡과 영광, 세상의 권세라는 달콤한 제안 앞에서 예수님은 오직 하나님의 말씀으로 맞서시며, 우리를 대신해 광야의 시험을 온전히 이겨내셨습니다.",
+        "takeaway": "주님이 먼저 광야를 이기셨기에, 오늘 우리도 말씀으로 설 수 있습니다.",
+        "prayer": "주님, 나의 연약한 자리에 먼저 찾아와 주셔서 감사합니다. 세상의 소리보다 주님의 말씀을 더 의지하는 오늘이 되게 하소서. 예수님의 이름으로 기도합니다. 아멘!"
+      },
+      "openingPrayer": "하나님 아버지, 오늘 말씀을 통해 우리를 위해 광야에 서신 예수님을 깊이 만나게 하소서. 세상의 유혹 앞에서도 오직 주님의 말씀만 붙드는 믿음을 주옵소서. 아멘.",
+      "icebreaker": "최근에 배가 고프거나 몸이 지쳤을 때, 평소보다 쉽게 예민해지거나 유혹에 흔들렸던 경험이 있나요?",
+      "context": {
+        "redemptiveStage": "예수 그리스도의 복음",
+        "genreTip": "예수님의 세례와 광야 시험이 어떻게 연결되는지 흐름을 따라가며 읽어보세요.",
+        "author": "세리 출신 제자 마태가 유대인 성도들에게 예수님이 약속된 왕이심을 전하기 위해 기록했습니다.",
+        "summary": "세례 요한이 회개의 세례를 베풀며 오실 메시아를 예비한 직후, 예수님이 공생애를 시작하시기 전 세례를 받으시고 곧바로 광야에서 시험을 받으시는 장면입니다.",
+        "glossary": [
+          {
+            "term": "세례",
+            "meaning": "죄를 씻고 하나님께 돌아가겠다는 결단을 물에 잠기거나 적시는 것으로 나타내는 예식입니다."
+          },
+          {
+            "term": "모든 의를 이루는 것",
+            "meaning": "하나님이 정하신 구원의 계획과 뜻에 온전히 순종하여 그 기준을 채우는 것을 뜻합니다."
+          },
+          {
+            "term": "수종들다",
+            "meaning": "곁에서 정성을 다해 시중을 들며 필요한 것을 돌보고 섬기는 것을 말합니다."
+          }
+        ]
+      },
+      "verses": [
+        {
+          "num": "3:13",
+          "text": "이 때에 예수께서 갈릴리로서 요단강에 이르러 요한에게 세례를 받으려 하신대",
+          "en": "At that time Jesus came from Galilee to the Jordan to be baptized by John.",
+          "fbv": "Then Jesus came from Galilee to the Jordan River to be baptized by John."
+        },
+        {
+          "num": "3:14",
+          "text": "요한이 말려 가로되 내가 당신에게 세례를 받아야 할 터인데 당신이 내게로 오시나이까",
+          "en": "But John tried to prevent Him, saying, “I need to be baptized by You, and do You come to me?”",
+          "fbv": "But John tried to change his mind. He told Jesus, “I need to be baptized by you, and you come to me to baptize you?”"
+        },
+        {
+          "num": "3:15",
+          "text": "예수께서 대답하여 가라사대 이제 허락하라 우리가 이와 같이 하여 모든 의를 이루는 것이 합당하니라 하신대 이에 요한이 허락하는지라",
+          "en": "“Let it be so now,” Jesus replied. “It is fitting for us to fulfill all righteousness in this way.” Then John permitted Him.",
+          "fbv": "“Please do so, because it's good for us to do what God says is right,” Jesus told him. So John agreed to do it."
+        },
+        {
+          "num": "3:16",
+          "text": "예수께서 세례를 받으시고 곧 물에서 올라 오실쌔 하늘이 열리고 하나님의 성령이 비둘기 같이 내려 자기 위에 임하심을 보시더니",
+          "en": "As soon as Jesus was baptized, He went up out of the water. Suddenly the heavens were opened, and He saw the Spirit of God descending like a dove and resting on Him.",
+          "fbv": "Immediately after he was baptized, Jesus came out of the water. The heavens were opened, and he saw God's Spirit like a dove descending, landing on him."
+        },
+        {
+          "num": "3:17",
+          "text": "하늘로서 소리가 있어 말씀하시되 이는 내 사랑하는 아들이요 내 기뻐하는 자라 하시니라",
+          "en": "And a voice from heaven said, “This is My beloved Son, in whom I am well pleased!”",
+          "fbv": "A voice from heaven said, “This is my son whom I love, who pleases me.”"
+        },
+        {
+          "num": "4:1",
+          "text": "그 때에 예수께서 성령에게 이끌리어 마귀에게 시험을 받으러 광야로 가사",
+          "en": "Then Jesus was led by the Spirit into the wilderness to be tempted by the devil.",
+          "fbv": "Then Jesus was led by the Spirit into the desert to be tempted by the devil."
+        },
+        {
+          "num": "4:2",
+          "text": "사십 일을 밤낮으로 금식하신 후에 주리신지라",
+          "en": "After fasting forty days and forty nights, He was hungry.",
+          "fbv": "After fasting forty days and nights, he was hungry."
+        },
+        {
+          "num": "4:3",
+          "text": "시험하는 자가 예수께 나아와서 가로되 네가 만일 하나님의 아들이어든 명하여 이 돌들이 떡덩이가 되게 하라",
+          "en": "The tempter came to Him and said, “If You are the Son of God, tell these stones to become bread.”",
+          "fbv": "The tempter came and said to him, “If you really are the Son of God, order these stones to turn into bread.”"
+        },
+        {
+          "num": "4:4",
+          "text": "예수께서 대답하여 가라사대 기록되었으되 사람이 떡으로만 살것이 아니요 하나님의 입으로 나오는 모든 말씀으로 살 것이라 하였느니라 하시니",
+          "en": "But Jesus answered, “It is written: ‘Man shall not live on bread alone, but on every word that comes from the mouth of God.’”",
+          "fbv": "Jesus answered, “As Scripture says, ‘Human beings do not live by only eating bread, but by every word that comes from the mouth of God.’”"
+        },
+        {
+          "num": "4:5",
+          "text": "이에 마귀가 예수를 거룩한 성으로 데려다가 성전 꼭대기에 세우고",
+          "en": "Then the devil took Him to the holy city and set Him on the pinnacle of the temple.",
+          "fbv": "Then the devil took him to the holy city and placed him on the top of the Temple."
+        },
+        {
+          "num": "4:6",
+          "text": "가로되 네가 만일 하나님의 아들이어든 뛰어내리라 기록하였으되 저가 너를 위하여 그 사자들을 명하시리니 저희가 손으로 너를 받들어 발이 돌에 부딪히지 않게 하리로다 하였느니라",
+          "en": "“If You are the Son of God,” he said, “throw Yourself down. For it is written: ‘He will command His angels concerning You, and they will lift You up in their hands, so that You will not strike Your foot against a stone.’”",
+          "fbv": "“If you really are the son of God, then throw yourself off,” he told Jesus. “As Scripture says, ‘He will order his angels to save you from harm. They will catch you so that you won't fall by tripping over a stone.’”"
+        },
+        {
+          "num": "4:7",
+          "text": "예수께서 이르시되 또 기록되었으되 주 너의 하나님을 시험치 말라 하였느니라 하신대",
+          "en": "Jesus replied, “It is also written: ‘Do not put the Lord your God to the test.’”",
+          "fbv": "Jesus answered, “As Scripture also says, ‘You shall not tempt the Lord your God.’”"
+        },
+        {
+          "num": "4:8",
+          "text": "마귀가 또 그를 데리고 지극히 높은 산으로 가서 천하 만국과 그 영광을 보여",
+          "en": "Again, the devil took Him to a very high mountain and showed Him all the kingdoms of the world and their glory.",
+          "fbv": "Then the devil took Jesus to a very high mountain and showed him all the kingdoms of the world in all their glory."
+        },
+        {
+          "num": "4:9",
+          "text": "가로되 만일 내게 엎드려 경배하면 이 모든 것을 네게 주리라",
+          "en": "“All this I will give You,” he said, “if You will fall down and worship me.”",
+          "fbv": "He said to Jesus, “I will give you all these if you fall down on your knees and worship me.”"
+        },
+        {
+          "num": "4:10",
+          "text": "이에 예수께서 말씀하시되 사단아 물러가라 기록되었으되 주 너의 하나님께 경배하고 다만 그를 섬기라 하였느니라",
+          "en": "“Away from Me, Satan!” Jesus told him. “For it is written: ‘Worship the Lord your God and serve Him only.’”",
+          "fbv": "“Go away, Satan!” said Jesus. “As Scripture says, ‘You shall worship the Lord your God and serve him, and him alone.’”"
+        },
+        {
+          "num": "4:11",
+          "text": "이에 마귀는 예수를 떠나고 천사들이 나아와서 수종드니라",
+          "en": "Then the devil left Him, and angels came and ministered to Him.",
+          "fbv": "Then the devil left him, and angels came to care for him."
+        }
+      ],
+      "questionSets": {
+        "easy": [
+          {
+            "id": "easy-1",
+            "type": "fact",
+            "badge": "관찰 · 본문이 말하는 것",
+            "prompt": "예수님이 요단강에서 세례를 받으시고 물에서 올라오실 때, 하늘에서 어떤 소리가 들렸나요?",
+            "verseHint": "3:16–17",
+            "leaderNudge": "3장 17절에서 하늘로부터 들려온 음성이 예수님을 누구라고 부르는지 그대로 찾아보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "하늘이 열리고 성령이 비둘기처럼 내려 예수님 위에 임하셨습니다. 그리고 하늘에서 '이는 내 사랑하는 아들이요 내 기뻐하는 자라'는 하나님의 음성이 들렸습니다.",
+              "gospel": "하나님은 예수님이 어떤 일을 하기 전부터 이미 그 존재 자체를 사랑하고 기뻐하셨습니다."
+            }
+          },
+          {
+            "id": "easy-2",
+            "type": "fact",
+            "badge": "관찰 · 본문이 말하는 것",
+            "prompt": "사십 일을 금식하신 예수님께 마귀가 다가와 돌들이 무엇이 되게 하라고 시험했나요?",
+            "verseHint": "4:2–3",
+            "leaderNudge": "4장 3절에서 시험하는 자가 예수님의 굶주림을 파고들며 요구한 것이 무엇인지 살펴보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "마귀는 사십 일 동안 굶주리신 예수님께 '만일 하나님의 아들이어든' 이 돌들이 떡덩이가 되게 하라고 시험했습니다.",
+              "gospel": "마귀는 우리가 가장 약하고 배고픈 순간을 노려 하나님의 사랑을 의심하게 만듭니다."
+            }
+          },
+          {
+            "id": "easy-3",
+            "type": "interpretation",
+            "badge": "해석 · 본문의 의미",
+            "prompt": "예수님은 사람이 떡으로만 사는 것이 아니라 무엇으로 산다고 대답하셨나요?",
+            "verseHint": "4:4",
+            "leaderNudge": "4장 4절에서 예수님이 떡과 대조하여 말씀하신 생명의 근원이 무엇인지 확인해 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "예수님은 사람이 떡으로만 살 것이 아니라 하나님의 입으로 나오는 모든 말씀으로 살 것이라고 대답하셨습니다. 육신의 양식보다 하나님의 말씀이 생명의 근원임을 분명히 하신 것입니다.",
+              "gospel": "세상의 조건이 채워져야 사는 것이 아니라, 하나님의 말씀이 우리를 살게 합니다."
+            }
+          },
+          {
+            "id": "easy-4",
+            "type": "christ",
+            "badge": "그리스도의 발견",
+            "prompt": "광야에서 말씀으로 승리하신 예수님은 오늘 우리에게 어떤 생명의 양식으로 다가오시나요?",
+            "verseHint": "4:4",
+            "crossRef": "요한복음 6:35",
+            "leaderNudge": "연결 말씀을 읽고, 굶주린 우리에게 예수님이 친히 무엇이 되어 주시는지 묵상해 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "예수님은 단순히 떡을 만들어 주시는 분이 아니라, 친히 우리의 영혼을 배부르게 하는 생명의 떡으로 오셨습니다.",
+              "gospel": "예수님께 나아가는 자는 결코 주리지 않고 목마르지 않는 참된 만족을 얻습니다.",
+              "keyword": "생명의 떡 (헬라어 '아르토스 테스 조에스': 육신의 배고픔을 넘어 영원한 생명을 주는 양식)"
+            },
+            "crossRefEn": "John 6:35",
+            "crossRefText": "예수께서 가라사대 내가 곧 생명의 떡이니 내게 오는 자는 결코 주리지 아니할 터이요 나를 믿는 자는 영원히 목마르지 아니하리라",
+            "crossRefTextEn": "Jesus answered, “I am the bread of life. Whoever comes to Me will never hunger, and whoever believes in Me will never thirst.",
+            "crossRefTextFbv": "“I am the bread of life,” Jesus replied. “Anyone who comes to me will never be hungry again, and anyone who trusts in me will never be thirsty again."
+          }
+        ],
+        "medium": [
+          {
+            "id": "fact-1",
+            "type": "fact",
+            "badge": "관찰 · 본문이 말하는 것",
+            "prompt": "요한이 예수님께 세례를 베풀기를 주저했을 때, 예수님은 왜 허락하라고 말씀하셨나요?",
+            "verseHint": "3:14–15",
+            "leaderNudge": "3장 15절에서 예수님이 세례를 받으시는 이유를 '모든'이라는 단어와 함께 찾아보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "예수님은 '우리가 이와 같이 하여 모든 의를 이루는 것이 합당하니라'고 말씀하셨습니다. 죄가 없으시지만 죄인들과 같은 자리에 서서 하나님의 구원 계획을 온전히 이루기 위함이었습니다.",
+              "gospel": "예수님은 우리의 죄와 연약함을 대신 짊어지시기 위해 낮아짐의 자리로 먼저 걸어 들어오셨습니다."
+            }
+          },
+          {
+            "id": "fact-2",
+            "type": "fact",
+            "badge": "관찰 · 본문이 말하는 것",
+            "prompt": "마귀가 성전 꼭대기와 높은 산으로 예수님을 데려가 각각 무엇을 요구했나요?",
+            "verseHint": "4:5–9",
+            "leaderNudge": "4장 6절과 9절에서 마귀가 내건 조건과 요구가 무엇인지 차례로 비교해 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "성전 꼭대기에서는 하나님의 아들이라면 뛰어내려 보라고(하나님을 시험하라고) 요구했고, 높은 산에서는 천하 만국을 줄 테니 자신에게 엎드려 경배하라고 요구했습니다.",
+              "gospel": "마귀는 십자가의 고난 없이 영광과 권세를 얻으라는 거짓된 지름길을 제시합니다."
+            }
+          },
+          {
+            "id": "interpret-1",
+            "type": "interpretation",
+            "badge": "해석 · 당시 맥락의 의미",
+            "prompt": "예수님은 마귀의 세 가지 시험을 모두 어떤 방식으로 물리치셨나요?",
+            "verseHint": "4:4, 4:7, 4:10",
+            "leaderNudge": "4장 4절, 7절, 10절에서 예수님이 대답을 시작하실 때 공통으로 쓰신 표현에 주목해 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "예수님은 세 번 모두 '기록되었으되'라고 말씀하시며 구약 성경의 말씀으로 마귀의 시험을 물리치셨습니다. 자신의 신적 능력을 과시하지 않고, 한 인간으로서 하나님의 말씀에 철저히 순종하셨습니다.",
+              "gospel": "우리의 힘이 아니라 기록된 하나님의 말씀만이 사탄의 거짓을 이기는 유일한 능력입니다."
+            }
+          },
+          {
+            "id": "interpret-2",
+            "type": "reflection",
+            "badge": "성찰 · 말씀 앞의 내 모습",
+            "prompt": "먹고사는 문제(떡), 인정받으려는 욕구(성전), 세상의 성공(만국) 중 요즘 나를 가장 흔드는 유혹은 무엇인가요?",
+            "verseHint": "4:3–9",
+            "leaderNudge": "세 가지 시험 중 내 마음의 불안이나 욕망과 가장 맞닿아 있는 한 가지를 정직하게 돌아보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "우리는 종종 당장의 필요와 세상의 인정, 눈에 보이는 성공 앞에서 하나님의 말씀을 뒤로 미루곤 합니다. 내 힘으로 안전과 영광을 챙기려는 마음이 유혹의 통로가 됩니다.",
+              "gospel": "우리의 힘으로는 이 유혹들을 온전히 이겨낼 수 없기에, 우리를 대신해 승리하신 주님이 필요합니다."
+            }
+          },
+          {
+            "id": "christ-1",
+            "type": "christ",
+            "badge": "그리스도의 발견",
+            "prompt": "우리와 똑같이 시험을 받으셨지만 죄가 없으신 예수님은 오늘 연약한 우리를 어떻게 도우시나요?",
+            "verseHint": "4:1–11",
+            "crossRef": "히브리서 4:15–16",
+            "leaderNudge": "연결 말씀을 통해, 시험을 이기신 예수님이 오늘 우리에게 어떤 대제사장이 되어 주시는지 살펴보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "예수님은 우리의 연약함을 동정하지 못하실 분이 아니라, 모든 일에 우리와 똑같이 시험을 받으셨으되 죄는 없으신 분입니다. 그러므로 우리는 그분의 은혜의 보좌 앞에 담대히 나아갈 수 있습니다.",
+              "gospel": "내가 넘어질 때에도 나를 정죄하지 않으시고, 도우시는 은혜를 베푸시는 주님이 곁에 계십니다.",
+              "keyword": "동정하시는 대제사장 (헬라어 '쉼파데오': 함께 아파하며 고통을 나누시는 분)"
+            },
+            "crossRefEn": "Hebrews 4:15-16",
+            "crossRefText": "우리에게 있는 대제사장은 우리 연약함을 체휼하지 아니하는 자가 아니요 모든 일에 우리와 한결 같이 시험을 받은 자로되 죄는 없으시니라 그러므로 우리가 긍휼하심을 받고 때를 따라 돕는 은혜를 얻기 위하여 은혜의 보좌 앞에 담대히 나아갈 것이니라",
+            "crossRefTextEn": "For we do not have a high priest who is unable to sympathize with our weaknesses, but we have one who was tempted in every way that we are, yet was without sin. Let us then approach the throne of grace with confidence, so that we may receive mercy and find grace to help us in our time of need.",
+            "crossRefTextFbv": "For the high priest we have isn't one who doesn't sympathize with our weaknesses, but one who was tempted in all the ways we are, but did not sin. So we should go confidently to God on his throne of grace so we can receive mercy, and discover grace to help us when we really need it."
+          }
+        ],
+        "advanced": [
+          {
+            "id": "adv-0",
+            "type": "outline",
+            "badge": "구조 · 문단 나누기",
+            "prompt": "오늘 본문을 세 개의 흐름으로 나누어 각 문단에 나만의 소제목을 붙여 보세요.",
+            "verseHint": "3:13–4:11",
+            "leaderNudge": "장소와 사건의 변화(요단강 → 광야의 세 가지 시험 → 시험의 끝)를 따라 각 문단의 핵심을 한 줄로 요약해 보세요.",
+            "placeholder": "",
+            "sections": [
+              {
+                "range": "3:13–17절",
+                "guide": "요단강에서의 세례"
+              },
+              {
+                "range": "4:1–10절",
+                "guide": "광야에서의 세 가지 시험"
+              },
+              {
+                "range": "4:11절",
+                "guide": "마귀가 떠나고 천사가 수종듦"
+              }
+            ],
+            "sampleAnswer": {
+              "summary": "1) 3:13–17절: 모든 의를 이루기 위해 세례를 받으시고 아들로 인정받으심 2) 4:1–10절: 성령께 이끌려 광야에서 말씀으로 세 가지 시험을 이기심 3) 4:11절: 마귀가 떠나가고 천사들이 수종듦.",
+              "gospel": "하나님의 아들이라는 정체성은 광야의 시험을 통해 더욱 선명하게 증명됩니다."
+            }
+          },
+          {
+            "id": "adv-1",
+            "type": "structure",
+            "badge": "관찰 · 흐름과 구조",
+            "prompt": "3장 17절의 하늘의 선언('내 사랑하는 아들')과 4장 3절, 6절의 마귀의 말('네가 만일 하나님의 아들이어든')은 어떻게 대조되나요?",
+            "verseHint": "3:17, 4:3, 4:6",
+            "leaderNudge": "하나님이 이미 선포하신 사실에 대해 마귀가 어떤 접속사('만일')를 붙여 흔들려 하는지 비교해 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "하나님은 예수님을 분명히 '내 사랑하는 아들'이라 선언하셨지만, 마귀는 '네가 만일 하나님의 아들이어든'이라며 그 정체성을 의심하고 스스로 증명해 보라고 부추깁니다.",
+              "gospel": "마귀의 전략은 언제나 하나님이 주신 자녀의 정체성을 의심하게 만드는 것입니다."
+            }
+          },
+          {
+            "id": "adv-2",
+            "type": "fact",
+            "badge": "관찰 · 본문이 말하는 것",
+            "prompt": "4장 1절에서 예수님을 광야로 이끄신 분은 누구이며, 그 목적은 무엇이었나요?",
+            "verseHint": "4:1",
+            "leaderNudge": "4장 1절에서 '이끌리어'라는 동사의 주체가 누구인지 정확히 확인해 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "예수님을 광야로 이끄신 분은 마귀가 아니라 '성령'이셨습니다. 그 목적은 마귀에게 시험을 받으시는 것이었습니다.",
+              "gospel": "광야의 시험조차 하나님의 구원 계획과 성령의 인도하심 안에 있었습니다."
+            }
+          },
+          {
+            "id": "adv-3",
+            "type": "interpretation",
+            "badge": "해석 · 당시 맥락의 의미",
+            "prompt": "예수님이 광야에서 사십 일을 금식하시고 신명기 말씀으로 시험을 이기신 것은 이스라엘의 어떤 역사와 연결되나요?",
+            "verseHint": "4:2–10",
+            "leaderNudge": "구약에서 이스라엘 백성이 사십 년 동안 광야에서 겪었던 실패와 예수님의 승리를 대조해 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "이스라엘은 광야 40년 동안 먹을 것과 물로 인해 하나님을 원망하고 시험하며 우상을 섬겼습니다. 그러나 참 이스라엘이신 예수님은 40일 금식 후 같은 시험 앞에서 신명기 말씀에 순종하며 온전히 승리하셨습니다.",
+              "gospel": "이스라엘이 실패한 자리에서 예수님이 대신 순종하심으로 구원의 길을 여셨습니다."
+            }
+          },
+          {
+            "id": "adv-4",
+            "type": "interpretation",
+            "badge": "심화 해석 · 본문의 핵심",
+            "prompt": "마귀가 '성경 말씀'(시편 91편)을 인용하며 뛰어내리라고 유혹할 때, 예수님은 왜 그것을 거절하셨나요?",
+            "verseHint": "4:6–7",
+            "leaderNudge": "4장 7절에서 예수님이 인용하신 말씀이 하나님과 우리의 관계에 대해 무엇을 경계하는지 살펴보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "마귀는 말씀을 교묘하게 이용해 하나님을 내 뜻대로 움직이려(시험하려) 했습니다. 예수님은 '주 너의 하나님을 시험치 말라'는 말씀으로, 말씀은 내 욕망을 채우는 도구가 아니라 순종의 기준임을 보이셨습니다.",
+              "gospel": "참된 믿음은 하나님을 시험하여 증명받는 것이 아니라, 그분의 말씀을 신뢰하고 따르는 것입니다."
+            }
+          },
+          {
+            "id": "adv-5",
+            "type": "reflection",
+            "badge": "성찰 · 우리의 한계와 우상",
+            "prompt": "내 삶에서 하나님을 경배하기보다 눈에 보이는 떡과 세상의 영광을 얻기 위해 타협하고 싶은 마음의 우상은 무엇인가요?",
+            "verseHint": "4:8–10",
+            "leaderNudge": "4장 10절의 '다만 그를 섬기라'는 말씀 앞에서, 내 마음을 나누어 빼앗고 있는 대상을 돌아보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "우리는 종종 하나님을 믿는다고 하면서도 실제로는 돈, 인정, 성공이 주는 안전감을 더 의지할 때가 많습니다. 고난 없는 영광을 바라는 마음이 우리 안의 깊은 우상입니다.",
+              "gospel": "오직 주님만을 경배하고 섬길 때, 세상의 헛된 우상으로부터 참된 자유를 얻습니다."
+            }
+          },
+          {
+            "id": "adv-6",
+            "type": "christ",
+            "badge": "그리스도의 발견",
+            "prompt": "첫 사람 아담과 이스라엘이 실패한 시험을 온전히 이기신 예수님의 순종은 우리에게 어떤 구원의 결과를 가져다주나요?",
+            "verseHint": "3:15, 4:10",
+            "crossRef": "로마서 5:19",
+            "leaderNudge": "연결 말씀을 통해, 한 사람 예수 그리스도의 순종이 오늘 우리에게 어떤 의로움을 선물하는지 묵상해 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "한 사람의 순종하지 아니함으로 많은 사람이 죄인 된 것 같이, 한 사람 예수 그리스도의 온전한 순종으로 말미암아 많은 사람이 의인이 되었습니다.",
+              "gospel": "예수님의 광야 승리는 단순한 모범이 아니라, 우리를 의롭다 하시는 구원의 근거가 됩니다.",
+              "keyword": "한 사람의 순종 (헬라어 '휘파코에': 하나님의 말씀 아래 귀를 기울여 온전히 복종함)"
+            },
+            "crossRefEn": "Romans 5:19",
+            "crossRefText": "한 사람의 순종치 아니함으로 많은 사람이 죄인 된것 같이 한 사람의 순종하심으로 많은 사람이 의인이 되리라",
+            "crossRefTextEn": "For just as through the disobedience of the one man the many were made sinners, so also through the obedience of the one man the many will be made righteous.",
+            "crossRefTextFbv": "Just as through one man's disobedience many became sinners, in the same way through one man's obedience many are made right with God."
+          }
+        ]
+      },
+      "application": {
+        "heartQuestion": "오늘 나는 하나님의 '사랑받는 자녀'라는 정체성보다, 세상의 인정이나 눈에 보이는 조건으로 내 가치를 증명하려 하고 있지는 않나요?",
+        "yieldPrompt": "내 힘으로 앞날의 필요와 안전을 통제하려는 염려를 내려놓고, 오늘 주님께 온전히 맡겨 드릴 한 가지는 무엇인가요?",
+        "actionPrompt": "오늘 세상의 유혹과 불안을 이기고, 하나님의 말씀 한 구절을 붙들며 옮길 구체적인 순종의 한 걸음은 무엇인가요?",
+        "gracePrompt": "죄인들의 세례 자리에 먼저 오시고 광야의 시험을 대신 이기신 예수님은 오늘 나에게 어떤 분으로 다가오시나요?",
+        "defaultVerseRef": "마태복음 4:4",
+        "defaultVerseText": "예수께서 대답하여 가라사대 기록되었으되 사람이 떡으로만 살것이 아니요 하나님의 입으로 나오는 모든 말씀으로 살 것이라 하였느니라 하시니",
+        "defaultVerseTextEn": "But Jesus answered, “It is written: ‘Man shall not live on bread alone, but on every word that comes from the mouth of God.’”",
+        "defaultVerseTextFbv": "Jesus answered, “As Scripture says, ‘Human beings do not live by only eating bread, but by every word that comes from the mouth of God.’”",
+        "areas": [
+          "내 마음",
+          "가정",
+          "직장·일터",
+          "교회·이웃"
+        ],
+        "suggestions": [
+          {
+            "area": "내 마음",
+            "when": "불안과 염려가 밀려올 때",
+            "action": "상황을 묵상하기 전에 '이는 내 사랑하는 아들이요'라는 하나님의 음성을 먼저 떠올리며 기도하기"
+          },
+          {
+            "area": "가정",
+            "when": "가족과 대화가 어긋나려 할 때",
+            "action": "내 기준과 감정을 앞세우기보다, 주님이 나를 품으신 것처럼 먼저 따뜻한 말 한마디 건네기"
+          },
+          {
+            "area": "직장·일터",
+            "when": "성과나 이익 앞에서 타협하고 싶을 때",
+            "action": "눈에 보이는 당장의 유익보다 정직과 성실이라는 하나님의 말씀의 기준을 선택하기"
+          },
+          {
+            "area": "교회·이웃",
+            "when": "시험과 어려움 중에 있는 지체를 볼 때",
+            "action": "판단하거나 조언하기 전에 먼저 그의 아픔에 공감하며 짧은 위로와 기도를 전해 주기"
+          }
+        ],
+        "obstaclePrompt": "오늘 말씀대로 순종하려 할 때, 나를 가장 쉽게 주저하게 만드는 내 안의 습관이나 두려움은 무엇인가요?",
+        "prayBackTemplate": "주님, \"{verse}\" 말씀처럼 세상의 조건이 아닌 주님의 말씀으로 살기를 원합니다. 오늘 주신 다짐({action})을 따라 순종하며 걸어가게 하소서. 예수님의 이름으로 기도합니다. 아멘!"
+      }
+    },
+    "2027-01-07": {
+      "date": "2027-01-07",
+      "dayLabel": "2027년 1월 7일 목요일",
+      "shortLabel": "1/7 (목)",
+      "reference": "마태복음 4:12–25",
+      "englishReference": "Matthew 4:12-25",
+      "title": "어둠을 비추는 큰 빛과 부르심",
+      "englishTitle": "A Great Light and the Call",
+      "translation": "개역한글판 (저작권 만료 공개본)",
+      "englishTranslation": "BSB (Berean Standard Bible, Public Domain)",
+      "easyEnglishTranslation": "FBV (Free Bible Version, CC BY-SA 4.0)",
+      "officialDailyBibleUrl": "https://sum.su.or.kr:8888/bible/today",
+      "reminders": {
+        "morningTitle": "마태복음 4:12–25 · 큰 빛의 시작",
+        "morningBody": "어두운 갈릴리 땅에 비친 예수님의 빛이 오늘 당신의 하루도 환히 밝히십니다.",
+        "eveningTitle": "하루를 마치기 전 · 마태복음 4:12–25",
+        "eveningBody": "지친 하루 끝, 모든 약한 것을 고치시는 주님 앞에서 잠시 쉼을 얻어 보세요."
+      },
+      "story": {
+        "narrative": "세례 요한이 감옥에 갇히자 예수님은 화려한 예루살렘이 아닌, 소외되고 어두운 '이방의 갈릴리'로 발걸음을 옮기셨습니다. 그곳에서 예수님은 '회개하라 천국이 가까웠느니라' 외치시며, 평범한 어부들에게 '나를 따라오라'고 부르셨습니다. 제자들은 곧바로 그물과 배를 버려두고 예수님을 따랐고, 예수님은 온 갈릴리를 다니시며 말씀을 가르치시고 모든 병든 자들을 고쳐주셨습니다.",
+        "takeaway": "예수님은 가장 어둡고 소외된 자리에 먼저 찾아오셔서 새 삶의 빛을 비추십니다.",
+        "prayer": "주님, 어둠 속에 있던 저에게 큰 빛으로 찾아와 주셔서 감사합니다. 오늘 제가 붙잡고 있던 염려의 그물을 내려놓고, 주님의 부르심을 따라 기쁨으로 한 걸음 내딛게 해주세요. 예수님의 이름으로 기도합니다. 아멘!"
+      },
+      "openingPrayer": "빛으로 오신 주님, 오늘 말씀을 통해 우리 삶의 어두운 부분을 비추시고 주님을 따르는 기쁨을 허락하소서. 예수님의 이름으로 기도합니다. 아멘.",
+      "icebreaker": "살면서 가장 캄캄하고 막막하다고 느꼈을 때, 내 마음에 작은 빛이 되어주었던 말이나 순간이 있다면 무엇인가요?",
+      "context": {
+        "redemptiveStage": "예수 그리스도의 복음",
+        "genreTip": "예수님의 사역 시작을 알리는 복음서 내러티브입니다. 장소와 부르심의 장면을 눈으로 그리며 읽어보세요.",
+        "author": "세리 출신 사도 마태가 유대인과 열방을 향해 예수님이 약속된 왕이심을 전하기 위해 기록했습니다.",
+        "summary": "광야에서 사탄의 시험을 이기신 예수님은 세례 요한이 잡혔다는 소식을 들으시고 갈릴리 가버나움으로 거처를 옮기시며 본격적인 공생애 사역을 시작하십니다.",
+        "glossary": [
+          {
+            "term": "이방의 갈릴리",
+            "meaning": "유대인들이 멸시하던 북쪽 변방 지역으로, 이방인들과 섞여 살던 소외된 땅입니다."
+          },
+          {
+            "term": "회개하라",
+            "meaning": "단순한 후회가 아니라, 삶의 방향과 마음을 하나님께로 돌이키라는 뜻입니다."
+          },
+          {
+            "term": "천국",
+            "meaning": "죽어서 가는 장소만이 아니라, 예수님을 통해 지금 여기서 시작되는 하나님의 다스림입니다."
+          }
+        ]
+      },
+      "verses": [
+        {
+          "num": 12,
+          "text": "예수께서 요한의 잡힘을 들으시고 갈릴리로 물러 가셨다가",
+          "en": "When Jesus heard that John had been imprisoned, He withdrew to Galilee.",
+          "fbv": "When Jesus heard that John had been arrested, he returned to Galilee."
+        },
+        {
+          "num": 13,
+          "text": "나사렛을 떠나 스불론과 납달리 지경 해변에 있는 가버나움에 가서 사시니",
+          "en": "Leaving Nazareth, He went and lived in Capernaum, which is by the sea in the region of Zebulun and Naphtali,",
+          "fbv": "Leaving Nazareth, he came to stay in Capernaum, on the shores of the sea in the regions of Zebulun and Naphthali."
+        },
+        {
+          "num": 14,
+          "text": "이는 선지자 이사야로 하신 말씀을 이루려 하심이라 일렀으되",
+          "en": "to fulfill what was spoken through the prophet Isaiah:",
+          "fbv": "This fulfilled what Isaiah the prophet said,"
+        },
+        {
+          "num": 15,
+          "text": "스불론 땅과 납달리 땅과 요단강 저편 해변 길과 이방의 갈릴리여",
+          "en": "“Land of Zebulun and land of Naphtali, the Way of the Sea, beyond the Jordan, Galilee of the Gentiles—",
+          "fbv": "“In the land of Zebulun and the land of Naphthali, on the road to the sea, across the Jordan River, in Galilee where the foreigners live:"
+        },
+        {
+          "num": 16,
+          "text": "흑암에 앉은 백성이 큰 빛을 보았고 사망의 땅과 그늘에 앉은 자들에게 빛이 비취었도다 하였느니라",
+          "en": "the people living in darkness have seen a great light; on those living in the land of the shadow of death, a light has dawned.”",
+          "fbv": "The people living in darkness saw a great light; the light of dawn has shined on those living in the land of the shadow of death.”"
+        },
+        {
+          "num": 17,
+          "text": "이때부터 예수께서 비로소 전파하여 가라사대 회개하라 천국이 가까왔느니라 하시더라",
+          "en": "From that time on Jesus began to preach, “Repent, for the kingdom of heaven is near.”",
+          "fbv": "From that time on Jesus began declaring his message, saying, “Repent, for the kingdom of heaven has arrived!”"
+        },
+        {
+          "num": 18,
+          "text": "갈릴리 해변에 다니시다가 두 형제 곧 베드로라 하는 시몬과 그 형제 안드레가 바다에 그물 던지는 것을 보시니 저희는 어부라",
+          "en": "As Jesus was walking beside the Sea of Galilee, He saw two brothers, Simon called Peter and his brother Andrew. They were casting a net into the sea, for they were fishermen.",
+          "fbv": "As he was walking by the Sea of Galilee Jesus saw two brothers. Simon, also called Peter, and his brother Andrew, were casting a net in the sea. They made their living by catching fish."
+        },
+        {
+          "num": 19,
+          "text": "말씀하시되 나를 따라 오너라 내가 너희로 사람을 낚는 어부가 되게 하리라 하시니",
+          "en": "“Come, follow Me,” Jesus said, “and I will make you fishers of men.”",
+          "fbv": "“Come and follow me, and I will teach you how to catch people,” he told them."
+        },
+        {
+          "num": 20,
+          "text": "저희가 곧 그물을 버려 두고 예수를 좇으니라",
+          "en": "And at once they left their nets and followed Him.",
+          "fbv": "They left their nets immediately and followed him."
+        },
+        {
+          "num": 21,
+          "text": "거기서 더 가시다가 다른 두 형제 곧 세베대의 아들 야고보와 그 형제 요한이 그 부친 세베대와 한가지로 배에서 그물 깁는 것을 보시고 부르시니",
+          "en": "Going on from there, He saw two other brothers, James son of Zebedee and his brother John. They were in a boat with their father Zebedee, mending their nets. Jesus called them,",
+          "fbv": "Continuing on he saw two other brothers, James and John. They were in a boat with their father Zebedee, mending their nets. He called them to follow him."
+        },
+        {
+          "num": 22,
+          "text": "저희가 곧 배와 부친을 버려두고 예수를 좇으니라",
+          "en": "and immediately they left the boat and their father and followed Him.",
+          "fbv": "They left the boat and their father immediately, and followed him."
+        },
+        {
+          "num": 23,
+          "text": "예수께서 온 갈릴리에 두루 다니사 저희 회당에서 가르치시며 천국 복음을 전파하시며 백성 중에 모든 병과 모든 약한 것을 고치시니",
+          "en": "Jesus went throughout Galilee, teaching in their synagogues, preaching the gospel of the kingdom, and healing every disease and sickness among the people.",
+          "fbv": "Jesus traveled throughout Galilee, teaching in the synagogues, telling the good news of the kingdom, and healing all the diseases and illnesses the people had."
+        },
+        {
+          "num": 24,
+          "text": "그의 소문이 온 수리아에 퍼진지라 사람들이 모든 앓는 자 곧 각색 병과 고통에 걸린 자, 귀신 들린 자, 간질하는 자, 중풍병자들을 데려오니 저희를 고치시더라",
+          "en": "News about Him spread all over Syria, and people brought to Him all who were ill with various diseases, those suffering acute pain, the demon-possessed, those having seizures, and the paralyzed, and He healed them.",
+          "fbv": "News about him spread throughout the province of Syria. They brought everyone who was sick to him: people troubled by seizures, the demon-possessed, those who were mentally ill, people who were paralyzed, and he healed all of them."
+        },
+        {
+          "num": 25,
+          "text": "갈릴리와 데가볼리와 예루살렘과 유대와 요단강 건너편에서 허다한 무리가 좇으니라",
+          "en": "Large crowds followed Him, having come from Galilee, the Decapolis, Jerusalem, Judea, and beyond the Jordan.",
+          "fbv": "Large crowds followed him from Galilee, Decapolis, Jerusalem, Judea, and the region beyond Jordan."
+        }
+      ],
+      "questionSets": {
+        "easy": [
+          {
+            "id": "easy-1",
+            "type": "fact",
+            "badge": "관찰 · 본문이 말하는 것",
+            "prompt": "12~16절에서 예수님은 어디로 가셨으며, 그 땅의 백성들에게 무엇이 비취었다고 말씀하나요?",
+            "verseHint": "마태복음 4:12-16",
+            "leaderNudge": "예수님이 가신 지역 이름과 16절에서 '흑암에 앉은 백성'이 본 것이 무엇인지 찾아보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "예수님은 갈릴리 가버나움(스불론과 납달리 땅)으로 가셨습니다. 그곳의 흑암에 앉은 백성들이 '큰 빛'을 보았고, 사망의 땅에 빛이 비취었습니다.",
+              "gospel": "예수님은 스스로 빛을 낼 수 없는 어두운 땅에 직접 찾아오시는 분입니다."
+            }
+          },
+          {
+            "id": "easy-2",
+            "type": "fact",
+            "badge": "관찰 · 본문이 말하는 것",
+            "prompt": "19~22절에서 예수님이 어부 형제들을 부르셨을 때, 그들은 어떻게 반응했나요?",
+            "verseHint": "마태복음 4:19-22",
+            "leaderNudge": "20절과 22절에서 제자들이 '곧' 무엇을 버려두고 누구를 따랐는지 살펴보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "베드로와 안드레는 곧 그물을 버려두고 예수님을 따랐고, 야고보와 요한도 곧 배와 아버지를 버려두고 예수님을 따랐습니다.",
+              "gospel": "예수님의 부르심에는 망설임을 뛰어넘게 하는 따뜻한 능력과 권위가 있습니다."
+            }
+          },
+          {
+            "id": "easy-3",
+            "type": "interpretation",
+            "badge": "해석 · 본문의 의미",
+            "prompt": "예수님이 어둡고 소외된 갈릴리에서 병든 자들을 고치시고 제자들을 부르신 것은 우리에게 어떤 소망을 주나요?",
+            "verseHint": "마태복음 4:16, 23-24",
+            "leaderNudge": "예수님이 화려한 곳이 아니라 아픔과 어둠이 있는 곳에 먼저 찾아가신 이유를 생각해 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "하나님은 우리의 부족함이나 어두운 현실을 외면하지 않으시고, 가장 먼저 찾아와 회복시키시는 분임을 보여줍니다.",
+              "gospel": "어떤 형편에 있든지 예수님께 나아가면 새 삶과 치유를 얻을 수 있습니다."
+            }
+          },
+          {
+            "id": "easy-4",
+            "type": "christ",
+            "badge": "그리스도의 발견",
+            "prompt": "갈릴리의 어둠을 비추신 예수님은 오늘 연결 말씀을 통해 우리에게 어떤 분으로 다가오시나요?",
+            "verseHint": "마태복음 4:16",
+            "crossRef": "요한복음 8:12",
+            "leaderNudge": "예수님이 자신을 무엇이라 소개하시며, 그분을 따르는 자에게 어떤 약속을 주시는지 연결해 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "예수님은 세상의 빛으로 오셔서, 어둠 속에 헤매는 우리를 생명의 빛으로 인도하시는 분입니다.",
+              "gospel": "오늘도 주님을 따라 한 걸음 내딛을 때, 우리 삶의 어둠은 물러가고 참된 생명의 빛이 비춥니다.",
+              "keyword": "큰 빛(포스 메가) — 어둠을 완전히 몰아내고 생명을 주는 구원의 빛을 뜻합니다."
+            },
+            "crossRefEn": "John 8:12",
+            "crossRefText": "예수께서 또 일러 가라사대 나는 세상의 빛이니 나를 따르는 자는 어두움에 다니지 아니하고 생명의 빛을 얻으리라",
+            "crossRefTextEn": "Once again, Jesus spoke to the people and said, “I am the light of the world. Whoever follows Me will never walk in the darkness, but will have the light of life.”",
+            "crossRefTextFbv": "Jesus spoke again to the people, telling them, “I am the light of the world. If you follow me you won't walk in darkness for you will have the life-giving light.”"
+          }
+        ],
+        "medium": [
+          {
+            "id": "fact-1",
+            "type": "fact",
+            "badge": "관찰 · 본문이 말하는 것",
+            "prompt": "17절에서 예수님이 비로소 전파하신 첫 메시지의 핵심 내용은 무엇인가요?",
+            "verseHint": "마태복음 4:17",
+            "leaderNudge": "예수님이 선포하신 명령과 그 이유('천국이...')를 그대로 찾아보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "예수님은 '회개하라 천국이 가까왔느니라'고 선포하셨습니다.",
+              "gospel": "하나님 나라는 멀리 있는 것이 아니라 예수님과 함께 우리 곁에 가까이 다가왔습니다."
+            }
+          },
+          {
+            "id": "fact-2",
+            "type": "fact",
+            "badge": "관찰 · 본문이 말하는 것",
+            "prompt": "23~24절에서 예수님이 온 갈릴리에 두루 다니시며 행하신 세 가지 사역은 무엇인가요?",
+            "verseHint": "마태복음 4:23-24",
+            "leaderNudge": "23절의 동사 세 가지(가르치시며, 전파하시며, 고치시니)를 주목해 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "회당에서 가르치시고, 천국 복음을 전파하시며, 백성 중의 모든 병과 약한 것을 고치셨습니다.",
+              "gospel": "예수님의 사역은 영혼의 구원뿐만 아니라 육체와 삶의 전인적인 회복을 포함합니다."
+            }
+          },
+          {
+            "id": "interpret-1",
+            "type": "interpretation",
+            "badge": "해석 · 당시 맥락의 의미",
+            "prompt": "유대인들이 멸시하던 '이방의 갈릴리'에서 천국 복음이 먼저 선포된 것은 당시 사람들에게 어떤 의미였을까요?",
+            "verseHint": "마태복음 4:13-16",
+            "leaderNudge": "15절의 '이방의 갈릴리'라는 표현과 16절의 '사망의 땅과 그늘'을 연결해 의미를 묵상해 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "하나님의 구원이 특정 지역이나 자격 있는 사람들에게만 제한되지 않고, 가장 소외되고 어두운 곳에서부터 시작됨을 보여줍니다.",
+              "gospel": "복음은 세상의 기준과 달리, 스스로 의롭다 여기는 자가 아니라 빛이 필요한 연약한 자에게 먼저 임합니다."
+            }
+          },
+          {
+            "id": "interpret-2",
+            "type": "reflection",
+            "badge": "성찰 · 말씀 앞의 내 모습",
+            "prompt": "제자들은 곧바로 그물과 배를 버려두고 예수님을 따랐는데, 오늘 내가 주님을 온전히 따르지 못하게 붙잡고 있는 '나의 그물'은 무엇인가요?",
+            "verseHint": "마태복음 4:20, 22",
+            "leaderNudge": "내가 의지하고 있는 익숙한 안전지대나 내려놓기 두려워하는 삶의 영역을 정직하게 떠올려 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "내 힘으로 삶을 통제하려는 불안, 세상의 인정과 물질적 안정에 대한 집착이 주님을 따르는 걸음을 주저하게 만듭니다.",
+              "gospel": "내 힘으로 쥔 그물은 나를 지켜주지 못하지만, 주님을 따를 때 참된 안전과 사명을 얻게 됩니다."
+            }
+          },
+          {
+            "id": "christ-1",
+            "type": "christ",
+            "badge": "그리스도의 발견",
+            "prompt": "스스로 어둠에서 벗어날 수 없는 우리의 한계를, 연결 말씀 속 예수님은 어떻게 해결해 주시나요?",
+            "verseHint": "마태복음 4:16-17",
+            "crossRef": "골로새서 1:13",
+            "leaderNudge": "우리가 스스로 옮겨가는 것이 아니라, 하나님이 예수님 안에서 우리를 어디에서 어디로 '옮기셨는지' 살펴보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "예수님은 십자가의 은혜로 우리를 흑암의 권세에서 건져내시고, 당신의 사랑의 나라로 옮겨주셨습니다.",
+              "gospel": "우리의 결단만으로 천국에 들어가는 것이 아니라, 주님이 이미 열어주신 은혜의 나라로 우리를 초대하십니다.",
+              "keyword": "메타노에오(회개하다) — 단순한 반성이 아니라 어둠에서 빛으로, 주인 바뀜을 뜻하는 전인격적 전환입니다."
+            },
+            "crossRefEn": "Colossians 1:13",
+            "crossRefText": "그가 우리를 흑암의 권세에서 건져내사 그의 사랑의 아들의 나라로 옮기셨으니",
+            "crossRefTextEn": "He has rescued us from the dominion of darkness and brought us into the kingdom of His beloved Son,",
+            "crossRefTextFbv": "He rescued us from the tyranny of darkness and brought us into the kingdom of the Son he loves,"
+          }
+        ],
+        "advanced": [
+          {
+            "id": "adv-0",
+            "type": "outline",
+            "badge": "구조 · 문단 나누기",
+            "prompt": "본문 전체의 흐름을 한눈에 볼 수 있도록, 아래 세 문단에 나만의 소제목을 붙여보세요.",
+            "verseHint": "마태복음 4:12-25",
+            "leaderNudge": "장소의 이동(갈릴리)과 예수님의 핵심 행동(선포, 부르심, 치유)을 중심으로 제목을 정해보세요.",
+            "placeholder": "",
+            "sections": [
+              {
+                "range": "12–17절",
+                "guide": "빛과 천국의 선포"
+              },
+              {
+                "range": "18–22절",
+                "guide": "제자들의 부르심"
+              },
+              {
+                "range": "23–25절",
+                "guide": "가르침과 치유 사역"
+              }
+            ],
+            "sampleAnswer": {
+              "summary": "12-17절: 갈릴리에 비친 큰 빛과 천국 복음의 시작 / 18-22절: 사람을 낚는 어부로 부르심 / 23-25절: 온 갈릴리에 퍼진 치유와 말씀의 능력.",
+              "gospel": "예수님의 사역은 예언의 성취(빛)에서 시작해 제자 공동체를 세우고, 세상의 아픔을 치유하는 하나님 나라의 확장으로 이어집니다."
+            }
+          },
+          {
+            "id": "adv-1",
+            "type": "structure",
+            "badge": "관찰 · 흐름과 구조",
+            "prompt": "12절에서 세례 요한이 잡힌 사건과 17절 '이때부터 예수께서 비로소'라는 표현은 사역의 전환점을 어떻게 보여주나요?",
+            "verseHint": "마태복음 4:12, 17",
+            "leaderNudge": "요한의 사역이 멈춘 시점과 예수님의 공적 선포가 시작되는 시점의 연결고리를 살펴보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "세례 요한의 예비 사역이 마무리되면서, 이제 약속된 메시아이신 예수님이 직접 천국 복음을 선포하시는 새 시대가 열렸음을 보여줍니다.",
+              "gospel": "세상의 권력이 요한을 가두어도, 하나님의 구원 역사는 예수님을 통해 멈추지 않고 더욱 힘차게 시작됩니다."
+            }
+          },
+          {
+            "id": "adv-2",
+            "type": "fact",
+            "badge": "관찰 · 본문이 말하는 것",
+            "prompt": "24~25절에서 예수님께 나아온 사람들의 상태와 그들이 몰려온 지역들은 얼마나 넓고 다양했나요?",
+            "verseHint": "마태복음 4:24-25",
+            "leaderNudge": "24절에 나열된 병의 종류와 25절에 등장하는 지명들을 하나씩 짚어보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "각색 병, 고통, 귀신 들림, 간질, 중풍병 등 모든 연약한 자들이 왔고, 갈릴리·데가볼리·예루살렘·유대·요단강 건너편 등 유대와 이방 지역 전역에서 무리가 따랐습니다.",
+              "gospel": "예수님의 치유와 통치 앞에는 지역적 경계도, 고치지 못할 절망의 병도 존재하지 않습니다."
+            }
+          },
+          {
+            "id": "adv-3",
+            "type": "interpretation",
+            "badge": "해석 · 당시 맥락의 의미",
+            "prompt": "마태가 14~16절에서 이사야 선지자의 말씀을 인용한 것은, 예수님의 갈릴리 사역이 우연이 아님을 어떻게 증명하나요?",
+            "verseHint": "마태복음 4:14-16",
+            "leaderNudge": "14절의 '이루려 하심이라'는 표현이 구약의 약속과 어떻게 맞물리는지 생각해 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "예수님이 갈릴리로 가신 것은 요한을 피한 도피가 아니라, 수백 년 전 이사야를 통해 약속하신 구속사의 계획을 정확히 성취하신 것입니다.",
+              "gospel": "하나님은 역사 속에서 한 번도 약속을 잊지 않으시며, 예수 그리스도 안에서 모든 말씀을 신실하게 이루십니다."
+            }
+          },
+          {
+            "id": "adv-4",
+            "type": "interpretation",
+            "badge": "심화 해석 · 본문의 핵심",
+            "prompt": "예수님이 제자들에게 '나를 따라 오너라 내가 너희로 사람을 낚는 어부가 되게 하리라'고 하신 말씀의 핵심은 무엇인가요?",
+            "verseHint": "마태복음 4:19",
+            "leaderNudge": "'되게 하리라'는 주체가 누구인지, 그리고 제자들의 기존 직업이 어떻게 새롭게 변화되는지 주목해 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "제자들의 자격이나 능력이 아니라, 예수님을 따를 때 주님이 친히 그들을 생명을 살리는 새로운 사명자로 빚어 가시겠다는 약속입니다.",
+              "gospel": "부르심의 핵심은 내가 무엇을 해내는가가 아니라, 주님을 따라가며 주님이 나를 빚으시도록 내어드리는 것입니다."
+            }
+          },
+          {
+            "id": "adv-5",
+            "type": "reflection",
+            "badge": "성찰 · 우리의 한계와 우상",
+            "prompt": "생계를 책임지던 배와 그물, 아버지까지 두고 따른 제자들 앞에서, 오늘 내가 주님보다 더 안전하다고 믿고 의지하는 우상은 무엇인가요?",
+            "verseHint": "마태복음 4:20-22",
+            "leaderNudge": "주님의 부르심보다 내 계획, 재정, 관계의 안정을 우선시하며 순종을 미루는 마음의 중심을 돌아보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "하나님의 통치보다 내 손에 쥔 물질과 익숙한 환경을 더 신뢰하며, 주님이 부르실 때 계산부터 앞세우는 불신이 내 안의 우상입니다.",
+              "gospel": "우리의 진짜 안전은 내가 쥔 배와 그물이 아니라, 우리를 부르시고 책임지시는 주님의 손에 있습니다."
+            }
+          },
+          {
+            "id": "adv-6",
+            "type": "christ",
+            "badge": "그리스도의 발견",
+            "prompt": "갈릴리에서 시작된 큰 빛과 하나님 나라의 통치는, 연결 말씀 속 새 창조에서 어떻게 최종 완성되나요?",
+            "verseHint": "마태복음 4:16-17, 23",
+            "crossRef": "요한계시록 21:23",
+            "leaderNudge": "새 예루살렘에서 해와 달이 쓸데없는 이유와 누가 영원한 빛이 되시는지 확인해 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "갈릴리의 어둠을 비추신 예수님은 장차 새 하늘과 새 땅에서 어린 양으로서 영원한 등불이 되시어, 모든 눈물과 어둠이 없는 완전한 하나님 나라를 이루십니다.",
+              "gospel": "오늘 우리가 맛보는 치유와 부르심은 장차 완성될 영원한 빛의 나라를 미리 살아가는 은혜의 시작입니다.",
+              "keyword": "갈릴리아 톤 에트논(이방의 갈릴리) — 멸시받던 변방에서 시작된 복음이 온 열방과 새 창조의 빛으로 완성됨을 보여줍니다."
+            },
+            "crossRefEn": "Revelation 21:23",
+            "crossRefText": "그 성은 해나 달의 비췸이 쓸데 없으니 이는 하나님의 영광이 비취고 어린 양이 그 등이 되심이라",
+            "crossRefTextEn": "And the city has no need of sun or moon to shine on it, because the glory of God illuminates the city, and the Lamb is its lamp.",
+            "crossRefTextFbv": "The city does not need the sun or the moon to shine on it because the glory of God provides its light—the Lamb is its lamp."
+          }
+        ]
+      },
+      "application": {
+        "heartQuestion": "지금 내 마음속에서 주님의 빛이 비추기를 가장 두려워하거나 숨기고 싶은 어두운 영역은 무엇인가요?",
+        "yieldPrompt": "내 힘으로 쥐고 있던 익숙한 그물(염려, 통제, 계획) 중 오늘 주님 앞에 내려놓고 맡겨드릴 한 가지는 무엇인가요?",
+        "actionPrompt": "오늘 그 염려의 그물을 내려놓고, 빛 되신 주님을 따라 옮길 아주 구체적인 한 걸음은 무엇인가요?",
+        "gracePrompt": "오늘 말씀을 통해 만난 예수님은 어떤 분이신가요?",
+        "defaultVerseRef": "마태복음 4:17",
+        "defaultVerseText": "이때부터 예수께서 비로소 전파하여 가라사대 회개하라 천국이 가까왔느니라 하시더라",
+        "defaultVerseTextEn": "From that time on Jesus began to preach, “Repent, for the kingdom of heaven is near.”",
+        "defaultVerseTextFbv": "From that time on Jesus began declaring his message, saying, “Repent, for the kingdom of heaven has arrived!”",
+        "areas": [
+          "내 마음",
+          "가정",
+          "직장·일터",
+          "교회·이웃"
+        ],
+        "suggestions": [
+          {
+            "area": "내 마음",
+            "when": "아침에 일어나 불안이 밀려올 때",
+            "action": "'주님이 나의 큰 빛이십니다'라고 고백하며 염려를 맡기기"
+          },
+          {
+            "area": "가정",
+            "when": "저녁 식사 후 가족과 대화할 때",
+            "action": "지치고 약한 가족의 마음을 먼저 듣고 따뜻하게 격려하기"
+          },
+          {
+            "area": "직장·일터",
+            "when": "업무 중 내 힘으로 안 되어 조급할 때",
+            "action": "잠시 멈추고 주님의 지혜를 구하는 짧은 기도 드리기"
+          },
+          {
+            "area": "교회·이웃",
+            "when": "주변에 소외되거나 아픈 지체가 보일 때",
+            "action": "먼저 안부 메시지를 보내며 주님의 빛과 위로 전하기"
+          }
+        ],
+        "obstaclePrompt": "오늘의 결단을 방해할 수 있는 내 안의 습관이나 두려움은 무엇인가요?",
+        "prayBackTemplate": "주님, \"{verse}\" 말씀처럼 어두운 제 삶에 큰 빛으로 찾아와 주셔서 감사합니다. 오늘 주신 다짐({action}) 따라 내 그물을 내려놓고 주님을 따르게 하소서. 예수님의 이름으로 기도합니다. 아멘!"
+      }
+    },
+    "2027-01-08": {
+      "date": "2027-01-08",
+      "dayLabel": "2027년 1월 8일 금요일",
+      "shortLabel": "1/8 (금)",
+      "reference": "마태복음 5:1–12",
+      "englishReference": "Matthew 5:1-12",
+      "title": "세상과 다른 하늘의 복",
+      "englishTitle": "The Blessings of Heaven's Kingdom",
+      "translation": "개역한글판 (저작권 만료 공개본)",
+      "englishTranslation": "BSB (Berean Standard Bible, Public Domain)",
+      "easyEnglishTranslation": "FBV (Free Bible Version, CC BY-SA 4.0)",
+      "officialDailyBibleUrl": "https://sum.su.or.kr:8888/bible/today",
+      "reminders": {
+        "morningTitle": "마태복음 5:1–12 · 하늘의 복",
+        "morningBody": "세상이 말하는 성공이 아닌, 예수님이 선언하시는 진짜 복 안으로 오늘 아침 함께 걸어가요.",
+        "eveningTitle": "하루를 마치기 전 · 마태복음 5:3",
+        "eveningBody": "오늘 마음이 가난하고 지쳤다면, 바로 그 자리가 천국이 임하는 복된 자리임을 기억하세요."
+      },
+      "story": {
+        "narrative": "수많은 무리가 예수님을 따라오자, 예수님은 산에 올라가 앉으시고 제자들을 불러 가르치기 시작하셨습니다. 세상에서는 부유하고 강하고 웃는 사람이 복되다고 말하지만, 예수님은 정반대의 말씀을 하십니다. 마음이 가난하고, 애통하고, 온유하며, 의를 위해 핍박받는 사람이 오히려 복이 있다고 선언하십니다. 그들에게는 천국과 하나님의 위로, 그리고 하늘의 큰 상이 약속되어 있기 때문입니다.",
+        "takeaway": "내 힘으로 채울 수 없는 가난한 마음이 오히려 천국을 만나는 통로입니다.",
+        "prayer": "주님, 세상의 기준에 흔들리지 않고 주님이 말씀하시는 참된 복을 사모하게 하소서. 가난한 마음으로 주님만 의지합니다. 예수님의 이름으로 기도합니다. 아멘!"
+      },
+      "openingPrayer": "하나님 아버지, 오늘 말씀을 통해 세상의 가치관이 아닌 하나님 나라의 복을 배우게 하소서. 예수님의 가르침 앞에 겸손히 귀 기울이게 하옵소서. 아멘.",
+      "icebreaker": "살면서 '아, 이럴 때가 정말 복되다' 혹은 '참 행복하다'고 느꼈던 순간은 언제였나요?",
+      "context": {
+        "redemptiveStage": "예수 그리스도의 복음",
+        "genreTip": "예수님의 산상수훈 첫 부분으로, 8가지 복의 선언이 지닌 대조와 약속에 주목하며 읽어보세요.",
+        "author": "세리 출신 제자 마태가 유대인들에게 예수님이 약속된 메시아이심을 전하기 위해 기록했습니다.",
+        "summary": "예수님께서 갈릴리 사역을 시작하시며 병자를 고치시고 천국 복음을 전하시자 많은 무리가 따랐습니다. 본문은 예수님이 산에 올라 제자들에게 하나님 나라 백성의 삶의 태도와 복을 가르치시는 산상수훈의 서두입니다.",
+        "glossary": [
+          {
+            "term": "심령이 가난한 자",
+            "meaning": "하나님 앞에서 자신의 영적 빈곤함과 무능함을 인정하고 오직 주님만 의지하는 사람"
+          },
+          {
+            "term": "온유한 자",
+            "meaning": "무조건 착하기만 한 것이 아니라, 하나님께 길들여져 자기 권리를 내려놓고 겸손히 순종하는 사람"
+          },
+          {
+            "term": "긍휼히 여기는 자",
+            "meaning": "다른 사람의 아픔과 연약함을 보고 불쌍히 여기며 사랑으로 품어주는 사람"
+          }
+        ]
+      },
+      "verses": [
+        {
+          "num": 1,
+          "text": "예수께서 무리를 보시고 산에 올라가 앉으시니 제자들이 나아온지라",
+          "en": "When Jesus saw the crowds, He went up on the mountain and sat down. His disciples came to Him,",
+          "fbv": "When Jesus saw the crowds following him he went up a mountain. There he sat down together with his disciples."
+        },
+        {
+          "num": 2,
+          "text": "입을 열어 가르쳐 가라사대",
+          "en": "and He began to teach them, saying:",
+          "fbv": "He began teaching them, saying:"
+        },
+        {
+          "num": 3,
+          "text": "심령이 가난한 자는 복이 있나니 천국이 저희 것임이요",
+          "en": "“Blessed are the poor in spirit, for theirs is the kingdom of heaven.",
+          "fbv": "“Blessed are those who recognize they are spiritually poor, for the kingdom of heaven is theirs."
+        },
+        {
+          "num": 4,
+          "text": "애통하는 자는 복이 있나니 저희가 위로를 받을 것임이요",
+          "en": "Blessed are those who mourn, for they will be comforted.",
+          "fbv": "Blessed are those who mourn, for they shall be comforted."
+        },
+        {
+          "num": 5,
+          "text": "온유한 자는 복이 있나니 저희가 땅을 기업으로 받을 것임이요",
+          "en": "Blessed are the meek, for they will inherit the earth.",
+          "fbv": "Blessed are those who are kind for they will own the whole world."
+        },
+        {
+          "num": 6,
+          "text": "의에 주리고 목마른 자는 복이 있나니 저희가 배부를 것임이요",
+          "en": "Blessed are those who hunger and thirst for righteousness, for they will be filled.",
+          "fbv": "Blessed are those whose greatest desire is to do what is right, for they will be satisfied."
+        },
+        {
+          "num": 7,
+          "text": "긍휼히 여기는 자는 복이 있나니 저희가 긍휼히 여김을 받을 것임이요",
+          "en": "Blessed are the merciful, for they will be shown mercy.",
+          "fbv": "Blessed are those who are merciful, for they will be shown mercy."
+        },
+        {
+          "num": 8,
+          "text": "마음이 청결한 자는 복이 있나니 저희가 하나님을 볼 것임이요",
+          "en": "Blessed are the pure in heart, for they will see God.",
+          "fbv": "Blessed are those who have pure minds, for they will see God."
+        },
+        {
+          "num": 9,
+          "text": "화평케 하는 자는 복이 있나니 저희가 하나님의 아들이라 일컬음을 받을 것임이요",
+          "en": "Blessed are the peacemakers, for they will be called sons of God.",
+          "fbv": "Blessed are those who work to bring peace, for they will be called children of God."
+        },
+        {
+          "num": 10,
+          "text": "의를 위하여 핍박을 받은 자는 복이 있나니 천국이 저희 것임이라",
+          "en": "Blessed are those who are persecuted because of righteousness, for theirs is the kingdom of heaven.",
+          "fbv": "Blessed are those persecuted for what is right, for the kingdom of heaven is theirs."
+        },
+        {
+          "num": 11,
+          "text": "나를 인하여 너희를 욕하고 핍박하고 거짓으로 너희를 거스려 모든 악한 말을 할 때에는 너희에게 복이 있나니",
+          "en": "Blessed are you when people insult you, persecute you, and falsely say all kinds of evil against you because of Me.",
+          "fbv": "Blessed are you when people insult you and persecute you, and accuse you of all kinds of evil things because of me."
+        },
+        {
+          "num": 12,
+          "text": "기뻐하고 즐거워하라 하늘에서 너희의 상이 큼이라 너희 전에 있던 선지자들을 이같이 핍박하였느니라",
+          "en": "Rejoice and be glad, because great is your reward in heaven, for in the same way they persecuted the prophets before you.",
+          "fbv": "Be glad, be really glad, for you will receive a great reward in heaven—for they persecuted the prophets who came before you in just the same way."
+        }
+      ],
+      "questionSets": {
+        "easy": [
+          {
+            "id": "easy-1",
+            "type": "fact",
+            "badge": "관찰 · 본문이 말하는 것",
+            "prompt": "1–2절에서 예수님은 무리를 보시고 어디로 가셔서 누구에게 가르치기 시작하셨나요?",
+            "verseHint": "1–2절",
+            "leaderNudge": "예수님이 이동하신 장소와 그분께 나아온 사람들의 대상을 본문에서 그대로 찾아보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "예수님은 무리를 보시고 산에 올라가 앉으셨고, 제자들이 나아오자 입을 열어 가르치기 시작하셨습니다.",
+              "gospel": "예수님은 우리를 멀리서 바라만 보지 않으시고, 친히 가까이 부르셔서 생명의 말씀을 들려주시는 좋은 선생님이십니다."
+            }
+          },
+          {
+            "id": "easy-2",
+            "type": "fact",
+            "badge": "관찰 · 본문이 말하는 것",
+            "prompt": "3–10절에서 '복이 있나니'라고 선언된 사람들의 모습 중 가장 의외로 느껴지는 표현 두 가지는 무엇인가요?",
+            "verseHint": "3–10절",
+            "leaderNudge": "세상에서 보통 '불행하다'거나 '약하다'고 여기는 상태가 본문에서 어떻게 불리는지 살펴보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "심령이 가난한 자, 애통하는 자, 의를 위하여 핍박을 받는 자 등이 복이 있다고 말씀하십니다. 세상 기준으로는 부족하고 힘든 모습이지만 예수님은 이들을 복되다고 부르십니다.",
+              "gospel": "하나님 나라는 세상처럼 힘과 소유로 평가하지 않고, 주님을 향해 열린 마음과 순종을 귀하게 여기십니다."
+            }
+          },
+          {
+            "id": "easy-3",
+            "type": "interpretation",
+            "badge": "해석 · 본문의 의미",
+            "prompt": "예수님은 왜 이렇게 연약해 보이는 사람들에게 '복이 있다'고 말씀하셨을까요?",
+            "verseHint": "3–12절",
+            "leaderNudge": "각 구절 뒷부분에 나오는 '저희 것임이요', '위로를 받을 것임이요' 같은 하나님의 약속을 연결해 생각해 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "그들의 상태 자체가 좋아서가 아니라, 그들에게 천국과 하나님의 위로, 배부름, 하늘의 큰 상이 주어지기 때문입니다. 하나님이 친히 채워주신다는 약속이 복의 근거입니다.",
+              "gospel": "우리의 복은 내 조건이 아니라, 연약한 우리를 품고 채우시는 하나님의 신실한 약속에서 나옵니다."
+            }
+          },
+          {
+            "id": "easy-4",
+            "type": "christ",
+            "badge": "그리스도의 발견",
+            "crossRef": "마태복음 11:28–29",
+            "prompt": "마태복음 11:28-29에서 수고하고 무거운 짐 진 자들을 부르시는 예수님은, 오늘 본문의 가난하고 애통하는 우리에게 어떤 분으로 다가오시나요?",
+            "verseHint": "3–4절, 마태복음 11:28-29",
+            "leaderNudge": "마태복음 11장에서 예수님이 자신을 어떤 분으로 소개하시며 무엇을 주겠다고 약속하시는지 비교해 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "예수님은 마음이 온유하고 겸손하셔서, 지치고 애통하는 우리를 쫓아내지 않으시고 품어주시며 참된 쉼과 위로를 주시는 분으로 다가오십니다.",
+              "gospel": "우리가 완벽해서가 아니라 가난하고 지쳤기 때문에, 오히려 예수님의 따뜻한 초대에 가장 먼저 응답할 수 있습니다.",
+              "keyword": "마카리오스(μακάριος): 세상의 조건과 상관없이 하나님과의 관계 안에서 누리는 참된 복과 기쁨"
+            },
+            "crossRefEn": "Matthew 11:28-29",
+            "crossRefText": "수고하고 무거운 짐진 자들아 다 내게로 오라 내가 너희를 쉬게 하리라 나는 마음이 온유하고 겸손하니 나의 멍에를 메고 내게 배우라 그러면 너희 마음이 쉼을 얻으리니",
+            "crossRefTextEn": "Come to Me, all you who are weary and burdened, and I will give you rest. Take My yoke upon you and learn from Me, for I am gentle and humble in heart, and you will find rest for your souls.",
+            "crossRefTextFbv": "Come to me, all of you who struggle and who are burdened down. I will give you rest. Accept my yoke, and learn from me. For I am kind and have a humble heart, and in me you will find the rest you need."
+          }
+        ],
+        "medium": [
+          {
+            "id": "fact-1",
+            "type": "fact",
+            "badge": "관찰 · 본문이 말하는 것",
+            "prompt": "3–10절에서 '천국이 저희 것임이라'는 약속이 처음과 끝에 반복되는 대상은 각각 누구인가요?",
+            "verseHint": "3절, 10절",
+            "leaderNudge": "3절의 첫 번째 복과 10절의 여덟 번째 복이 어떤 약속으로 묶여 있는지 확인해 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "3절의 '심령이 가난한 자'와 10절의 '의를 위하여 핍박을 받은 자'에게 똑같이 '천국이 저희 것임이라'는 약속이 주어집니다.",
+              "gospel": "하나님 나라의 시작은 내 영적 가난을 인정하는 것이며, 그 나라를 끝까지 지키는 길에는 핍박을 감수하는 믿음이 따릅니다."
+            }
+          },
+          {
+            "id": "fact-2",
+            "type": "fact",
+            "badge": "관찰 · 본문이 말하는 것",
+            "prompt": "11–12절에서 예수님은 제자들에게 어떤 일을 당할 때 '기뻐하고 즐거워하라'고 명령하시나요?",
+            "verseHint": "11–12절",
+            "leaderNudge": "11절에 나오는 세 가지 고난의 모습과 그 고난의 이유('나를 인하여')를 살펴보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "예수님 때문에 욕을 먹고 핍박을 받으며 거짓으로 모든 악한 말을 들을 때 기뻐하고 즐거워하라고 하십니다.",
+              "gospel": "예수님 때문에 겪는 고난은 부끄러운 일이 아니라, 우리가 주님께 속해 있으며 하늘의 큰 상을 받을 증거입니다."
+            }
+          },
+          {
+            "id": "interpret-1",
+            "type": "interpretation",
+            "badge": "해석 · 당시 맥락의 의미",
+            "prompt": "당시 로마의 압제와 종교적 율법주의 아래 있던 제자들에게, '온유한 자가 땅을 기업으로 받고 의에 주린 자가 배부를 것'이라는 말씀은 어떤 의미였을까요?",
+            "verseHint": "5–6절",
+            "leaderNudge": "칼과 권력으로 땅을 차지하던 세상 방식과 예수님이 말씀하시는 하나님 나라의 방식을 대조해 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "힘과 폭력으로 승리하는 것이 아니라, 하나님을 신뢰하며 겸손히 순종하는 자가 결국 하나님의 약속된 기업을 얻고 의로움으로 만족하게 된다는 소망의 메시지였습니다.",
+              "gospel": "세상의 불의 앞에서도 우리가 낙심하지 않을 이유는, 하나님이 친히 의를 이루시고 우리를 채우실 것이기 때문입니다."
+            }
+          },
+          {
+            "id": "interpret-2",
+            "type": "reflection",
+            "badge": "성찰 · 말씀 앞의 내 모습",
+            "prompt": "나는 요즘 마음이 가난하고 의에 목마른 상태로 주님을 찾고 있나요, 아니면 내 힘과 세상의 기준으로 스스로를 채우려 애쓰고 있나요?",
+            "verseHint": "3–6절",
+            "leaderNudge": "내 마음을 가장 불안하게 만들거나, 반대로 내가 자꾸 의지하려는 세상의 조건이 무엇인지 정직하게 돌아보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "겉으로는 괜찮은 척하지만 내 힘으로 인정과 안정을 얻으려 할수록 마음은 더 공허하고 목마름을 느낍니다.",
+              "gospel": "내 힘으로 채울 수 없음을 인정하는 그 정직한 가난함이 바로 주님의 은혜가 임하는 자리입니다."
+            }
+          },
+          {
+            "id": "christ-1",
+            "type": "christ",
+            "badge": "그리스도의 발견",
+            "crossRef": "고린도후서 8:9",
+            "prompt": "고린도후서 8:9에서 부요하신 이로서 우리를 위하여 가난하게 되신 예수님은, 영적으로 가난하고 핍박받는 우리를 어떻게 부요하게 하셨나요?",
+            "verseHint": "3절, 고린도후서 8:9",
+            "leaderNudge": "예수님이 스스로 가난하게 되신 목적과 그 결과로 우리가 얻게 된 것이 무엇인지 연결해 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "하늘의 영광을 버리고 낮아지신 예수님이 십자가에서 우리의 죄와 가난을 대신 지심으로, 우리가 천국과 하나님의 자녀 되는 부요함을 누리게 하셨습니다.",
+              "gospel": "예수님이 먼저 가장 가난하고 핍박받는 자가 되셨기에, 우리는 그분의 은혜로 영원한 하늘의 복을 선물로 받습니다.",
+              "keyword": "대속적 가난: 그리스도께서 스스로 낮아지시고 비우심으로 우리에게 하나님 나라의 부요를 주신 십자가 은혜"
+            },
+            "crossRefEn": "2 Corinthians 8:9",
+            "crossRefText": "우리 주 예수 그리스도의 은혜를 너희가 알거니와 부요하신 자로서 너희를 위하여 가난하게 되심은 그의 가난함을 인하여 너희로 부요케 하려 하심이니라",
+            "crossRefTextEn": "For you know the grace of our Lord Jesus Christ, that though He was rich, yet for your sake He became poor, so that you through His poverty might become rich.",
+            "crossRefTextFbv": "For you know the grace of our Lord Jesus Christ. Even though he was rich, he became poor for you, so that through his poverty you could become rich."
+          }
+        ],
+        "advanced": [
+          {
+            "id": "adv-0",
+            "type": "outline",
+            "badge": "구조 · 문단 나누기",
+            "prompt": "오늘 본문을 아래 세 부분으로 나누어 읽고, 각 문단의 핵심을 담은 나만의 소제목을 붙여보세요.",
+            "verseHint": "1–12절",
+            "leaderNudge": "장면의 시작, 반복되는 선언의 내용, 그리고 마지막 전환점을 중심으로 흐름을 정리해 보세요.",
+            "placeholder": "",
+            "sections": [
+              {
+                "range": "1–2절",
+                "guide": "가르침의 배경"
+              },
+              {
+                "range": "3–10절",
+                "guide": "여덟 가지 복"
+              },
+              {
+                "range": "11–12절",
+                "guide": "핍박 중의 기쁨"
+              }
+            ],
+            "sampleAnswer": {
+              "summary": "1–2절: 산 위에서 제자들을 가르치시는 예수님 / 3–10절: 하나님 나라 백성의 성품과 약속된 복 / 11–12절: 예수님 때문에 받는 핍박과 하늘의 큰 상.",
+              "gospel": "산상수훈의 서두는 단순한 도덕 규칙이 아니라, 예수님 안에서 시작된 하나님 나라 백성의 새로운 정체성을 선포합니다."
+            }
+          },
+          {
+            "id": "adv-1",
+            "type": "structure",
+            "badge": "관찰 · 흐름과 구조",
+            "prompt": "3–10절까지는 '저희'라는 3인칭으로 말씀하시다가, 11–12절에서 갑자기 '너희'라는 2인칭으로 바꾸신 이유는 무엇일까요?",
+            "verseHint": "3–12절",
+            "leaderNudge": "일반적인 원리에서 실제 제자들의 삶으로 시선이 어떻게 좁혀지는지 주목해 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "팔복이 막연한 이상이 아니라, 바로 지금 예수님을 따르는 제자들('너희')의 실제 삶과 고난 속에서 이루어질 현실임을 직접적으로 일깨우시기 위함입니다.",
+              "gospel": "예수님은 오늘도 우리 한 사람 한 사람을 '너희'라고 부르시며, 이 복의 약속이 바로 우리의 것임을 확증하십니다."
+            }
+          },
+          {
+            "id": "adv-2",
+            "type": "fact",
+            "badge": "관찰 · 본문이 말하는 것",
+            "prompt": "7–9절에 나오는 '긍휼히 여기는 자', '마음이 청결한 자', '화평케 하는 자'에게 각각 어떤 약속이 주어지나요?",
+            "verseHint": "7–9절",
+            "leaderNudge": "각 절의 태도와 그에 상응하는 하나님의 응답이 어떻게 짝을 이루는지 살펴보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "긍휼히 여기는 자는 긍휼히 여김을 받고, 마음이 청결한 자는 하나님을 보며, 화평케 하는 자는 하나님의 아들이라 일컬음을 받습니다.",
+              "gospel": "하나님의 성품을 닮아 이웃을 품고 화평을 이루는 삶은 결국 하나님을 더 깊이 만나고 그분의 자녀다움을 드러내는 복으로 이어집니다."
+            }
+          },
+          {
+            "id": "adv-3",
+            "type": "interpretation",
+            "badge": "해석 · 당시 맥락의 의미",
+            "prompt": "8절의 '마음이 청결한 자'는 단순히 죄가 없는 상태를 넘어 어떤 마음을 뜻하며, 왜 그들이 '하나님을 볼 것'이라고 하셨을까요?",
+            "verseHint": "8절",
+            "leaderNudge": "외적인 정결 예식을 중시하던 당시 바리새인들의 태도와 예수님이 강조하시는 '마음'을 비교해 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "겉치레나 두 마음을 품지 않고 오직 하나님 한 분만 진실하게 바라보는 순전한 마음을 뜻합니다. 우상과 욕심을 비운 마음에 거룩하신 하나님이 비로소 선명하게 보이십니다.",
+              "gospel": "우리의 마음을 깨끗하게 씻어 하나님을 보게 하시는 분은 오직 예수 그리스도의 보혈과 성령님뿐입니다."
+            }
+          },
+          {
+            "id": "adv-4",
+            "type": "interpretation",
+            "badge": "심화 해석 · 본문의 핵심",
+            "prompt": "12절에서 예수님이 제자들의 핍박을 '너희 전에 있던 선지자들'과 연결하신 것은 제자들에게 어떤 정체성을 부여하나요?",
+            "verseHint": "12절",
+            "leaderNudge": "구약의 선지자들이 어떤 사명을 감당하다가 고난을 받았는지 떠올려 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "제자들 역시 구약의 선지자들처럼 하나님의 뜻을 세상에 전하는 거룩한 계보에 서 있으며, 그 고난은 실패가 아니라 참된 하나님의 사람이라는 영광스러운 표식임을 보여줍니다.",
+              "gospel": "예수님을 따르며 겪는 오해와 손해는 우리가 하나님 나라의 정통 계보에 속해 있음을 보여주는 영광의 흔적입니다."
+            }
+          },
+          {
+            "id": "adv-5",
+            "type": "reflection",
+            "badge": "성찰 · 우리의 한계와 우상",
+            "prompt": "나는 '하나님 나라의 복'보다 세상이 주는 인정, 물질, 편안함이라는 우상에 마음을 빼앗겨, 의를 위한 손해나 화평케 하는 수고를 피하고 있지는 않나요?",
+            "verseHint": "5–10절",
+            "leaderNudge": "내가 가장 잃기 두려워하는 세상의 가치가 무엇인지 솔직하게 점검해 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "말로는 천국을 사모한다고 하면서도, 실제로는 사람들에게 좋은 평판을 듣고 손해 보지 않으려 타협할 때가 많습니다.",
+              "gospel": "세상의 인정을 구하는 헛된 우상을 내려놓을 때, 비로소 하늘의 큰 상을 바라보는 자유함을 얻습니다."
+            }
+          },
+          {
+            "id": "adv-6",
+            "type": "christ",
+            "badge": "그리스도의 발견",
+            "crossRef": "요한계시록 21:3–4",
+            "prompt": "요한계시록 21:3-4의 새 하늘과 새 땅에서 하나님이 모든 눈물을 닦아주시는 장면은, 오늘 본문의 팔복 약속이 그리스도 안에서 어떻게 최종 완성됨을 보여주나요?",
+            "verseHint": "3–12절, 요한계시록 21:3-4",
+            "leaderNudge": "본문의 애통, 핍박, 위로, 하나님을 봄이라는 주제가 요한계시록의 완성된 하나님 나라에서 어떻게 이루어지는지 연결해 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "오늘 우리가 믿음으로 맛보는 팔복의 약속들은 장차 예수 그리스도께서 다시 오실 때 완성될 새 창조에서 영원한 위로와 기쁨, 그리고 하나님과 함께 거하는 영광으로 온전히 성취됩니다.",
+              "gospel": "이미 시작되었으나 아직 완성되지 않은 하나님 나라의 복을 붙들고, 우리는 오늘도 다시 오실 왕 예수님을 소망하며 살아갑니다.",
+              "keyword": "이미와 아직(Already & Not Yet): 그리스도 안에서 이미 시작된 천국의 복이 그분의 재림 때 새 창조로 완성됨"
+            },
+            "crossRefEn": "Revelation 21:3-4",
+            "crossRefText": "내가 들으니 보좌에서 큰 음성이 나서 가로되 보라 하나님의 장막이 사람들과 함께 있으매 하나님이 저희와 함께 거하시리니 저희는 하나님의 백성이 되고 하나님은 친히 저희와 함께 계셔서 모든 눈물을 그 눈에서 씻기시매 다시 사망이 없고 애통하는 것이나 곡하는 것이나 아픈 것이 다시 있지 아니하리니 처음 것들이 다 지나갔음이러라",
+            "crossRefTextEn": "And I heard a loud voice from the throne saying: “Behold, the dwelling place of God is with man, and He will dwell with them. They will be His people, and God Himself will be with them as their God. ‘He will wipe away every tear from their eyes,’ and there will be no more death or mourning or crying or pain, for the former things have passed away.”",
+            "crossRefTextFbv": "I heard a loud voice from the throne say, “Now God's home is with human beings and he will live with them. They will be his people. God himself will be with them as their God. He will wipe away every tear from their eyes, and death will never happen again. There will be no mourning or crying or pain ever again for the former world no longer exists.”"
+          }
+        ]
+      },
+      "application": {
+        "heartQuestion": "세상의 기준 앞에서 내 마음이 가장 위축되거나, 반대로 내 힘으로 채우려 집착하고 있는 영역은 무엇인가요?",
+        "yieldPrompt": "내 힘으로 인정받고 통제하려는 마음을 내려놓고, 오늘 가난한 심령으로 주님께 맡겨 드릴 한 가지는 무엇인가요?",
+        "actionPrompt": "세상의 방식이 아닌 하나님 나라의 복(온유, 긍휼, 화평)을 따라 오늘 옮길 구체적인 한 걸음은 무엇인가요?",
+        "gracePrompt": "오늘 말씀을 통해 만난 예수님은 가난하고 애통하는 나에게 어떤 위로와 약속을 주시는 분이신가요?",
+        "defaultVerseRef": "마태복음 5:3",
+        "defaultVerseText": "심령이 가난한 자는 복이 있나니 천국이 저희 것임이요",
+        "defaultVerseTextEn": "“Blessed are the poor in spirit, for theirs is the kingdom of heaven.",
+        "defaultVerseTextFbv": "“Blessed are those who recognize they are spiritually poor, for the kingdom of heaven is theirs.",
+        "areas": [
+          "내 마음",
+          "가정",
+          "직장·일터",
+          "교회·이웃"
+        ],
+        "suggestions": [
+          {
+            "area": "내 마음",
+            "when": "불안하거나 남과 비교될 때",
+            "action": "내 부족함을 숨기지 않고 '주님, 제 마음이 가난합니다'라고 고백하며 기도하기"
+          },
+          {
+            "area": "가정",
+            "when": "가족과 의견이 부딪힐 때",
+            "action": "내 주장을 앞세우기보다 온유한 태도로 먼저 경청하고 화평을 이루기"
+          },
+          {
+            "area": "직장·일터",
+            "when": "억울하거나 손해 보는 상황이 올 때",
+            "action": "세상의 방식대로 맞대응하지 않고 정직과 성실함으로 반응하기"
+          },
+          {
+            "area": "교회·이웃",
+            "when": "지치고 아파하는 지체를 볼 때",
+            "action": "판단하기보다 긍휼한 마음으로 따뜻한 위로의 말이나 연락 건네기"
+          }
+        ],
+        "obstaclePrompt": "주님이 주시는 복보다 세상의 빠른 보상과 인정을 더 바라며 순종을 미루게 만드는 내 마음의 습관은 무엇인가요?",
+        "prayBackTemplate": "주님, \"{verse}\" 말씀처럼 세상의 기준이 아닌 주님이 주시는 참된 복을 사모합니다. 오늘 주신 다짐({action}) 따라 가난하고 온유한 마음으로 걸어가게 하소서. 예수님의 이름으로 기도합니다. 아멘!"
+      }
+    },
+    "2027-01-09": {
+      "date": "2027-01-09",
+      "dayLabel": "2027년 1월 9일 토요일",
+      "shortLabel": "1/9 (토)",
+      "reference": "마태복음 5:13–20",
+      "englishReference": "Matthew 5:13-20",
+      "title": "세상의 소금과 빛, 율법의 완성",
+      "englishTitle": "Salt, Light, and the Fulfillment of the Law",
+      "translation": "개역한글판 (저작권 만료 공개본)",
+      "englishTranslation": "BSB (Berean Standard Bible, Public Domain)",
+      "easyEnglishTranslation": "FBV (Free Bible Version, CC BY-SA 4.0)",
+      "officialDailyBibleUrl": "https://sum.su.or.kr:8888/bible/today",
+      "reminders": {
+        "morningTitle": "마태복음 5:13–20 · 소금과 빛",
+        "morningBody": "오늘도 주님이 우리를 세상의 소금과 빛으로 부르십니다. 말씀 안에서 참된 의를 만나보세요.",
+        "eveningTitle": "하루를 마치기 전 · 마태복음 5:16",
+        "eveningBody": "바쁜 하루 끝, 잠시 멈추어 주님이 주신 빛의 정체성을 기억하며 평안히 쉬어가세요."
+      },
+      "story": {
+        "narrative": "예수님은 산에 모여든 제자들에게 놀라운 정체성을 선포하십니다. 바로 너희가 세상의 소금이고 빛이라는 말씀입니다. 이어서 예수님은 자신이 구약의 율법을 없애러 온 것이 아니라, 오히려 완전하게 이루러 오셨다고 밝히십니다. 그리고 하나님 나라에 들어가려면 겉모습만 화려한 의가 아니라, 예수님 안에서 이루어지는 참된 의가 필요함을 알려주십니다.",
+        "takeaway": "내 힘으로 빛을 내는 것이 아니라, 빛이신 주님을 비추는 삶입니다.",
+        "prayer": "주님, 저를 세상의 소금과 빛으로 불러주셔서 감사합니다. 제 힘으로 의로워지려 애쓰기보다 율법을 완성하신 주님을 의지하게 하소서. 예수님의 이름으로 기도합니다. 아멘!"
+      },
+      "openingPrayer": "하나님 아버지, 오늘 말씀을 통해 우리를 부르신 부르심의 의미를 깨닫게 하소서. 율법을 완성하신 예수님의 은혜를 깊이 만나게 하소서. 아멘.",
+      "icebreaker": "어두운 밤길이나 정전된 방에서 작은 불빛 하나가 큰 도움이 되었던 경험이 있나요?",
+      "context": {
+        "redemptiveStage": "예수 그리스도의 복음",
+        "genreTip": "비유와 선언이 담긴 설교문입니다. '너희는 ~라'는 부르심에 주목하세요.",
+        "author": "세리 출신 사도 마태가 유대인 성도들을 위해 기록한 산상수훈의 일부",
+        "summary": "예수님이 산 위에서 제자들에게 팔복을 가르치신 직후 이어지는 말씀입니다. 복을 받은 제자들이 세상 속에서 어떤 정체성으로 살아가야 하는지, 그리고 예수님과 구약 율법의 관계가 어떠한지를 선포하십니다.",
+        "glossary": [
+          {
+            "term": "말",
+            "meaning": "곡식이나 가루의 양을 재는 데 쓰던 큰 그릇(되)"
+          },
+          {
+            "term": "일점 일획",
+            "meaning": "히브리어 글자에서 가장 작은 점이나 획을 뜻하며, 율법의 가장 작은 부분까지 의미함"
+          },
+          {
+            "term": "서기관과 바리새인",
+            "meaning": "당시 율법을 연구하고 철저히 지킨다고 자부하던 유대인 종교 지도자들"
+          }
+        ]
+      },
+      "verses": [
+        {
+          "num": 13,
+          "text": "너희는 세상의 소금이니 소금이 만일 그 맛을 잃으면 무엇으로 짜게 하리요 후에는 아무 쓸데 없어 다만 밖에 버리워 사람에게 밟힐 뿐이니라",
+          "en": "You are the salt of the earth. But if the salt loses its savor, how can it be made salty again? It is no longer good for anything, except to be thrown out and trampled by men.",
+          "fbv": "You are the salt of the earth, but if the salt becomes tasteless, how can you make it salty again? It's good for nothing, so it's thrown out and trodden down."
+        },
+        {
+          "num": 14,
+          "text": "너희는 세상의 빛이라 산위에 있는 동네가 숨기우지 못할 것이요",
+          "en": "You are the light of the world. A city on a hill cannot be hidden.",
+          "fbv": "You are the light of the world. A city built on a hill can't be hidden."
+        },
+        {
+          "num": 15,
+          "text": "사람이 등불을 켜서 말 아래 두지 아니하고 등경 위에 두나니 이러므로 집안 모든 사람에게 비취느니라",
+          "en": "Neither do people light a lamp and put it under a basket. Instead, they set it on a stand, and it gives light to everyone in the house.",
+          "fbv": "No one lights a lamp and then puts it under a bucket. No, it's placed on a lamp-stand and it provides light to everyone in the house."
+        },
+        {
+          "num": 16,
+          "text": "이같이 너희 빛을 사람 앞에 비취게 하여 저희로 너희 착한 행실을 보고 하늘에 계신 너희 아버지께 영광을 돌리게 하라",
+          "en": "In the same way, let your light shine before men, that they may see your good deeds and glorify your Father in heaven.",
+          "fbv": "In the same way you should let your light shine before everyone so they can see the good things you do and praise your heavenly Father."
+        },
+        {
+          "num": 17,
+          "text": "내가 율법이나 선지자나 폐하러 온 줄로 생각지 말라 폐하러 온 것이 아니요 완전케 하려 함이로라",
+          "en": "Do not think that I have come to abolish the Law or the Prophets. I have not come to abolish them, but to fulfill them.",
+          "fbv": "Don't think I came to abolish the law or the writings of the prophets. I didn't come to abolish them, but to fulfill them."
+        },
+        {
+          "num": 18,
+          "text": "진실로 너희에게 이르노니 천지가 없어지기 전에는 율법의 일점 일획이라도 반드시 없어지지 아니하고 다 이루리라",
+          "en": "For I tell you truly, until heaven and earth pass away, not a single jot, not a stroke of a pen, will disappear from the Law until everything is accomplished.",
+          "fbv": "I assure you, until heaven and earth come to an end, not a single letter, not a single dot of the law will come to an end before everything is fulfilled."
+        },
+        {
+          "num": 19,
+          "text": "그러므로 누구든지 이 계명 중에 지극히 작은 것 하나라도 버리고 또 그같이 사람을 가르치는 자는 천국에서 지극히 작다 일컬음을 받을 것이요 누구든지 이를 행하며 가르치는 자는 천국에서 크다 일컬음을 받으리라",
+          "en": "So then, whoever breaks one of the least of these commandments and teaches others to do likewise will be called least in the kingdom of heaven; but whoever practices and teaches them will be called great in the kingdom of heaven.",
+          "fbv": "So whoever disregards the least important commandment, and teaches people to do so, will be called the least in the kingdom of heaven; but whoever practices and teaches the commandments will be called great in the kingdom of heaven."
+        },
+        {
+          "num": 20,
+          "text": "내가 너희에게 이르노니 너희 의가 서기관과 바리새인보다 더 낫지 못하면 결단코 천국에 들어가지 못하리라",
+          "en": "For I tell you that unless your righteousness exceeds that of the scribes and Pharisees, you will never enter the kingdom of heaven.",
+          "fbv": "I tell you, unless your moral rightness is more than that of the religious teachers and the Pharisees, you can never enter the kingdom of heaven."
+        }
+      ],
+      "questionSets": {
+        "easy": [
+          {
+            "id": "easy-1",
+            "type": "fact",
+            "badge": "관찰 · 본문이 말하는 것",
+            "prompt": "13절과 14절에서 예수님은 제자들을 세상의 무엇과 무엇이라고 부르시나요?",
+            "verseHint": "마태복음 5:13–14",
+            "leaderNudge": "13절과 14절의 첫 문장에서 '너희는 세상의 ~'라고 선언하시는 두 가지 비유를 찾아보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "예수님은 제자들을 '세상의 소금'과 '세상의 빛'이라고 부르십니다. 이는 우리가 노력해서 얻는 자격이 아니라 이미 주어진 정체성입니다.",
+              "gospel": "예수님은 연약한 우리를 먼저 소금과 빛으로 인정하시고 세상 속으로 보내십니다."
+            }
+          },
+          {
+            "id": "easy-2",
+            "type": "fact",
+            "badge": "관찰 · 본문이 말하는 것",
+            "prompt": "16절에서 사람들이 우리의 착한 행실을 보고 결국 누구에게 영광을 돌리게 되나요?",
+            "verseHint": "마태복음 5:16",
+            "leaderNudge": "16절 뒷부분에서 착한 행실이 만들어내는 최종 결과를 확인해 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "사람들이 우리의 착한 행실을 보고 하늘에 계신 우리 아버지께 영광을 돌리게 됩니다. 우리의 선행은 자신을 드러내는 수단이 아니라 하나님을 가리키는 통로입니다.",
+              "gospel": "우리가 빛을 비출 때 사람들이 바라보게 되는 분은 우리가 아니라 하나님 아버지십니다."
+            }
+          },
+          {
+            "id": "easy-3",
+            "type": "interpretation",
+            "badge": "해석 · 본문의 의미",
+            "prompt": "17절에서 예수님은 율법이나 선지자를 폐하러 온 것이 아니라 무엇을 하러 오셨다고 말씀하시나요?",
+            "verseHint": "마태복음 5:17",
+            "leaderNudge": "'폐하러 온 것이 아니요' 뒤에 이어지는 예수님의 분명한 목적을 살펴보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "예수님은 율법이나 선지자를 '완전케 하려' 오셨다고 말씀하십니다. 구약의 모든 말씀과 약속이 예수님을 통해 온전히 성취된다는 뜻입니다.",
+              "gospel": "우리가 다 지키지 못한 율법의 요구를 예수님께서 친히 완전하게 이루러 오셨습니다."
+            }
+          },
+          {
+            "id": "easy-4",
+            "type": "christ",
+            "badge": "그리스도의 발견",
+            "prompt": "율법을 완전케 하러 오신 예수님은 요한복음 8장 12절에서 자신을 누구라고 소개하시며 우리를 초대하시나요?",
+            "verseHint": "마태복음 5:14, 17",
+            "crossRef": "요한복음 8:12",
+            "leaderNudge": "세상의 빛으로 부름받은 우리가 먼저 바라보고 따라가야 할 참 빛이 누구신지 연결 구절에서 확인해 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "예수님은 친히 '나는 세상의 빛'이라고 말씀하시며, 자신을 따르는 자는 어둠에 다니지 않고 생명의 빛을 얻으리라고 초대하십니다.",
+              "gospel": "우리가 스스로 빛을 만들어낼 수 없지만, 참 빛이신 예수님을 따를 때 자연스럽게 세상에 빛을 비추는 삶을 살게 됩니다.",
+              "keyword": "포스(Phos, 빛): 어둠을 물리치고 생명을 비추는 하나님의 영광을 뜻하는 헬라어"
+            },
+            "crossRefEn": "John 8:12",
+            "crossRefText": "예수께서 또 일러 가라사대 나는 세상의 빛이니 나를 따르는 자는 어두움에 다니지 아니하고 생명의 빛을 얻으리라",
+            "crossRefTextEn": "Once again, Jesus spoke to the people and said, “I am the light of the world. Whoever follows Me will never walk in the darkness, but will have the light of life.”",
+            "crossRefTextFbv": "Jesus spoke again to the people, telling them, “I am the light of the world. If you follow me you won't walk in darkness for you will have the life-giving light.”"
+          }
+        ],
+        "medium": [
+          {
+            "id": "fact-1",
+            "type": "fact",
+            "badge": "관찰 · 본문이 말하는 것",
+            "prompt": "13절에서 소금이 만일 그 맛을 잃으면 결국 어떻게 된다고 말씀하시나요?",
+            "verseHint": "마태복음 5:13",
+            "leaderNudge": "맛을 잃은 소금의 쓸모와 그 마지막 운명을 묘사하는 표현들을 찾아보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "맛을 잃은 소금은 다시 짜게 할 수 없고 아무 쓸데 없어져, 다만 밖에 버려져 사람에게 밟힐 뿐입니다.",
+              "gospel": "세상과 구별된 정체성을 잃어버릴 때, 우리는 세상 속에서 아무런 영향력을 발휘할 수 없게 됩니다."
+            }
+          },
+          {
+            "id": "fact-2",
+            "type": "fact",
+            "badge": "관찰 · 본문이 말하는 것",
+            "prompt": "19절에서 천국에서 '지극히 작다 일컬음을 받는 자'와 '크다 일컬음을 받는 자'의 차이는 무엇인가요?",
+            "verseHint": "마태복음 5:19",
+            "leaderNudge": "계명을 대하는 태도('버리고' vs '행하며')와 가르치는 태도를 대조해 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "지극히 작은 계명 하나라도 버리고 그렇게 가르치는 자는 천국에서 지극히 작다 일컬음을 받고, 이를 행하며 가르치는 자는 크다 일컬음을 받습니다.",
+              "gospel": "하나님 나라의 기준은 말로만 아는 것이 아니라 작은 말씀이라도 순종하며 살아내는 데 있습니다."
+            }
+          },
+          {
+            "id": "interpret-1",
+            "type": "interpretation",
+            "badge": "해석 · 당시 맥락의 의미",
+            "prompt": "15절에서 사람이 등불을 켜서 '말 아래' 두지 않고 '등경 위'에 두는 이유는 무엇인가요?",
+            "verseHint": "마태복음 5:15",
+            "leaderNudge": "등불의 본래 목적이 무엇인지, 그리고 집안 모든 사람에게 어떤 영향을 주는지 생각해 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "등불은 숨겨두기 위해 켜는 것이 아니라 집안 모든 사람에게 비추기 위해 켜는 것입니다. 제자들도 세상 속에 숨지 않고 드러나야 할 존재임을 뜻합니다.",
+              "gospel": "하나님이 우리에게 주신 은혜는 나 혼자 간직하는 것이 아니라 주변 사람들에게 흘려보내기 위한 것입니다."
+            }
+          },
+          {
+            "id": "interpret-2",
+            "type": "reflection",
+            "badge": "성찰 · 말씀 앞의 내 모습",
+            "prompt": "20절에서 서기관과 바리새인보다 더 나은 의가 없으면 천국에 들어가지 못한다는 말씀 앞에서, 내 힘으로 의로워지려 할 때 어떤 한계와 막막함을 느끼나요?",
+            "verseHint": "마태복음 5:20",
+            "leaderNudge": "당시 가장 율법을 철저히 지키던 바리새인보다 더 나은 의가 요구될 때, 우리 자신의 모습을 정직하게 비추어 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "겉으로 드러나는 규칙을 지키는 것조차 버거운데, 마음의 동기까지 온전해야 하는 하나님의 기준 앞에서는 누구도 스스로 의롭다 할 수 없는 한계를 마주하게 됩니다.",
+              "gospel": "우리의 의로움이 턱없이 부족함을 인정할 때, 비로소 우리 대신 의를 이루실 구원자가 필요함을 깨닫게 됩니다."
+            }
+          },
+          {
+            "id": "christ-1",
+            "type": "christ",
+            "badge": "그리스도의 발견",
+            "prompt": "스스로 서기관과 바리새인보다 더 나은 의를 이룰 수 없는 우리를 위해, 예수님은 고린도후서 5장 21절에서 어떤 대속의 은혜를 베푸셨나요?",
+            "verseHint": "마태복음 5:17, 20",
+            "crossRef": "고린도후서 5:21",
+            "leaderNudge": "죄 없으신 예수님이 우리 대신 무엇이 되셨고, 그 결과 우리가 무엇이 되었는지 연결 구절에서 찾아보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "하나님은 죄를 알지도 못하신 예수님을 우리 대신 죄로 삼으셨고, 이로써 우리가 예수님 안에서 하나님의 의가 되게 하셨습니다.",
+              "gospel": "천국에 들어갈 수 있는 참된 의는 우리의 노력이 아니라 십자가에서 우리를 대신하신 예수님의 선물입니다.",
+              "keyword": "디카이오쉬네(Dikaiosyne, 의): 하나님과의 올바른 관계, 예수님을 통해 거저 주어지는 의로움"
+            },
+            "crossRefEn": "2 Corinthians 5:21",
+            "crossRefText": "하나님이 죄를 알지도 못하신 자로 우리를 대신하여 죄를 삼으신 것은 우리로 하여금 저의 안에서 하나님의 의가 되게 하려 하심이니라",
+            "crossRefTextEn": "God made Him who knew no sin to be sin on our behalf, so that in Him we might become the righteousness of God.",
+            "crossRefTextFbv": "God made Jesus, who never personally sinned, experience the consequences of sin so that we could have a character that is good and right just as God is good and right."
+          }
+        ],
+        "advanced": [
+          {
+            "id": "adv-0",
+            "type": "outline",
+            "badge": "구조 · 문단 나누기",
+            "prompt": "본문을 크게 두 단락으로 나누어 보았습니다. 각 단락의 핵심 내용을 담아 나만의 소제목을 붙여보세요.",
+            "verseHint": "마태복음 5:13–20",
+            "leaderNudge": "13–16절의 비유와 17–20절의 율법에 관한 가르침이 어떻게 구분되는지 살펴보세요.",
+            "placeholder": "",
+            "sections": [
+              {
+                "range": "13–16절",
+                "guide": "제자의 정체성과 사명"
+              },
+              {
+                "range": "17–20절",
+                "guide": "율법의 완성과 참된 의"
+              }
+            ],
+            "sampleAnswer": {
+              "summary": "13–16절은 '세상의 소금과 빛으로 부름받은 제자', 17–20절은 '율법을 완전케 하신 예수님과 더 나은 의'로 요약할 수 있습니다.",
+              "gospel": "제자의 정체성(소금과 빛)은 율법을 완성하신 예수님의 의에 기초할 때 비로소 온전히 세워집니다."
+            }
+          },
+          {
+            "id": "adv-1",
+            "type": "structure",
+            "badge": "관찰 · 흐름과 구조",
+            "prompt": "13–16절의 '소금과 빛' 비유와 17–20절의 '율법과 의'에 관한 말씀은 어떤 흐름으로 연결되어 있나요?",
+            "verseHint": "마태복음 5:13–20",
+            "leaderNudge": "16절의 '착한 행실'이 17절 이후의 '율법' 및 '계명'과 어떻게 이어지는지 주목해 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "16절에서 요구된 '착한 행실'의 기준이 무엇인지가 17–20절에서 구체적으로 설명됩니다. 그것은 율법의 정신을 온전히 이루는 더 나은 의입니다.",
+              "gospel": "세상을 비추는 착한 행실은 내 기준의 선행이 아니라, 예수님이 완성하신 하나님의 말씀에 뿌리를 둡니다."
+            }
+          },
+          {
+            "id": "adv-2",
+            "type": "fact",
+            "badge": "관찰 · 본문이 말하는 것",
+            "prompt": "18절에서 예수님은 율법의 효력이 언제까지 지속되며, 결국 어떻게 된다고 단언하시나요?",
+            "verseHint": "마태복음 5:18",
+            "leaderNudge": "'천지가 없어지기 전에는'이라는 시간적 표현과 '다 이루리라'는 결론을 살펴보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "천지가 없어지기 전에는 율법의 일점 일획이라도 반드시 없어지지 아니하고 다 이루어진다고 단언하십니다.",
+              "gospel": "하나님의 말씀은 단 하나도 헛되이 사라지지 않으며, 예수님 안에서 반드시 성취됩니다."
+            }
+          },
+          {
+            "id": "adv-3",
+            "type": "interpretation",
+            "badge": "해석 · 당시 맥락의 의미",
+            "prompt": "예수님이 '나는 율법을 폐하러 온 것이 아니라 완전케 하려 함이로라'(17절)고 굳이 밝히신 이유는 무엇일까요?",
+            "verseHint": "마태복음 5:17",
+            "leaderNudge": "당시 종교 지도자들이나 백성들이 예수님의 새로운 가르침을 보며 어떤 오해를 했을지 생각해 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "예수님이 기존의 전통과 다른 권위로 가르치시자, 사람들이 예수님을 구약 율법을 무시하거나 파괴하는 자로 오해할 수 있었기 때문입니다.",
+              "gospel": "예수님은 율법을 무너뜨리러 오신 분이 아니라, 율법이 본래 가리키던 하나님의 사랑과 공의를 완성하러 오셨습니다."
+            }
+          },
+          {
+            "id": "adv-4",
+            "type": "interpretation",
+            "badge": "심화 해석 · 본문의 핵심",
+            "prompt": "20절에서 말하는 '서기관과 바리새인보다 더 나은 의'란 양적으로 더 많은 규칙을 지키는 것일까요, 아니면 어떤 질적인 차이를 말할까요?",
+            "verseHint": "마태복음 5:20",
+            "leaderNudge": "16절의 '하늘에 계신 아버지께 영광을 돌리게 하라'는 말씀과 연결해, 겉모습과 마음의 동기를 비교해 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "단순히 율법 조항을 더 많이 지키는 양적인 의가 아니라, 사람에게 보이려는 외식이 아닌 마음 중심에서 우러나와 하나님께 영광을 돌리는 질적으로 다른 의를 뜻합니다.",
+              "gospel": "예수님이 요구하시는 의는 인간의 자기 자랑이 아니라, 하나님을 사랑함으로 맺어지는 복음의 열매입니다."
+            }
+          },
+          {
+            "id": "adv-5",
+            "type": "reflection",
+            "badge": "성찰 · 우리의 한계와 우상",
+            "prompt": "내 안에 사람들에게 인정받으려 하는 바리새인 같은 '외식의 우상'이나, 반대로 세상과 섞여 맛을 잃고 숨어버리는 '안일함'은 어떤 모습으로 나타나나요?",
+            "verseHint": "마태복음 5:13–16, 20",
+            "leaderNudge": "사람 앞에서의 신앙생활과 아무도 보지 않는 곳에서의 내 마음 상태를 정직하게 돌아보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "때로는 남의 시선을 의식해 거룩한 척 꾸미기도 하고, 때로는 세상 속에서 손해 보기 싫어 그리스도인이라는 정체성을 감추며 타협할 때가 많습니다.",
+              "gospel": "인정받으려는 교만과 숨으려는 두려움 모두, 내가 주인 되어 살려는 마음에서 비롯됨을 고백합니다."
+            }
+          },
+          {
+            "id": "adv-6",
+            "type": "christ",
+            "badge": "그리스도의 발견",
+            "prompt": "율법의 완전케 함과 더 나은 의에 대한 오늘 본문의 말씀이, 로마서 10장 4절에서 예수 그리스도를 통해 어떻게 구속사적으로 완성되나요?",
+            "verseHint": "마태복음 5:17, 20",
+            "crossRef": "로마서 10:4",
+            "leaderNudge": "그리스도가 모든 믿는 자에게 무엇을 이루기 위하여 율법의 무엇이 되셨는지 연결 구절에서 확인해 보세요.",
+            "placeholder": "",
+            "sampleAnswer": {
+              "summary": "그리스도는 모든 믿는 자에게 의를 이루기 위하여 율법의 마침(완성)이 되셨습니다. 율법이 요구하던 모든 의를 예수님이 친히 이루셨습니다.",
+              "gospel": "그러므로 우리는 율법의 정죄 아래 있지 않고, 율법을 완성하신 그리스도 안에서 참된 의를 누리며 세상의 빛으로 살아갑니다.",
+              "keyword": "텔로스(Telos, 마침/완성): 단순한 끝이 아니라, 본래의 목적과 목표에 온전히 도달함을 뜻함"
+            },
+            "crossRefEn": "Romans 10:4",
+            "crossRefText": "그리스도는 모든 믿는 자에게 의를 이루기 위하여 율법의 마침이 되시니라",
+            "crossRefTextEn": "For Christ is the end of the law, to bring righteousness to everyone who believes.",
+            "crossRefTextFbv": "For Christ is the fulfillment of the law. All those who trust in him are made right."
+          }
+        ]
+      },
+      "application": {
+        "heartQuestion": "나는 오늘 사람들에게 보이기 위한 껍데기 의를 쌓고 있나요, 아니면 주님의 빛을 머금고 있나요?",
+        "yieldPrompt": "내 힘으로 의로워지려 애쓰는 마음이나 세상 속에서 숨으려는 두려움을 주님께 어떻게 맡겨드릴까요?",
+        "actionPrompt": "오늘 내가 있는 자리에서 하나님 아버지께 영광을 돌릴 작은 '착한 행실' 한 가지는 무엇인가요?",
+        "gracePrompt": "오늘 말씀을 통해 만난 율법을 완성하신 예수님은 나에게 어떤 분이신가요?",
+        "defaultVerseRef": "마태복음 5:16",
+        "defaultVerseText": "이같이 너희 빛을 사람 앞에 비취게 하여 저희로 너희 착한 행실을 보고 하늘에 계신 너희 아버지께 영광을 돌리게 하라",
+        "defaultVerseTextEn": "In the same way, let your light shine before men, that they may see your good deeds and glorify your Father in heaven.",
+        "defaultVerseTextFbv": "In the same way you should let your light shine before everyone so they can see the good things you do and praise your heavenly Father.",
+        "areas": [
+          "내 마음",
+          "가정",
+          "직장·일터",
+          "교회·이웃"
+        ],
+        "suggestions": [
+          {
+            "area": "내 마음",
+            "when": "아침에 일어나 하루를 시작할 때",
+            "action": "내 노력이 아닌 주님의 의를 의지하며 '주님, 오늘도 제 안에 빛을 비춰주세요'라고 기도하기"
+          },
+          {
+            "area": "가정",
+            "when": "가족과 대화하거나 식사할 때",
+            "action": "짜증이나 무관심 대신 따뜻한 말 한마디와 작은 섬김으로 집안의 분위기 밝히기"
+          },
+          {
+            "area": "직장·일터",
+            "when": "업무나 학업 중 실수나 갈등이 생길 때",
+            "action": "남 탓하지 않고 정직하게 책임을 지며, 묵묵히 배려하는 태도 보이기"
+          },
+          {
+            "area": "교회·이웃",
+            "when": "주변의 어려운 이웃이나 지인을 만날 때",
+            "action": "생색내지 않고 조용히 필요한 도움을 건네며 주님의 사랑을 흘려보내기"
+          }
+        ],
+        "obstaclePrompt": "오늘 착한 행실을 실천할 때 내 마음속에 올라올 수 있는 '생색내고 싶은 마음'이나 '귀찮음'을 어떻게 다스릴까요?",
+        "prayBackTemplate": "주님, \"{verse}\" 말씀처럼 제가 세상의 빛과 소금으로 부름받았음을 기억합니다. 내 의가 아닌 주님의 의를 의지하여 오늘 주신 다짐({action}) 따라 걸어가게 하소서. 예수님의 이름으로 기도합니다. 아멘!"
       }
     }
   }

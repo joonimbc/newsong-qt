@@ -1,0 +1,432 @@
+{
+  "date": "2027-01-06",
+  "dayLabel": "2027년 1월 6일 수요일",
+  "shortLabel": "1/6 (수)",
+  "reference": "마태복음 3:13–4:11",
+  "englishReference": "Matthew 3:13-4:11",
+  "title": "말씀으로 이기신 하나님의 아들",
+  "englishTitle": "The Son Who Triumphed by the Word",
+  "translation": "개역한글판 (저작권 만료 공개본)",
+  "englishTranslation": "BSB (Berean Standard Bible, Public Domain)",
+  "easyEnglishTranslation": "FBV (Free Bible Version, CC BY-SA 4.0)",
+  "officialDailyBibleUrl": "https://sum.su.or.kr:8888/bible/today",
+  "reminders": {
+    "morningTitle": "마태복음 3:13–4:11 · 사랑받는 아들",
+    "morningBody": "세상의 조건이 아닌 하나님의 말씀으로 살아가는 복된 하루로 당신을 초대합니다.",
+    "eveningTitle": "하루를 마치기 전 · 마태복음 4:4",
+    "eveningBody": "오늘 지친 마음에도 '내 사랑하는 아들'이라 부르시는 주님의 음성이 닿길 바랍니다."
+  },
+  "story": {
+    "narrative": "죄가 없으신 예수님이 죄인들이 받는 세례의 자리에 서셨습니다. 그때 하늘이 열리고 하나님은 예수님을 '내 사랑하는 아들'이라 부르셨지요. 하지만 곧이어 성령께 이끌려 광야로 가신 예수님은 사십 일을 굶주리신 채 마귀의 세 가지 유혹을 받으십니다. 떡과 영광, 세상의 권세라는 달콤한 제안 앞에서 예수님은 오직 하나님의 말씀으로 맞서시며, 우리를 대신해 광야의 시험을 온전히 이겨내셨습니다.",
+    "takeaway": "주님이 먼저 광야를 이기셨기에, 오늘 우리도 말씀으로 설 수 있습니다.",
+    "prayer": "주님, 나의 연약한 자리에 먼저 찾아와 주셔서 감사합니다. 세상의 소리보다 주님의 말씀을 더 의지하는 오늘이 되게 하소서. 예수님의 이름으로 기도합니다. 아멘!"
+  },
+  "openingPrayer": "하나님 아버지, 오늘 말씀을 통해 우리를 위해 광야에 서신 예수님을 깊이 만나게 하소서. 세상의 유혹 앞에서도 오직 주님의 말씀만 붙드는 믿음을 주옵소서. 아멘.",
+  "icebreaker": "최근에 배가 고프거나 몸이 지쳤을 때, 평소보다 쉽게 예민해지거나 유혹에 흔들렸던 경험이 있나요?",
+  "context": {
+    "redemptiveStage": "예수 그리스도의 복음",
+    "genreTip": "예수님의 세례와 광야 시험이 어떻게 연결되는지 흐름을 따라가며 읽어보세요.",
+    "author": "세리 출신 제자 마태가 유대인 성도들에게 예수님이 약속된 왕이심을 전하기 위해 기록했습니다.",
+    "summary": "세례 요한이 회개의 세례를 베풀며 오실 메시아를 예비한 직후, 예수님이 공생애를 시작하시기 전 세례를 받으시고 곧바로 광야에서 시험을 받으시는 장면입니다.",
+    "glossary": [
+      {
+        "term": "세례",
+        "meaning": "죄를 씻고 하나님께 돌아가겠다는 결단을 물에 잠기거나 적시는 것으로 나타내는 예식입니다."
+      },
+      {
+        "term": "모든 의를 이루는 것",
+        "meaning": "하나님이 정하신 구원의 계획과 뜻에 온전히 순종하여 그 기준을 채우는 것을 뜻합니다."
+      },
+      {
+        "term": "수종들다",
+        "meaning": "곁에서 정성을 다해 시중을 들며 필요한 것을 돌보고 섬기는 것을 말합니다."
+      }
+    ]
+  },
+  "verses": [
+    {
+      "num": "3:13",
+      "text": "이 때에 예수께서 갈릴리로서 요단강에 이르러 요한에게 세례를 받으려 하신대",
+      "en": "At that time Jesus came from Galilee to the Jordan to be baptized by John.",
+      "fbv": "Then Jesus came from Galilee to the Jordan River to be baptized by John."
+    },
+    {
+      "num": "3:14",
+      "text": "요한이 말려 가로되 내가 당신에게 세례를 받아야 할 터인데 당신이 내게로 오시나이까",
+      "en": "But John tried to prevent Him, saying, “I need to be baptized by You, and do You come to me?”",
+      "fbv": "But John tried to change his mind. He told Jesus, “I need to be baptized by you, and you come to me to baptize you?”"
+    },
+    {
+      "num": "3:15",
+      "text": "예수께서 대답하여 가라사대 이제 허락하라 우리가 이와 같이 하여 모든 의를 이루는 것이 합당하니라 하신대 이에 요한이 허락하는지라",
+      "en": "“Let it be so now,” Jesus replied. “It is fitting for us to fulfill all righteousness in this way.” Then John permitted Him.",
+      "fbv": "“Please do so, because it's good for us to do what God says is right,” Jesus told him. So John agreed to do it."
+    },
+    {
+      "num": "3:16",
+      "text": "예수께서 세례를 받으시고 곧 물에서 올라 오실쌔 하늘이 열리고 하나님의 성령이 비둘기 같이 내려 자기 위에 임하심을 보시더니",
+      "en": "As soon as Jesus was baptized, He went up out of the water. Suddenly the heavens were opened, and He saw the Spirit of God descending like a dove and resting on Him.",
+      "fbv": "Immediately after he was baptized, Jesus came out of the water. The heavens were opened, and he saw God's Spirit like a dove descending, landing on him."
+    },
+    {
+      "num": "3:17",
+      "text": "하늘로서 소리가 있어 말씀하시되 이는 내 사랑하는 아들이요 내 기뻐하는 자라 하시니라",
+      "en": "And a voice from heaven said, “This is My beloved Son, in whom I am well pleased!”",
+      "fbv": "A voice from heaven said, “This is my son whom I love, who pleases me.”"
+    },
+    {
+      "num": "4:1",
+      "text": "그 때에 예수께서 성령에게 이끌리어 마귀에게 시험을 받으러 광야로 가사",
+      "en": "Then Jesus was led by the Spirit into the wilderness to be tempted by the devil.",
+      "fbv": "Then Jesus was led by the Spirit into the desert to be tempted by the devil."
+    },
+    {
+      "num": "4:2",
+      "text": "사십 일을 밤낮으로 금식하신 후에 주리신지라",
+      "en": "After fasting forty days and forty nights, He was hungry.",
+      "fbv": "After fasting forty days and nights, he was hungry."
+    },
+    {
+      "num": "4:3",
+      "text": "시험하는 자가 예수께 나아와서 가로되 네가 만일 하나님의 아들이어든 명하여 이 돌들이 떡덩이가 되게 하라",
+      "en": "The tempter came to Him and said, “If You are the Son of God, tell these stones to become bread.”",
+      "fbv": "The tempter came and said to him, “If you really are the Son of God, order these stones to turn into bread.”"
+    },
+    {
+      "num": "4:4",
+      "text": "예수께서 대답하여 가라사대 기록되었으되 사람이 떡으로만 살것이 아니요 하나님의 입으로 나오는 모든 말씀으로 살 것이라 하였느니라 하시니",
+      "en": "But Jesus answered, “It is written: ‘Man shall not live on bread alone, but on every word that comes from the mouth of God.’”",
+      "fbv": "Jesus answered, “As Scripture says, ‘Human beings do not live by only eating bread, but by every word that comes from the mouth of God.’”"
+    },
+    {
+      "num": "4:5",
+      "text": "이에 마귀가 예수를 거룩한 성으로 데려다가 성전 꼭대기에 세우고",
+      "en": "Then the devil took Him to the holy city and set Him on the pinnacle of the temple.",
+      "fbv": "Then the devil took him to the holy city and placed him on the top of the Temple."
+    },
+    {
+      "num": "4:6",
+      "text": "가로되 네가 만일 하나님의 아들이어든 뛰어내리라 기록하였으되 저가 너를 위하여 그 사자들을 명하시리니 저희가 손으로 너를 받들어 발이 돌에 부딪히지 않게 하리로다 하였느니라",
+      "en": "“If You are the Son of God,” he said, “throw Yourself down. For it is written: ‘He will command His angels concerning You, and they will lift You up in their hands, so that You will not strike Your foot against a stone.’”",
+      "fbv": "“If you really are the son of God, then throw yourself off,” he told Jesus. “As Scripture says, ‘He will order his angels to save you from harm. They will catch you so that you won't fall by tripping over a stone.’”"
+    },
+    {
+      "num": "4:7",
+      "text": "예수께서 이르시되 또 기록되었으되 주 너의 하나님을 시험치 말라 하였느니라 하신대",
+      "en": "Jesus replied, “It is also written: ‘Do not put the Lord your God to the test.’”",
+      "fbv": "Jesus answered, “As Scripture also says, ‘You shall not tempt the Lord your God.’”"
+    },
+    {
+      "num": "4:8",
+      "text": "마귀가 또 그를 데리고 지극히 높은 산으로 가서 천하 만국과 그 영광을 보여",
+      "en": "Again, the devil took Him to a very high mountain and showed Him all the kingdoms of the world and their glory.",
+      "fbv": "Then the devil took Jesus to a very high mountain and showed him all the kingdoms of the world in all their glory."
+    },
+    {
+      "num": "4:9",
+      "text": "가로되 만일 내게 엎드려 경배하면 이 모든 것을 네게 주리라",
+      "en": "“All this I will give You,” he said, “if You will fall down and worship me.”",
+      "fbv": "He said to Jesus, “I will give you all these if you fall down on your knees and worship me.”"
+    },
+    {
+      "num": "4:10",
+      "text": "이에 예수께서 말씀하시되 사단아 물러가라 기록되었으되 주 너의 하나님께 경배하고 다만 그를 섬기라 하였느니라",
+      "en": "“Away from Me, Satan!” Jesus told him. “For it is written: ‘Worship the Lord your God and serve Him only.’”",
+      "fbv": "“Go away, Satan!” said Jesus. “As Scripture says, ‘You shall worship the Lord your God and serve him, and him alone.’”"
+    },
+    {
+      "num": "4:11",
+      "text": "이에 마귀는 예수를 떠나고 천사들이 나아와서 수종드니라",
+      "en": "Then the devil left Him, and angels came and ministered to Him.",
+      "fbv": "Then the devil left him, and angels came to care for him."
+    }
+  ],
+  "questionSets": {
+    "easy": [
+      {
+        "id": "easy-1",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "예수님이 요단강에서 세례를 받으시고 물에서 올라오실 때, 하늘에서 어떤 소리가 들렸나요?",
+        "verseHint": "3:16–17",
+        "leaderNudge": "3장 17절에서 하늘로부터 들려온 음성이 예수님을 누구라고 부르는지 그대로 찾아보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "하늘이 열리고 성령이 비둘기처럼 내려 예수님 위에 임하셨습니다. 그리고 하늘에서 '이는 내 사랑하는 아들이요 내 기뻐하는 자라'는 하나님의 음성이 들렸습니다.",
+          "gospel": "하나님은 예수님이 어떤 일을 하기 전부터 이미 그 존재 자체를 사랑하고 기뻐하셨습니다."
+        }
+      },
+      {
+        "id": "easy-2",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "사십 일을 금식하신 예수님께 마귀가 다가와 돌들이 무엇이 되게 하라고 시험했나요?",
+        "verseHint": "4:2–3",
+        "leaderNudge": "4장 3절에서 시험하는 자가 예수님의 굶주림을 파고들며 요구한 것이 무엇인지 살펴보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "마귀는 사십 일 동안 굶주리신 예수님께 '만일 하나님의 아들이어든' 이 돌들이 떡덩이가 되게 하라고 시험했습니다.",
+          "gospel": "마귀는 우리가 가장 약하고 배고픈 순간을 노려 하나님의 사랑을 의심하게 만듭니다."
+        }
+      },
+      {
+        "id": "easy-3",
+        "type": "interpretation",
+        "badge": "해석 · 본문의 의미",
+        "prompt": "예수님은 사람이 떡으로만 사는 것이 아니라 무엇으로 산다고 대답하셨나요?",
+        "verseHint": "4:4",
+        "leaderNudge": "4장 4절에서 예수님이 떡과 대조하여 말씀하신 생명의 근원이 무엇인지 확인해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "예수님은 사람이 떡으로만 살 것이 아니라 하나님의 입으로 나오는 모든 말씀으로 살 것이라고 대답하셨습니다. 육신의 양식보다 하나님의 말씀이 생명의 근원임을 분명히 하신 것입니다.",
+          "gospel": "세상의 조건이 채워져야 사는 것이 아니라, 하나님의 말씀이 우리를 살게 합니다."
+        }
+      },
+      {
+        "id": "easy-4",
+        "type": "christ",
+        "badge": "그리스도의 발견",
+        "prompt": "광야에서 말씀으로 승리하신 예수님은 오늘 우리에게 어떤 생명의 양식으로 다가오시나요?",
+        "verseHint": "4:4",
+        "crossRef": "요한복음 6:35",
+        "leaderNudge": "연결 말씀을 읽고, 굶주린 우리에게 예수님이 친히 무엇이 되어 주시는지 묵상해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "예수님은 단순히 떡을 만들어 주시는 분이 아니라, 친히 우리의 영혼을 배부르게 하는 생명의 떡으로 오셨습니다.",
+          "gospel": "예수님께 나아가는 자는 결코 주리지 않고 목마르지 않는 참된 만족을 얻습니다.",
+          "keyword": "생명의 떡 (헬라어 '아르토스 테스 조에스': 육신의 배고픔을 넘어 영원한 생명을 주는 양식)"
+        },
+        "crossRefEn": "John 6:35",
+        "crossRefText": "예수께서 가라사대 내가 곧 생명의 떡이니 내게 오는 자는 결코 주리지 아니할 터이요 나를 믿는 자는 영원히 목마르지 아니하리라",
+        "crossRefTextEn": "Jesus answered, “I am the bread of life. Whoever comes to Me will never hunger, and whoever believes in Me will never thirst.",
+        "crossRefTextFbv": "“I am the bread of life,” Jesus replied. “Anyone who comes to me will never be hungry again, and anyone who trusts in me will never be thirsty again."
+      }
+    ],
+    "medium": [
+      {
+        "id": "fact-1",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "요한이 예수님께 세례를 베풀기를 주저했을 때, 예수님은 왜 허락하라고 말씀하셨나요?",
+        "verseHint": "3:14–15",
+        "leaderNudge": "3장 15절에서 예수님이 세례를 받으시는 이유를 '모든'이라는 단어와 함께 찾아보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "예수님은 '우리가 이와 같이 하여 모든 의를 이루는 것이 합당하니라'고 말씀하셨습니다. 죄가 없으시지만 죄인들과 같은 자리에 서서 하나님의 구원 계획을 온전히 이루기 위함이었습니다.",
+          "gospel": "예수님은 우리의 죄와 연약함을 대신 짊어지시기 위해 낮아짐의 자리로 먼저 걸어 들어오셨습니다."
+        }
+      },
+      {
+        "id": "fact-2",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "마귀가 성전 꼭대기와 높은 산으로 예수님을 데려가 각각 무엇을 요구했나요?",
+        "verseHint": "4:5–9",
+        "leaderNudge": "4장 6절과 9절에서 마귀가 내건 조건과 요구가 무엇인지 차례로 비교해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "성전 꼭대기에서는 하나님의 아들이라면 뛰어내려 보라고(하나님을 시험하라고) 요구했고, 높은 산에서는 천하 만국을 줄 테니 자신에게 엎드려 경배하라고 요구했습니다.",
+          "gospel": "마귀는 십자가의 고난 없이 영광과 권세를 얻으라는 거짓된 지름길을 제시합니다."
+        }
+      },
+      {
+        "id": "interpret-1",
+        "type": "interpretation",
+        "badge": "해석 · 당시 맥락의 의미",
+        "prompt": "예수님은 마귀의 세 가지 시험을 모두 어떤 방식으로 물리치셨나요?",
+        "verseHint": "4:4, 4:7, 4:10",
+        "leaderNudge": "4장 4절, 7절, 10절에서 예수님이 대답을 시작하실 때 공통으로 쓰신 표현에 주목해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "예수님은 세 번 모두 '기록되었으되'라고 말씀하시며 구약 성경의 말씀으로 마귀의 시험을 물리치셨습니다. 자신의 신적 능력을 과시하지 않고, 한 인간으로서 하나님의 말씀에 철저히 순종하셨습니다.",
+          "gospel": "우리의 힘이 아니라 기록된 하나님의 말씀만이 사탄의 거짓을 이기는 유일한 능력입니다."
+        }
+      },
+      {
+        "id": "interpret-2",
+        "type": "reflection",
+        "badge": "성찰 · 말씀 앞의 내 모습",
+        "prompt": "먹고사는 문제(떡), 인정받으려는 욕구(성전), 세상의 성공(만국) 중 요즘 나를 가장 흔드는 유혹은 무엇인가요?",
+        "verseHint": "4:3–9",
+        "leaderNudge": "세 가지 시험 중 내 마음의 불안이나 욕망과 가장 맞닿아 있는 한 가지를 정직하게 돌아보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "우리는 종종 당장의 필요와 세상의 인정, 눈에 보이는 성공 앞에서 하나님의 말씀을 뒤로 미루곤 합니다. 내 힘으로 안전과 영광을 챙기려는 마음이 유혹의 통로가 됩니다.",
+          "gospel": "우리의 힘으로는 이 유혹들을 온전히 이겨낼 수 없기에, 우리를 대신해 승리하신 주님이 필요합니다."
+        }
+      },
+      {
+        "id": "christ-1",
+        "type": "christ",
+        "badge": "그리스도의 발견",
+        "prompt": "우리와 똑같이 시험을 받으셨지만 죄가 없으신 예수님은 오늘 연약한 우리를 어떻게 도우시나요?",
+        "verseHint": "4:1–11",
+        "crossRef": "히브리서 4:15–16",
+        "leaderNudge": "연결 말씀을 통해, 시험을 이기신 예수님이 오늘 우리에게 어떤 대제사장이 되어 주시는지 살펴보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "예수님은 우리의 연약함을 동정하지 못하실 분이 아니라, 모든 일에 우리와 똑같이 시험을 받으셨으되 죄는 없으신 분입니다. 그러므로 우리는 그분의 은혜의 보좌 앞에 담대히 나아갈 수 있습니다.",
+          "gospel": "내가 넘어질 때에도 나를 정죄하지 않으시고, 도우시는 은혜를 베푸시는 주님이 곁에 계십니다.",
+          "keyword": "동정하시는 대제사장 (헬라어 '쉼파데오': 함께 아파하며 고통을 나누시는 분)"
+        },
+        "crossRefEn": "Hebrews 4:15-16",
+        "crossRefText": "우리에게 있는 대제사장은 우리 연약함을 체휼하지 아니하는 자가 아니요 모든 일에 우리와 한결 같이 시험을 받은 자로되 죄는 없으시니라 그러므로 우리가 긍휼하심을 받고 때를 따라 돕는 은혜를 얻기 위하여 은혜의 보좌 앞에 담대히 나아갈 것이니라",
+        "crossRefTextEn": "For we do not have a high priest who is unable to sympathize with our weaknesses, but we have one who was tempted in every way that we are, yet was without sin. Let us then approach the throne of grace with confidence, so that we may receive mercy and find grace to help us in our time of need.",
+        "crossRefTextFbv": "For the high priest we have isn't one who doesn't sympathize with our weaknesses, but one who was tempted in all the ways we are, but did not sin. So we should go confidently to God on his throne of grace so we can receive mercy, and discover grace to help us when we really need it."
+      }
+    ],
+    "advanced": [
+      {
+        "id": "adv-0",
+        "type": "outline",
+        "badge": "구조 · 문단 나누기",
+        "prompt": "오늘 본문을 세 개의 흐름으로 나누어 각 문단에 나만의 소제목을 붙여 보세요.",
+        "verseHint": "3:13–4:11",
+        "leaderNudge": "장소와 사건의 변화(요단강 → 광야의 세 가지 시험 → 시험의 끝)를 따라 각 문단의 핵심을 한 줄로 요약해 보세요.",
+        "placeholder": "",
+        "sections": [
+          {
+            "range": "3:13–17절",
+            "guide": "요단강에서의 세례"
+          },
+          {
+            "range": "4:1–10절",
+            "guide": "광야에서의 세 가지 시험"
+          },
+          {
+            "range": "4:11절",
+            "guide": "마귀가 떠나고 천사가 수종듦"
+          }
+        ],
+        "sampleAnswer": {
+          "summary": "1) 3:13–17절: 모든 의를 이루기 위해 세례를 받으시고 아들로 인정받으심 2) 4:1–10절: 성령께 이끌려 광야에서 말씀으로 세 가지 시험을 이기심 3) 4:11절: 마귀가 떠나가고 천사들이 수종듦.",
+          "gospel": "하나님의 아들이라는 정체성은 광야의 시험을 통해 더욱 선명하게 증명됩니다."
+        }
+      },
+      {
+        "id": "adv-1",
+        "type": "structure",
+        "badge": "관찰 · 흐름과 구조",
+        "prompt": "3장 17절의 하늘의 선언('내 사랑하는 아들')과 4장 3절, 6절의 마귀의 말('네가 만일 하나님의 아들이어든')은 어떻게 대조되나요?",
+        "verseHint": "3:17, 4:3, 4:6",
+        "leaderNudge": "하나님이 이미 선포하신 사실에 대해 마귀가 어떤 접속사('만일')를 붙여 흔들려 하는지 비교해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "하나님은 예수님을 분명히 '내 사랑하는 아들'이라 선언하셨지만, 마귀는 '네가 만일 하나님의 아들이어든'이라며 그 정체성을 의심하고 스스로 증명해 보라고 부추깁니다.",
+          "gospel": "마귀의 전략은 언제나 하나님이 주신 자녀의 정체성을 의심하게 만드는 것입니다."
+        }
+      },
+      {
+        "id": "adv-2",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "4장 1절에서 예수님을 광야로 이끄신 분은 누구이며, 그 목적은 무엇이었나요?",
+        "verseHint": "4:1",
+        "leaderNudge": "4장 1절에서 '이끌리어'라는 동사의 주체가 누구인지 정확히 확인해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "예수님을 광야로 이끄신 분은 마귀가 아니라 '성령'이셨습니다. 그 목적은 마귀에게 시험을 받으시는 것이었습니다.",
+          "gospel": "광야의 시험조차 하나님의 구원 계획과 성령의 인도하심 안에 있었습니다."
+        }
+      },
+      {
+        "id": "adv-3",
+        "type": "interpretation",
+        "badge": "해석 · 당시 맥락의 의미",
+        "prompt": "예수님이 광야에서 사십 일을 금식하시고 신명기 말씀으로 시험을 이기신 것은 이스라엘의 어떤 역사와 연결되나요?",
+        "verseHint": "4:2–10",
+        "leaderNudge": "구약에서 이스라엘 백성이 사십 년 동안 광야에서 겪었던 실패와 예수님의 승리를 대조해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "이스라엘은 광야 40년 동안 먹을 것과 물로 인해 하나님을 원망하고 시험하며 우상을 섬겼습니다. 그러나 참 이스라엘이신 예수님은 40일 금식 후 같은 시험 앞에서 신명기 말씀에 순종하며 온전히 승리하셨습니다.",
+          "gospel": "이스라엘이 실패한 자리에서 예수님이 대신 순종하심으로 구원의 길을 여셨습니다."
+        }
+      },
+      {
+        "id": "adv-4",
+        "type": "interpretation",
+        "badge": "심화 해석 · 본문의 핵심",
+        "prompt": "마귀가 '성경 말씀'(시편 91편)을 인용하며 뛰어내리라고 유혹할 때, 예수님은 왜 그것을 거절하셨나요?",
+        "verseHint": "4:6–7",
+        "leaderNudge": "4장 7절에서 예수님이 인용하신 말씀이 하나님과 우리의 관계에 대해 무엇을 경계하는지 살펴보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "마귀는 말씀을 교묘하게 이용해 하나님을 내 뜻대로 움직이려(시험하려) 했습니다. 예수님은 '주 너의 하나님을 시험치 말라'는 말씀으로, 말씀은 내 욕망을 채우는 도구가 아니라 순종의 기준임을 보이셨습니다.",
+          "gospel": "참된 믿음은 하나님을 시험하여 증명받는 것이 아니라, 그분의 말씀을 신뢰하고 따르는 것입니다."
+        }
+      },
+      {
+        "id": "adv-5",
+        "type": "reflection",
+        "badge": "성찰 · 우리의 한계와 우상",
+        "prompt": "내 삶에서 하나님을 경배하기보다 눈에 보이는 떡과 세상의 영광을 얻기 위해 타협하고 싶은 마음의 우상은 무엇인가요?",
+        "verseHint": "4:8–10",
+        "leaderNudge": "4장 10절의 '다만 그를 섬기라'는 말씀 앞에서, 내 마음을 나누어 빼앗고 있는 대상을 돌아보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "우리는 종종 하나님을 믿는다고 하면서도 실제로는 돈, 인정, 성공이 주는 안전감을 더 의지할 때가 많습니다. 고난 없는 영광을 바라는 마음이 우리 안의 깊은 우상입니다.",
+          "gospel": "오직 주님만을 경배하고 섬길 때, 세상의 헛된 우상으로부터 참된 자유를 얻습니다."
+        }
+      },
+      {
+        "id": "adv-6",
+        "type": "christ",
+        "badge": "그리스도의 발견",
+        "prompt": "첫 사람 아담과 이스라엘이 실패한 시험을 온전히 이기신 예수님의 순종은 우리에게 어떤 구원의 결과를 가져다주나요?",
+        "verseHint": "3:15, 4:10",
+        "crossRef": "로마서 5:19",
+        "leaderNudge": "연결 말씀을 통해, 한 사람 예수 그리스도의 순종이 오늘 우리에게 어떤 의로움을 선물하는지 묵상해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "한 사람의 순종하지 아니함으로 많은 사람이 죄인 된 것 같이, 한 사람 예수 그리스도의 온전한 순종으로 말미암아 많은 사람이 의인이 되었습니다.",
+          "gospel": "예수님의 광야 승리는 단순한 모범이 아니라, 우리를 의롭다 하시는 구원의 근거가 됩니다.",
+          "keyword": "한 사람의 순종 (헬라어 '휘파코에': 하나님의 말씀 아래 귀를 기울여 온전히 복종함)"
+        },
+        "crossRefEn": "Romans 5:19",
+        "crossRefText": "한 사람의 순종치 아니함으로 많은 사람이 죄인 된것 같이 한 사람의 순종하심으로 많은 사람이 의인이 되리라",
+        "crossRefTextEn": "For just as through the disobedience of the one man the many were made sinners, so also through the obedience of the one man the many will be made righteous.",
+        "crossRefTextFbv": "Just as through one man's disobedience many became sinners, in the same way through one man's obedience many are made right with God."
+      }
+    ]
+  },
+  "application": {
+    "heartQuestion": "오늘 나는 하나님의 '사랑받는 자녀'라는 정체성보다, 세상의 인정이나 눈에 보이는 조건으로 내 가치를 증명하려 하고 있지는 않나요?",
+    "yieldPrompt": "내 힘으로 앞날의 필요와 안전을 통제하려는 염려를 내려놓고, 오늘 주님께 온전히 맡겨 드릴 한 가지는 무엇인가요?",
+    "actionPrompt": "오늘 세상의 유혹과 불안을 이기고, 하나님의 말씀 한 구절을 붙들며 옮길 구체적인 순종의 한 걸음은 무엇인가요?",
+    "gracePrompt": "죄인들의 세례 자리에 먼저 오시고 광야의 시험을 대신 이기신 예수님은 오늘 나에게 어떤 분으로 다가오시나요?",
+    "defaultVerseRef": "마태복음 4:4",
+    "defaultVerseText": "예수께서 대답하여 가라사대 기록되었으되 사람이 떡으로만 살것이 아니요 하나님의 입으로 나오는 모든 말씀으로 살 것이라 하였느니라 하시니",
+    "defaultVerseTextEn": "But Jesus answered, “It is written: ‘Man shall not live on bread alone, but on every word that comes from the mouth of God.’”",
+    "defaultVerseTextFbv": "Jesus answered, “As Scripture says, ‘Human beings do not live by only eating bread, but by every word that comes from the mouth of God.’”",
+    "areas": [
+      "내 마음",
+      "가정",
+      "직장·일터",
+      "교회·이웃"
+    ],
+    "suggestions": [
+      {
+        "area": "내 마음",
+        "when": "불안과 염려가 밀려올 때",
+        "action": "상황을 묵상하기 전에 '이는 내 사랑하는 아들이요'라는 하나님의 음성을 먼저 떠올리며 기도하기"
+      },
+      {
+        "area": "가정",
+        "when": "가족과 대화가 어긋나려 할 때",
+        "action": "내 기준과 감정을 앞세우기보다, 주님이 나를 품으신 것처럼 먼저 따뜻한 말 한마디 건네기"
+      },
+      {
+        "area": "직장·일터",
+        "when": "성과나 이익 앞에서 타협하고 싶을 때",
+        "action": "눈에 보이는 당장의 유익보다 정직과 성실이라는 하나님의 말씀의 기준을 선택하기"
+      },
+      {
+        "area": "교회·이웃",
+        "when": "시험과 어려움 중에 있는 지체를 볼 때",
+        "action": "판단하거나 조언하기 전에 먼저 그의 아픔에 공감하며 짧은 위로와 기도를 전해 주기"
+      }
+    ],
+    "obstaclePrompt": "오늘 말씀대로 순종하려 할 때, 나를 가장 쉽게 주저하게 만드는 내 안의 습관이나 두려움은 무엇인가요?",
+    "prayBackTemplate": "주님, \"{verse}\" 말씀처럼 세상의 조건이 아닌 주님의 말씀으로 살기를 원합니다. 오늘 주신 다짐({action})을 따라 순종하며 걸어가게 하소서. 예수님의 이름으로 기도합니다. 아멘!"
+  }
+}

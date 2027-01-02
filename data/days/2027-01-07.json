@@ -1,0 +1,420 @@
+{
+  "date": "2027-01-07",
+  "dayLabel": "2027년 1월 7일 목요일",
+  "shortLabel": "1/7 (목)",
+  "reference": "마태복음 4:12–25",
+  "englishReference": "Matthew 4:12-25",
+  "title": "어둠을 비추는 큰 빛과 부르심",
+  "englishTitle": "A Great Light and the Call",
+  "translation": "개역한글판 (저작권 만료 공개본)",
+  "englishTranslation": "BSB (Berean Standard Bible, Public Domain)",
+  "easyEnglishTranslation": "FBV (Free Bible Version, CC BY-SA 4.0)",
+  "officialDailyBibleUrl": "https://sum.su.or.kr:8888/bible/today",
+  "reminders": {
+    "morningTitle": "마태복음 4:12–25 · 큰 빛의 시작",
+    "morningBody": "어두운 갈릴리 땅에 비친 예수님의 빛이 오늘 당신의 하루도 환히 밝히십니다.",
+    "eveningTitle": "하루를 마치기 전 · 마태복음 4:12–25",
+    "eveningBody": "지친 하루 끝, 모든 약한 것을 고치시는 주님 앞에서 잠시 쉼을 얻어 보세요."
+  },
+  "story": {
+    "narrative": "세례 요한이 감옥에 갇히자 예수님은 화려한 예루살렘이 아닌, 소외되고 어두운 '이방의 갈릴리'로 발걸음을 옮기셨습니다. 그곳에서 예수님은 '회개하라 천국이 가까웠느니라' 외치시며, 평범한 어부들에게 '나를 따라오라'고 부르셨습니다. 제자들은 곧바로 그물과 배를 버려두고 예수님을 따랐고, 예수님은 온 갈릴리를 다니시며 말씀을 가르치시고 모든 병든 자들을 고쳐주셨습니다.",
+    "takeaway": "예수님은 가장 어둡고 소외된 자리에 먼저 찾아오셔서 새 삶의 빛을 비추십니다.",
+    "prayer": "주님, 어둠 속에 있던 저에게 큰 빛으로 찾아와 주셔서 감사합니다. 오늘 제가 붙잡고 있던 염려의 그물을 내려놓고, 주님의 부르심을 따라 기쁨으로 한 걸음 내딛게 해주세요. 예수님의 이름으로 기도합니다. 아멘!"
+  },
+  "openingPrayer": "빛으로 오신 주님, 오늘 말씀을 통해 우리 삶의 어두운 부분을 비추시고 주님을 따르는 기쁨을 허락하소서. 예수님의 이름으로 기도합니다. 아멘.",
+  "icebreaker": "살면서 가장 캄캄하고 막막하다고 느꼈을 때, 내 마음에 작은 빛이 되어주었던 말이나 순간이 있다면 무엇인가요?",
+  "context": {
+    "redemptiveStage": "예수 그리스도의 복음",
+    "genreTip": "예수님의 사역 시작을 알리는 복음서 내러티브입니다. 장소와 부르심의 장면을 눈으로 그리며 읽어보세요.",
+    "author": "세리 출신 사도 마태가 유대인과 열방을 향해 예수님이 약속된 왕이심을 전하기 위해 기록했습니다.",
+    "summary": "광야에서 사탄의 시험을 이기신 예수님은 세례 요한이 잡혔다는 소식을 들으시고 갈릴리 가버나움으로 거처를 옮기시며 본격적인 공생애 사역을 시작하십니다.",
+    "glossary": [
+      {
+        "term": "이방의 갈릴리",
+        "meaning": "유대인들이 멸시하던 북쪽 변방 지역으로, 이방인들과 섞여 살던 소외된 땅입니다."
+      },
+      {
+        "term": "회개하라",
+        "meaning": "단순한 후회가 아니라, 삶의 방향과 마음을 하나님께로 돌이키라는 뜻입니다."
+      },
+      {
+        "term": "천국",
+        "meaning": "죽어서 가는 장소만이 아니라, 예수님을 통해 지금 여기서 시작되는 하나님의 다스림입니다."
+      }
+    ]
+  },
+  "verses": [
+    {
+      "num": 12,
+      "text": "예수께서 요한의 잡힘을 들으시고 갈릴리로 물러 가셨다가",
+      "en": "When Jesus heard that John had been imprisoned, He withdrew to Galilee.",
+      "fbv": "When Jesus heard that John had been arrested, he returned to Galilee."
+    },
+    {
+      "num": 13,
+      "text": "나사렛을 떠나 스불론과 납달리 지경 해변에 있는 가버나움에 가서 사시니",
+      "en": "Leaving Nazareth, He went and lived in Capernaum, which is by the sea in the region of Zebulun and Naphtali,",
+      "fbv": "Leaving Nazareth, he came to stay in Capernaum, on the shores of the sea in the regions of Zebulun and Naphthali."
+    },
+    {
+      "num": 14,
+      "text": "이는 선지자 이사야로 하신 말씀을 이루려 하심이라 일렀으되",
+      "en": "to fulfill what was spoken through the prophet Isaiah:",
+      "fbv": "This fulfilled what Isaiah the prophet said,"
+    },
+    {
+      "num": 15,
+      "text": "스불론 땅과 납달리 땅과 요단강 저편 해변 길과 이방의 갈릴리여",
+      "en": "“Land of Zebulun and land of Naphtali, the Way of the Sea, beyond the Jordan, Galilee of the Gentiles—",
+      "fbv": "“In the land of Zebulun and the land of Naphthali, on the road to the sea, across the Jordan River, in Galilee where the foreigners live:"
+    },
+    {
+      "num": 16,
+      "text": "흑암에 앉은 백성이 큰 빛을 보았고 사망의 땅과 그늘에 앉은 자들에게 빛이 비취었도다 하였느니라",
+      "en": "the people living in darkness have seen a great light; on those living in the land of the shadow of death, a light has dawned.”",
+      "fbv": "The people living in darkness saw a great light; the light of dawn has shined on those living in the land of the shadow of death.”"
+    },
+    {
+      "num": 17,
+      "text": "이때부터 예수께서 비로소 전파하여 가라사대 회개하라 천국이 가까왔느니라 하시더라",
+      "en": "From that time on Jesus began to preach, “Repent, for the kingdom of heaven is near.”",
+      "fbv": "From that time on Jesus began declaring his message, saying, “Repent, for the kingdom of heaven has arrived!”"
+    },
+    {
+      "num": 18,
+      "text": "갈릴리 해변에 다니시다가 두 형제 곧 베드로라 하는 시몬과 그 형제 안드레가 바다에 그물 던지는 것을 보시니 저희는 어부라",
+      "en": "As Jesus was walking beside the Sea of Galilee, He saw two brothers, Simon called Peter and his brother Andrew. They were casting a net into the sea, for they were fishermen.",
+      "fbv": "As he was walking by the Sea of Galilee Jesus saw two brothers. Simon, also called Peter, and his brother Andrew, were casting a net in the sea. They made their living by catching fish."
+    },
+    {
+      "num": 19,
+      "text": "말씀하시되 나를 따라 오너라 내가 너희로 사람을 낚는 어부가 되게 하리라 하시니",
+      "en": "“Come, follow Me,” Jesus said, “and I will make you fishers of men.”",
+      "fbv": "“Come and follow me, and I will teach you how to catch people,” he told them."
+    },
+    {
+      "num": 20,
+      "text": "저희가 곧 그물을 버려 두고 예수를 좇으니라",
+      "en": "And at once they left their nets and followed Him.",
+      "fbv": "They left their nets immediately and followed him."
+    },
+    {
+      "num": 21,
+      "text": "거기서 더 가시다가 다른 두 형제 곧 세베대의 아들 야고보와 그 형제 요한이 그 부친 세베대와 한가지로 배에서 그물 깁는 것을 보시고 부르시니",
+      "en": "Going on from there, He saw two other brothers, James son of Zebedee and his brother John. They were in a boat with their father Zebedee, mending their nets. Jesus called them,",
+      "fbv": "Continuing on he saw two other brothers, James and John. They were in a boat with their father Zebedee, mending their nets. He called them to follow him."
+    },
+    {
+      "num": 22,
+      "text": "저희가 곧 배와 부친을 버려두고 예수를 좇으니라",
+      "en": "and immediately they left the boat and their father and followed Him.",
+      "fbv": "They left the boat and their father immediately, and followed him."
+    },
+    {
+      "num": 23,
+      "text": "예수께서 온 갈릴리에 두루 다니사 저희 회당에서 가르치시며 천국 복음을 전파하시며 백성 중에 모든 병과 모든 약한 것을 고치시니",
+      "en": "Jesus went throughout Galilee, teaching in their synagogues, preaching the gospel of the kingdom, and healing every disease and sickness among the people.",
+      "fbv": "Jesus traveled throughout Galilee, teaching in the synagogues, telling the good news of the kingdom, and healing all the diseases and illnesses the people had."
+    },
+    {
+      "num": 24,
+      "text": "그의 소문이 온 수리아에 퍼진지라 사람들이 모든 앓는 자 곧 각색 병과 고통에 걸린 자, 귀신 들린 자, 간질하는 자, 중풍병자들을 데려오니 저희를 고치시더라",
+      "en": "News about Him spread all over Syria, and people brought to Him all who were ill with various diseases, those suffering acute pain, the demon-possessed, those having seizures, and the paralyzed, and He healed them.",
+      "fbv": "News about him spread throughout the province of Syria. They brought everyone who was sick to him: people troubled by seizures, the demon-possessed, those who were mentally ill, people who were paralyzed, and he healed all of them."
+    },
+    {
+      "num": 25,
+      "text": "갈릴리와 데가볼리와 예루살렘과 유대와 요단강 건너편에서 허다한 무리가 좇으니라",
+      "en": "Large crowds followed Him, having come from Galilee, the Decapolis, Jerusalem, Judea, and beyond the Jordan.",
+      "fbv": "Large crowds followed him from Galilee, Decapolis, Jerusalem, Judea, and the region beyond Jordan."
+    }
+  ],
+  "questionSets": {
+    "easy": [
+      {
+        "id": "easy-1",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "12~16절에서 예수님은 어디로 가셨으며, 그 땅의 백성들에게 무엇이 비취었다고 말씀하나요?",
+        "verseHint": "마태복음 4:12-16",
+        "leaderNudge": "예수님이 가신 지역 이름과 16절에서 '흑암에 앉은 백성'이 본 것이 무엇인지 찾아보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "예수님은 갈릴리 가버나움(스불론과 납달리 땅)으로 가셨습니다. 그곳의 흑암에 앉은 백성들이 '큰 빛'을 보았고, 사망의 땅에 빛이 비취었습니다.",
+          "gospel": "예수님은 스스로 빛을 낼 수 없는 어두운 땅에 직접 찾아오시는 분입니다."
+        }
+      },
+      {
+        "id": "easy-2",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "19~22절에서 예수님이 어부 형제들을 부르셨을 때, 그들은 어떻게 반응했나요?",
+        "verseHint": "마태복음 4:19-22",
+        "leaderNudge": "20절과 22절에서 제자들이 '곧' 무엇을 버려두고 누구를 따랐는지 살펴보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "베드로와 안드레는 곧 그물을 버려두고 예수님을 따랐고, 야고보와 요한도 곧 배와 아버지를 버려두고 예수님을 따랐습니다.",
+          "gospel": "예수님의 부르심에는 망설임을 뛰어넘게 하는 따뜻한 능력과 권위가 있습니다."
+        }
+      },
+      {
+        "id": "easy-3",
+        "type": "interpretation",
+        "badge": "해석 · 본문의 의미",
+        "prompt": "예수님이 어둡고 소외된 갈릴리에서 병든 자들을 고치시고 제자들을 부르신 것은 우리에게 어떤 소망을 주나요?",
+        "verseHint": "마태복음 4:16, 23-24",
+        "leaderNudge": "예수님이 화려한 곳이 아니라 아픔과 어둠이 있는 곳에 먼저 찾아가신 이유를 생각해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "하나님은 우리의 부족함이나 어두운 현실을 외면하지 않으시고, 가장 먼저 찾아와 회복시키시는 분임을 보여줍니다.",
+          "gospel": "어떤 형편에 있든지 예수님께 나아가면 새 삶과 치유를 얻을 수 있습니다."
+        }
+      },
+      {
+        "id": "easy-4",
+        "type": "christ",
+        "badge": "그리스도의 발견",
+        "prompt": "갈릴리의 어둠을 비추신 예수님은 오늘 연결 말씀을 통해 우리에게 어떤 분으로 다가오시나요?",
+        "verseHint": "마태복음 4:16",
+        "crossRef": "요한복음 8:12",
+        "leaderNudge": "예수님이 자신을 무엇이라 소개하시며, 그분을 따르는 자에게 어떤 약속을 주시는지 연결해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "예수님은 세상의 빛으로 오셔서, 어둠 속에 헤매는 우리를 생명의 빛으로 인도하시는 분입니다.",
+          "gospel": "오늘도 주님을 따라 한 걸음 내딛을 때, 우리 삶의 어둠은 물러가고 참된 생명의 빛이 비춥니다.",
+          "keyword": "큰 빛(포스 메가) — 어둠을 완전히 몰아내고 생명을 주는 구원의 빛을 뜻합니다."
+        },
+        "crossRefEn": "John 8:12",
+        "crossRefText": "예수께서 또 일러 가라사대 나는 세상의 빛이니 나를 따르는 자는 어두움에 다니지 아니하고 생명의 빛을 얻으리라",
+        "crossRefTextEn": "Once again, Jesus spoke to the people and said, “I am the light of the world. Whoever follows Me will never walk in the darkness, but will have the light of life.”",
+        "crossRefTextFbv": "Jesus spoke again to the people, telling them, “I am the light of the world. If you follow me you won't walk in darkness for you will have the life-giving light.”"
+      }
+    ],
+    "medium": [
+      {
+        "id": "fact-1",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "17절에서 예수님이 비로소 전파하신 첫 메시지의 핵심 내용은 무엇인가요?",
+        "verseHint": "마태복음 4:17",
+        "leaderNudge": "예수님이 선포하신 명령과 그 이유('천국이...')를 그대로 찾아보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "예수님은 '회개하라 천국이 가까왔느니라'고 선포하셨습니다.",
+          "gospel": "하나님 나라는 멀리 있는 것이 아니라 예수님과 함께 우리 곁에 가까이 다가왔습니다."
+        }
+      },
+      {
+        "id": "fact-2",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "23~24절에서 예수님이 온 갈릴리에 두루 다니시며 행하신 세 가지 사역은 무엇인가요?",
+        "verseHint": "마태복음 4:23-24",
+        "leaderNudge": "23절의 동사 세 가지(가르치시며, 전파하시며, 고치시니)를 주목해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "회당에서 가르치시고, 천국 복음을 전파하시며, 백성 중의 모든 병과 약한 것을 고치셨습니다.",
+          "gospel": "예수님의 사역은 영혼의 구원뿐만 아니라 육체와 삶의 전인적인 회복을 포함합니다."
+        }
+      },
+      {
+        "id": "interpret-1",
+        "type": "interpretation",
+        "badge": "해석 · 당시 맥락의 의미",
+        "prompt": "유대인들이 멸시하던 '이방의 갈릴리'에서 천국 복음이 먼저 선포된 것은 당시 사람들에게 어떤 의미였을까요?",
+        "verseHint": "마태복음 4:13-16",
+        "leaderNudge": "15절의 '이방의 갈릴리'라는 표현과 16절의 '사망의 땅과 그늘'을 연결해 의미를 묵상해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "하나님의 구원이 특정 지역이나 자격 있는 사람들에게만 제한되지 않고, 가장 소외되고 어두운 곳에서부터 시작됨을 보여줍니다.",
+          "gospel": "복음은 세상의 기준과 달리, 스스로 의롭다 여기는 자가 아니라 빛이 필요한 연약한 자에게 먼저 임합니다."
+        }
+      },
+      {
+        "id": "interpret-2",
+        "type": "reflection",
+        "badge": "성찰 · 말씀 앞의 내 모습",
+        "prompt": "제자들은 곧바로 그물과 배를 버려두고 예수님을 따랐는데, 오늘 내가 주님을 온전히 따르지 못하게 붙잡고 있는 '나의 그물'은 무엇인가요?",
+        "verseHint": "마태복음 4:20, 22",
+        "leaderNudge": "내가 의지하고 있는 익숙한 안전지대나 내려놓기 두려워하는 삶의 영역을 정직하게 떠올려 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "내 힘으로 삶을 통제하려는 불안, 세상의 인정과 물질적 안정에 대한 집착이 주님을 따르는 걸음을 주저하게 만듭니다.",
+          "gospel": "내 힘으로 쥔 그물은 나를 지켜주지 못하지만, 주님을 따를 때 참된 안전과 사명을 얻게 됩니다."
+        }
+      },
+      {
+        "id": "christ-1",
+        "type": "christ",
+        "badge": "그리스도의 발견",
+        "prompt": "스스로 어둠에서 벗어날 수 없는 우리의 한계를, 연결 말씀 속 예수님은 어떻게 해결해 주시나요?",
+        "verseHint": "마태복음 4:16-17",
+        "crossRef": "골로새서 1:13",
+        "leaderNudge": "우리가 스스로 옮겨가는 것이 아니라, 하나님이 예수님 안에서 우리를 어디에서 어디로 '옮기셨는지' 살펴보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "예수님은 십자가의 은혜로 우리를 흑암의 권세에서 건져내시고, 당신의 사랑의 나라로 옮겨주셨습니다.",
+          "gospel": "우리의 결단만으로 천국에 들어가는 것이 아니라, 주님이 이미 열어주신 은혜의 나라로 우리를 초대하십니다.",
+          "keyword": "메타노에오(회개하다) — 단순한 반성이 아니라 어둠에서 빛으로, 주인 바뀜을 뜻하는 전인격적 전환입니다."
+        },
+        "crossRefEn": "Colossians 1:13",
+        "crossRefText": "그가 우리를 흑암의 권세에서 건져내사 그의 사랑의 아들의 나라로 옮기셨으니",
+        "crossRefTextEn": "He has rescued us from the dominion of darkness and brought us into the kingdom of His beloved Son,",
+        "crossRefTextFbv": "He rescued us from the tyranny of darkness and brought us into the kingdom of the Son he loves,"
+      }
+    ],
+    "advanced": [
+      {
+        "id": "adv-0",
+        "type": "outline",
+        "badge": "구조 · 문단 나누기",
+        "prompt": "본문 전체의 흐름을 한눈에 볼 수 있도록, 아래 세 문단에 나만의 소제목을 붙여보세요.",
+        "verseHint": "마태복음 4:12-25",
+        "leaderNudge": "장소의 이동(갈릴리)과 예수님의 핵심 행동(선포, 부르심, 치유)을 중심으로 제목을 정해보세요.",
+        "placeholder": "",
+        "sections": [
+          {
+            "range": "12–17절",
+            "guide": "빛과 천국의 선포"
+          },
+          {
+            "range": "18–22절",
+            "guide": "제자들의 부르심"
+          },
+          {
+            "range": "23–25절",
+            "guide": "가르침과 치유 사역"
+          }
+        ],
+        "sampleAnswer": {
+          "summary": "12-17절: 갈릴리에 비친 큰 빛과 천국 복음의 시작 / 18-22절: 사람을 낚는 어부로 부르심 / 23-25절: 온 갈릴리에 퍼진 치유와 말씀의 능력.",
+          "gospel": "예수님의 사역은 예언의 성취(빛)에서 시작해 제자 공동체를 세우고, 세상의 아픔을 치유하는 하나님 나라의 확장으로 이어집니다."
+        }
+      },
+      {
+        "id": "adv-1",
+        "type": "structure",
+        "badge": "관찰 · 흐름과 구조",
+        "prompt": "12절에서 세례 요한이 잡힌 사건과 17절 '이때부터 예수께서 비로소'라는 표현은 사역의 전환점을 어떻게 보여주나요?",
+        "verseHint": "마태복음 4:12, 17",
+        "leaderNudge": "요한의 사역이 멈춘 시점과 예수님의 공적 선포가 시작되는 시점의 연결고리를 살펴보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "세례 요한의 예비 사역이 마무리되면서, 이제 약속된 메시아이신 예수님이 직접 천국 복음을 선포하시는 새 시대가 열렸음을 보여줍니다.",
+          "gospel": "세상의 권력이 요한을 가두어도, 하나님의 구원 역사는 예수님을 통해 멈추지 않고 더욱 힘차게 시작됩니다."
+        }
+      },
+      {
+        "id": "adv-2",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "24~25절에서 예수님께 나아온 사람들의 상태와 그들이 몰려온 지역들은 얼마나 넓고 다양했나요?",
+        "verseHint": "마태복음 4:24-25",
+        "leaderNudge": "24절에 나열된 병의 종류와 25절에 등장하는 지명들을 하나씩 짚어보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "각색 병, 고통, 귀신 들림, 간질, 중풍병 등 모든 연약한 자들이 왔고, 갈릴리·데가볼리·예루살렘·유대·요단강 건너편 등 유대와 이방 지역 전역에서 무리가 따랐습니다.",
+          "gospel": "예수님의 치유와 통치 앞에는 지역적 경계도, 고치지 못할 절망의 병도 존재하지 않습니다."
+        }
+      },
+      {
+        "id": "adv-3",
+        "type": "interpretation",
+        "badge": "해석 · 당시 맥락의 의미",
+        "prompt": "마태가 14~16절에서 이사야 선지자의 말씀을 인용한 것은, 예수님의 갈릴리 사역이 우연이 아님을 어떻게 증명하나요?",
+        "verseHint": "마태복음 4:14-16",
+        "leaderNudge": "14절의 '이루려 하심이라'는 표현이 구약의 약속과 어떻게 맞물리는지 생각해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "예수님이 갈릴리로 가신 것은 요한을 피한 도피가 아니라, 수백 년 전 이사야를 통해 약속하신 구속사의 계획을 정확히 성취하신 것입니다.",
+          "gospel": "하나님은 역사 속에서 한 번도 약속을 잊지 않으시며, 예수 그리스도 안에서 모든 말씀을 신실하게 이루십니다."
+        }
+      },
+      {
+        "id": "adv-4",
+        "type": "interpretation",
+        "badge": "심화 해석 · 본문의 핵심",
+        "prompt": "예수님이 제자들에게 '나를 따라 오너라 내가 너희로 사람을 낚는 어부가 되게 하리라'고 하신 말씀의 핵심은 무엇인가요?",
+        "verseHint": "마태복음 4:19",
+        "leaderNudge": "'되게 하리라'는 주체가 누구인지, 그리고 제자들의 기존 직업이 어떻게 새롭게 변화되는지 주목해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "제자들의 자격이나 능력이 아니라, 예수님을 따를 때 주님이 친히 그들을 생명을 살리는 새로운 사명자로 빚어 가시겠다는 약속입니다.",
+          "gospel": "부르심의 핵심은 내가 무엇을 해내는가가 아니라, 주님을 따라가며 주님이 나를 빚으시도록 내어드리는 것입니다."
+        }
+      },
+      {
+        "id": "adv-5",
+        "type": "reflection",
+        "badge": "성찰 · 우리의 한계와 우상",
+        "prompt": "생계를 책임지던 배와 그물, 아버지까지 두고 따른 제자들 앞에서, 오늘 내가 주님보다 더 안전하다고 믿고 의지하는 우상은 무엇인가요?",
+        "verseHint": "마태복음 4:20-22",
+        "leaderNudge": "주님의 부르심보다 내 계획, 재정, 관계의 안정을 우선시하며 순종을 미루는 마음의 중심을 돌아보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "하나님의 통치보다 내 손에 쥔 물질과 익숙한 환경을 더 신뢰하며, 주님이 부르실 때 계산부터 앞세우는 불신이 내 안의 우상입니다.",
+          "gospel": "우리의 진짜 안전은 내가 쥔 배와 그물이 아니라, 우리를 부르시고 책임지시는 주님의 손에 있습니다."
+        }
+      },
+      {
+        "id": "adv-6",
+        "type": "christ",
+        "badge": "그리스도의 발견",
+        "prompt": "갈릴리에서 시작된 큰 빛과 하나님 나라의 통치는, 연결 말씀 속 새 창조에서 어떻게 최종 완성되나요?",
+        "verseHint": "마태복음 4:16-17, 23",
+        "crossRef": "요한계시록 21:23",
+        "leaderNudge": "새 예루살렘에서 해와 달이 쓸데없는 이유와 누가 영원한 빛이 되시는지 확인해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "갈릴리의 어둠을 비추신 예수님은 장차 새 하늘과 새 땅에서 어린 양으로서 영원한 등불이 되시어, 모든 눈물과 어둠이 없는 완전한 하나님 나라를 이루십니다.",
+          "gospel": "오늘 우리가 맛보는 치유와 부르심은 장차 완성될 영원한 빛의 나라를 미리 살아가는 은혜의 시작입니다.",
+          "keyword": "갈릴리아 톤 에트논(이방의 갈릴리) — 멸시받던 변방에서 시작된 복음이 온 열방과 새 창조의 빛으로 완성됨을 보여줍니다."
+        },
+        "crossRefEn": "Revelation 21:23",
+        "crossRefText": "그 성은 해나 달의 비췸이 쓸데 없으니 이는 하나님의 영광이 비취고 어린 양이 그 등이 되심이라",
+        "crossRefTextEn": "And the city has no need of sun or moon to shine on it, because the glory of God illuminates the city, and the Lamb is its lamp.",
+        "crossRefTextFbv": "The city does not need the sun or the moon to shine on it because the glory of God provides its light—the Lamb is its lamp."
+      }
+    ]
+  },
+  "application": {
+    "heartQuestion": "지금 내 마음속에서 주님의 빛이 비추기를 가장 두려워하거나 숨기고 싶은 어두운 영역은 무엇인가요?",
+    "yieldPrompt": "내 힘으로 쥐고 있던 익숙한 그물(염려, 통제, 계획) 중 오늘 주님 앞에 내려놓고 맡겨드릴 한 가지는 무엇인가요?",
+    "actionPrompt": "오늘 그 염려의 그물을 내려놓고, 빛 되신 주님을 따라 옮길 아주 구체적인 한 걸음은 무엇인가요?",
+    "gracePrompt": "오늘 말씀을 통해 만난 예수님은 어떤 분이신가요?",
+    "defaultVerseRef": "마태복음 4:17",
+    "defaultVerseText": "이때부터 예수께서 비로소 전파하여 가라사대 회개하라 천국이 가까왔느니라 하시더라",
+    "defaultVerseTextEn": "From that time on Jesus began to preach, “Repent, for the kingdom of heaven is near.”",
+    "defaultVerseTextFbv": "From that time on Jesus began declaring his message, saying, “Repent, for the kingdom of heaven has arrived!”",
+    "areas": [
+      "내 마음",
+      "가정",
+      "직장·일터",
+      "교회·이웃"
+    ],
+    "suggestions": [
+      {
+        "area": "내 마음",
+        "when": "아침에 일어나 불안이 밀려올 때",
+        "action": "'주님이 나의 큰 빛이십니다'라고 고백하며 염려를 맡기기"
+      },
+      {
+        "area": "가정",
+        "when": "저녁 식사 후 가족과 대화할 때",
+        "action": "지치고 약한 가족의 마음을 먼저 듣고 따뜻하게 격려하기"
+      },
+      {
+        "area": "직장·일터",
+        "when": "업무 중 내 힘으로 안 되어 조급할 때",
+        "action": "잠시 멈추고 주님의 지혜를 구하는 짧은 기도 드리기"
+      },
+      {
+        "area": "교회·이웃",
+        "when": "주변에 소외되거나 아픈 지체가 보일 때",
+        "action": "먼저 안부 메시지를 보내며 주님의 빛과 위로 전하기"
+      }
+    ],
+    "obstaclePrompt": "오늘의 결단을 방해할 수 있는 내 안의 습관이나 두려움은 무엇인가요?",
+    "prayBackTemplate": "주님, \"{verse}\" 말씀처럼 어두운 제 삶에 큰 빛으로 찾아와 주셔서 감사합니다. 오늘 주신 다짐({action}) 따라 내 그물을 내려놓고 주님을 따르게 하소서. 예수님의 이름으로 기도합니다. 아멘!"
+  }
+}

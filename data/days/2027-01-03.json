@@ -1,0 +1,404 @@
+{
+  "date": "2027-01-03",
+  "dayLabel": "2027년 1월 3일 일요일",
+  "shortLabel": "1/3 (일)",
+  "reference": "마태복음 2:1–12",
+  "englishReference": "Matthew 2:1-12",
+  "title": "참된 왕을 찾아 경배한 사람들",
+  "englishTitle": "Worshiping the True King",
+  "translation": "개역한글판 (저작권 만료 공개본)",
+  "englishTranslation": "BSB (Berean Standard Bible, Public Domain)",
+  "easyEnglishTranslation": "FBV (Free Bible Version, CC BY-SA 4.0)",
+  "officialDailyBibleUrl": "https://sum.su.or.kr:8888/bible/today",
+  "reminders": {
+    "morningTitle": "마태복음 2:1–12 · 참된 왕",
+    "morningBody": "별을 따라 아기 예수님을 찾은 박사들처럼, 오늘도 주님께 시선을 고정하며 하루를 열어요.",
+    "eveningTitle": "하루를 마치기 전 · 마태복음 2:11",
+    "eveningBody": "분주한 하루 끝에 잠시 멈춰, 우리 삶의 참된 왕이신 예수님 앞에 마음을 내려놓아 보세요."
+  },
+  "story": {
+    "narrative": "아기 예수님이 베들레헴에 태어나셨을 때, 멀리 동방에서 별을 연구하던 박사들이 왕을 경배하러 먼 길을 찾아왔습니다. 정작 예루살렘에 있던 헤롯왕은 자신의 자리를 빼앗길까 봐 두려워하며 속으로 다른 꿍꿍이를 품었지요. 하지만 박사들은 별의 인도를 따라 마침내 아기 예수님을 만나 큰 기쁨으로 엎드려 경배하고 귀한 예물을 드렸습니다. 세상 권력은 아기 왕을 두려워했지만, 진심으로 찾던 이들은 그분 앞에서 참된 기쁨을 누렸습니다.",
+    "takeaway": "내 삶의 왕좌를 내려놓고 예수님께 경배할 때 참된 기쁨이 시작됩니다.",
+    "prayer": "주님, 오늘도 내 힘으로 인생의 왕이 되려던 마음을 내려놓습니다. 동방 박사들처럼 기쁨으로 주님을 찾고 경배하는 하루가 되게 해 주세요. 예수님의 이름으로 기도합니다. 아멘!"
+  },
+  "openingPrayer": "참된 왕으로 이 땅에 오신 예수님, 오늘 말씀을 통해 주님을 더 깊이 알게 하소서. 우리의 마음을 열어 주님만 기쁨으로 경배하게 하옵소서. 아멘.",
+  "icebreaker": "살면서 누군가를 만나기 위해 가장 먼 길을 가거나 오래 기다려 본 경험이 있나요?",
+  "context": {
+    "redemptiveStage": "예수 그리스도의 복음",
+    "genreTip": "인물들의 상반된 반응(박사들 vs 헤롯)을 비교하며 읽으면 본문이 선명해집니다.",
+    "author": "세리 출신 사도 마태가 유대인 독자들을 위해 기록한 복음서입니다.",
+    "summary": "마태는 1장에서 예수님의 족보와 탄생을 전한 뒤, 2장에서 아기 예수님을 향한 두 가지 반응을 대조합니다. 동방 박사들의 경배와 헤롯왕의 소동은 구약 미가서 예언이 예수님 안에서 성취됨을 보여줍니다.",
+    "glossary": [
+      {
+        "term": "동방 박사",
+        "meaning": "하늘의 별과 자연을 연구하던 이방인 학자들로, 유대인이 아니면서도 메시아를 찾아온 사람들입니다."
+      },
+      {
+        "term": "유향과 몰약",
+        "meaning": "당시 왕이나 제사에 바치던 아주 귀한 향료로, 예수님의 신분과 사역을 상징하는 예물입니다."
+      }
+    ]
+  },
+  "verses": [
+    {
+      "num": 1,
+      "text": "헤롯왕 때에 예수께서 유대 베들레헴에서 나시매 동방으로부터 박사들이 예루살렘에 이르러 말하되",
+      "en": "After Jesus was born in Bethlehem in Judea, during the time of King Herod, Magi from the east arrived in Jerusalem,",
+      "fbv": "After Jesus was born in Bethlehem in Judea during the reign of King Herod, wise men came from the east to Jerusalem."
+    },
+    {
+      "num": 2,
+      "text": "유대인의 왕으로 나신 이가 어디 계시뇨 우리가 동방에서 그의 별을 보고 그에게 경배하러 왔노라 하니",
+      "en": "asking, “Where is the One who has been born King of the Jews? We saw His star in the east and have come to worship Him.”",
+      "fbv": "“Where is the King of the Jews who has been born?” they asked. “We saw his star in the east and we've come to worship him.”"
+    },
+    {
+      "num": 3,
+      "text": "헤롯왕과 온 예루살렘이 듣고 소동한지라",
+      "en": "When King Herod heard this, he was disturbed, and all Jerusalem with him.",
+      "fbv": "When King Herod heard about it, he was very disturbed, and the whole of Jerusalem with him."
+    },
+    {
+      "num": 4,
+      "text": "왕이 모든 대제사장과 백성의 서기관들을 모아 그리스도가 어디서 나겠느뇨 물으니",
+      "en": "And when he had assembled all the chief priests and scribes of the people, he asked them where the Christ was to be born.",
+      "fbv": "Herod summoned all the chief priests and religious teachers of the people, and asked them where the Messiah was supposed to be born."
+    },
+    {
+      "num": 5,
+      "text": "가로되 유대 베들레헴이오니 이는 선지자로 이렇게 기록된바",
+      "en": "“In Bethlehem in Judea,” they replied, “for this is what the prophet has written:",
+      "fbv": "“Bethlehem in Judea,” they told him, “for that's what the prophet wrote:"
+    },
+    {
+      "num": 6,
+      "text": "또 유대 땅 베들레헴아 너는 유대 고을 중에 가장 작지 아니하도다 네게서 한 다스리는 자가 나와서 내 백성 이스라엘의 목자가 되리라 하였음이니이다",
+      "en": "‘But you, Bethlehem, in the land of Judah, are by no means least among the rulers of Judah, for out of you will come a ruler who will be the shepherd of My people Israel.’”",
+      "fbv": "‘Bethlehem in the land of Judea, you are certainly not the least important of Judah's leading cities, for a leader will come from you who will be the shepherd for my people Israel.’”"
+    },
+    {
+      "num": 7,
+      "text": "이에 헤롯이 가만히 박사들을 불러 별이 나타난 때를 자세히 묻고",
+      "en": "Then Herod called the Magi secretly and learned from them the exact time the star had appeared.",
+      "fbv": "Then Herod called the wise men and met with them in private and found out from them exactly when the star appeared."
+    },
+    {
+      "num": 8,
+      "text": "베들레헴으로 보내며 이르되 가서 아기에 대하여 자세히 알아 보고 찾거든 내게 고하여 나도 가서 그에게 경배하게 하라",
+      "en": "And sending them to Bethlehem, he said: “Go and search carefully for the Child, and when you find Him, report to me, so that I too may go and worship Him.”",
+      "fbv": "He sent them to Bethlehem, telling them, “When you get there, search for the child. Once you find him let me know so that I can come and worship him too.”"
+    },
+    {
+      "num": 9,
+      "text": "박사들이 왕의 말을 듣고 갈쌔 동방에서 보던 그 별이 문득 앞서 인도하여 가다가 아기 있는 곳 위에 머물러 섰는지라",
+      "en": "After they had heard the king, they went on their way, and the star they had seen in the east went ahead of them until it stood over the place where the Child was.",
+      "fbv": "After they had heard what the king had to say they went on their way, and the star which they had seen in the east led them until it stopped right above the place where the child was."
+    },
+    {
+      "num": 10,
+      "text": "저희가 별을 보고 가장 크게 기뻐하고 기뻐하더라",
+      "en": "When they saw the star, they rejoiced with great delight.",
+      "fbv": "When they saw the star they couldn't contain their happiness!"
+    },
+    {
+      "num": 11,
+      "text": "집에 들어가 아기와 그 모친 마리아의 함께 있는 것을 보고 엎드려 아기께 경배하고 보배합을 열어 황금과 유향과 몰약을 예물로 드리니라",
+      "en": "On coming to the house, they saw the Child with His mother Mary, and they fell down and worshiped Him. Then they opened their treasures and presented Him with gifts of gold and frankincense and myrrh.",
+      "fbv": "They went into the house and saw the child with Mary his mother. They bowed and worshiped him. Then they opened their bags of treasure and presented him with gifts of gold, frankincense, and myrrh."
+    },
+    {
+      "num": 12,
+      "text": "꿈에 헤롯에게로 돌아가지 말라 지시하심을 받아 다른 길로 고국에 돌아가니라",
+      "en": "And having been warned in a dream not to return to Herod, they withdrew to their country by another route.",
+      "fbv": "Warned by a dream not to return to Herod, they left for their own country by a different route."
+    }
+  ],
+  "questionSets": {
+    "easy": [
+      {
+        "id": "easy-1",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "동방에서 온 박사들은 왜 먼 길을 떠나 예루살렘까지 왔다고 말하나요?",
+        "verseHint": "1–2절",
+        "leaderNudge": "2절에서 박사들이 스스로 밝힌 방문 목적을 찾아보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "유대인의 왕으로 나신 분의 별을 보고 그분께 경배하러 왔다고 말합니다.",
+          "gospel": "예수님은 유대인뿐만 아니라 멀리 있던 이방인들까지도 부르시는 온 세상의 왕이십니다."
+        }
+      },
+      {
+        "id": "easy-2",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "박사들이 마침내 아기 예수님을 만났을 때 보인 반응과 행동은 무엇인가요?",
+        "verseHint": "10–11절",
+        "leaderNudge": "10절의 마음 상태와 11절의 구체적인 행동을 차례로 살펴보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "그들은 별을 보고 가장 크게 기뻐했고, 집에 들어가 아기께 엎드려 경배하며 황금과 유향과 몰약을 예물로 드렸습니다.",
+          "gospel": "예수님을 진정으로 만나는 자리에는 두려움이 아니라 가장 큰 기쁨과 자발적인 경배가 넘칩니다."
+        }
+      },
+      {
+        "id": "easy-3",
+        "type": "interpretation",
+        "badge": "해석 · 본문의 의미",
+        "prompt": "6절 말씀은 베들레헴에서 태어나실 분이 어떤 왕이 될 것이라고 약속하나요?",
+        "verseHint": "6절",
+        "leaderNudge": "6절 마지막 부분에서 그분을 무엇에 비유하는지 주목해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "작은 고을 베들레헴에서 나와 백성 이스라엘을 돌보는 '목자' 같은 다스리는 자가 될 것이라고 약속합니다.",
+          "gospel": "하나님이 보내신 왕은 힘으로 군림하는 분이 아니라, 양 떼를 사랑으로 돌보는 목자 같은 왕입니다."
+        }
+      },
+      {
+        "id": "easy-4",
+        "type": "christ",
+        "badge": "그리스도의 발견",
+        "prompt": "연결 말씀을 볼 때, 우리의 '목자'로 오신 예수님은 우리를 위해 무엇까지 내어주시는 분인가요?",
+        "verseHint": "6절, 요한복음 10:11",
+        "leaderNudge": "선한 목자가 양들을 위해 어떤 희생을 치르시는지 연결 구절에서 확인해 보세요.",
+        "placeholder": "",
+        "crossRef": "요한복음 10:11",
+        "sampleAnswer": {
+          "summary": "예수님은 선한 목자로서 양들을 위해 자신의 목숨까지 버리시는 분입니다.",
+          "gospel": "우리는 부족하고 길 잃기 쉬운 양이지만, 목자이신 예수님이 우리를 끝까지 사랑하고 지켜 주십니다.",
+          "keyword": "목자(ποιμήν, 포이멘) — 성경에서 왕이 백성을 억압하지 않고 친히 먹이고 보호함을 뜻하는 표현입니다."
+        },
+        "crossRefEn": "John 10:11",
+        "crossRefText": "나는 선한 목자라 선한 목자는 양들을 위하여 목숨을 버리거니와",
+        "crossRefTextEn": "I am the good shepherd. The good shepherd lays down His life for the sheep.",
+        "crossRefTextFbv": "I am the good shepherd. The good shepherd lays down his life for the sheep."
+      }
+    ],
+    "medium": [
+      {
+        "id": "fact-1",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "유대인의 왕이 태어났다는 소식을 들었을 때, 헤롯왕과 온 예루살렘은 어떤 반응을 보였나요?",
+        "verseHint": "3절",
+        "leaderNudge": "3절에 나타난 사람들의 감정 상태를 한 단어로 찾아보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "헤롯왕과 온 예루살렘이 그 소식을 듣고 크게 소동(불안해하며 동요)했습니다.",
+          "gospel": "자기 자리를 지키려는 세상 권력에게는 예수님의 오심이 기쁨이 아니라 위협으로 다가옵니다."
+        }
+      },
+      {
+        "id": "fact-2",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "헤롯은 박사들에게 겉으로 무엇이라고 말하며 아기를 찾으라고 시켰나요?",
+        "verseHint": "7–8절",
+        "leaderNudge": "7절의 은밀한 태도와 8절의 겉으로 드러난 말을 비교해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "가만히 박사들을 불러 별이 나타난 때를 묻고, 아기를 찾거든 자신에게도 알려 경배하게 하라고 말했습니다.",
+          "gospel": "겉으로는 경배를 말하지만 속으로는 내 뜻을 관철하려는 이중적인 마음이 우리 안에도 있을 수 있습니다."
+        }
+      },
+      {
+        "id": "interpret-1",
+        "type": "interpretation",
+        "badge": "해석 · 당시 맥락의 의미",
+        "prompt": "대제사장과 서기관들은 성경 지식으로 메시아가 베들레헴에서 날 것을 알았으면서도, 왜 정작 아기 예수님을 찾아가지 않았을까요?",
+        "verseHint": "4–6절",
+        "leaderNudge": "그들이 5–6절에서 정확히 답을 말한 뒤의 행동을 본문에서 찾아보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "성경 지식은 있었지만, 헤롯의 눈치를 보거나 지금의 안정된 현실에 안주하여 실제로 왕을 찾으려는 갈망이 없었기 때문입니다.",
+          "gospel": "말씀을 머리로 아는 것만으로는 부족하며, 그 말씀이 가리키는 예수님께 직접 나아가는 믿음이 필요합니다."
+        }
+      },
+      {
+        "id": "interpret-2",
+        "type": "reflection",
+        "badge": "성찰 · 말씀 앞의 내 모습",
+        "prompt": "내 삶의 계획이나 편안함이 흔들릴 때, 나도 헤롯처럼 예수님의 다스리심을 불편해하며 내 자리를 지키려 한 적은 없나요?",
+        "verseHint": "3, 8절",
+        "leaderNudge": "최근 내 뜻대로 되지 않아 불안하거나 주님께 주도권을 내어드리기 싫었던 순간을 떠올려 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "겉으로는 주님을 경배한다고 말하면서도, 실제로는 내 일정과 재정, 자존심의 왕좌를 내려놓지 못할 때가 많습니다.",
+          "gospel": "스스로 왕이 되려는 우리의 고집을 정직하게 인정할 때, 비로소 참된 왕의 은혜가 들어올 자리가 생깁니다."
+        }
+      },
+      {
+        "id": "christ-1",
+        "type": "christ",
+        "badge": "그리스도의 발견",
+        "prompt": "자신의 권력을 지키려던 헤롯과 달리, 연결 말씀 속 예수님은 우리를 위해 어떤 모습으로 오신 왕이신가요?",
+        "verseHint": "6절, 마가복음 10:45",
+        "leaderNudge": "예수님이 이 땅에 오신 목적을 '섬김'과 '대속물'이라는 단어를 통해 살펴보세요.",
+        "placeholder": "",
+        "crossRef": "마가복음 10:45",
+        "sampleAnswer": {
+          "summary": "예수님은 섬김을 받으려 오신 것이 아니라 도리어 우리를 섬기고, 자기 목숨을 많은 사람의 대속물로 주려 오신 왕입니다.",
+          "gospel": "내가 왕 노릇 하며 지쳐갈 때, 예수님은 십자가에서 나를 대신해 죽으심으로 참된 자유와 안식을 주십니다.",
+          "keyword": "대속물(λύτρον, 뤼트론) — 노예나 포로를 자유롭게 하기 위해 대신 지불하는 몸값을 뜻합니다."
+        },
+        "crossRefEn": "Mark 10:45",
+        "crossRefText": "인자의 온 것은 섬김을 받으려 함이 아니라 도리어 섬기려 하고 자기 목숨을 많은 사람의 대속물로 주려 함이니라",
+        "crossRefTextEn": "For even the Son of Man did not come to be served, but to serve, and to give His life as a ransom for many.”",
+        "crossRefTextFbv": "For even the Son of man did not come to be served but to serve, and to give his life as a ransom for many.”"
+      }
+    ],
+    "advanced": [
+      {
+        "id": "adv-0",
+        "type": "outline",
+        "badge": "구조 · 문단 나누기",
+        "prompt": "오늘 본문을 3개의 자연스러운 문단으로 나누어 보았습니다. 각 문단의 핵심을 담아 나만의 소제목을 붙여 보세요.",
+        "verseHint": "1–12절",
+        "leaderNudge": "사건의 장소와 등장인물의 움직임이 바뀌는 지점을 중심으로 제목을 정해 보세요.",
+        "placeholder": "",
+        "sections": [
+          {
+            "range": "1–6절",
+            "guide": "왕을 찾는 방문객"
+          },
+          {
+            "range": "7–8절",
+            "guide": "헤롯의 은밀한 계획"
+          },
+          {
+            "range": "9–12절",
+            "guide": "참된 경배와 귀환"
+          }
+        ],
+        "sampleAnswer": {
+          "summary": "1–6절: 동방 박사들의 방문과 메시아 예언 / 7–8절: 헤롯의 은밀한 계략 / 9–12절: 아기 예수님을 만난 박사들의 경배와 다른 길로의 귀환.",
+          "gospel": "세상의 거짓된 권력이 방해해도, 하나님은 친히 별과 꿈으로 인도하셔서 참된 예배자들을 아기 예수님께 이끄십니다."
+        }
+      },
+      {
+        "id": "adv-1",
+        "type": "structure",
+        "badge": "관찰 · 흐름과 구조",
+        "prompt": "본문 전체에서 '경배'라는 단어가 누구의 입에서, 어떤 의도로 반복되어 나타나는지 비교해 보세요.",
+        "verseHint": "2, 8, 11절",
+        "leaderNudge": "2절과 11절의 경배와, 8절 헤롯이 말한 경배의 진정성이 어떻게 다른지 살펴보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "박사들은 2절에서 경배를 목적으로 출발해 11절에서 실제로 엎드려 경배하지만, 헤롯은 8절에서 아기를 해치려는 속내를 감추고 거짓 경배를 말합니다.",
+          "gospel": "하나님은 입술의 고백이 아니라, 예수님 앞에 진심으로 엎드리는 중심을 보십니다."
+        }
+      },
+      {
+        "id": "adv-2",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "예루살렘을 떠난 박사들이 다시 별을 보았을 때의 감정과, 아기 예수님을 만났을 때 드린 세 가지 예물은 무엇인가요?",
+        "verseHint": "9–11절",
+        "leaderNudge": "10절에 기쁨을 강조하는 표현과 11절의 예물 목록을 정확히 짚어 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "그들은 별을 보고 '가장 크게 기뻐하고 기뻐'했으며, 아기께 황금과 유향과 몰약을 예물로 드렸습니다.",
+          "gospel": "세상에서 가장 귀한 것들을 아낌없이 드려도 전혀 아깝지 않은 분이 바로 우리 주 예수 그리스도이십니다."
+        }
+      },
+      {
+        "id": "adv-3",
+        "type": "interpretation",
+        "badge": "해석 · 당시 맥락의 의미",
+        "prompt": "12절에서 박사들이 꿈에 지시하심을 받아 '다른 길로' 고국에 돌아간 사건은 어떤 의미를 담고 있나요?",
+        "verseHint": "12절",
+        "leaderNudge": "헤롯의 명령(8절)과 하나님의 인도(12절) 중 박사들이 누구의 권위를 따랐는지 생각해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "세상 왕인 헤롯의 명령보다 하나님의 지시를 따름으로써, 참된 왕이신 예수님을 보호하고 새로운 순종의 길을 걸었음을 보여줍니다.",
+          "gospel": "예수님을 만난 사람은 이전과 똑같은 길로 돌아가지 않고, 주님이 인도하시는 새로운 삶의 길로 걸어갑니다."
+        }
+      },
+      {
+        "id": "adv-4",
+        "type": "interpretation",
+        "badge": "심화 해석 · 본문의 핵심",
+        "prompt": "마태는 왜 복음서 초반부터 유대인 지도자들이 아닌 이방인 박사들이 먼저 와서 경배하는 장면을 강조했을까요?",
+        "verseHint": "1–2, 11절",
+        "leaderNudge": "구약에서 약속된 메시아의 통치가 누구에게까지 열려 있는지 연결해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "예수님은 혈통적 이스라엘만의 왕이 아니라, 모든 민족과 열방이 나아와 경배할 온 세상의 구원자이심을 선포하기 위함입니다.",
+          "gospel": "복음은 어떤 배경이나 조건도 차별하지 않고, 누구든지 믿음으로 나오는 자를 왕의 자녀로 받아줍니다."
+        }
+      },
+      {
+        "id": "adv-5",
+        "type": "reflection",
+        "badge": "성찰 · 우리의 한계와 우상",
+        "prompt": "대제사장들의 '무관심'과 헤롯의 '자기보존' 중, 오늘 내 신앙생활에서 주님의 왕권을 가리고 있는 마음의 우상은 무엇인가요?",
+        "verseHint": "3–5절",
+        "leaderNudge": "말씀을 알면서도 움직이지 않는 안일함이나, 내 뜻을 꺾기 싫어하는 고집 중 더 가까운 모습을 돌아보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "말씀에 익숙해져 더 이상 주님을 간절히 찾지 않는 무관심과, 내 삶의 통제권을 놓지 않으려는 자기보존이 내 안의 우상입니다.",
+          "gospel": "우리의 무관심과 교만마저도 주님의 은혜 앞에 내려놓을 때, 다시 주님을 향한 첫사랑의 기쁨이 회복됩니다."
+        }
+      },
+      {
+        "id": "adv-6",
+        "type": "christ",
+        "badge": "그리스도의 발견",
+        "prompt": "동방 박사들의 경배는 연결 말씀 속 하나님 나라에서 어떻게 최종 완성되나요?",
+        "verseHint": "11절, 요한계시록 7:9-10",
+        "leaderNudge": "어린 양 앞에 서 있는 사람들의 구성원과 그들이 외치는 고백을 살펴보세요.",
+        "placeholder": "",
+        "crossRef": "요한계시록 7:9–10",
+        "sampleAnswer": {
+          "summary": "장차 각 나라와 족속과 백성과 방언에서 나온 셀 수 없는 큰 무리가 보좌와 어린 양 앞에 서서 구원을 찬양함으로 완성됩니다.",
+          "gospel": "오늘 우리가 드리는 작은 예배는, 장차 온 열방이 함께 올려드릴 영원한 하나님 나라 잔치의 시작입니다.",
+          "keyword": "구원하심이(σωτηρία, 소테리아) — 완전한 해방과 승리를 뜻하며, 오직 왕이신 하나님과 어린 양께만 속한 능력입니다."
+        },
+        "crossRefEn": "Revelation 7:9-10",
+        "crossRefText": "이 일 후에 내가 보니 각 나라와 족속과 백성과 방언에서 아무라도 능히 셀 수 없는 큰 무리가 흰 옷을 입고 손에 종려 가지를 들고 보좌 앞과 어린 양 앞에 서서 큰 소리로 외쳐 가로되 구원하심이 보좌에 앉으신 우리 하나님과 어린 양에게 있도다 하니",
+        "crossRefTextEn": "After this I looked and saw a multitude too large to count, from every nation and tribe and people and tongue, standing before the throne and before the Lamb. They were wearing white robes and holding palm branches in their hands. And they cried out in a loud voice: “Salvation to our God, who sits on the throne, and to the Lamb!”",
+        "crossRefTextFbv": "After this I looked and saw a great crowd that nobody could count, made up of every nation, tribe, people and language. They were standing in front of the throne and the Lamb, dressed in white robes, with palm branches in their hands. They gave a loud shout, “Salvation is from our God who sits on the throne, and from the Lamb.”"
+      }
+    ]
+  },
+  "application": {
+    "heartQuestion": "오늘 내 삶의 왕좌에 주님 대신 내가 앉아 불안해하고 있는 영역은 무엇인가요?",
+    "yieldPrompt": "내 힘으로 통제하려던 그 문제를 오늘 참된 왕이신 예수님께 맡겨 드린다면 무엇을 내려놓아야 할까요?",
+    "actionPrompt": "오늘 내가 왕 노릇 하던 마음을 내려놓고, 주님을 경배하며 옮길 아주 구체적인 한 걸음은 무엇인가요?",
+    "gracePrompt": "오늘 말씀을 통해 만난 예수님은 어떤 왕이신가요?",
+    "defaultVerseRef": "마태복음 2:11",
+    "defaultVerseText": "집에 들어가 아기와 그 모친 마리아의 함께 있는 것을 보고 엎드려 아기께 경배하고 보배합을 열어 황금과 유향과 몰약을 예물로 드리니라",
+    "defaultVerseTextEn": "On coming to the house, they saw the Child with His mother Mary, and they fell down and worshiped Him. Then they opened their treasures and presented Him with gifts of gold and frankincense and myrrh.",
+    "defaultVerseTextFbv": "They went into the house and saw the child with Mary his mother. They bowed and worshiped him. Then they opened their bags of treasure and presented him with gifts of gold, frankincense, and myrrh.",
+    "areas": [
+      "내 마음",
+      "가정",
+      "직장·일터",
+      "교회·이웃"
+    ],
+    "suggestions": [
+      {
+        "area": "내 마음",
+        "when": "불안감이 올라올 때",
+        "action": "내 뜻대로 하려는 마음을 멈추고 '주님이 내 왕이십니다'라고 3번 고백하기"
+      },
+      {
+        "area": "가정",
+        "when": "저녁 식사 후",
+        "action": "가족의 작은 필요를 먼저 살피며 겸손히 섬기는 말 한마디 건네기"
+      },
+      {
+        "area": "직장·일터",
+        "when": "업무 중",
+        "action": "내 유익이나 체면보다 주님이 기뻐하시는 정직하고 성실한 태도 선택하기"
+      },
+      {
+        "area": "교회·이웃",
+        "when": "오늘 하루 중",
+        "action": "주변의 소외되거나 지친 지체에게 따뜻한 안부 연락 한 통 보내기"
+      }
+    ],
+    "obstaclePrompt": "주님께 순종하며 '다른 길'로 가려 할 때 나를 가장 망설이게 하는 두려움이나 습관은 무엇인가요?",
+    "prayBackTemplate": "주님, \"{verse}\" 말씀처럼 참된 왕이신 예수님 앞에 엎드려 경배합니다. 내 삶의 주인 되려던 마음을 내려놓고 오늘 주신 다짐({action}) 따라 걸어가게 하소서. 예수님의 이름으로 기도합니다. 아멘!"
+  }
+}

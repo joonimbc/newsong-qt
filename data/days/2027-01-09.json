@@ -1,0 +1,380 @@
+{
+  "date": "2027-01-09",
+  "dayLabel": "2027년 1월 9일 토요일",
+  "shortLabel": "1/9 (토)",
+  "reference": "마태복음 5:13–20",
+  "englishReference": "Matthew 5:13-20",
+  "title": "세상의 소금과 빛, 율법의 완성",
+  "englishTitle": "Salt, Light, and the Fulfillment of the Law",
+  "translation": "개역한글판 (저작권 만료 공개본)",
+  "englishTranslation": "BSB (Berean Standard Bible, Public Domain)",
+  "easyEnglishTranslation": "FBV (Free Bible Version, CC BY-SA 4.0)",
+  "officialDailyBibleUrl": "https://sum.su.or.kr:8888/bible/today",
+  "reminders": {
+    "morningTitle": "마태복음 5:13–20 · 소금과 빛",
+    "morningBody": "오늘도 주님이 우리를 세상의 소금과 빛으로 부르십니다. 말씀 안에서 참된 의를 만나보세요.",
+    "eveningTitle": "하루를 마치기 전 · 마태복음 5:16",
+    "eveningBody": "바쁜 하루 끝, 잠시 멈추어 주님이 주신 빛의 정체성을 기억하며 평안히 쉬어가세요."
+  },
+  "story": {
+    "narrative": "예수님은 산에 모여든 제자들에게 놀라운 정체성을 선포하십니다. 바로 너희가 세상의 소금이고 빛이라는 말씀입니다. 이어서 예수님은 자신이 구약의 율법을 없애러 온 것이 아니라, 오히려 완전하게 이루러 오셨다고 밝히십니다. 그리고 하나님 나라에 들어가려면 겉모습만 화려한 의가 아니라, 예수님 안에서 이루어지는 참된 의가 필요함을 알려주십니다.",
+    "takeaway": "내 힘으로 빛을 내는 것이 아니라, 빛이신 주님을 비추는 삶입니다.",
+    "prayer": "주님, 저를 세상의 소금과 빛으로 불러주셔서 감사합니다. 제 힘으로 의로워지려 애쓰기보다 율법을 완성하신 주님을 의지하게 하소서. 예수님의 이름으로 기도합니다. 아멘!"
+  },
+  "openingPrayer": "하나님 아버지, 오늘 말씀을 통해 우리를 부르신 부르심의 의미를 깨닫게 하소서. 율법을 완성하신 예수님의 은혜를 깊이 만나게 하소서. 아멘.",
+  "icebreaker": "어두운 밤길이나 정전된 방에서 작은 불빛 하나가 큰 도움이 되었던 경험이 있나요?",
+  "context": {
+    "redemptiveStage": "예수 그리스도의 복음",
+    "genreTip": "비유와 선언이 담긴 설교문입니다. '너희는 ~라'는 부르심에 주목하세요.",
+    "author": "세리 출신 사도 마태가 유대인 성도들을 위해 기록한 산상수훈의 일부",
+    "summary": "예수님이 산 위에서 제자들에게 팔복을 가르치신 직후 이어지는 말씀입니다. 복을 받은 제자들이 세상 속에서 어떤 정체성으로 살아가야 하는지, 그리고 예수님과 구약 율법의 관계가 어떠한지를 선포하십니다.",
+    "glossary": [
+      {
+        "term": "말",
+        "meaning": "곡식이나 가루의 양을 재는 데 쓰던 큰 그릇(되)"
+      },
+      {
+        "term": "일점 일획",
+        "meaning": "히브리어 글자에서 가장 작은 점이나 획을 뜻하며, 율법의 가장 작은 부분까지 의미함"
+      },
+      {
+        "term": "서기관과 바리새인",
+        "meaning": "당시 율법을 연구하고 철저히 지킨다고 자부하던 유대인 종교 지도자들"
+      }
+    ]
+  },
+  "verses": [
+    {
+      "num": 13,
+      "text": "너희는 세상의 소금이니 소금이 만일 그 맛을 잃으면 무엇으로 짜게 하리요 후에는 아무 쓸데 없어 다만 밖에 버리워 사람에게 밟힐 뿐이니라",
+      "en": "You are the salt of the earth. But if the salt loses its savor, how can it be made salty again? It is no longer good for anything, except to be thrown out and trampled by men.",
+      "fbv": "You are the salt of the earth, but if the salt becomes tasteless, how can you make it salty again? It's good for nothing, so it's thrown out and trodden down."
+    },
+    {
+      "num": 14,
+      "text": "너희는 세상의 빛이라 산위에 있는 동네가 숨기우지 못할 것이요",
+      "en": "You are the light of the world. A city on a hill cannot be hidden.",
+      "fbv": "You are the light of the world. A city built on a hill can't be hidden."
+    },
+    {
+      "num": 15,
+      "text": "사람이 등불을 켜서 말 아래 두지 아니하고 등경 위에 두나니 이러므로 집안 모든 사람에게 비취느니라",
+      "en": "Neither do people light a lamp and put it under a basket. Instead, they set it on a stand, and it gives light to everyone in the house.",
+      "fbv": "No one lights a lamp and then puts it under a bucket. No, it's placed on a lamp-stand and it provides light to everyone in the house."
+    },
+    {
+      "num": 16,
+      "text": "이같이 너희 빛을 사람 앞에 비취게 하여 저희로 너희 착한 행실을 보고 하늘에 계신 너희 아버지께 영광을 돌리게 하라",
+      "en": "In the same way, let your light shine before men, that they may see your good deeds and glorify your Father in heaven.",
+      "fbv": "In the same way you should let your light shine before everyone so they can see the good things you do and praise your heavenly Father."
+    },
+    {
+      "num": 17,
+      "text": "내가 율법이나 선지자나 폐하러 온 줄로 생각지 말라 폐하러 온 것이 아니요 완전케 하려 함이로라",
+      "en": "Do not think that I have come to abolish the Law or the Prophets. I have not come to abolish them, but to fulfill them.",
+      "fbv": "Don't think I came to abolish the law or the writings of the prophets. I didn't come to abolish them, but to fulfill them."
+    },
+    {
+      "num": 18,
+      "text": "진실로 너희에게 이르노니 천지가 없어지기 전에는 율법의 일점 일획이라도 반드시 없어지지 아니하고 다 이루리라",
+      "en": "For I tell you truly, until heaven and earth pass away, not a single jot, not a stroke of a pen, will disappear from the Law until everything is accomplished.",
+      "fbv": "I assure you, until heaven and earth come to an end, not a single letter, not a single dot of the law will come to an end before everything is fulfilled."
+    },
+    {
+      "num": 19,
+      "text": "그러므로 누구든지 이 계명 중에 지극히 작은 것 하나라도 버리고 또 그같이 사람을 가르치는 자는 천국에서 지극히 작다 일컬음을 받을 것이요 누구든지 이를 행하며 가르치는 자는 천국에서 크다 일컬음을 받으리라",
+      "en": "So then, whoever breaks one of the least of these commandments and teaches others to do likewise will be called least in the kingdom of heaven; but whoever practices and teaches them will be called great in the kingdom of heaven.",
+      "fbv": "So whoever disregards the least important commandment, and teaches people to do so, will be called the least in the kingdom of heaven; but whoever practices and teaches the commandments will be called great in the kingdom of heaven."
+    },
+    {
+      "num": 20,
+      "text": "내가 너희에게 이르노니 너희 의가 서기관과 바리새인보다 더 낫지 못하면 결단코 천국에 들어가지 못하리라",
+      "en": "For I tell you that unless your righteousness exceeds that of the scribes and Pharisees, you will never enter the kingdom of heaven.",
+      "fbv": "I tell you, unless your moral rightness is more than that of the religious teachers and the Pharisees, you can never enter the kingdom of heaven."
+    }
+  ],
+  "questionSets": {
+    "easy": [
+      {
+        "id": "easy-1",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "13절과 14절에서 예수님은 제자들을 세상의 무엇과 무엇이라고 부르시나요?",
+        "verseHint": "마태복음 5:13–14",
+        "leaderNudge": "13절과 14절의 첫 문장에서 '너희는 세상의 ~'라고 선언하시는 두 가지 비유를 찾아보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "예수님은 제자들을 '세상의 소금'과 '세상의 빛'이라고 부르십니다. 이는 우리가 노력해서 얻는 자격이 아니라 이미 주어진 정체성입니다.",
+          "gospel": "예수님은 연약한 우리를 먼저 소금과 빛으로 인정하시고 세상 속으로 보내십니다."
+        }
+      },
+      {
+        "id": "easy-2",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "16절에서 사람들이 우리의 착한 행실을 보고 결국 누구에게 영광을 돌리게 되나요?",
+        "verseHint": "마태복음 5:16",
+        "leaderNudge": "16절 뒷부분에서 착한 행실이 만들어내는 최종 결과를 확인해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "사람들이 우리의 착한 행실을 보고 하늘에 계신 우리 아버지께 영광을 돌리게 됩니다. 우리의 선행은 자신을 드러내는 수단이 아니라 하나님을 가리키는 통로입니다.",
+          "gospel": "우리가 빛을 비출 때 사람들이 바라보게 되는 분은 우리가 아니라 하나님 아버지십니다."
+        }
+      },
+      {
+        "id": "easy-3",
+        "type": "interpretation",
+        "badge": "해석 · 본문의 의미",
+        "prompt": "17절에서 예수님은 율법이나 선지자를 폐하러 온 것이 아니라 무엇을 하러 오셨다고 말씀하시나요?",
+        "verseHint": "마태복음 5:17",
+        "leaderNudge": "'폐하러 온 것이 아니요' 뒤에 이어지는 예수님의 분명한 목적을 살펴보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "예수님은 율법이나 선지자를 '완전케 하려' 오셨다고 말씀하십니다. 구약의 모든 말씀과 약속이 예수님을 통해 온전히 성취된다는 뜻입니다.",
+          "gospel": "우리가 다 지키지 못한 율법의 요구를 예수님께서 친히 완전하게 이루러 오셨습니다."
+        }
+      },
+      {
+        "id": "easy-4",
+        "type": "christ",
+        "badge": "그리스도의 발견",
+        "prompt": "율법을 완전케 하러 오신 예수님은 요한복음 8장 12절에서 자신을 누구라고 소개하시며 우리를 초대하시나요?",
+        "verseHint": "마태복음 5:14, 17",
+        "crossRef": "요한복음 8:12",
+        "leaderNudge": "세상의 빛으로 부름받은 우리가 먼저 바라보고 따라가야 할 참 빛이 누구신지 연결 구절에서 확인해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "예수님은 친히 '나는 세상의 빛'이라고 말씀하시며, 자신을 따르는 자는 어둠에 다니지 않고 생명의 빛을 얻으리라고 초대하십니다.",
+          "gospel": "우리가 스스로 빛을 만들어낼 수 없지만, 참 빛이신 예수님을 따를 때 자연스럽게 세상에 빛을 비추는 삶을 살게 됩니다.",
+          "keyword": "포스(Phos, 빛): 어둠을 물리치고 생명을 비추는 하나님의 영광을 뜻하는 헬라어"
+        },
+        "crossRefEn": "John 8:12",
+        "crossRefText": "예수께서 또 일러 가라사대 나는 세상의 빛이니 나를 따르는 자는 어두움에 다니지 아니하고 생명의 빛을 얻으리라",
+        "crossRefTextEn": "Once again, Jesus spoke to the people and said, “I am the light of the world. Whoever follows Me will never walk in the darkness, but will have the light of life.”",
+        "crossRefTextFbv": "Jesus spoke again to the people, telling them, “I am the light of the world. If you follow me you won't walk in darkness for you will have the life-giving light.”"
+      }
+    ],
+    "medium": [
+      {
+        "id": "fact-1",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "13절에서 소금이 만일 그 맛을 잃으면 결국 어떻게 된다고 말씀하시나요?",
+        "verseHint": "마태복음 5:13",
+        "leaderNudge": "맛을 잃은 소금의 쓸모와 그 마지막 운명을 묘사하는 표현들을 찾아보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "맛을 잃은 소금은 다시 짜게 할 수 없고 아무 쓸데 없어져, 다만 밖에 버려져 사람에게 밟힐 뿐입니다.",
+          "gospel": "세상과 구별된 정체성을 잃어버릴 때, 우리는 세상 속에서 아무런 영향력을 발휘할 수 없게 됩니다."
+        }
+      },
+      {
+        "id": "fact-2",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "19절에서 천국에서 '지극히 작다 일컬음을 받는 자'와 '크다 일컬음을 받는 자'의 차이는 무엇인가요?",
+        "verseHint": "마태복음 5:19",
+        "leaderNudge": "계명을 대하는 태도('버리고' vs '행하며')와 가르치는 태도를 대조해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "지극히 작은 계명 하나라도 버리고 그렇게 가르치는 자는 천국에서 지극히 작다 일컬음을 받고, 이를 행하며 가르치는 자는 크다 일컬음을 받습니다.",
+          "gospel": "하나님 나라의 기준은 말로만 아는 것이 아니라 작은 말씀이라도 순종하며 살아내는 데 있습니다."
+        }
+      },
+      {
+        "id": "interpret-1",
+        "type": "interpretation",
+        "badge": "해석 · 당시 맥락의 의미",
+        "prompt": "15절에서 사람이 등불을 켜서 '말 아래' 두지 않고 '등경 위'에 두는 이유는 무엇인가요?",
+        "verseHint": "마태복음 5:15",
+        "leaderNudge": "등불의 본래 목적이 무엇인지, 그리고 집안 모든 사람에게 어떤 영향을 주는지 생각해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "등불은 숨겨두기 위해 켜는 것이 아니라 집안 모든 사람에게 비추기 위해 켜는 것입니다. 제자들도 세상 속에 숨지 않고 드러나야 할 존재임을 뜻합니다.",
+          "gospel": "하나님이 우리에게 주신 은혜는 나 혼자 간직하는 것이 아니라 주변 사람들에게 흘려보내기 위한 것입니다."
+        }
+      },
+      {
+        "id": "interpret-2",
+        "type": "reflection",
+        "badge": "성찰 · 말씀 앞의 내 모습",
+        "prompt": "20절에서 서기관과 바리새인보다 더 나은 의가 없으면 천국에 들어가지 못한다는 말씀 앞에서, 내 힘으로 의로워지려 할 때 어떤 한계와 막막함을 느끼나요?",
+        "verseHint": "마태복음 5:20",
+        "leaderNudge": "당시 가장 율법을 철저히 지키던 바리새인보다 더 나은 의가 요구될 때, 우리 자신의 모습을 정직하게 비추어 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "겉으로 드러나는 규칙을 지키는 것조차 버거운데, 마음의 동기까지 온전해야 하는 하나님의 기준 앞에서는 누구도 스스로 의롭다 할 수 없는 한계를 마주하게 됩니다.",
+          "gospel": "우리의 의로움이 턱없이 부족함을 인정할 때, 비로소 우리 대신 의를 이루실 구원자가 필요함을 깨닫게 됩니다."
+        }
+      },
+      {
+        "id": "christ-1",
+        "type": "christ",
+        "badge": "그리스도의 발견",
+        "prompt": "스스로 서기관과 바리새인보다 더 나은 의를 이룰 수 없는 우리를 위해, 예수님은 고린도후서 5장 21절에서 어떤 대속의 은혜를 베푸셨나요?",
+        "verseHint": "마태복음 5:17, 20",
+        "crossRef": "고린도후서 5:21",
+        "leaderNudge": "죄 없으신 예수님이 우리 대신 무엇이 되셨고, 그 결과 우리가 무엇이 되었는지 연결 구절에서 찾아보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "하나님은 죄를 알지도 못하신 예수님을 우리 대신 죄로 삼으셨고, 이로써 우리가 예수님 안에서 하나님의 의가 되게 하셨습니다.",
+          "gospel": "천국에 들어갈 수 있는 참된 의는 우리의 노력이 아니라 십자가에서 우리를 대신하신 예수님의 선물입니다.",
+          "keyword": "디카이오쉬네(Dikaiosyne, 의): 하나님과의 올바른 관계, 예수님을 통해 거저 주어지는 의로움"
+        },
+        "crossRefEn": "2 Corinthians 5:21",
+        "crossRefText": "하나님이 죄를 알지도 못하신 자로 우리를 대신하여 죄를 삼으신 것은 우리로 하여금 저의 안에서 하나님의 의가 되게 하려 하심이니라",
+        "crossRefTextEn": "God made Him who knew no sin to be sin on our behalf, so that in Him we might become the righteousness of God.",
+        "crossRefTextFbv": "God made Jesus, who never personally sinned, experience the consequences of sin so that we could have a character that is good and right just as God is good and right."
+      }
+    ],
+    "advanced": [
+      {
+        "id": "adv-0",
+        "type": "outline",
+        "badge": "구조 · 문단 나누기",
+        "prompt": "본문을 크게 두 단락으로 나누어 보았습니다. 각 단락의 핵심 내용을 담아 나만의 소제목을 붙여보세요.",
+        "verseHint": "마태복음 5:13–20",
+        "leaderNudge": "13–16절의 비유와 17–20절의 율법에 관한 가르침이 어떻게 구분되는지 살펴보세요.",
+        "placeholder": "",
+        "sections": [
+          {
+            "range": "13–16절",
+            "guide": "제자의 정체성과 사명"
+          },
+          {
+            "range": "17–20절",
+            "guide": "율법의 완성과 참된 의"
+          }
+        ],
+        "sampleAnswer": {
+          "summary": "13–16절은 '세상의 소금과 빛으로 부름받은 제자', 17–20절은 '율법을 완전케 하신 예수님과 더 나은 의'로 요약할 수 있습니다.",
+          "gospel": "제자의 정체성(소금과 빛)은 율법을 완성하신 예수님의 의에 기초할 때 비로소 온전히 세워집니다."
+        }
+      },
+      {
+        "id": "adv-1",
+        "type": "structure",
+        "badge": "관찰 · 흐름과 구조",
+        "prompt": "13–16절의 '소금과 빛' 비유와 17–20절의 '율법과 의'에 관한 말씀은 어떤 흐름으로 연결되어 있나요?",
+        "verseHint": "마태복음 5:13–20",
+        "leaderNudge": "16절의 '착한 행실'이 17절 이후의 '율법' 및 '계명'과 어떻게 이어지는지 주목해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "16절에서 요구된 '착한 행실'의 기준이 무엇인지가 17–20절에서 구체적으로 설명됩니다. 그것은 율법의 정신을 온전히 이루는 더 나은 의입니다.",
+          "gospel": "세상을 비추는 착한 행실은 내 기준의 선행이 아니라, 예수님이 완성하신 하나님의 말씀에 뿌리를 둡니다."
+        }
+      },
+      {
+        "id": "adv-2",
+        "type": "fact",
+        "badge": "관찰 · 본문이 말하는 것",
+        "prompt": "18절에서 예수님은 율법의 효력이 언제까지 지속되며, 결국 어떻게 된다고 단언하시나요?",
+        "verseHint": "마태복음 5:18",
+        "leaderNudge": "'천지가 없어지기 전에는'이라는 시간적 표현과 '다 이루리라'는 결론을 살펴보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "천지가 없어지기 전에는 율법의 일점 일획이라도 반드시 없어지지 아니하고 다 이루어진다고 단언하십니다.",
+          "gospel": "하나님의 말씀은 단 하나도 헛되이 사라지지 않으며, 예수님 안에서 반드시 성취됩니다."
+        }
+      },
+      {
+        "id": "adv-3",
+        "type": "interpretation",
+        "badge": "해석 · 당시 맥락의 의미",
+        "prompt": "예수님이 '나는 율법을 폐하러 온 것이 아니라 완전케 하려 함이로라'(17절)고 굳이 밝히신 이유는 무엇일까요?",
+        "verseHint": "마태복음 5:17",
+        "leaderNudge": "당시 종교 지도자들이나 백성들이 예수님의 새로운 가르침을 보며 어떤 오해를 했을지 생각해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "예수님이 기존의 전통과 다른 권위로 가르치시자, 사람들이 예수님을 구약 율법을 무시하거나 파괴하는 자로 오해할 수 있었기 때문입니다.",
+          "gospel": "예수님은 율법을 무너뜨리러 오신 분이 아니라, 율법이 본래 가리키던 하나님의 사랑과 공의를 완성하러 오셨습니다."
+        }
+      },
+      {
+        "id": "adv-4",
+        "type": "interpretation",
+        "badge": "심화 해석 · 본문의 핵심",
+        "prompt": "20절에서 말하는 '서기관과 바리새인보다 더 나은 의'란 양적으로 더 많은 규칙을 지키는 것일까요, 아니면 어떤 질적인 차이를 말할까요?",
+        "verseHint": "마태복음 5:20",
+        "leaderNudge": "16절의 '하늘에 계신 아버지께 영광을 돌리게 하라'는 말씀과 연결해, 겉모습과 마음의 동기를 비교해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "단순히 율법 조항을 더 많이 지키는 양적인 의가 아니라, 사람에게 보이려는 외식이 아닌 마음 중심에서 우러나와 하나님께 영광을 돌리는 질적으로 다른 의를 뜻합니다.",
+          "gospel": "예수님이 요구하시는 의는 인간의 자기 자랑이 아니라, 하나님을 사랑함으로 맺어지는 복음의 열매입니다."
+        }
+      },
+      {
+        "id": "adv-5",
+        "type": "reflection",
+        "badge": "성찰 · 우리의 한계와 우상",
+        "prompt": "내 안에 사람들에게 인정받으려 하는 바리새인 같은 '외식의 우상'이나, 반대로 세상과 섞여 맛을 잃고 숨어버리는 '안일함'은 어떤 모습으로 나타나나요?",
+        "verseHint": "마태복음 5:13–16, 20",
+        "leaderNudge": "사람 앞에서의 신앙생활과 아무도 보지 않는 곳에서의 내 마음 상태를 정직하게 돌아보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "때로는 남의 시선을 의식해 거룩한 척 꾸미기도 하고, 때로는 세상 속에서 손해 보기 싫어 그리스도인이라는 정체성을 감추며 타협할 때가 많습니다.",
+          "gospel": "인정받으려는 교만과 숨으려는 두려움 모두, 내가 주인 되어 살려는 마음에서 비롯됨을 고백합니다."
+        }
+      },
+      {
+        "id": "adv-6",
+        "type": "christ",
+        "badge": "그리스도의 발견",
+        "prompt": "율법의 완전케 함과 더 나은 의에 대한 오늘 본문의 말씀이, 로마서 10장 4절에서 예수 그리스도를 통해 어떻게 구속사적으로 완성되나요?",
+        "verseHint": "마태복음 5:17, 20",
+        "crossRef": "로마서 10:4",
+        "leaderNudge": "그리스도가 모든 믿는 자에게 무엇을 이루기 위하여 율법의 무엇이 되셨는지 연결 구절에서 확인해 보세요.",
+        "placeholder": "",
+        "sampleAnswer": {
+          "summary": "그리스도는 모든 믿는 자에게 의를 이루기 위하여 율법의 마침(완성)이 되셨습니다. 율법이 요구하던 모든 의를 예수님이 친히 이루셨습니다.",
+          "gospel": "그러므로 우리는 율법의 정죄 아래 있지 않고, 율법을 완성하신 그리스도 안에서 참된 의를 누리며 세상의 빛으로 살아갑니다.",
+          "keyword": "텔로스(Telos, 마침/완성): 단순한 끝이 아니라, 본래의 목적과 목표에 온전히 도달함을 뜻함"
+        },
+        "crossRefEn": "Romans 10:4",
+        "crossRefText": "그리스도는 모든 믿는 자에게 의를 이루기 위하여 율법의 마침이 되시니라",
+        "crossRefTextEn": "For Christ is the end of the law, to bring righteousness to everyone who believes.",
+        "crossRefTextFbv": "For Christ is the fulfillment of the law. All those who trust in him are made right."
+      }
+    ]
+  },
+  "application": {
+    "heartQuestion": "나는 오늘 사람들에게 보이기 위한 껍데기 의를 쌓고 있나요, 아니면 주님의 빛을 머금고 있나요?",
+    "yieldPrompt": "내 힘으로 의로워지려 애쓰는 마음이나 세상 속에서 숨으려는 두려움을 주님께 어떻게 맡겨드릴까요?",
+    "actionPrompt": "오늘 내가 있는 자리에서 하나님 아버지께 영광을 돌릴 작은 '착한 행실' 한 가지는 무엇인가요?",
+    "gracePrompt": "오늘 말씀을 통해 만난 율법을 완성하신 예수님은 나에게 어떤 분이신가요?",
+    "defaultVerseRef": "마태복음 5:16",
+    "defaultVerseText": "이같이 너희 빛을 사람 앞에 비취게 하여 저희로 너희 착한 행실을 보고 하늘에 계신 너희 아버지께 영광을 돌리게 하라",
+    "defaultVerseTextEn": "In the same way, let your light shine before men, that they may see your good deeds and glorify your Father in heaven.",
+    "defaultVerseTextFbv": "In the same way you should let your light shine before everyone so they can see the good things you do and praise your heavenly Father.",
+    "areas": [
+      "내 마음",
+      "가정",
+      "직장·일터",
+      "교회·이웃"
+    ],
+    "suggestions": [
+      {
+        "area": "내 마음",
+        "when": "아침에 일어나 하루를 시작할 때",
+        "action": "내 노력이 아닌 주님의 의를 의지하며 '주님, 오늘도 제 안에 빛을 비춰주세요'라고 기도하기"
+      },
+      {
+        "area": "가정",
+        "when": "가족과 대화하거나 식사할 때",
+        "action": "짜증이나 무관심 대신 따뜻한 말 한마디와 작은 섬김으로 집안의 분위기 밝히기"
+      },
+      {
+        "area": "직장·일터",
+        "when": "업무나 학업 중 실수나 갈등이 생길 때",
+        "action": "남 탓하지 않고 정직하게 책임을 지며, 묵묵히 배려하는 태도 보이기"
+      },
+      {
+        "area": "교회·이웃",
+        "when": "주변의 어려운 이웃이나 지인을 만날 때",
+        "action": "생색내지 않고 조용히 필요한 도움을 건네며 주님의 사랑을 흘려보내기"
+      }
+    ],
+    "obstaclePrompt": "오늘 착한 행실을 실천할 때 내 마음속에 올라올 수 있는 '생색내고 싶은 마음'이나 '귀찮음'을 어떻게 다스릴까요?",
+    "prayBackTemplate": "주님, \"{verse}\" 말씀처럼 제가 세상의 빛과 소금으로 부름받았음을 기억합니다. 내 의가 아닌 주님의 의를 의지하여 오늘 주신 다짐({action}) 따라 걸어가게 하소서. 예수님의 이름으로 기도합니다. 아멘!"
+  }
+}
